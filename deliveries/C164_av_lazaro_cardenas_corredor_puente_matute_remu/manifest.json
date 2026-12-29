@@ -1,0 +1,68 @@
+{
+  "id": "C164",
+  "title": "Av Lazaro Cardenas Corredor Puente Matute Remus",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C164_av_lazaro_cardenas_corredor_puente_matute_remu.glb",
+  "builderScript": "build_C164.mjs",
+  "lat": 20.6648,
+  "lon": -103.3878,
+  "catedralOffsetM": [
+    -4189.8,
+    0,
+    1319.7
+  ],
+  "yawDeg": 88,
+  "streetFrontAzimuthDeg": 88,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C164_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Lazaro Cardenas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": -14.4,
+      "widthM": 3,
+      "heightM": 3.75,
+      "hollowDepthM": 5.9
+    }
+  ],
+  "stats": {
+    "bytes": 3876648,
+    "kb": 3785.79,
+    "vertices": 94646,
+    "triangles": 72852,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 7,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.84,
+      46
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "I38",
+  "title": "Estudio de Grabacion Control Room Acustico",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "I38_estudio_de_grabacion_control_room_acustico.glb",
+  "builderScript": "build_I38.mjs",
+  "lat": 20.6738,
+  "lon": -103.3688,
+  "catedralOffsetM": [
+    -2214.5,
+    0,
+    323.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "I38_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves"
+  ],
+  "stats": {
+    "bytes": 2160720,
+    "kb": 2110.08,
+    "vertices": 51312,
+    "triangles": 49860,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.7,
+      19
+    ]
+  }
+}

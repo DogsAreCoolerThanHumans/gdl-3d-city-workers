@@ -1,0 +1,53 @@
+{
+  "id": "I44",
+  "title": "Expo Guadalajara Salon Guadalajara Gran Nave",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "I44_expo_guadalajara_salon_guadalajara_gran_nave.glb",
+  "builderScript": "build_I44.mjs",
+  "lat": 20.6536,
+  "lon": -103.3916,
+  "catedralOffsetM": [
+    -4584.9,
+    0,
+    2559.7
+  ],
+  "yawDeg": 22,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "I44_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves"
+  ],
+  "stats": {
+    "bytes": 2305932,
+    "kb": 2251.89,
+    "vertices": 53613,
+    "triangles": 60644,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.78,
+      19
+    ]
+  }
+}

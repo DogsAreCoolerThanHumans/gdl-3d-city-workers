@@ -1,0 +1,65 @@
+{
+  "id": "C172",
+  "title": "Av. Central Guillermo GonzÃ¡lez Camarena Corridor",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C172_av_central_ciudad_granja.glb",
+  "builderScript": "build_C172.mjs",
+  "lat": 20.6884,
+  "lon": -103.4519,
+  "catedralOffsetM": [
+    -10853.9,
+    0,
+    -1293.2
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 76,
+    "heightY": 20.73,
+    "depthZ": 41.14
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C172_Root",
+    "road_cobble_asphalt",
+    "banqueta_016m_curbs",
+    "entrance_main",
+    "facade_buildings_row",
+    "azotea_rooftops",
+    "tree_wells_jacaranda"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Central",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 5
+    }
+  ],
+  "stats": {
+    "bytes": 4148320,
+    "kb": 4051.09,
+    "vertices": 96333,
+    "triangles": 110416,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 6,
+    "bboxMin": [
+      -38,
+      0,
+      -11.07
+    ],
+    "bboxMax": [
+      38,
+      20.729,
+      30.0748
+    ]
+  }
+}

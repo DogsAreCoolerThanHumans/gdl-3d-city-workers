@@ -1,0 +1,55 @@
+{
+  "id": "V63",
+  "title": "Vocho ClÃ¡sico Guadalajara Restomod (Curved Fenders & Chromed Bumpers)",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V63_vocho_clasico_chapu_restomod.glb",
+  "builderScript": "build_V63.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.59,
+    "heightY": 1.66,
+    "depthZ": 4.11
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V63_Root",
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1347648,
+    "kb": 1316.06,
+    "vertices": 29001,
+    "triangles": 47052,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -0.795,
+      0,
+      -2.1
+    ],
+    "bboxMax": [
+      0.795,
+      1.6594,
+      2.012
+    ]
+  }
+}

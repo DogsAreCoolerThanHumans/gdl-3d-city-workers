@@ -1,0 +1,53 @@
+{
+  "id": "L57",
+  "title": "Plaza Galerias Estacionamiento Sur y Rampas de Acceso Clouthier",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L57_plaza_galerias_estacionamiento_sur_rampas_clouthier.glb",
+  "builderScript": "build_L57.mjs",
+  "lat": 20.67545,
+  "lon": -103.43285,
+  "catedralOffsetM": [
+    -8873.4,
+    0,
+    140.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 86,
+    "heightY": 15,
+    "depthZ": 62
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Galerias_ParkingSouth_Root",
+    "Sidewalks_016m_Wheelchair_Ramps",
+    "Split_Vehicular_Access_Ramps",
+    "Toll_Islands_And_Driveway_Aprons",
+    "Concrete_Parking_Deck_Bays",
+    "OffAsphalt_Perimeter_TreePlanters",
+    "Stair_Cores_And_Signage",
+    "Reflective_TopDeck_LightMasts"
+  ],
+  "stats": {
+    "bytes": 2000624,
+    "kb": 1953.73,
+    "vertices": 44916,
+    "triangles": 61836,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 4,
+    "bboxMin": [
+      -43.2368,
+      0,
+      -35.1568
+    ],
+    "bboxMax": [
+      43.3801,
+      14.92,
+      34.8526
+    ]
+  }
+}

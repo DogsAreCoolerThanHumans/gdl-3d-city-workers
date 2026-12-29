@@ -1,0 +1,52 @@
+{
+  "id": "P33",
+  "title": "Pack Puentes Senaletica Vial y Semaforos Av. Vallarta",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P33_pack_senaletica_vial_semaforos_av_vallarta.glb",
+  "builderScript": "build_P33.mjs",
+  "lat": 20.67845,
+  "lon": -103.42815,
+  "catedralOffsetM": [
+    -8384.8,
+    0,
+    -191.5
+  ],
+  "yawDeg": 92,
+  "dimensionsM": {
+    "widthX": 26,
+    "heightY": 8.2,
+    "depthZ": 16
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "SenaleticaVallarta_Root",
+    "Grounded_Concrete_Islands_016m",
+    "Overhead_Steel_Sign_Gantries",
+    "Emerald_Direction_Sign_Panels",
+    "Cantilevered_Traffic_Signal_Masts",
+    "Pedestrian_Countdown_Signals",
+    "Galvanized_Sidewalk_Guardrails"
+  ],
+  "stats": {
+    "bytes": 1515488,
+    "kb": 1479.97,
+    "vertices": 36037,
+    "triangles": 33772,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -12.8,
+      0,
+      -7.8
+    ],
+    "bboxMax": [
+      12.8,
+      8.05,
+      9.3
+    ]
+  }
+}

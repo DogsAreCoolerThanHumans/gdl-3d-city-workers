@@ -1,0 +1,53 @@
+{
+  "id": "L65",
+  "title": "Centro Comercial Real Vallarta Esquina Av. Guadalupe y Clouthier",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L65_centro_comercial_real_vallarta_guadalupe_clouthier.glb",
+  "builderScript": "build_L65.mjs",
+  "lat": 20.66915,
+  "lon": -103.43365,
+  "catedralOffsetM": [
+    -8956.6,
+    0,
+    838.1
+  ],
+  "yawDeg": 18,
+  "dimensionsM": {
+    "widthX": 78,
+    "heightY": 14.5,
+    "depthZ": 56
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "CentroRealVallarta_Root",
+    "Perimeter_Banquetas_016m_Curbs",
+    "Wheelchair_Corner_Ramps_Aprons",
+    "Curbed_Parking_Planter_Islands",
+    "Colonnaded_Retail_Wings",
+    "Pitched_Terracotta_Canopies",
+    "Waterproof_Azoteas_Parapets",
+    "Rooftop_Skylights_HVAC_Units"
+  ],
+  "stats": {
+    "bytes": 2079440,
+    "kb": 2030.7,
+    "vertices": 47750,
+    "triangles": 57902,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -41.939,
+      0,
+      -31.126
+    ],
+    "bboxMax": [
+      41.0968,
+      14.579,
+      30.536
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "L61",
+  "title": "Parque Metropolitano Acceso Oriente y Pabellon Real Vallarta",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L61_parque_metropolitano_acceso_oriente_real_vallarta.glb",
+  "builderScript": "build_L61.mjs",
+  "lat": 20.67235,
+  "lon": -103.43685,
+  "catedralOffsetM": [
+    -9289.3,
+    0,
+    483.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 74,
+    "heightY": 11.5,
+    "depthZ": 56
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "ParqueMetropolitano_Oriente_Root",
+    "Perimeter_Sidewalks_016m_Curbs",
+    "Wheelchair_Ramps_Tactile_Paths",
+    "Sculpted_StoneSteel_EntryPortal",
+    "Orientation_Court_And_Benches",
+    "OffAsphalt_TreeGroves_Canopy",
+    "Timber_Terracotta_Pavilion_Roof",
+    "Solar_Park_Lanterns_BikeRacks"
+  ],
+  "stats": {
+    "bytes": 1787768,
+    "kb": 1745.87,
+    "vertices": 39926,
+    "triangles": 56258,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -37,
+      0,
+      -28
+    ],
+    "bboxMax": [
+      37,
+      11.7763,
+      28
+    ]
+  }
+}

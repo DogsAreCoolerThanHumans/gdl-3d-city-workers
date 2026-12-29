@@ -1,0 +1,52 @@
+{
+  "id": "L62",
+  "title": "Parque Eca de Queiros y Esquina Jardines Vallarta",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L62_parque_eca_de_queiros_jardines_vallarta.glb",
+  "builderScript": "build_L62.mjs",
+  "lat": 20.67625,
+  "lon": -103.42325,
+  "catedralOffsetM": [
+    -7875.3,
+    0,
+    52
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 12,
+    "depthZ": 58
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "ParqueEcaQueiros_Root",
+    "Perimeter_Banquetas_016m_Curbs",
+    "Four_Wheelchair_Corner_Ramps",
+    "Radiating_Paver_Walkways",
+    "Central_Stone_Kiosk_Fountain",
+    "OffAsphalt_Ficus_Jacaranda_Canopy",
+    "WroughtIron_Benches_And_Lanterns"
+  ],
+  "stats": {
+    "bytes": 1552968,
+    "kb": 1516.57,
+    "vertices": 34878,
+    "triangles": 47720,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -29
+    ],
+    "bboxMax": [
+      34,
+      12.321,
+      29
+    ]
+  }
+}

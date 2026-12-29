@@ -1,0 +1,53 @@
+{
+  "id": "C29",
+  "title": "Av. Sebastian Bach Esquina Velazquez Bloque Poniente",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C29_av_sebastian_bach_esquina_velazquez_poniente.glb",
+  "builderScript": "build_C29.mjs",
+  "lat": 20.67335,
+  "lon": -103.42715,
+  "catedralOffsetM": [
+    -8280.8,
+    0,
+    373.1
+  ],
+  "yawDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 66,
+    "heightY": 14,
+    "depthZ": 40
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "SebastianBach_Velazquez_Root",
+    "Raised_Banquetas_016m_Curbs",
+    "Wheelchair_Ramps_Corner",
+    "Garage_Driveway_Aprons",
+    "OffAsphalt_Sidewalk_TreePits",
+    "MultiVolume_Townhouse_Corner",
+    "Azoteas_Terracotta_White_Coats",
+    "Rooftop_Solar_Skylights_HVAC"
+  ],
+  "stats": {
+    "bytes": 2026368,
+    "kb": 1978.88,
+    "vertices": 47064,
+    "triangles": 52912,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -36.2673,
+      -0.0005,
+      -22.9603
+    ],
+    "bboxMax": [
+      35.9254,
+      14.52,
+      23.5873
+    ]
+  }
+}

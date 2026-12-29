@@ -1,0 +1,53 @@
+{
+  "id": "C46",
+  "title": "Av. Patria Corredor Sur Sebastian Bach a Av. Guadalupe",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C46_av_patria_corredor_sur_bach_guadalupe.glb",
+  "builderScript": "build_C46.mjs",
+  "lat": 20.67085,
+  "lon": -103.42115,
+  "catedralOffsetM": [
+    -7657,
+    0,
+    649.9
+  ],
+  "yawDeg": 16,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 17.5,
+    "depthZ": 118
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Patria_Sur_Corridor_Root",
+    "Central_Camellon_Median_Trees",
+    "Raised_Banquetas_016m_Beveled",
+    "Wheelchair_Ramps_Driveway_Aprons",
+    "OffAsphalt_Sidewalk_TreePits",
+    "MultiVolume_Retail_Apartment_Blocks",
+    "Azoteas_Waterproof_Parapets",
+    "Rooftop_HVAC_Solar_Skylights"
+  ],
+  "stats": {
+    "bytes": 2720576,
+    "kb": 2656.81,
+    "vertices": 63910,
+    "triangles": 67358,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -24,
+      -0.0005,
+      -59
+    ],
+    "bboxMax": [
+      24,
+      16.86,
+      59
+    ]
+  }
+}

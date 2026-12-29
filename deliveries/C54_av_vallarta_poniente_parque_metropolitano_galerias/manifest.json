@@ -1,0 +1,53 @@
+{
+  "id": "C54",
+  "title": "Av. Vallarta Poniente Acceso Parque Metropolitano y Galerias",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C54_av_vallarta_poniente_parque_metropolitano_galerias.glb",
+  "builderScript": "build_C54.mjs",
+  "lat": 20.67835,
+  "lon": -103.43525,
+  "catedralOffsetM": [
+    -9122.9,
+    0,
+    -180.5
+  ],
+  "yawDeg": 92,
+  "dimensionsM": {
+    "widthX": 128,
+    "heightY": 18,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "Vallarta_Poniente_Gateway_Root",
+    "PalmFicus_Camellon_Median",
+    "Raised_Banquetas_016m_Curbs",
+    "Wheelchair_Ramps_Driveway_Aprons",
+    "OffAsphalt_Sidewalk_TreePits",
+    "MultiVolume_Gateway_Plazas",
+    "Waterproof_Azoteas_Parapets",
+    "Rooftop_Solar_HVAC_Skylights"
+  ],
+  "stats": {
+    "bytes": 2120024,
+    "kb": 2070.34,
+    "vertices": 48438,
+    "triangles": 60096,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -64,
+      -0.0005,
+      -24.45
+    ],
+    "bboxMax": [
+      64,
+      17.04,
+      24.45
+    ]
+  }
+}

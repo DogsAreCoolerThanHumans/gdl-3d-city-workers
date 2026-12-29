@@ -1,0 +1,52 @@
+{
+  "id": "P29",
+  "title": "Pack Azoteas Terracota Impermeabilizadas con Domos y Pretiles",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P29_pack_azoteas_terracota_impermeabilizadas_domos.glb",
+  "builderScript": "build_P29.mjs",
+  "lat": 20.67365,
+  "lon": -103.42645,
+  "catedralOffsetM": [
+    -8208,
+    0,
+    339.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 28,
+    "heightY": 3.8,
+    "depthZ": 22
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "AzoteasTerracota_Root",
+    "Terracotta_Waterproof_Roof_Slabs",
+    "Stucco_Parapet_Walls_Copings",
+    "Pyramid_And_Barrel_Skylights",
+    "Steel_Roof_Access_Hatches",
+    "Terracotta_Edge_Tile_Trim",
+    "Rainwater_Scupper_Drains"
+  ],
+  "stats": {
+    "bytes": 1569772,
+    "kb": 1532.98,
+    "vertices": 36022,
+    "triangles": 43960,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 5,
+    "bboxMin": [
+      -15.35,
+      0,
+      -12.41
+    ],
+    "bboxMax": [
+      15.35,
+      3.1666,
+      12.41
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "C165",
+  "title": "Calzada de los Cedros 1180 & Privada Cedros Block",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C165_cedros_1180_privada_block.glb",
+  "builderScript": "build_C165.mjs",
+  "lat": 20.68568,
+  "lon": -103.45409,
+  "catedralOffsetM": [
+    -11081.6,
+    0,
+    -992
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 72,
+    "heightY": 18.8,
+    "depthZ": 37.69
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C165_Root",
+    "road_cobble_asphalt",
+    "banqueta_016m_curbs",
+    "entrance_main",
+    "facade_buildings_row",
+    "azotea_rooftops",
+    "tree_wells_jacaranda"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calzada de los Cedros",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 5
+    }
+  ],
+  "stats": {
+    "bytes": 4014060,
+    "kb": 3919.98,
+    "vertices": 92164,
+    "triangles": 111840,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 8,
+    "bboxMin": [
+      -36,
+      0,
+      -16.6896
+    ],
+    "bboxMax": [
+      36,
+      18.8,
+      21
+    ]
+  }
+}

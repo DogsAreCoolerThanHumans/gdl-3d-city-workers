@@ -1,0 +1,54 @@
+{
+  "id": "L41",
+  "title": "Biblioteca Pública del Estado Juan José Arreola",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L41_biblioteca_publica_juan_jose_arreola.glb",
+  "builderScript": "build_L41.mjs",
+  "lat": 20.73855,
+  "lon": -103.3802,
+  "catedralOffsetM": [
+    -3399.7,
+    0,
+    -6845.5
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 112,
+    "heightY": 34,
+    "depthZ": 74
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "BiblioArreola_Root",
+    "Ceremonial_Esplanade_Steps",
+    "Main_Six_Story_Reading_Block",
+    "Vertical_Timber_Sun_Fins",
+    "Cantilevered_Upper_Overhang",
+    "Central_Skylight_Atrium_Roof",
+    "Shaded_Terrace_Loggias",
+    "Reflecting_Water_Channel",
+    "Plaza_Trees_And_Bollards"
+  ],
+  "stats": {
+    "bytes": 2873420,
+    "kb": 2806.07,
+    "vertices": 69791,
+    "triangles": 55772,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -56,
+      0,
+      -37
+    ],
+    "bboxMax": [
+      56.1375,
+      33.92,
+      37
+    ]
+  }
+}

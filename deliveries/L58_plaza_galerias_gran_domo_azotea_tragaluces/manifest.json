@@ -1,0 +1,53 @@
+{
+  "id": "L58",
+  "title": "Plaza Galerias Gran Domo de Azotea y Cubierta de Tragaluces",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L58_plaza_galerias_gran_domo_azotea_tragaluces.glb",
+  "builderScript": "build_L58.mjs",
+  "lat": 20.67695,
+  "lon": -103.43265,
+  "catedralOffsetM": [
+    -8852.6,
+    0,
+    -25.5
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 96,
+    "heightY": 20.5,
+    "depthZ": 82
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Galerias_RoofDome_Root",
+    "Base_Perimeter_Walls_016m_Plinth",
+    "MultiVolume_Mall_Core_Shell",
+    "BarrelVault_Atrium_Skylights",
+    "White_Elastomeric_Waterproof_Decks",
+    "Commercial_HVAC_Chiller_Yards",
+    "Rooftop_Solar_Photovoltaic_Banks",
+    "Parapet_Walls_And_Catwalks"
+  ],
+  "stats": {
+    "bytes": 2101088,
+    "kb": 2051.84,
+    "vertices": 49220,
+    "triangles": 53148,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -48,
+      0,
+      -41
+    ],
+    "bboxMax": [
+      48,
+      20.3782,
+      41
+    ]
+  }
+}

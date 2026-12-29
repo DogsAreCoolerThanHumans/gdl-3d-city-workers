@@ -1,0 +1,54 @@
+{
+  "id": "I14",
+  "title": "Pabellón de Exposiciones Expo Guadalajara Gran Nave",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "I14_pabellon_expo_guadalajara_interior.glb",
+  "builderScript": "build_I14.mjs",
+  "lat": 20.65345,
+  "lon": -103.39115,
+  "catedralOffsetM": [
+    -4538.1,
+    0,
+    2576.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 74,
+    "heightY": 18,
+    "depthZ": 96
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "ExpoGuadalajara_Root",
+    "Polished_Concrete_Expo_Floor",
+    "Long_Span_SpaceFrame_Trusses",
+    "Mezzanine_Observation_Walkway",
+    "Book_Fair_Pavilion_Booths",
+    "Central_Keynote_Lecture_Stage",
+    "Suspended_Wayfinding_Banners",
+    "Registration_Lounge_Pods",
+    "HighBay_Warm_LED_Arrays"
+  ],
+  "stats": {
+    "bytes": 2228424,
+    "kb": 2176.2,
+    "vertices": 54014,
+    "triangles": 45172,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 5,
+    "bboxMin": [
+      -37,
+      0,
+      -48
+    ],
+    "bboxMax": [
+      37,
+      17.975,
+      48
+    ]
+  }
+}

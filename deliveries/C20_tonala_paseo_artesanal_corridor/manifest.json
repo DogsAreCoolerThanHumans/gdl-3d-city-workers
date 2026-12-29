@@ -1,0 +1,54 @@
+{
+  "id": "C20",
+  "title": "Tonalá Paseo Artesanal y Corredor de Cerámica",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C20_tonala_paseo_artesanal_corridor.glb",
+  "builderScript": "build_C20.mjs",
+  "lat": 20.6242,
+  "lon": -103.2428,
+  "catedralOffsetM": [
+    10885.1,
+    0,
+    5814.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 32,
+    "heightY": 14,
+    "depthZ": 170
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "TonalaPaseo_Root",
+    "Cobble_Artisan_Avenue",
+    "West_Pottery_Workshop_Row",
+    "East_Ceramics_Gallery_Row",
+    "Tianguis_Sun_Tarp_Canopies",
+    "Oversized_Ceramic_Vase_Displays",
+    "Terracotta_Parapet_Eaves",
+    "Festive_Overhead_Banners",
+    "Street_Lantern_Posts"
+  ],
+  "stats": {
+    "bytes": 3575116,
+    "kb": 3491.32,
+    "vertices": 87276,
+    "triangles": 69294,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -16,
+      0,
+      -85
+    ],
+    "bboxMax": [
+      16,
+      13.98,
+      85
+    ]
+  }
+}

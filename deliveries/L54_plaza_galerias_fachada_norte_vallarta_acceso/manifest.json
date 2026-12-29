@@ -1,0 +1,53 @@
+{
+  "id": "L54",
+  "title": "Plaza Galerias Fachada Norte Av. Vallarta y Acceso Vehicular",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L54_plaza_galerias_fachada_norte_vallarta_acceso.glb",
+  "builderScript": "build_L54.mjs",
+  "lat": 20.67835,
+  "lon": -103.43245,
+  "catedralOffsetM": [
+    -8831.8,
+    0,
+    -180.5
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 112,
+    "heightY": 21,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "PlazaGalerias_Norte_Root",
+    "Vallarta_Sidewalk_016m_Curbs",
+    "Vehicular_Entry_Apron_Islands",
+    "Wheelchair_Ramps_And_Bollards",
+    "Sculptural_Mall_Totem_Pylon",
+    "MultiVolume_North_Facade_Massing",
+    "OffAsphalt_Shade_TreePits",
+    "Rooftop_Skylights_HVAC_Penthouses"
+  ],
+  "stats": {
+    "bytes": 2039180,
+    "kb": 1991.39,
+    "vertices": 45974,
+    "triangles": 61170,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -56.1814,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      58.6861,
+      20.725,
+      27.7913
+    ]
+  }
+}

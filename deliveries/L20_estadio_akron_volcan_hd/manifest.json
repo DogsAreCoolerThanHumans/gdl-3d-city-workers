@@ -1,0 +1,51 @@
+{
+  "id": "L20",
+  "title": "Estadio Akron Volcán Esférico",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L20_estadio_akron_volcan_hd.glb",
+  "builderScript": "build_L20.mjs",
+  "lat": 20.6817,
+  "lon": -103.4626,
+  "catedralOffsetM": [
+    -11966.4,
+    0,
+    -551.4
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 195,
+    "heightY": 48,
+    "depthZ": 195
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "EstadioAkron_Root",
+    "Green_Volcano_Berm_Shell",
+    "White_Cloud_Tensile_Roof",
+    "Interior_Oval_Seating_Bowl",
+    "Pitch_And_Track_Base",
+    "Approach_Concourse_Stairs"
+  ],
+  "stats": {
+    "bytes": 1242160,
+    "kb": 1213.05,
+    "vertices": 30606,
+    "triangles": 21256,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 6,
+    "bboxMin": [
+      -96.675,
+      0,
+      -99.175
+    ],
+    "bboxMax": [
+      96.675,
+      46.3965,
+      99.175
+    ]
+  }
+}

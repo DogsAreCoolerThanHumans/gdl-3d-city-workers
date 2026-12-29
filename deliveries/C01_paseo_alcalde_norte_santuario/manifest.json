@@ -1,0 +1,54 @@
+{
+  "id": "C01",
+  "title": "Paseo Fray Antonio Alcalde Norte (Santuario–Normal)",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C01_paseo_alcalde_norte_santuario.glb",
+  "builderScript": "build_C01.mjs",
+  "lat": 20.6848,
+  "lon": -103.3484,
+  "catedralOffsetM": [
+    -93.6,
+    0,
+    -894.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 36,
+    "heightY": 16,
+    "depthZ": 180
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "AlcaldeNorte_Root",
+    "Cantera_Promenade_Deck",
+    "West_Colonial_Townhouse_Row",
+    "East_Retail_Arcade_Row",
+    "Primavera_Tree_Allee",
+    "Stormwater_Rain_Gardens",
+    "Colonial_Farol_Standards",
+    "Stone_Benches_And_Bollards",
+    "MiBici_Pocket_Station"
+  ],
+  "stats": {
+    "bytes": 3328968,
+    "kb": 3250.95,
+    "vertices": 82296,
+    "triangles": 56824,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -18,
+      0,
+      -90
+    ],
+    "bboxMax": [
+      18,
+      16.25,
+      90
+    ]
+  }
+}

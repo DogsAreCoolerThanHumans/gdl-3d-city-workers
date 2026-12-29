@@ -1,0 +1,67 @@
+{
+  "id": "L127",
+  "title": "Centro Cultural El Refugio Tlaquepaque",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L127_centro_cultural_el_refugio_tlaquepaque.glb",
+  "builderScript": "build_L127.mjs",
+  "lat": 20.6388,
+  "lon": -103.3148,
+  "catedralOffsetM": [
+    3399.7,
+    0,
+    4198.3
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 16.31,
+    "depthZ": 56
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L127_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "entrance_main",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Donato Guerra",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 17,
+      "widthM": 4.4,
+      "heightM": 4.6,
+      "hollowDepthM": 6.8
+    }
+  ],
+  "stats": {
+    "bytes": 3643596,
+    "kb": 3558.2,
+    "vertices": 91142,
+    "triangles": 55328,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 9,
+    "bboxMin": [
+      -32,
+      -0.0025,
+      -28
+    ],
+    "bboxMax": [
+      32,
+      16.31,
+      28
+    ]
+  }
+}

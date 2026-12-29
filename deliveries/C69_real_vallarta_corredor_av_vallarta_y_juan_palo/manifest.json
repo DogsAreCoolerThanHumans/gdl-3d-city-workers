@@ -1,0 +1,68 @@
+{
+  "id": "C69",
+  "title": "Real Vallarta Corredor Av Vallarta y Juan Palomar",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C69_real_vallarta_corredor_av_vallarta_y_juan_palo.glb",
+  "builderScript": "build_C69.mjs",
+  "lat": 20.6784,
+  "lon": -103.4216,
+  "catedralOffsetM": [
+    -7703.8,
+    0,
+    -186
+  ],
+  "yawDeg": 88,
+  "streetFrontAzimuthDeg": 88,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C69_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Vallarta",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": -10,
+      "widthM": 4.2,
+      "heightM": 4.4,
+      "hollowDepthM": 6.2
+    }
+  ],
+  "stats": {
+    "bytes": 4016168,
+    "kb": 3922.04,
+    "vertices": 98763,
+    "triangles": 71822,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.2883,
+      46
+    ]
+  }
+}

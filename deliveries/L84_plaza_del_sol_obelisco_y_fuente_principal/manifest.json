@@ -1,0 +1,67 @@
+{
+  "id": "L84",
+  "title": "Plaza del Sol Obelisco y Fuente Principal",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L84_plaza_del_sol_obelisco_y_fuente_principal.glb",
+  "builderScript": "build_L84.mjs",
+  "lat": 20.6508,
+  "lon": -103.4018,
+  "catedralOffsetM": [
+    -5645.3,
+    0,
+    2869.7
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 52,
+    "heightY": 18,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L84_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Adolfo Lopez Mateos Sur",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 18.5,
+      "widthM": 4.6,
+      "heightM": 4.2,
+      "hollowDepthM": 5.6
+    }
+  ],
+  "stats": {
+    "bytes": 2446300,
+    "kb": 2388.96,
+    "vertices": 57836,
+    "triangles": 55054,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 9,
+    "bboxMin": [
+      -26,
+      0,
+      -24
+    ],
+    "bboxMax": [
+      26,
+      18,
+      24
+    ]
+  }
+}

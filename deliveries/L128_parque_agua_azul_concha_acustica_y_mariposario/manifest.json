@@ -1,0 +1,67 @@
+{
+  "id": "L128",
+  "title": "Parque Agua Azul Concha Acustica y Mariposario",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L128_parque_agua_azul_concha_acustica_y_mariposario.glb",
+  "builderScript": "build_L128.mjs",
+  "lat": 20.6596,
+  "lon": -103.3492,
+  "catedralOffsetM": [
+    -176.7,
+    0,
+    1895.4
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 58,
+    "heightY": 18,
+    "depthZ": 52
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L128_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calzada Independencia Sur",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 18.2,
+      "widthM": 4.8,
+      "heightM": 4.24,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 2470428,
+    "kb": 2412.53,
+    "vertices": 58357,
+    "triangles": 56534,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -29.9367,
+      0,
+      -26
+    ],
+    "bboxMax": [
+      29.8366,
+      17.82,
+      26
+    ]
+  }
+}

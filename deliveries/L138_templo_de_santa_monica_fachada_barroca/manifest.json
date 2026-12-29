@@ -1,0 +1,67 @@
+{
+  "id": "L138",
+  "title": "Templo de Santa Monica Fachada Barroca",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L138_templo_de_santa_monica_fachada_barroca.glb",
+  "builderScript": "build_L138.mjs",
+  "lat": 20.6808,
+  "lon": -103.3502,
+  "catedralOffsetM": [
+    -280.7,
+    0,
+    -451.7
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 36,
+    "heightY": 27.98,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L138_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Santa Monica",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 14,
+      "widthM": 3.6,
+      "heightM": 4.6,
+      "hollowDepthM": 5.8
+    }
+  ],
+  "stats": {
+    "bytes": 2749644,
+    "kb": 2685.2,
+    "vertices": 66599,
+    "triangles": 54034,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 9,
+    "bboxMin": [
+      -18,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      18,
+      27.98,
+      22
+    ]
+  }
+}

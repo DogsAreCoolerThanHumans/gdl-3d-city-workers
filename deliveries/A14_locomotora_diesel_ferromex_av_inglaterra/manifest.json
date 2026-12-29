@@ -1,0 +1,53 @@
+{
+  "id": "A14",
+  "title": "Locomotora Diesel Ferromex Av Inglaterra",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "A14_locomotora_diesel_ferromex_av_inglaterra.glb",
+  "builderScript": "build_A14.mjs",
+  "lat": 20.6767,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    2.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 3.12,
+    "heightY": 4.65,
+    "depthZ": 21.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "A14_Root",
+    "Lead_Module_Chassis",
+    "Articulated_Bellows_Or_Fuselage",
+    "Trailing_Module_Or_Tail",
+    "Bogies_Wheels_Or_Skids",
+    "Cabin_Glazing_And_Doors",
+    "Roof_Pantograph_Rotors_Or_HVAC",
+    "LED_Destination_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 1681744,
+    "kb": 1642.33,
+    "vertices": 36562,
+    "triangles": 58796,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.54,
+      0,
+      -10.82
+    ],
+    "bboxMax": [
+      1.54,
+      4.66,
+      10.84
+    ]
+  }
+}

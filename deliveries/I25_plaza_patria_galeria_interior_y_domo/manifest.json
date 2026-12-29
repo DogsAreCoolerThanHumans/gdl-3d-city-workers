@@ -1,0 +1,53 @@
+{
+  "id": "I25",
+  "title": "Plaza Patria Galeria Interior y Domo",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "I25_plaza_patria_galeria_interior_y_domo.glb",
+  "builderScript": "build_I25.mjs",
+  "lat": 20.7118,
+  "lon": -103.3788,
+  "catedralOffsetM": [
+    -3254.1,
+    0,
+    -3883.9
+  ],
+  "yawDeg": 18,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "I25_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves"
+  ],
+  "stats": {
+    "bytes": 1456024,
+    "kb": 1421.9,
+    "vertices": 32676,
+    "triangles": 44336,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.7806,
+      19
+    ]
+  }
+}

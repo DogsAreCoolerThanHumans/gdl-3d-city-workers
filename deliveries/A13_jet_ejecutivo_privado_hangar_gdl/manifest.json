@@ -1,0 +1,53 @@
+{
+  "id": "A13",
+  "title": "Jet Ejecutivo Privado Hangar GDL",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "A13_jet_ejecutivo_privado_hangar_gdl.glb",
+  "builderScript": "build_A13.mjs",
+  "lat": 20.6767,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    2.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 15.4,
+    "heightY": 4.6,
+    "depthZ": 16.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "A13_Root",
+    "Lead_Module_Chassis",
+    "Articulated_Bellows_Or_Fuselage",
+    "Trailing_Module_Or_Tail",
+    "Bogies_Wheels_Or_Skids",
+    "Cabin_Glazing_And_Doors",
+    "Roof_Pantograph_Rotors_Or_HVAC",
+    "LED_Destination_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 1210268,
+    "kb": 1181.9,
+    "vertices": 26559,
+    "triangles": 40078,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -7.76,
+      0.0003,
+      -8.4
+    ],
+    "bboxMax": [
+      7.76,
+      4.68,
+      8.35
+    ]
+  }
+}

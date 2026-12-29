@@ -1,0 +1,53 @@
+{
+  "id": "A09",
+  "title": "Tapatio Tour Autobus Dos Pisos Descapotable",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "A09_tapatio_tour_autobus_dos_pisos_descapotable.glb",
+  "builderScript": "build_A09.mjs",
+  "lat": 20.6767,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    2.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 4.15,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "A09_Root",
+    "Lead_Module_Chassis",
+    "Articulated_Bellows_Or_Fuselage",
+    "Trailing_Module_Or_Tail",
+    "Bogies_Wheels_Or_Skids",
+    "Cabin_Glazing_And_Doors",
+    "Roof_Pantograph_Rotors_Or_HVAC",
+    "LED_Destination_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 2280416,
+    "kb": 2226.97,
+    "vertices": 54135,
+    "triangles": 49614,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 11,
+    "bboxMin": [
+      -1.313,
+      0,
+      -6.26
+    ],
+    "bboxMax": [
+      1.313,
+      4.152,
+      6.34
+    ]
+  }
+}

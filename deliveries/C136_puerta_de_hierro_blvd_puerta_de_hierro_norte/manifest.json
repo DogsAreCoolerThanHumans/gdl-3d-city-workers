@@ -1,0 +1,68 @@
+{
+  "id": "C136",
+  "title": "Puerta de Hierro Blvd Puerta de Hierro Norte",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C136_puerta_de_hierro_blvd_puerta_de_hierro_norte.glb",
+  "builderScript": "build_C136.mjs",
+  "lat": 20.7138,
+  "lon": -103.4148,
+  "catedralOffsetM": [
+    -6996.8,
+    0,
+    -4105.3
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C136_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Blvd. Puerta de Hierro",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": -14,
+      "widthM": 3.6,
+      "heightM": 3.9,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 4282268,
+    "kb": 4181.9,
+    "vertices": 101067,
+    "triangles": 100906,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -47.8778
+    ],
+    "bboxMax": [
+      34,
+      18.18,
+      49.2319
+    ]
+  }
+}

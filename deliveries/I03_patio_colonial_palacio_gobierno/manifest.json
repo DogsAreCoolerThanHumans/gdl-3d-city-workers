@@ -1,0 +1,54 @@
+{
+  "id": "I03",
+  "title": "Patio Colonial Palacio de Gobierno y Escalinata",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I03_patio_colonial_palacio_gobierno.glb",
+  "builderScript": "build_I03.mjs",
+  "lat": 20.6761,
+  "lon": -103.34618,
+  "catedralOffsetM": [
+    137.2,
+    0,
+    68.6
+  ],
+  "yawDeg": 270,
+  "dimensionsM": {
+    "widthX": 38,
+    "heightY": 18,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "PatioPalacio_Root",
+    "Courtyard_Flagstone_Floor",
+    "Ground_Floor_Four_Arcades",
+    "Upper_Gallery_Arcades",
+    "Ceremonial_Split_Staircase",
+    "Stairwell_Mural_Vault_Bay",
+    "Central_Carved_Stone_Fountain",
+    "Wrought_Iron_Gallery_Rails",
+    "Hanging_Colonial_Chandeliers"
+  ],
+  "stats": {
+    "bytes": 3194784,
+    "kb": 3119.91,
+    "vertices": 77746,
+    "triangles": 62364,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -19,
+      0,
+      -19.3088
+    ],
+    "bboxMax": [
+      19,
+      17.96,
+      19.035
+    ]
+  }
+}

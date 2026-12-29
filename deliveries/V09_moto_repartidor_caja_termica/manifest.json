@@ -1,0 +1,51 @@
+{
+  "id": "V09",
+  "title": "Moto Repartidor Tapatío con Mochila Térmica",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "V09_moto_repartidor_caja_termica.glb",
+  "builderScript": "build_V09.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 0.9,
+    "heightY": 1.55,
+    "depthZ": 2.25
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "MotoDelivery_Root",
+    "Tubular_Frame_And_Tank",
+    "Front_Fork_And_Fairing",
+    "Spoked_Wheels_And_Tires",
+    "Exhaust_And_Seat",
+    "Thermal_Cargo_Delivery_Box"
+  ],
+  "stats": {
+    "bytes": 174588,
+    "kb": 170.5,
+    "vertices": 3703,
+    "triangles": 4528,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 5,
+    "bboxMin": [
+      -0.42,
+      0,
+      -1.0707
+    ],
+    "bboxMax": [
+      0.42,
+      1.5,
+      1.0913
+    ]
+  }
+}

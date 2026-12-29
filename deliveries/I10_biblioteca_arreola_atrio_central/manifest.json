@@ -1,0 +1,54 @@
+{
+  "id": "I10",
+  "title": "Biblioteca Juan José Arreola Atrio Central Luminoso",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I10_biblioteca_arreola_atrio_central.glb",
+  "builderScript": "build_I10.mjs",
+  "lat": 20.73855,
+  "lon": -103.38005,
+  "catedralOffsetM": [
+    -3384.1,
+    0,
+    -6845.5
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 42,
+    "heightY": 26,
+    "depthZ": 46
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "AtrioArreola_Root",
+    "Polished_Stone_Atrium_Floor",
+    "Six_Level_Bookshelf_Galleries",
+    "Floating_Timber_Sky_Bridges",
+    "Sculptural_Helical_Staircase",
+    "Coffered_Skylight_Grid_Roof",
+    "Oak_Study_Tables_And_Chairs",
+    "Ground_Exhibition_Podium",
+    "Warm_Reading_Desk_Lamps"
+  ],
+  "stats": {
+    "bytes": 3168632,
+    "kb": 3094.37,
+    "vertices": 78861,
+    "triangles": 51014,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -21,
+      0,
+      -23
+    ],
+    "bboxMax": [
+      21,
+      25.92,
+      23
+    ]
+  }
+}

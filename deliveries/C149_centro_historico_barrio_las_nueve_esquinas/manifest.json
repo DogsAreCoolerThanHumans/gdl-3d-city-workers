@@ -1,0 +1,68 @@
+{
+  "id": "C149",
+  "title": "Centro Historico Barrio Las Nueve Esquinas",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C149_centro_historico_barrio_las_nueve_esquinas.glb",
+  "builderScript": "build_C149.mjs",
+  "lat": 20.6694,
+  "lon": -103.3496,
+  "catedralOffsetM": [
+    -218.3,
+    0,
+    810.4
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C149_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Plaza de las Nueve Esquinas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 37,
+      "widthM": 3.84,
+      "heightM": 4.22,
+      "hollowDepthM": 6.4
+    }
+  ],
+  "stats": {
+    "bytes": 4355036,
+    "kb": 4252.96,
+    "vertices": 105651,
+    "triangles": 86086,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.12,
+      46
+    ]
+  }
+}

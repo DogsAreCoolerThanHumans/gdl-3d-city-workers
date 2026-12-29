@@ -1,0 +1,68 @@
+{
+  "id": "C68",
+  "title": "Real Vallarta Corredor Av Vallarta Tramo Galerias Oeste",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C68_real_vallarta_corredor_av_vallarta_tramo_galer.glb",
+  "builderScript": "build_C68.mjs",
+  "lat": 20.6791,
+  "lon": -103.4335,
+  "catedralOffsetM": [
+    -8941,
+    0,
+    -263.5
+  ],
+  "yawDeg": 88,
+  "streetFrontAzimuthDeg": 88,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C68_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Vallarta",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 39,
+      "widthM": 3.6,
+      "heightM": 3.9,
+      "hollowDepthM": 6.4
+    }
+  ],
+  "stats": {
+    "bytes": 4001508,
+    "kb": 3907.72,
+    "vertices": 97264,
+    "triangles": 77338,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.32,
+      46
+    ]
+  }
+}

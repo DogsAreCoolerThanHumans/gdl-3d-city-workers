@@ -1,0 +1,68 @@
+{
+  "id": "C80",
+  "title": "Estancia Corredor Av Guadalupe Tramo Patria",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C80_estancia_corredor_av_guadalupe_tramo_patria.glb",
+  "builderScript": "build_C80.mjs",
+  "lat": 20.6681,
+  "lon": -103.4164,
+  "catedralOffsetM": [
+    -7163.2,
+    0,
+    954.4
+  ],
+  "yawDeg": 86,
+  "streetFrontAzimuthDeg": 86,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "C80_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Guadalupe",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 34.5,
+      "widthM": 3.6,
+      "heightM": 3.84,
+      "hollowDepthM": 6.4
+    }
+  ],
+  "stats": {
+    "bytes": 3748496,
+    "kb": 3660.64,
+    "vertices": 91722,
+    "triangles": 67854,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.96,
+      46
+    ]
+  }
+}

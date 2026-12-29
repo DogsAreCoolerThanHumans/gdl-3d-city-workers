@@ -1,0 +1,68 @@
+{
+  "id": "C143",
+  "title": "Centro Historico Paseo Alcalde Tramo Dos Templos",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C143_centro_historico_paseo_alcalde_tramo_dos_templ.glb",
+  "builderScript": "build_C143.mjs",
+  "lat": 20.6712,
+  "lon": -103.3476,
+  "catedralOffsetM": [
+    -10.4,
+    0,
+    611.1
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "C143_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Paseo Fray Antonio Alcalde",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 36,
+      "widthM": 4,
+      "heightM": 4.6,
+      "hollowDepthM": 7.2
+    }
+  ],
+  "stats": {
+    "bytes": 4455900,
+    "kb": 4351.46,
+    "vertices": 110151,
+    "triangles": 76026,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 9,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.74,
+      46
+    ]
+  }
+}

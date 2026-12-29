@@ -1,0 +1,68 @@
+{
+  "id": "C98",
+  "title": "Prados Vallarta Bloque Av Vallarta y Galaxia",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C98_prados_vallarta_bloque_av_vallarta_y_galaxia.glb",
+  "builderScript": "build_C98.mjs",
+  "lat": 20.6762,
+  "lon": -103.4052,
+  "catedralOffsetM": [
+    -5998.8,
+    0,
+    57.6
+  ],
+  "yawDeg": 88,
+  "streetFrontAzimuthDeg": 88,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C98_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Vallarta",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 34.5,
+      "widthM": 3.56,
+      "heightM": 3.92,
+      "hollowDepthM": 6.2
+    }
+  ],
+  "stats": {
+    "bytes": 4370852,
+    "kb": 4268.41,
+    "vertices": 106967,
+    "triangles": 79800,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 9,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.9,
+      46
+    ]
+  }
+}

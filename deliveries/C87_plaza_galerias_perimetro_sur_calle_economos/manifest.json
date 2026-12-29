@@ -1,0 +1,68 @@
+{
+  "id": "C87",
+  "title": "Plaza Galerias Perimetro Sur Calle Ecónomos",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C87_plaza_galerias_perimetro_sur_calle_economos.glb",
+  "builderScript": "build_C87.mjs",
+  "lat": 20.6755,
+  "lon": -103.4321,
+  "catedralOffsetM": [
+    -8795.4,
+    0,
+    135.1
+  ],
+  "yawDeg": 88,
+  "streetFrontAzimuthDeg": 88,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C87_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Economos",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 30,
+      "widthM": 4,
+      "heightM": 4.2,
+      "hollowDepthM": 7
+    }
+  ],
+  "stats": {
+    "bytes": 4484336,
+    "kb": 4379.23,
+    "vertices": 107623,
+    "triangles": 95384,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.8,
+      46
+    ]
+  }
+}

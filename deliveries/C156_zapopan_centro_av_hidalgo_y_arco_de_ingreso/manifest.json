@@ -1,0 +1,68 @@
+{
+  "id": "C156",
+  "title": "Zapopan Centro Av Hidalgo y Arco de Ingreso",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C156_zapopan_centro_av_hidalgo_y_arco_de_ingreso.glb",
+  "builderScript": "build_C156.mjs",
+  "lat": 20.7204,
+  "lon": -103.3868,
+  "catedralOffsetM": [
+    -4085.8,
+    0,
+    -4836
+  ],
+  "yawDeg": 88,
+  "streetFrontAzimuthDeg": 88,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "C156_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Hidalgo",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 28,
+      "widthM": 5.4,
+      "heightM": 6.2,
+      "hollowDepthM": 16
+    }
+  ],
+  "stats": {
+    "bytes": 4792880,
+    "kb": 4680.55,
+    "vertices": 118345,
+    "triangles": 83197,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.6,
+      46
+    ]
+  }
+}

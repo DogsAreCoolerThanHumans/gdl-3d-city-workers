@@ -1,0 +1,67 @@
+{
+  "id": "I51",
+  "title": "Mercado Mexico Providencia Pasillo Gourmet",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I51_mercado_mexico_providencia_pasillo_gourmet.glb",
+  "builderScript": "build_I51.mjs",
+  "lat": 20.6952,
+  "lon": -103.3862,
+  "catedralOffsetM": [
+    -4023.4,
+    0,
+    -2046
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "I51_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Mexico",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 15.5,
+      "widthM": 6,
+      "heightM": 4.8,
+      "hollowDepthM": 31
+    }
+  ],
+  "stats": {
+    "bytes": 2991364,
+    "kb": 2921.25,
+    "vertices": 71851,
+    "triangles": 62990,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.55,
+      19
+    ]
+  }
+}

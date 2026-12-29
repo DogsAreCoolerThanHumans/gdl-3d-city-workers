@@ -1,0 +1,68 @@
+{
+  "id": "C61",
+  "title": "Real Vallarta Corredor Rafael Sanzio Tramo Central",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C61_real_vallarta_corredor_rafael_sanzio_tramo_cen.glb",
+  "builderScript": "build_C61.mjs",
+  "lat": 20.6756,
+  "lon": -103.4292,
+  "catedralOffsetM": [
+    -8493.9,
+    0,
+    124
+  ],
+  "yawDeg": 92,
+  "streetFrontAzimuthDeg": 92,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C61_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Rafael Sanzio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 29.5,
+      "widthM": 3.3,
+      "heightM": 3.8,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 4458368,
+    "kb": 4353.88,
+    "vertices": 109777,
+    "triangles": 78286,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.86,
+      46
+    ]
+  }
+}

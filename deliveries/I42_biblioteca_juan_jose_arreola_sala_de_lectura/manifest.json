@@ -1,0 +1,67 @@
+{
+  "id": "I42",
+  "title": "Biblioteca Juan Jose Arreola Sala de Lectura",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I42_biblioteca_juan_jose_arreola_sala_de_lectura.glb",
+  "builderScript": "build_I42.mjs",
+  "lat": 20.7392,
+  "lon": -103.3824,
+  "catedralOffsetM": [
+    -3628.4,
+    0,
+    -6917.5
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "I42_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Periferico Norte",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 16.2,
+      "widthM": 4.8,
+      "heightM": 4.64,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 4199436,
+    "kb": 4101.01,
+    "vertices": 103063,
+    "triangles": 76594,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.8,
+      19
+    ]
+  }
+}

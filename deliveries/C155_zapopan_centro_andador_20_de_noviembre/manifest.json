@@ -1,0 +1,68 @@
+{
+  "id": "C155",
+  "title": "Zapopan Centro Andador 20 de Noviembre",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C155_zapopan_centro_andador_20_de_noviembre.glb",
+  "builderScript": "build_C155.mjs",
+  "lat": 20.7214,
+  "lon": -103.3902,
+  "catedralOffsetM": [
+    -4439.3,
+    0,
+    -4946.7
+  ],
+  "yawDeg": 86,
+  "streetFrontAzimuthDeg": 86,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C155_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Andador 20 de Noviembre",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 33,
+      "widthM": 3.4,
+      "heightM": 3.84,
+      "hollowDepthM": 6.4
+    }
+  ],
+  "stats": {
+    "bytes": 5177928,
+    "kb": 5056.57,
+    "vertices": 128544,
+    "triangles": 85450,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.96,
+      46
+    ]
+  }
+}

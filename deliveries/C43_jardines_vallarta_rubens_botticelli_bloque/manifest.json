@@ -1,0 +1,53 @@
+{
+  "id": "C43",
+  "title": "Jardines Vallarta Bloque Sur Calle Rubens y Botticelli",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C43_jardines_vallarta_rubens_botticelli_bloque.glb",
+  "builderScript": "build_C43.mjs",
+  "lat": 20.67255,
+  "lon": -103.41865,
+  "catedralOffsetM": [
+    -7397.1,
+    0,
+    461.7
+  ],
+  "yawDeg": 12,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 13.5,
+    "depthZ": 40
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "JardinesVallarta_Rubens_Root",
+    "Banquetas_016m_Beveled",
+    "Wheelchair_Corner_Ramps",
+    "Driveway_Aprons_StoneBorder",
+    "OffAsphalt_Tabachin_TreePits",
+    "MultiVolume_Modernist_Block",
+    "Azoteas_Waterproof_Parapets",
+    "Rooftop_Solar_Skylights_HVAC"
+  ],
+  "stats": {
+    "bytes": 1992184,
+    "kb": 1945.49,
+    "vertices": 45872,
+    "triangles": 54368,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -34.2234,
+      -0.0005,
+      -23.818
+    ],
+    "bboxMax": [
+      34.3076,
+      13.72,
+      23.5588
+    ]
+  }
+}

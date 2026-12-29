@@ -1,0 +1,53 @@
+{
+  "id": "L59",
+  "title": "Plaza Galerias Explanada Sur y Pabellon Gastronomico Exterior",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L59_plaza_galerias_explanada_sur_pabellon_gastronomico.glb",
+  "builderScript": "build_L59.mjs",
+  "lat": 20.67565,
+  "lon": -103.43145,
+  "catedralOffsetM": [
+    -8727.9,
+    0,
+    118.5
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 78,
+    "heightY": 16.5,
+    "depthZ": 52
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "Galerias_ExplanadaSur_Root",
+    "Raised_Esplanade_016m_BeveledCurbs",
+    "Wheelchair_Ramps_Tactile",
+    "OffAsphalt_TreePits_Uplights",
+    "Timber_Steel_Dining_Pergolas",
+    "MultiVolume_Restaurant_Facades",
+    "Terracotta_White_Waterproof_Roofs",
+    "Rooftop_Skylights_Exhaust_HVAC"
+  ],
+  "stats": {
+    "bytes": 2002396,
+    "kb": 1955.46,
+    "vertices": 45592,
+    "triangles": 57712,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -40.3564,
+      0,
+      -28.0858
+    ],
+    "bboxMax": [
+      39.34,
+      16.79,
+      26
+    ]
+  }
+}

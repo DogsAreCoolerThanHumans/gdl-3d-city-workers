@@ -1,0 +1,53 @@
+{
+  "id": "C53",
+  "title": "Calle George Bizet y Av. Miguel Angel Esquina Comercial",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C53_george_bizet_miguel_angel_esquina_comercial.glb",
+  "builderScript": "build_C53.mjs",
+  "lat": 20.67115,
+  "lon": -103.42585,
+  "catedralOffsetM": [
+    -8145.7,
+    0,
+    616.7
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 14.5,
+    "depthZ": 42
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "GeorgeBizet_MiguelAngel_Root",
+    "Banquetas_016m_Beveled_Curbs",
+    "Chamfered_Wheelchair_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits",
+    "MultiVolume_Corner_Retail",
+    "Terracotta_White_Azoteas",
+    "Rooftop_Skylights_Solar_HVAC"
+  ],
+  "stats": {
+    "bytes": 2215876,
+    "kb": 2163.94,
+    "vertices": 51438,
+    "triangles": 58082,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -34.8731,
+      -0.0005,
+      -23.8611
+    ],
+    "bboxMax": [
+      35.4213,
+      15.12,
+      24.284
+    ]
+  }
+}

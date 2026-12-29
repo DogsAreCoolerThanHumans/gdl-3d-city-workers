@@ -1,0 +1,51 @@
+{
+  "id": "P07",
+  "title": "Tianguis del Sol Toldos y Puestos Modulares",
+  "category": "prop_pbr",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "P07_tianguis_del_sol_toldos_puestos.glb",
+  "builderScript": "build_P07.mjs",
+  "lat": 20.654,
+  "lon": -103.4045,
+  "catedralOffsetM": [
+    -5926,
+    0,
+    2515.4
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 14,
+    "heightY": 3.4,
+    "depthZ": 8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Tianguis_Root",
+    "Steel_Canopy_Frames",
+    "Taut_Warm_Tarp_Roofs",
+    "Folding_Table_Counters",
+    "Produce_Baskets_And_Crates",
+    "Market_Stools_And_Signage"
+  ],
+  "stats": {
+    "bytes": 638112,
+    "kb": 623.16,
+    "vertices": 14919,
+    "triangles": 15180,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 5,
+    "bboxMin": [
+      -6.714,
+      0,
+      -3.5765
+    ],
+    "bboxMax": [
+      6.714,
+      3.2708,
+      3.5765
+    ]
+  }
+}

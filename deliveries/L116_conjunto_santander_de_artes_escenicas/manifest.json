@@ -1,0 +1,53 @@
+{
+  "id": "L116",
+  "title": "Conjunto Santander de Artes Escenicas",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L116_conjunto_santander_de_artes_escenicas.glb",
+  "builderScript": "build_L116.mjs",
+  "lat": 20.7396,
+  "lon": -103.3806,
+  "catedralOffsetM": [
+    -3441.2,
+    0,
+    -6961.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 76,
+    "heightY": 26,
+    "depthZ": 58
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L116_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2165528,
+    "kb": 2114.77,
+    "vertices": 48192,
+    "triangles": 70058,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -41.9573,
+      0,
+      -31.9168
+    ],
+    "bboxMax": [
+      40.8652,
+      25.9,
+      31.9376
+    ]
+  }
+}

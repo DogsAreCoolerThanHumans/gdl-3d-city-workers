@@ -1,0 +1,54 @@
+{
+  "id": "V58",
+  "title": "Sedan Clasico Noventero Tapatio Restaurado",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V58_sedan_clasico_noventero_tapatio_restaurado.glb",
+  "builderScript": "build_V58.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.76,
+    "heightY": 1.44,
+    "depthZ": 4.42
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V58_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 824764,
+    "kb": 805.43,
+    "vertices": 18241,
+    "triangles": 24788,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -0.97,
+      0,
+      -2.28
+    ],
+    "bboxMax": [
+      0.97,
+      1.42,
+      2.28
+    ]
+  }
+}

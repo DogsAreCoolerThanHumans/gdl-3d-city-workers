@@ -1,0 +1,53 @@
+{
+  "id": "L86",
+  "title": "Bosque Los Colomos Entrada Castillo Japones",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L86_bosque_los_colomos_entrada_castillo_japones.glb",
+  "builderScript": "build_L86.mjs",
+  "lat": 20.7064,
+  "lon": -103.3916,
+  "catedralOffsetM": [
+    -4584.9,
+    0,
+    -3286
+  ],
+  "yawDeg": 12,
+  "dimensionsM": {
+    "widthX": 46,
+    "heightY": 16,
+    "depthZ": 42
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L86_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 1988116,
+    "kb": 1941.52,
+    "vertices": 44116,
+    "triangles": 64388,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -26.0886,
+      0,
+      -22.93
+    ],
+    "bboxMax": [
+      24.7959,
+      15.8,
+      21.3249
+    ]
+  }
+}

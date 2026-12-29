@@ -1,0 +1,53 @@
+{
+  "id": "L71",
+  "title": "Templo San Juan Macias Real Vallarta",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L71_templo_san_juan_macias_real_vallarta.glb",
+  "builderScript": "build_L71.mjs",
+  "lat": 20.6826,
+  "lon": -103.4288,
+  "catedralOffsetM": [
+    -8452.4,
+    0,
+    -651
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 42,
+    "heightY": 22,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L71_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2127768,
+    "kb": 2077.9,
+    "vertices": 47216,
+    "triangles": 69512,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -22.5103,
+      0,
+      -25.8661
+    ],
+    "bboxMax": [
+      23.3262,
+      22,
+      25.6064
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V31",
+  "title": "Ambulancia Cruz Verde Guadalajara",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V31_ambulancia_cruz_verde_guadalajara.glb",
+  "builderScript": "build_V31.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.2,
+    "heightY": 2.65,
+    "depthZ": 6.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V31_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 891316,
+    "kb": 870.43,
+    "vertices": 19648,
+    "triangles": 27446,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.2564,
+      0,
+      -3.17
+    ],
+    "bboxMax": [
+      1.2564,
+      2.62,
+      3.15
+    ]
+  }
+}

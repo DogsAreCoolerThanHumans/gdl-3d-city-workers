@@ -1,0 +1,53 @@
+{
+  "id": "L85",
+  "title": "Parque Italia Providencia Kiosco y Andador",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L85_parque_italia_providencia_kiosco_y_andador.glb",
+  "builderScript": "build_L85.mjs",
+  "lat": 20.6958,
+  "lon": -103.3834,
+  "catedralOffsetM": [
+    -3732.3,
+    0,
+    -2112.4
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 12,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L85_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2401700,
+    "kb": 2345.41,
+    "vertices": 53217,
+    "triangles": 78984,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -24,
+      0,
+      -24
+    ],
+    "bboxMax": [
+      24,
+      11.8,
+      24
+    ]
+  }
+}

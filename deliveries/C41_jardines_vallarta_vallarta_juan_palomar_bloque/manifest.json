@@ -1,0 +1,53 @@
+{
+  "id": "C41",
+  "title": "Jardines Vallarta Bloque Norte Av. Vallarta y Juan Palomar",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C41_jardines_vallarta_vallarta_juan_palomar_bloque.glb",
+  "builderScript": "build_C41.mjs",
+  "lat": 20.67915,
+  "lon": -103.41885,
+  "catedralOffsetM": [
+    -7417.9,
+    0,
+    -269
+  ],
+  "yawDeg": 92,
+  "dimensionsM": {
+    "widthX": 72,
+    "heightY": 19.5,
+    "depthZ": 46
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "JardinesVallarta_Palomar_Root",
+    "Banquetas_016m_Beveled_Curbs",
+    "Wheelchair_Corner_Ramps",
+    "Commercial_Driveway_Aprons",
+    "OffAsphalt_TreePits",
+    "MultiVolume_OfficeRetail_Corner",
+    "White_Waterproof_Azoteas",
+    "Rooftop_Solar_HVAC_Skylights"
+  ],
+  "stats": {
+    "bytes": 2343140,
+    "kb": 2288.22,
+    "vertices": 53612,
+    "triangles": 66394,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -37.9646,
+      -0.0005,
+      -25.7086
+    ],
+    "bboxMax": [
+      38.7419,
+      19.555,
+      25.8202
+    ]
+  }
+}

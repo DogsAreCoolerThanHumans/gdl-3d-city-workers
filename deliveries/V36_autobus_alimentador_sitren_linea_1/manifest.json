@@ -1,0 +1,54 @@
+{
+  "id": "V36",
+  "title": "Autobus Alimentador SiTren Linea 1",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V36_autobus_alimentador_sitren_linea_1.glb",
+  "builderScript": "build_V36.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.42,
+    "heightY": 2.95,
+    "depthZ": 8.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V36_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 913288,
+    "kb": 891.88,
+    "vertices": 20188,
+    "triangles": 27868,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.369,
+      0,
+      -4.33
+    ],
+    "bboxMax": [
+      1.369,
+      2.99,
+      4.4439
+    ]
+  }
+}

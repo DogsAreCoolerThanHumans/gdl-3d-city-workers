@@ -1,0 +1,53 @@
+{
+  "id": "V01",
+  "title": "Camión Ruta 380 Periférico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "V01_camion_ruta_380_periferico.glb",
+  "builderScript": "build_V01.mjs",
+  "lat": 20.67425,
+  "lon": -103.3861,
+  "catedralOffsetM": [
+    -4013,
+    0,
+    273.5
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 2.6,
+    "heightY": 3.25,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Bus380_Root",
+    "Chassis_And_Undercarriage",
+    "Main_Body_And_Livery_Stripes",
+    "Windshield_And_Side_Windows",
+    "Front_And_Rear_Folding_Doors",
+    "Rooftop_AC_Unit_And_Vents",
+    "Wheels_Tires_And_Mirrors",
+    "Headlights_Taillights_And_Route_Sign"
+  ],
+  "stats": {
+    "bytes": 408672,
+    "kb": 399.09,
+    "vertices": 9427,
+    "triangles": 8680,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 8,
+    "bboxMin": [
+      -1.52,
+      0,
+      -5.73
+    ],
+    "bboxMax": [
+      1.52,
+      3.38,
+      5.77
+    ]
+  }
+}

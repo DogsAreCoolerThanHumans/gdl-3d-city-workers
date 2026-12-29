@@ -1,0 +1,54 @@
+{
+  "id": "C07",
+  "title": "Av. Chapultepec Sur Camellón Cultural Bloque 4 (Guadalupe Zuno–Niños Héroes)",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C07_chapultepec_camellon_b4_ninos_heroes.glb",
+  "builderScript": "build_C07.mjs",
+  "lat": 20.6684,
+  "lon": -103.3686,
+  "catedralOffsetM": [
+    -2193.7,
+    0,
+    921.1
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 36,
+    "heightY": 15.5,
+    "depthZ": 155
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "ChapuB4_Root",
+    "Flared_Boulevard_Deck",
+    "Gateway_Stone_Bollards",
+    "Dining_Pavilion_West",
+    "Terracotta_Frontage_East",
+    "Median_Garden_Parterres",
+    "Jacaranda_And_Tabachin_Row",
+    "Boulevard_Luminaires",
+    "Sidewalk_Terrace_Seating"
+  ],
+  "stats": {
+    "bytes": 2291420,
+    "kb": 2237.71,
+    "vertices": 54502,
+    "triangles": 51724,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -18,
+      0,
+      -77.5
+    ],
+    "bboxMax": [
+      18,
+      15.95,
+      77.5
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "I09",
+  "title": "Sala Principal Teatro Degollado Interior Herradura",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "I09_sala_principal_teatro_degollado.glb",
+  "builderScript": "build_I09.mjs",
+  "lat": 20.67704,
+  "lon": -103.34442,
+  "catedralOffsetM": [
+    320.2,
+    0,
+    -35.4
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 32,
+    "heightY": 22,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "SalaDegollado_Root",
+    "Sloped_Parterre_Floor_And_Seats",
+    "Orchestra_Pit_And_Stage_Deck",
+    "Proscenium_Arch_And_Eagle",
+    "Four_Tier_Horseshoe_Boxes",
+    "Gilded_Balcony_Balustrades",
+    "Vaulted_Frescoed_Dome_Ceiling",
+    "Grand_Tiered_Chandelier",
+    "Crimson_Velvet_Stage_Curtains"
+  ],
+  "stats": {
+    "bytes": 2197148,
+    "kb": 2145.65,
+    "vertices": 52230,
+    "triangles": 49786,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 5,
+    "bboxMin": [
+      -15.8,
+      0,
+      -21.8
+    ],
+    "bboxMax": [
+      15.8,
+      21.6919,
+      21.8
+    ]
+  }
+}

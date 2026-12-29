@@ -1,0 +1,53 @@
+{
+  "id": "C44",
+  "title": "Av. Patria Corredor Norte Av. Vallarta a Naciones Unidas",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C44_av_patria_corredor_norte_vallarta_naciones_unidas.glb",
+  "builderScript": "build_C44.mjs",
+  "lat": 20.68125,
+  "lon": -103.42015,
+  "catedralOffsetM": [
+    -7553.1,
+    0,
+    -501.5
+  ],
+  "yawDeg": 16,
+  "dimensionsM": {
+    "widthX": 50,
+    "heightY": 21,
+    "depthZ": 122
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "Patria_Norte_Corridor_Root",
+    "Lush_Central_Camellon_Median",
+    "Raised_Banquetas_016m_Curbs",
+    "Wheelchair_Ramps_Aprons",
+    "OffAsphalt_Boulevard_TreePits",
+    "MultiVolume_OfficeRetail_Towers",
+    "White_Elastomeric_Azoteas",
+    "Rooftop_Solar_Skylights_HVAC"
+  ],
+  "stats": {
+    "bytes": 2310648,
+    "kb": 2256.49,
+    "vertices": 52502,
+    "triangles": 67492,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -25.35,
+      -0.0005,
+      -61
+    ],
+    "bboxMax": [
+      25.35,
+      20.66,
+      61
+    ]
+  }
+}

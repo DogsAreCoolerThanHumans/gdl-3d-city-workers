@@ -1,0 +1,52 @@
+{
+  "id": "P31",
+  "title": "Pack Unidades HVAC Chillers y Ductos de Azotea Comercial",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P31_pack_unidades_hvac_chillers_ductos_azotea.glb",
+  "builderScript": "build_P31.mjs",
+  "lat": 20.67705,
+  "lon": -103.43215,
+  "catedralOffsetM": [
+    -8800.6,
+    0,
+    -36.5
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 28,
+    "heightY": 4.2,
+    "depthZ": 20
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "AzoteaHVAC_Root",
+    "Roof_Equipment_Pads_Curbs",
+    "MultiFan_HVAC_Package_Units",
+    "Industrial_Chiller_Modules",
+    "Galvanized_Supply_Return_Ducts",
+    "Louvered_Acoustic_Privacy_Screens",
+    "Exhaust_Stacks_And_Catwalks"
+  ],
+  "stats": {
+    "bytes": 2161100,
+    "kb": 2110.45,
+    "vertices": 52092,
+    "triangles": 45808,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 5,
+    "bboxMin": [
+      -13.9,
+      0,
+      -9.9
+    ],
+    "bboxMax": [
+      13.9,
+      4.14,
+      9.9
+    ]
+  }
+}

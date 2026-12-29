@@ -1,0 +1,52 @@
+{
+  "id": "P25",
+  "title": "Camellon Arbolado Av. Miguel Angel Tramo Modular Completo",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P25_camellon_arbolado_av_miguel_angel_modular.glb",
+  "builderScript": "build_P25.mjs",
+  "lat": 20.67525,
+  "lon": -103.42495,
+  "catedralOffsetM": [
+    -8052.1,
+    0,
+    162.8
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 9.5,
+    "depthZ": 56
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "CamellonMiguelAngel_Root",
+    "Beveled_Curb_Median_Perimeter",
+    "Rounded_Median_Noses_Bollards",
+    "Crowned_Turf_And_Planter_Beds",
+    "Pedestrian_Cutout_Wheelchair_Pass",
+    "Mature_Jacaranda_Ficus_Trees",
+    "TwinArm_Warm_LED_Streetlamps"
+  ],
+  "stats": {
+    "bytes": 1525812,
+    "kb": 1490.05,
+    "vertices": 34632,
+    "triangles": 44680,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 5,
+    "bboxMin": [
+      -5.3307,
+      0,
+      -28.1
+    ],
+    "bboxMax": [
+      5.7898,
+      12.0976,
+      28.1
+    ]
+  }
+}

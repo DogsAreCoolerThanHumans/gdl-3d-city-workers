@@ -1,0 +1,51 @@
+{
+  "id": "L07",
+  "title": "Puente Matute Remus",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L07_puente_matute_remus.glb",
+  "builderScript": "build_L07.mjs",
+  "lat": 20.66475,
+  "lon": -103.39355,
+  "catedralOffsetM": [
+    -4787.6,
+    0,
+    1325.3
+  ],
+  "yawDeg": 15,
+  "dimensionsM": {
+    "widthX": 32,
+    "heightY": 48,
+    "depthZ": 260
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Matute_Root",
+    "Concrete_Foundation_Piers",
+    "Elevated_Deck_And_Jersey_Barriers",
+    "North_And_South_Sculpted_Pylons",
+    "Cable_Stay_Fan_Arrays",
+    "Deck_Light_Poles_And_Warm_Beacons"
+  ],
+  "stats": {
+    "bytes": 950884,
+    "kb": 928.6,
+    "vertices": 22460,
+    "triangles": 22148,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 6,
+    "bboxMin": [
+      -18.0035,
+      0,
+      -129.7
+    ],
+    "bboxMax": [
+      18.0035,
+      48.97,
+      129.7
+    ]
+  }
+}

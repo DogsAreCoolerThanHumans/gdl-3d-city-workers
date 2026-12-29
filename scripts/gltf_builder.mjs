@@ -153,13 +153,18 @@ export class MeshBuilder {
     const aoStr = opts.aoStrength ?? 0.38;
     const extra = opts.extraAO ?? 1.0;
 
-    const pts = [p0, p1, p2, p3];
+    const isTri = Math.hypot(p3[0] - p2[0], p3[1] - p2[1], p3[2] - p2[2]) < 1e-6;
+    const pts = isTri ? [p0, p1, p2] : [p0, p1, p2, p3];
     const ids = pts.map((p) => {
       const [u, v] = boxUv(p[0], p[1], p[2], nx, ny, nz, tile);
       const f = aoFactor(p[1], ny, groundY, aoStr, extra);
       return this.addVertex(p[0], p[1], p[2], nx, ny, nz, u, v, shadeColor(rgba, f));
     });
-    this.addQuad(ids[0], ids[1], ids[2], ids[3]);
+    if (isTri) {
+      this.addTriangle(ids[0], ids[1], ids[2]);
+    } else {
+      this.addQuad(ids[0], ids[1], ids[2], ids[3]);
+    }
   }
 
   /**
@@ -359,11 +364,26 @@ export class MeshBuilder {
         this.addVertex(cx + r1 * ca, yB, cz + r1 * sa, nx, ny, nz, u, (accumLen + segLen) * 0.4, shadeColor(rgba, fB));
       }
 
+      const deg0 = Math.abs(r0) < 1e-6;
+      const deg1 = Math.abs(r1) < 1e-6;
       for (let i = 0; i < nSeg; i++) {
+        if (deg0 && deg1) continue;
         if (!flip) {
-          this.addQuad(vStart0 + i, vStart1 + i, vStart1 + i + 1, vStart0 + i + 1);
+          if (deg0) {
+            this.addTriangle(vStart0 + i, vStart1 + i, vStart1 + i + 1);
+          } else if (deg1) {
+            this.addTriangle(vStart0 + i, vStart1 + i, vStart0 + i + 1);
+          } else {
+            this.addQuad(vStart0 + i, vStart1 + i, vStart1 + i + 1, vStart0 + i + 1);
+          }
         } else {
-          this.addQuad(vStart0 + i, vStart0 + i + 1, vStart1 + i + 1, vStart1 + i);
+          if (deg0) {
+            this.addTriangle(vStart0 + i, vStart1 + i + 1, vStart1 + i);
+          } else if (deg1) {
+            this.addTriangle(vStart0 + i, vStart0 + i + 1, vStart1 + i);
+          } else {
+            this.addQuad(vStart0 + i, vStart0 + i + 1, vStart1 + i + 1, vStart1 + i);
+          }
         }
       }
       accumLen += segLen;
@@ -423,7 +443,14 @@ export class MeshBuilder {
         const b = a + 1;
         const c = a + stride;
         const d = c + 1;
-        this.addQuad(a, b, d, c);
+        // Avoid zero-area degenerate pole triangles at north (j=0) & south (j=nLat-1) poles
+        if (j === 0) {
+          this.addTriangle(a, d, c);
+        } else if (j === nLat - 1) {
+          this.addTriangle(a, b, c);
+        } else {
+          this.addQuad(a, b, d, c);
+        }
       }
     }
   }

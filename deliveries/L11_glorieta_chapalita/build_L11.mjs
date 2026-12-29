@@ -313,27 +313,27 @@ function buildGlorietaChapalita() {
 
     const addGardenTree = (tx, tz, scale, isTabachin, seed) => {
       const baseY = 0.42;
-      const trunkH = 3.2 * scale;
-      // Flared root trunk
-      mbTrunk.addCylinder(tx, baseY, tz, 0.42 * scale, 0.24 * scale, trunkH, 8, colBark, {
+      const trunkH = 4.4 * scale;
+      // Flared root trunk rising to mature Guadalajara boulevard height (~13.8-14.2 m)
+      mbTrunk.addCylinder(tx, baseY, tz, 0.46 * scale, 0.26 * scale, trunkH, 10, colBark, {
         groundY: baseY,
         aoStrength: 0.36,
       });
 
-      // 4 spreading boughs rising into an umbrella canopy
-      const numBoughs = 4;
+      // 5 spreading boughs rising into an umbrella canopy
+      const numBoughs = 5;
       for (let b = 0; b < numBoughs; b++) {
         const a = seed + (TAU * b) / numBoughs;
-        const reach = (isTabachin ? 2.8 : 2.1) * scale;
-        const tipY = baseY + trunkH + (isTabachin ? 2.1 : 2.8) * scale;
+        const reach = (isTabachin ? 3.1 : 2.4) * scale;
+        const tipY = baseY + trunkH + (isTabachin ? 3.2 : 4.2) * scale;
         const midX = tx + reach * 0.45 * Math.cos(a);
         const midZ = tz + reach * 0.45 * Math.sin(a);
         const tipX = tx + reach * Math.cos(a);
         const tipZ = tz + reach * Math.sin(a);
         mbTrunk.addTube(
-          [[tx, baseY + trunkH * 0.78, tz], [midX, baseY + trunkH + 1.0 * scale, midZ], [tipX, tipY, tipZ]],
-          0.13 * scale,
-          5,
+          [[tx, baseY + trunkH * 0.78, tz], [midX, baseY + trunkH + 1.4 * scale, midZ], [tipX, tipY, tipZ]],
+          0.14 * scale,
+          6,
           colBark,
           { groundY: baseY, aoStrength: 0.30 }
         );
@@ -342,28 +342,28 @@ function buildGlorietaChapalita() {
         const colMain = isTabachin ? (b % 2 === 0 ? colTabachinFlame : colTabachin) : (b % 2 === 0 ? colLawnBright : colLawnDeep);
         mbFoliage.addSphere(
           tipX,
-          tipY + 0.55 * scale,
+          tipY + 0.75 * scale,
           tipZ,
-          (isTabachin ? 2.45 : 2.05) * scale,
-          (isTabachin ? 1.15 : 1.75) * scale,
-          (isTabachin ? 2.45 : 2.05) * scale,
-          6,
-          8,
+          (isTabachin ? 2.55 : 2.15) * scale,
+          (isTabachin ? 1.35 : 2.05) * scale,
+          (isTabachin ? 2.55 : 2.15) * scale,
+          7,
+          9,
           colMain,
           { groundY: baseY, aoStrength: 0.24 }
         );
       }
-      // Lush crown canopy puff
+      // Lush crown canopy puff reaching ~13.8-14.2 m (matching dimensionsM.heightY = 14.5 m)
       const crownCol = isTabachin ? colTabachinFlame : colLawnBright;
       mbFoliage.addSphere(
         tx,
-        baseY + trunkH + (isTabachin ? 2.85 : 3.75) * scale,
+        baseY + trunkH + (isTabachin ? 4.35 : 5.25) * scale,
         tz,
-        (isTabachin ? 3.2 : 2.55) * scale,
-        (isTabachin ? 1.35 : 2.15) * scale,
-        (isTabachin ? 3.2 : 2.55) * scale,
-        7,
-        9,
+        (isTabachin ? 3.3 : 2.75) * scale,
+        (isTabachin ? 1.55 : 2.35) * scale,
+        (isTabachin ? 3.3 : 2.75) * scale,
+        8,
+        10,
         crownCol,
         { groundY: baseY, aoStrength: 0.20 }
       );

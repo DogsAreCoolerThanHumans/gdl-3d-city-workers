@@ -57,8 +57,13 @@ function addLatheAxisX(mb, xCenter, cy, cz, profile, segs, rgba) {
       const ao = Math.max(0.45, Math.min(1.04, 0.72 + 0.30 * Math.min(1, y / 1.0)));
       mb.addVertex(xCenter + px1, y, cz + r1 * sa, nx, nr * ca, nr * sa, i / nSeg, (s + 1) * 0.25, shadeColor(rgba, ao));
     }
+    const deg0 = Math.abs(r0) < 1e-6;
+    const deg1 = Math.abs(r1) < 1e-6;
     for (let i = 0; i < nSeg; i++) {
-      mb.addQuad(v0 + i, v0 + i + 1, v1 + i + 1, v1 + i);
+      if (deg0 && deg1) continue;
+      if (deg0) mb.addTriangle(v0 + i, v1 + i + 1, v1 + i);
+      else if (deg1) mb.addTriangle(v0 + i, v0 + i + 1, v1 + i);
+      else mb.addQuad(v0 + i, v0 + i + 1, v1 + i + 1, v1 + i);
     }
   }
 }

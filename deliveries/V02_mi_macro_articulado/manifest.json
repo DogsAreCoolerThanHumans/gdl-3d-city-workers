@@ -32,10 +32,10 @@
     "Bumpers_Lights_And_Mirrors"
   ],
   "stats": {
-    "bytes": 458344,
-    "kb": 447.6,
+    "bytes": 450424,
+    "kb": 439.87,
     "vertices": 10586,
-    "triangles": 10294,
+    "triangles": 8974,
     "nodes": 8,
     "meshes": 7,
     "materials": 8,

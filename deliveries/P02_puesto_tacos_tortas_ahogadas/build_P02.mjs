@@ -178,19 +178,51 @@ function buildPuestoTacos() {
       colDarkSteel,
       { groundY: 0.9 }
     );
-    // Warm corn tortillas & grilled onions resting on plancha
-    for (let t = 0; t < 6; t++) {
-      const a = (TAU * t) / 6;
-      mbWood.addCylinder(cx - 0.62 + 0.26 * Math.cos(a), 0.97, cz + 0.04 + 0.18 * Math.sin(a), 0.065, 0.065, 0.014, 10, colAmberGold, {
+    // Warm corn tortillas, sizzling carne asada & grilled cebollitas cambray on plancha
+    for (let t = 0; t < 10; t++) {
+      const a = (TAU * t) / 10;
+      const r = t % 2 === 0 ? 0.28 : 0.16;
+      mbWood.addCylinder(cx - 0.62 + r * Math.cos(a), 0.97, cz + 0.04 + r * 0.72 * Math.sin(a), 0.065, 0.065, 0.014, 12, colAmberGold, {
+        groundY: 0.9,
+      });
+    }
+    // Grilled green onions (cebollitas) & seared meat strips along comal rim
+    for (let c = 0; c < 6; c++) {
+      const ox = cx - 0.92 + c * 0.11;
+      mbWood.addSphere(ox, 0.985, cz - 0.16, 0.026, 0.022, 0.032, 6, 8, colWhite, { groundY: 0.9 });
+      mbWood.addTube([[ox, 0.985, cz - 0.14], [ox + 0.02, 0.99, cz - 0.02]], 0.008, 5, colSalsaVerde, { groundY: 0.9 });
+    }
+    // Woven basket of fresh Guadalajara birote salado loaves on counter right edge
+    mbWood.addLathe(cx + 0.68, 0.925, cz + 0.06, [[0.14, 0.0], [0.18, 0.11], [0.19, 0.13], [0.17, 0.13], [0.13, 0.02]], 16, colAmberGold, {
+      groundY: 0.9,
+    });
+    for (let b = 0; b < 4; b++) {
+      mbWood.addSphere(cx + 0.62 + (b % 2) * 0.11, 1.04 + Math.floor(b / 2) * 0.06, cz + 0.06, 0.055, 0.042, 0.14, 6, 10, shadeColor(colAmberGold, 0.94), {
         groundY: 0.9,
       });
     }
 
-    // Thick round mesquite wood butcher chopping block ("tronco") + cleaver on right side
-    mbWood.addCylinder(cx + 0.24, 0.925, cz + 0.08, 0.21, 0.20, 0.16, 16, colWood, { groundY: 0.9, aoStrength: 0.24 });
+    // Thick round mesquite wood butcher chopping block ("tronco") + cleaver + knife rack
+    mbWood.addCylinder(cx + 0.24, 0.925, cz + 0.08, 0.21, 0.20, 0.16, 20, colWood, { groundY: 0.9, aoStrength: 0.24 });
     // Taquero steel cleaver stuck upright into chopping block
     mbSteel.addBox(cx + 0.28, 1.15, cz + 0.08, 0.14, 0.10, 0.012, colWhite, { groundY: 0.9 });
     mbWood.addBox(cx + 0.40, 1.16, cz + 0.08, 0.12, 0.032, 0.026, colDarkSteel, { groundY: 0.9 });
+
+    // Classic red street-taqueria beverage cooler (hielera) with glass soda bottles (refrescos) beside counter
+    const hix = cx + 1.56;
+    const hiz = cz - 0.10;
+    mbWood.addBox(hix, 0.28, hiz, 0.68, 0.56, 0.46, colRed, { groundY: 0.0, aoStrength: 0.30 });
+    mbSteel.addBox(hix, 0.58, hiz, 0.72, 0.06, 0.50, colWhite, { groundY: 0.0 });
+    for (let b = 0; b < 4; b++) {
+      const bx = hix - 0.21 + b * 0.14;
+      mbSteel.addLathe(
+        bx, 0.61, hiz,
+        [[0.030, 0.0], [0.032, 0.12], [0.018, 0.19], [0.014, 0.24], [0.018, 0.25]],
+        10,
+        b % 2 === 0 ? colJade : colAmberGold,
+        { groundY: 0.6 }
+      );
+    }
 
     // Classic cylindrical Mexican LP gas tank tucked cleanly next to counter (resting at Y = 0.000)
     const gx = cx - 1.46;
@@ -300,11 +332,20 @@ function buildPuestoTacos() {
     for (const [lx, lz] of [[-0.98, -0.26], [0.98, -0.26], [0.98, 0.26], [-0.98, 0.26]]) {
       mbSteel.addCylinder(dtx + lx, 0.0, dtz + lz, 0.020, 0.020, 0.78, 6, colDarkSteel, { groundY: 0.0 });
     }
-    // Red plastic napkin box + pair of salsa squeeze bottles + plate of tacos on dining table
+    // Red plastic napkin box + pair of salsa squeeze bottles + 3 plates of tacos al pastor on dining table
     mbPlastic.addBox(dtx - 0.55, 0.88, dtz, 0.14, 0.15, 0.10, colRed, { groundY: 0.78 });
-    mbPlastic.addCylinder(dtx + 0.35, 0.80, dtz - 0.08, 0.032, 0.028, 0.17, 10, colSalsaRoja, { groundY: 0.78 });
-    mbPlastic.addCylinder(dtx + 0.45, 0.80, dtz + 0.05, 0.032, 0.028, 0.17, 10, colSalsaVerde, { groundY: 0.78 });
-    mbPlastic.addCylinder(dtx - 0.10, 0.80, dtz, 0.12, 0.13, 0.02, 12, colAmberGold, { groundY: 0.78 });
+    mbPlastic.addCylinder(dtx + 0.35, 0.80, dtz - 0.08, 0.032, 0.028, 0.17, 12, colSalsaRoja, { groundY: 0.78 });
+    mbPlastic.addCylinder(dtx + 0.45, 0.80, dtz + 0.05, 0.032, 0.028, 0.17, 12, colSalsaVerde, { groundY: 0.78 });
+    for (const px of [-0.12, 0.62, -0.78]) {
+      mbPlastic.addLathe(dtx + px, 0.80, dtz + 0.04, [[0.09, 0.0], [0.13, 0.022], [0.12, 0.025], [0.08, 0.008]], 14, colAmberGold, {
+        groundY: 0.78,
+      });
+      // 3 folded tacos with pastor filling + green cilantro crown per plate
+      for (let tc = -1; tc <= 1; tc++) {
+        mbPlastic.addSphere(dtx + px + tc * 0.042, 0.835, dtz + 0.04, 0.022, 0.028, 0.068, 6, 8, colWhite, { groundY: 0.78 });
+        mbPlastic.addSphere(dtx + px + tc * 0.042, 0.858, dtz + 0.04, 0.014, 0.012, 0.050, 5, 6, colSalsaVerde, { groundY: 0.78 });
+      }
+    }
 
     // Helper: Iconic Mexican stackable molded plastic street stool resting cleanly at Y = 0.000
     const addPlasticStool = (sx, sz, col) => {
@@ -357,12 +398,24 @@ function buildPuestoTacos() {
     const mbBoard = grp.addPrimitive(matTarp, "taqueria_menu_board");
     const mbGlow = grp.addPrimitive(matGlow, "warm_incandescent_bulbs");
 
-    // Two classic hanging taquería incandescent bulbs with conical enameled shades
+    // Two classic hanging taquería incandescent bulbs with conical enameled shades + warm festoon string lights
     for (const [bx, bz] of [[-0.55, -0.35], [0.55, 0.45]]) {
-      mbDark.addCylinder(bx, 2.26, bz, 0.008, 0.008, 0.56, 5, colDarkSteel, { groundY: 2.0 });
-      mbDark.addLathe(bx, 2.18, bz, [[0.03, 0.10], [0.16, 0.0], [0.15, 0.0], [0.025, 0.09]], 14, colJade, { groundY: 2.0 });
-      mbGlow.addSphere(bx, 2.14, bz, 0.055, 0.072, 0.055, 7, 10, colWarmBulb, { groundY: 2.0, aoStrength: 0.04 });
+      mbDark.addCylinder(bx, 2.26, bz, 0.008, 0.008, 0.56, 6, colDarkSteel, { groundY: 2.0 });
+      mbDark.addLathe(bx, 2.18, bz, [[0.03, 0.10], [0.16, 0.0], [0.15, 0.0], [0.025, 0.09]], 16, colJade, { groundY: 2.0 });
+      mbGlow.addSphere(bx, 2.14, bz, 0.055, 0.072, 0.055, 8, 12, colWarmBulb, { groundY: 2.0, aoStrength: 0.04 });
     }
+    // Front eave catenary string of 7 warm taqueria festoon bulbs
+    const strPts = [];
+    for (let i = 0; i <= 12; i++) {
+      const t = i / 12;
+      const sx = -1.92 + 3.84 * t;
+      const sy = 2.20 - 0.16 * Math.sin(Math.PI * t);
+      strPts.push([sx, sy, 1.48]);
+      if (i > 0 && i < 12 && i % 2 === 1) {
+        mbGlow.addSphere(sx, sy - 0.06, 1.48, 0.034, 0.044, 0.034, 7, 10, colWarmBulb, { groundY: 2.0, aoStrength: 0.04 });
+      }
+    }
+    mbDark.addTube(strPts, 0.009, 5, colDarkSteel, { groundY: 2.0 });
 
     // Overhead framed street-taquería menu banner hung below front eave
     const my = 2.02;

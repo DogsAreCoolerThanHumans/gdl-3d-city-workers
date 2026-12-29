@@ -30,16 +30,16 @@
     "Striped_Canopy_Roof_And_Poles"
   ],
   "stats": {
-    "bytes": 269708,
-    "kb": 263.39,
-    "vertices": 6018,
-    "triangles": 6594,
+    "bytes": 320660,
+    "kb": 313.14,
+    "vertices": 7258,
+    "triangles": 7642,
     "nodes": 6,
     "meshes": 5,
     "materials": 6,
     "bboxMin": [
       -0.71,
-      0.0006,
+      0,
       -1.188
     ],
     "bboxMax": [

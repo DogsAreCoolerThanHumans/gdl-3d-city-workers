@@ -32,10 +32,10 @@
     "Headlights_Taillights_And_Route_Sign"
   ],
   "stats": {
-    "bytes": 408672,
-    "kb": 399.09,
+    "bytes": 402720,
+    "kb": 393.28,
     "vertices": 9427,
-    "triangles": 8680,
+    "triangles": 7688,
     "nodes": 8,
     "meshes": 7,
     "materials": 8,

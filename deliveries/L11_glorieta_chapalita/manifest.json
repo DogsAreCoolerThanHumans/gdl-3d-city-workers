@@ -30,10 +30,10 @@
     "Park_Benches_And_Warm_Lamps"
   ],
   "stats": {
-    "bytes": 954744,
-    "kb": 932.37,
-    "vertices": 22082,
-    "triangles": 24508,
+    "bytes": 1090768,
+    "kb": 1065.2,
+    "vertices": 25410,
+    "triangles": 27208,
     "nodes": 6,
     "meshes": 5,
     "materials": 6,
@@ -44,7 +44,7 @@
     ],
     "bboxMax": [
       30.8,
-      10.612,
+      13.86,
       30.8
     ]
   }

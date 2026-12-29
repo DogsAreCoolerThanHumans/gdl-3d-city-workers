@@ -31,16 +31,16 @@
     "Headlights_Taillights_And_Antennas"
   ],
   "stats": {
-    "bytes": 320688,
-    "kb": 313.17,
-    "vertices": 7335,
-    "triangles": 7018,
+    "bytes": 397504,
+    "kb": 388.19,
+    "vertices": 9164,
+    "triangles": 8846,
     "nodes": 7,
     "meshes": 6,
     "materials": 7,
     "bboxMin": [
       -1.12,
-      0.0051,
+      0,
       -2.61
     ],
     "bboxMax": [

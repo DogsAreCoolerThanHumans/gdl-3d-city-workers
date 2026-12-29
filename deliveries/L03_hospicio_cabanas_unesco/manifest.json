@@ -32,10 +32,10 @@
     "Roof_Parapets_And_Finials"
   ],
   "stats": {
-    "bytes": 1065056,
-    "kb": 1040.09,
-    "vertices": 25451,
-    "triangles": 22398,
+    "bytes": 1303752,
+    "kb": 1273.2,
+    "vertices": 30958,
+    "triangles": 28993,
     "nodes": 8,
     "meshes": 7,
     "materials": 5,

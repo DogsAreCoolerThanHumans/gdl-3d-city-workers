@@ -30,10 +30,10 @@
     "Warm_Hanging_Light_And_Menu_Board"
   ],
   "stats": {
-    "bytes": 238508,
-    "kb": 232.92,
-    "vertices": 5494,
-    "triangles": 4684,
+    "bytes": 386216,
+    "kb": 377.16,
+    "vertices": 8941,
+    "triangles": 8616,
     "nodes": 6,
     "meshes": 5,
     "materials": 6,

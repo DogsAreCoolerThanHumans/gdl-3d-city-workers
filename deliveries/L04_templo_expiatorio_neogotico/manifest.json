@@ -32,10 +32,10 @@
     "Stained_Glass_Clerestory_Windows"
   ],
   "stats": {
-    "bytes": 1230836,
-    "kb": 1201.99,
+    "bytes": 1208332,
+    "kb": 1180.01,
     "vertices": 28788,
-    "triangles": 30138,
+    "triangles": 26387,
     "nodes": 8,
     "meshes": 7,
     "materials": 5,

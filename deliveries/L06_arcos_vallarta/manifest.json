@@ -31,10 +31,10 @@
     "Pedestrian_Side_Portals_And_Grilles"
   ],
   "stats": {
-    "bytes": 900064,
-    "kb": 878.97,
-    "vertices": 22336,
-    "triangles": 14308,
+    "bytes": 1033836,
+    "kb": 1009.61,
+    "vertices": 25644,
+    "triangles": 16756,
     "nodes": 7,
     "meshes": 6,
     "materials": 5,
@@ -45,7 +45,7 @@
     ],
     "bboxMax": [
       13.21,
-      17.63,
+      16.3,
       5.0843
     ]
   }

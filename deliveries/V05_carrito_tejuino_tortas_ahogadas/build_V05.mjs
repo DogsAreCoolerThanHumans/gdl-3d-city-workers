@@ -134,26 +134,27 @@ function buildCarritoTejuino() {
       mbRubber.addTube([[sx - 0.12, 0.98, -1.16], [sx + 0.12, 0.98, -1.16]], 0.028, 6, colDarkMetal, { groundY: 0.5 });
     }
 
-    // Helper: 16-spoke bicycle wheel resting cleanly at Y = 0.000
+    // Helper: 16-spoke bicycle wheel resting strictly at Y = 0.0000 m
     const addSpokedWheel = (wx, wy, wz, outerR, tireR) => {
-      const segs = 24;
+      const segs = 28;
       const cR = outerR - tireR;
+      const wyAdj = wy; // Exact 0.0000 m ground contact with 8-sided tube profile
       const tPts = [];
       const rPts = [];
       for (let i = 0; i <= segs; i++) {
         const a = (TAU * i) / segs;
-        tPts.push([wx, wy + cR * Math.sin(a), wz + cR * Math.cos(a)]);
-        rPts.push([wx, wy + (cR - tireR * 0.85) * Math.sin(a), wz + (cR - tireR * 0.85) * Math.cos(a)]);
+        tPts.push([wx, wyAdj + cR * Math.sin(a), wz + cR * Math.cos(a)]);
+        rPts.push([wx, wyAdj + (cR - tireR * 0.85) * Math.sin(a), wz + (cR - tireR * 0.85) * Math.cos(a)]);
       }
-      mbRubber.addTube(tPts, tireR, 7, colDarkMetal, { groundY: 0.0, aoStrength: 0.34 });
-      mbMetal.addTube(rPts, tireR * 0.48, 5, colSteel, { groundY: 0.0, aoStrength: 0.22 });
-      mbMetal.addTube([[wx - 0.04, wy, wz], [wx + 0.04, wy, wz]], 0.036, 8, colSteel, { groundY: 0.0 });
+      mbRubber.addTube(tPts, tireR, 8, colDarkMetal, { groundY: 0.0, aoStrength: 0.34 });
+      mbMetal.addTube(rPts, tireR * 0.48, 6, colSteel, { groundY: 0.0, aoStrength: 0.22 });
+      mbMetal.addTube([[wx - 0.045, wyAdj, wz], [wx + 0.045, wyAdj, wz]], 0.038, 10, colSteel, { groundY: 0.0 });
       for (let s = 0; s < 16; s++) {
         const a = (TAU * s) / 16;
         mbMetal.addTube(
-          [[wx, wy, wz], [wx, wy + (cR - tireR * 0.8) * Math.sin(a), wz + (cR - tireR * 0.8) * Math.cos(a)]],
+          [[wx, wyAdj, wz], [wx, wyAdj + (cR - tireR * 0.8) * Math.sin(a), wz + (cR - tireR * 0.8) * Math.cos(a)]],
           0.008,
-          4,
+          5,
           colSteel,
           { groundY: 0.0 }
         );
@@ -248,12 +249,23 @@ function buildCarritoTejuino() {
       colBarrelWood,
       { groundY: by, aoStrength: 0.28 }
     );
-    // 3 stainless barrel compression hoops
+    // 3 stainless barrel compression hoops + vertical wooden stave seam accents + icy lime-sorbet well
     for (const hy of [0.10, 0.30, 0.50]) {
-      mbSteel.addRing(bx, by + hy, bz, 0.245, 0.272, 0.032, 20, colSteel, { groundY: by, aoStrength: 0.18 });
+      mbSteel.addRing(bx, by + hy, bz, 0.245, 0.272, 0.032, 24, colSteel, { groundY: by, aoStrength: 0.18 });
     }
-    // Half-tilted stainless barrel lid + long-handled metal tejuino ladle resting inside
-    mbSteel.addCylinder(bx - 0.04, by + 0.58, bz, 0.21, 0.21, 0.025, 16, colSteel, { groundY: by });
+    for (let st = 0; st < 12; st++) {
+      const a = (TAU * st) / 12;
+      mbWood.addBox(bx + 0.255 * Math.cos(a), by + 0.29, bz + 0.255 * Math.sin(a), 0.014, 0.54, 0.014, shadeColor(colBarrelWood, 0.72), {
+        yaw: -a,
+        groundY: by,
+      });
+    }
+    // Shaved ice & refreshing green nieve de limón mound visible inside barrel opening
+    mbSalsa.addSphere(bx + 0.06, by + 0.46, bz + 0.04, 0.14, 0.08, 0.14, 7, 10, colCream, { groundY: by });
+    mbSalsa.addSphere(bx + 0.08, by + 0.52, bz + 0.05, 0.065, 0.055, 0.065, 6, 8, colLimeGreen, { groundY: by });
+
+    // Half-tilted stainless barrel lid + long-handled metal tejuino ladle + serving cup with straw
+    mbSteel.addCylinder(bx - 0.04, by + 0.58, bz, 0.21, 0.21, 0.025, 20, colSteel, { groundY: by });
     mbSteel.addSphere(bx - 0.04, by + 0.63, bz, 0.032, 0.032, 0.032, 6, 8, colDarkMetal, { groundY: by });
     mbSteel.addTube(
       [[bx + 0.10, by + 0.46, bz + 0.06], [bx + 0.22, by + 0.78, bz + 0.14], [bx + 0.26, by + 0.76, bz + 0.17]],
@@ -263,14 +275,13 @@ function buildCarritoTejuino() {
       { groundY: by }
     );
 
-    // Stack of clear/cream tejuino cups beside barrel
-    mbSalsa.addLathe(
-      -0.42, by, -0.06,
-      [[0.045, 0.0], [0.062, 0.28], [0.058, 0.28], [0.042, 0.02]],
-      12,
-      colCream,
-      { groundY: by, aoStrength: 0.18 }
-    );
+    // 2 stacks of tejuino cups + freshly poured serving cup with lime wedge & straw
+    for (const [cxp, czp] of [[-0.42, -0.06], [-0.42, -0.22]]) {
+      mbSalsa.addLathe(cxp, by, czp, [[0.045, 0.0], [0.062, 0.28], [0.058, 0.28], [0.042, 0.02]], 14, colCream, { groundY: by });
+    }
+    mbSalsa.addCylinder(-0.12, by, -0.04, 0.042, 0.055, 0.15, 14, colBiroteGold, { groundY: by });
+    mbSalsa.addSphere(-0.12, by + 0.15, -0.04, 0.046, 0.032, 0.046, 6, 8, colLimeGreen, { groundY: by });
+    mbSteel.addTube([[-0.12, by + 0.12, -0.04], [-0.07, by + 0.24, -0.01]], 0.006, 5, colRed, { groundY: by });
 
     // 3 Mexican glazed clay cazuelas (tomato salsa, fiery chile de arbol salsa, pickled onions)
     const cazuelas = [

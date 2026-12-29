@@ -30,10 +30,10 @@
     "Deck_Light_Poles_And_Warm_Beacons"
   ],
   "stats": {
-    "bytes": 950884,
-    "kb": 928.6,
+    "bytes": 950644,
+    "kb": 928.36,
     "vertices": 22460,
-    "triangles": 22148,
+    "triangles": 22108,
     "nodes": 6,
     "meshes": 5,
     "materials": 6,

@@ -1,0 +1,1263 @@
+{
+  "schemaVersion": "1.1.0",
+  "project": "gdl-3d-city-workers",
+  "license": "MIT",
+  "anchor": {
+    "name": "Catedral Metropolitana de Guadalajara",
+    "lat": 20.67672,
+    "lon": -103.3475,
+    "elevationM": 1566,
+    "crs": "WGS84"
+  },
+  "axes": {
+    "x": "+X = East",
+    "y": "+Y = Up",
+    "z": "+Z = South",
+    "handedness": "right-handed",
+    "groundPlaneY": 0,
+    "yawConvention": "0 deg faces +Z (South); positive yaw rotates counter-clockwise around +Y (right-hand rule)"
+  },
+  "uiAccentPaletteZeroBlueOled": {
+    "policy": "Zero cool-blue or cyan tones in UI/HUD accent metadata; OLED pure-black + Curry Orange + Warm Gold standard",
+    "background": "#000000",
+    "surface": "#0C0A08",
+    "curryOrange": "#FF6B00",
+    "warmGold": "#D8914E",
+    "amber": "#FFB74D",
+    "ivoryText": "#F6EFE7",
+    "jade": "#2D6A4F"
+  },
+  "summary": {
+    "totalShards": 24,
+    "totalTriangles": 474350,
+    "totalVertices": 561530,
+    "totalNodes": 167,
+    "totalBytes": 23384936,
+    "totalMb": 22.3
+  },
+  "shards": [
+    {
+      "id": "L01",
+      "title": "Catedral Metropolitana HD",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L01_catedral_metropolitana_hd/L01_catedral_metropolitana_hd.glb",
+      "manifestPath": "deliveries/L01_catedral_metropolitana_hd/manifest.json",
+      "builderScript": "deliveries/L01_catedral_metropolitana_hd/build_L01.mjs",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0,
+        0,
+        0
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 78,
+        "heightY": 66,
+        "depthZ": 54
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "Catedral_Root",
+        "Plinth_Atrio_Steps",
+        "Nave_Walls_And_Buttresses",
+        "West_Facade_Three_Portals",
+        "Twin_Bell_Towers_Octagonal",
+        "Twin_Yellow_Azulejo_Spires",
+        "Central_Cupola_And_Lantern",
+        "Bronze_Crosses_And_Finials"
+      ],
+      "stats": {
+        "bytes": 2007040,
+        "kb": 1960,
+        "vertices": 48041,
+        "triangles": 43516,
+        "nodes": 8,
+        "meshes": 7,
+        "materials": 7,
+        "bboxMin": [
+          -38,
+          0,
+          -26
+        ],
+        "bboxMax": [
+          38,
+          65.688,
+          26
+        ]
+      }
+    },
+    {
+      "id": "L02",
+      "title": "Teatro Degollado Neoclásico",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L02_teatro_degollado_neoclasico/L02_teatro_degollado_neoclasico.glb",
+      "manifestPath": "deliveries/L02_teatro_degollado_neoclasico/manifest.json",
+      "builderScript": "deliveries/L02_teatro_degollado_neoclasico/build_L02.mjs",
+      "lat": 20.67704,
+      "lon": -103.3446,
+      "catedralOffsetM": [
+        301.5,
+        0,
+        -35.4
+      ],
+      "yawDeg": 90,
+      "dimensionsM": {
+        "widthX": 46,
+        "heightY": 24.5,
+        "depthZ": 94
+      },
+      "uiAccentHex": "#D8914E",
+      "parts": [
+        "Degollado_Root",
+        "Stepped_Podium_Base",
+        "Portico_16_Corinthian_Columns",
+        "Pediment_Apollo_Muses_Relief",
+        "Main_Auditorium_Block_And_Pilasters",
+        "Side_Arched_Colonnades",
+        "Roof_Cornice_And_Balustrade",
+        "Entrance_Bronze_Doors_And_Lanterns"
+      ],
+      "stats": {
+        "bytes": 1443132,
+        "kb": 1409.31,
+        "vertices": 34930,
+        "triangles": 28922,
+        "nodes": 8,
+        "meshes": 7,
+        "materials": 6,
+        "bboxMin": [
+          -22.6,
+          0,
+          -46.2
+        ],
+        "bboxMax": [
+          22.6,
+          25.35,
+          46.2
+        ]
+      }
+    },
+    {
+      "id": "L03",
+      "title": "Hospicio Cabañas UNESCO",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L03_hospicio_cabanas_unesco/L03_hospicio_cabanas_unesco.glb",
+      "manifestPath": "deliveries/L03_hospicio_cabanas_unesco/manifest.json",
+      "builderScript": "deliveries/L03_hospicio_cabanas_unesco/build_L03.mjs",
+      "lat": 20.67706,
+      "lon": -103.33768,
+      "catedralOffsetM": [
+        1020.9,
+        0,
+        -37.6
+      ],
+      "yawDeg": 90,
+      "dimensionsM": {
+        "widthX": 146,
+        "heightY": 33,
+        "depthZ": 106
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "Cabanas_Root",
+        "Esplanade_Base_Plinth",
+        "West_Doric_Portico_Pediment",
+        "Outer_Perimeter_Wings_And_Windows",
+        "Inner_Arcaded_Courtyards",
+        "Chapel_Drum_And_Double_Colonnade",
+        "Chapel_Hemispherical_Dome_And_Lantern",
+        "Roof_Parapets_And_Finials"
+      ],
+      "stats": {
+        "bytes": 1303752,
+        "kb": 1273.2,
+        "vertices": 30958,
+        "triangles": 28993,
+        "nodes": 8,
+        "meshes": 7,
+        "materials": 5,
+        "bboxMin": [
+          -72,
+          0,
+          -52
+        ],
+        "bboxMax": [
+          72,
+          35.15,
+          52
+        ]
+      }
+    },
+    {
+      "id": "L04",
+      "title": "Templo Expiatorio Neogótico",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L04_templo_expiatorio_neogotico/L04_templo_expiatorio_neogotico.glb",
+      "manifestPath": "deliveries/L04_templo_expiatorio_neogotico/manifest.json",
+      "builderScript": "deliveries/L04_templo_expiatorio_neogotico/build_L04.mjs",
+      "lat": 20.67576,
+      "lon": -103.3592,
+      "catedralOffsetM": [
+        -1216.4,
+        0,
+        106.3
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 44,
+        "heightY": 55,
+        "depthZ": 76
+      },
+      "uiAccentHex": "#D8914E",
+      "parts": [
+        "Expiatorio_Root",
+        "Atrium_Steps_And_Plinth",
+        "Three_Pointed_Gothic_Portals",
+        "Rose_Window_Tracery_And_Glow",
+        "Nave_Transept_And_Flying_Buttresses",
+        "Carillon_Tower_And_Spire",
+        "Gothic_Pinnacles_And_Gables",
+        "Stained_Glass_Clerestory_Windows"
+      ],
+      "stats": {
+        "bytes": 1208332,
+        "kb": 1180.01,
+        "vertices": 28788,
+        "triangles": 26387,
+        "nodes": 8,
+        "meshes": 7,
+        "materials": 5,
+        "bboxMin": [
+          -21.7616,
+          0,
+          -37
+        ],
+        "bboxMax": [
+          21.7616,
+          55.05,
+          37
+        ]
+      }
+    },
+    {
+      "id": "L05",
+      "title": "Glorieta La Minerva",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L05_glorieta_la_minerva/L05_glorieta_la_minerva.glb",
+      "manifestPath": "deliveries/L05_glorieta_la_minerva/manifest.json",
+      "builderScript": "deliveries/L05_glorieta_la_minerva/build_L05.mjs",
+      "lat": 20.67441,
+      "lon": -103.38742,
+      "catedralOffsetM": [
+        -4150.3,
+        0,
+        255.8
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 74,
+        "heightY": 18.5,
+        "depthZ": 74
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "Minerva_Root",
+        "Circular_Fountain_Basin_And_Curb",
+        "Water_Mirror_And_Jet_Nozzles",
+        "Curved_Inscribed_Cantera_Wall",
+        "Central_Stepped_Pedestal",
+        "Bronze_Minerva_Sculpture_Spear_Shield",
+        "Perimeter_Garden_Ring_And_Curbs",
+        "Warm_Architectural_Uplights"
+      ],
+      "stats": {
+        "bytes": 990776,
+        "kb": 967.55,
+        "vertices": 23396,
+        "triangles": 22420,
+        "nodes": 8,
+        "meshes": 7,
+        "materials": 7,
+        "bboxMin": [
+          -36.85,
+          0,
+          -36.85
+        ],
+        "bboxMax": [
+          36.85,
+          18.67,
+          36.85
+        ]
+      }
+    },
+    {
+      "id": "L06",
+      "title": "Arcos Vallarta",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L06_arcos_vallarta/L06_arcos_vallarta.glb",
+      "manifestPath": "deliveries/L06_arcos_vallarta/manifest.json",
+      "builderScript": "deliveries/L06_arcos_vallarta/build_L06.mjs",
+      "lat": 20.67448,
+      "lon": -103.3849,
+      "catedralOffsetM": [
+        -3888.3,
+        0,
+        248
+      ],
+      "yawDeg": 90,
+      "dimensionsM": {
+        "widthX": 26,
+        "heightY": 15,
+        "depthZ": 9.5
+      },
+      "uiAccentHex": "#D8914E",
+      "parts": [
+        "Arcos_Root",
+        "Stone_Base_Piers_And_Bollards",
+        "Twin_Vaulted_Main_Arches",
+        "Upper_Seven_Arch_Gallery_Loggia",
+        "Cornice_And_Tile_Frieze_Band",
+        "Central_Crest_And_Finials",
+        "Pedestrian_Side_Portals_And_Grilles"
+      ],
+      "stats": {
+        "bytes": 1033836,
+        "kb": 1009.61,
+        "vertices": 25644,
+        "triangles": 16756,
+        "nodes": 7,
+        "meshes": 6,
+        "materials": 5,
+        "bboxMin": [
+          -13.21,
+          0,
+          -5.0843
+        ],
+        "bboxMax": [
+          13.21,
+          16.3,
+          5.0843
+        ]
+      }
+    },
+    {
+      "id": "L07",
+      "title": "Puente Matute Remus",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L07_puente_matute_remus/L07_puente_matute_remus.glb",
+      "manifestPath": "deliveries/L07_puente_matute_remus/manifest.json",
+      "builderScript": "deliveries/L07_puente_matute_remus/build_L07.mjs",
+      "lat": 20.66475,
+      "lon": -103.39355,
+      "catedralOffsetM": [
+        -4787.6,
+        0,
+        1325.3
+      ],
+      "yawDeg": 15,
+      "dimensionsM": {
+        "widthX": 32,
+        "heightY": 48,
+        "depthZ": 260
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "Matute_Root",
+        "Concrete_Foundation_Piers",
+        "Elevated_Deck_And_Jersey_Barriers",
+        "North_And_South_Sculpted_Pylons",
+        "Cable_Stay_Fan_Arrays",
+        "Deck_Light_Poles_And_Warm_Beacons"
+      ],
+      "stats": {
+        "bytes": 950644,
+        "kb": 928.36,
+        "vertices": 22460,
+        "triangles": 22108,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 6,
+        "bboxMin": [
+          -18.0035,
+          0,
+          -129.7
+        ],
+        "bboxMax": [
+          18.0035,
+          48.97,
+          129.7
+        ]
+      }
+    },
+    {
+      "id": "L08",
+      "title": "Rotonda de los Jaliscienses Ilustres",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L08_rotonda_jaliscienses_ilustres/L08_rotonda_jaliscienses_ilustres.glb",
+      "manifestPath": "deliveries/L08_rotonda_jaliscienses_ilustres/manifest.json",
+      "builderScript": "deliveries/L08_rotonda_jaliscienses_ilustres/build_L08_rotonda.mjs",
+      "lat": 20.67735,
+      "lon": -103.34725,
+      "catedralOffsetM": [
+        26,
+        0,
+        -69.8
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 34,
+        "heightY": 13.5,
+        "depthZ": 34
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "Rotonda_Root",
+        "Plaza_Base",
+        "Stepped_Plinth",
+        "Colonnade_17_Doric",
+        "Entablature_Ring",
+        "Central_Brazier_Pedestal",
+        "Perimeter_Statue_Plinths",
+        "Wrought_Iron_Railings",
+        "Warm_Evening_Lanterns"
+      ],
+      "stats": {
+        "bytes": 1439808,
+        "kb": 1406.06,
+        "vertices": 34094,
+        "triangles": 33268,
+        "nodes": 9,
+        "meshes": 8,
+        "materials": 5,
+        "bboxMin": [
+          -16.5,
+          0,
+          -16.5
+        ],
+        "bboxMax": [
+          16.5,
+          12.66,
+          16.5
+        ]
+      }
+    },
+    {
+      "id": "L09",
+      "title": "Mercado San Juan de Dios",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L09_mercado_san_juan_de_dios/L09_mercado_san_juan_de_dios.glb",
+      "manifestPath": "deliveries/L09_mercado_san_juan_de_dios/manifest.json",
+      "builderScript": "deliveries/L09_mercado_san_juan_de_dios/build_L09.mjs",
+      "lat": 20.67542,
+      "lon": -103.34052,
+      "catedralOffsetM": [
+        725.7,
+        0,
+        143.9
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 88,
+        "heightY": 19,
+        "depthZ": 94
+      },
+      "uiAccentHex": "#D8914E",
+      "parts": [
+        "SanJuanDeDios_Root",
+        "Ground_Plinth_And_Ramps",
+        "Concrete_Arcade_And_Celosias",
+        "Undulating_Shell_Roof_Canopies",
+        "Upper_Terrace_Balustrades",
+        "Entrance_Portals_And_Sign_Fascia",
+        "Perimeter_Market_Awnings"
+      ],
+      "stats": {
+        "bytes": 1216544,
+        "kb": 1188.03,
+        "vertices": 29947,
+        "triangles": 20356,
+        "nodes": 7,
+        "meshes": 6,
+        "materials": 6,
+        "bboxMin": [
+          -44.1,
+          0,
+          -47
+        ],
+        "bboxMax": [
+          44,
+          18.895,
+          47
+        ]
+      }
+    },
+    {
+      "id": "L10",
+      "title": "El Parián de Tlaquepaque",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L10_el_parian_tlaquepaque/L10_el_parian_tlaquepaque.glb",
+      "manifestPath": "deliveries/L10_el_parian_tlaquepaque/manifest.json",
+      "builderScript": "deliveries/L10_el_parian_tlaquepaque/build_L10.mjs",
+      "lat": 20.63945,
+      "lon": -103.31145,
+      "catedralOffsetM": [
+        3747.9,
+        0,
+        4126.3
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 74,
+        "heightY": 16.5,
+        "depthZ": 74
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "Parian_Root",
+        "Courtyard_Paving_And_Planters",
+        "Four_Perimeter_Portales_Arcades",
+        "Corner_Pediments_And_Parapets",
+        "Central_Mariachi_Kiosco",
+        "Terracotta_Tile_Eaves",
+        "Festive_Banners_And_Warm_Lanterns"
+      ],
+      "stats": {
+        "bytes": 3117428,
+        "kb": 3044.36,
+        "vertices": 78119,
+        "triangles": 48132,
+        "nodes": 7,
+        "meshes": 6,
+        "materials": 6,
+        "bboxMin": [
+          -37,
+          0,
+          -37
+        ],
+        "bboxMax": [
+          37,
+          15.52,
+          37
+        ]
+      }
+    },
+    {
+      "id": "L11",
+      "title": "Glorieta Chapalita",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L11_glorieta_chapalita/L11_glorieta_chapalita.glb",
+      "manifestPath": "deliveries/L11_glorieta_chapalita/manifest.json",
+      "builderScript": "deliveries/L11_glorieta_chapalita/build_L11.mjs",
+      "lat": 20.6656,
+      "lon": -103.40025,
+      "catedralOffsetM": [
+        -5484.2,
+        0,
+        1231.2
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 62,
+        "heightY": 14.5,
+        "depthZ": 62
+      },
+      "uiAccentHex": "#D8914E",
+      "parts": [
+        "Chapalita_Root",
+        "Circular_Lawn_And_Stone_Curb",
+        "Radial_Walkways_And_Central_Plaza",
+        "Tiered_Stone_Fountain",
+        "Garden_Trees_And_Flower_Beds",
+        "Park_Benches_And_Warm_Lamps"
+      ],
+      "stats": {
+        "bytes": 1090768,
+        "kb": 1065.2,
+        "vertices": 25410,
+        "triangles": 27208,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 6,
+        "bboxMin": [
+          -30.8,
+          0,
+          -30.8
+        ],
+        "bboxMax": [
+          30.8,
+          13.86,
+          30.8
+        ]
+      }
+    },
+    {
+      "id": "L12",
+      "title": "Estadio Jalisco",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L12_estadio_jalisco/L12_estadio_jalisco.glb",
+      "manifestPath": "deliveries/L12_estadio_jalisco/manifest.json",
+      "builderScript": "deliveries/L12_estadio_jalisco/build_L12.mjs",
+      "lat": 20.70505,
+      "lon": -103.32825,
+      "catedralOffsetM": [
+        2001.3,
+        0,
+        -3136.6
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 210,
+        "heightY": 44,
+        "depthZ": 245
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "EstadioJalisco_Root",
+        "Exterior_Concrete_Rib_Facade",
+        "Helical_Access_Ramps",
+        "Two_Tier_Seating_Bowl",
+        "Cantilevered_Roof_Canopy",
+        "Football_Pitch_And_Goals",
+        "Four_Floodlight_Towers"
+      ],
+      "stats": {
+        "bytes": 1503920,
+        "kb": 1468.67,
+        "vertices": 37046,
+        "triangles": 25796,
+        "nodes": 7,
+        "meshes": 6,
+        "materials": 6,
+        "bboxMin": [
+          -102,
+          0,
+          -120
+        ],
+        "bboxMax": [
+          102,
+          46.6,
+          120
+        ]
+      }
+    },
+    {
+      "id": "V01",
+      "title": "Camión Ruta 380 Periférico",
+      "category": "vehicle",
+      "license": "MIT",
+      "glbPath": "deliveries/V01_camion_ruta_380_periferico/V01_camion_ruta_380_periferico.glb",
+      "manifestPath": "deliveries/V01_camion_ruta_380_periferico/manifest.json",
+      "builderScript": "deliveries/V01_camion_ruta_380_periferico/build_V01.mjs",
+      "lat": 20.67425,
+      "lon": -103.3861,
+      "catedralOffsetM": [
+        -4013,
+        0,
+        273.5
+      ],
+      "yawDeg": 90,
+      "dimensionsM": {
+        "widthX": 2.6,
+        "heightY": 3.25,
+        "depthZ": 11.4
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "Bus380_Root",
+        "Chassis_And_Undercarriage",
+        "Main_Body_And_Livery_Stripes",
+        "Windshield_And_Side_Windows",
+        "Front_And_Rear_Folding_Doors",
+        "Rooftop_AC_Unit_And_Vents",
+        "Wheels_Tires_And_Mirrors",
+        "Headlights_Taillights_And_Route_Sign"
+      ],
+      "stats": {
+        "bytes": 402720,
+        "kb": 393.28,
+        "vertices": 9427,
+        "triangles": 7688,
+        "nodes": 8,
+        "meshes": 7,
+        "materials": 8,
+        "bboxMin": [
+          -1.52,
+          0,
+          -5.73
+        ],
+        "bboxMax": [
+          1.52,
+          3.38,
+          5.77
+        ]
+      }
+    },
+    {
+      "id": "V02",
+      "title": "Mi Macro Articulado",
+      "category": "vehicle",
+      "license": "MIT",
+      "glbPath": "deliveries/V02_mi_macro_articulado/V02_mi_macro_articulado.glb",
+      "manifestPath": "deliveries/V02_mi_macro_articulado/manifest.json",
+      "builderScript": "deliveries/V02_mi_macro_articulado/build_V02.mjs",
+      "lat": 20.67595,
+      "lon": -103.3414,
+      "catedralOffsetM": [
+        634.2,
+        0,
+        85.3
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 2.6,
+        "heightY": 3.4,
+        "depthZ": 18.2
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "MiMacro_Root",
+        "Front_Cabin_Body_And_Nose",
+        "Articulation_Accordion_Bellows",
+        "Rear_Cabin_Body",
+        "Glazed_Window_Band_And_Doors",
+        "Rooftop_HVAC_Fairings",
+        "Three_Axle_Wheel_Assemblies",
+        "Bumpers_Lights_And_Mirrors"
+      ],
+      "stats": {
+        "bytes": 450424,
+        "kb": 439.87,
+        "vertices": 10586,
+        "triangles": 8974,
+        "nodes": 8,
+        "meshes": 7,
+        "materials": 8,
+        "bboxMin": [
+          -1.55,
+          0,
+          -9.17
+        ],
+        "bboxMax": [
+          1.55,
+          3.41,
+          9.22
+        ]
+      }
+    },
+    {
+      "id": "V03",
+      "title": "Tren Ligero SITEUR Línea 3",
+      "category": "vehicle",
+      "license": "MIT",
+      "glbPath": "deliveries/V03_tren_ligero_siteur_l3/V03_tren_ligero_siteur_l3.glb",
+      "manifestPath": "deliveries/V03_tren_ligero_siteur_l3/manifest.json",
+      "builderScript": "deliveries/V03_tren_ligero_siteur_l3/build_V03.mjs",
+      "lat": 20.67622,
+      "lon": -103.34795,
+      "catedralOffsetM": [
+        -46.8,
+        0,
+        55.4
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 2.9,
+        "heightY": 3.85,
+        "depthZ": 29
+      },
+      "uiAccentHex": "#D8914E",
+      "parts": [
+        "SiteurL3_Root",
+        "Ballasted_Rail_Track_Plinth",
+        "Lead_Cab_Aerodynamic_Car",
+        "Center_Coach_And_Gangways",
+        "Bogies_And_Steel_Wheels",
+        "Rooftop_Pantograph_And_HVAC",
+        "Glazed_Doors_Windows_And_Headlamps"
+      ],
+      "stats": {
+        "bytes": 894536,
+        "kb": 873.57,
+        "vertices": 21660,
+        "triangles": 16712,
+        "nodes": 7,
+        "meshes": 6,
+        "materials": 7,
+        "bboxMin": [
+          -1.45,
+          0,
+          -14.52
+        ],
+        "bboxMax": [
+          1.45,
+          4.326,
+          14.52
+        ]
+      }
+    },
+    {
+      "id": "V04",
+      "title": "Calandria Eléctrica Centro",
+      "category": "vehicle",
+      "license": "MIT",
+      "glbPath": "deliveries/V04_calandria_electrica_centro/V04_calandria_electrica_centro.glb",
+      "manifestPath": "deliveries/V04_calandria_electrica_centro/manifest.json",
+      "builderScript": "deliveries/V04_calandria_electrica_centro/build_V04.mjs",
+      "lat": 20.6763,
+      "lon": -103.34695,
+      "catedralOffsetM": [
+        57.2,
+        0,
+        46.5
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 1.85,
+        "heightY": 2.35,
+        "depthZ": 4.2
+      },
+      "uiAccentHex": "#D8914E",
+      "parts": [
+        "Calandria_Root",
+        "Electric_Chassis_And_Axles",
+        "Spoked_Carriage_Wheels",
+        "Curved_Coach_Body_And_Seats",
+        "Folding_Canopy_Roof_And_Posts",
+        "Brass_Lanterns_And_Steering_Column"
+      ],
+      "stats": {
+        "bytes": 319896,
+        "kb": 312.4,
+        "vertices": 7227,
+        "triangles": 7840,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 6,
+        "bboxMin": [
+          -0.945,
+          0,
+          -2.0739
+        ],
+        "bboxMax": [
+          0.945,
+          2.32,
+          2.1159
+        ]
+      }
+    },
+    {
+      "id": "V05",
+      "title": "Carrito de Tejuino y Tortas Ahogadas",
+      "category": "vehicle",
+      "license": "MIT",
+      "glbPath": "deliveries/V05_carrito_tejuino_tortas_ahogadas/V05_carrito_tejuino_tortas_ahogadas.glb",
+      "manifestPath": "deliveries/V05_carrito_tejuino_tortas_ahogadas/manifest.json",
+      "builderScript": "deliveries/V05_carrito_tejuino_tortas_ahogadas/build_V05.mjs",
+      "lat": 20.67686,
+      "lon": -103.34592,
+      "catedralOffsetM": [
+        164.3,
+        0,
+        -15.5
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 1.4,
+        "heightY": 2.35,
+        "depthZ": 2.4
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "CarritoTejuino_Root",
+        "Tubular_Frame_And_Spoked_Wheels",
+        "Stainless_Counter_And_Glass_Case",
+        "Tejuino_Barrel_And_Salsa_Cazuelas",
+        "Birote_Bread_And_Lime_Props",
+        "Striped_Canopy_Roof_And_Poles"
+      ],
+      "stats": {
+        "bytes": 320660,
+        "kb": 313.14,
+        "vertices": 7258,
+        "triangles": 7642,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 6,
+        "bboxMin": [
+          -0.71,
+          0,
+          -1.188
+        ],
+        "bboxMax": [
+          0.81,
+          2.3371,
+          1.1035
+        ]
+      }
+    },
+    {
+      "id": "V06",
+      "title": "Patrulla Vialidad Jalisco",
+      "category": "vehicle",
+      "license": "MIT",
+      "glbPath": "deliveries/V06_patrulla_vialidad_jalisco/V06_patrulla_vialidad_jalisco.glb",
+      "manifestPath": "deliveries/V06_patrulla_vialidad_jalisco/manifest.json",
+      "builderScript": "deliveries/V06_patrulla_vialidad_jalisco/build_V06.mjs",
+      "lat": 20.6754,
+      "lon": -103.3492,
+      "catedralOffsetM": [
+        -176.7,
+        0,
+        146.1
+      ],
+      "yawDeg": 90,
+      "dimensionsM": {
+        "widthX": 2.05,
+        "heightY": 1.95,
+        "depthZ": 5.15
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "PatrullaVial_Root",
+        "Chassis_And_Four_Wheels",
+        "Pickup_Cab_Hood_And_Bed",
+        "Front_Push_Bumper_And_Grille",
+        "Windshield_Cabin_Glass_And_Mirrors",
+        "Rooftop_Lightbar_And_Rollbar",
+        "Headlights_Taillights_And_Antennas"
+      ],
+      "stats": {
+        "bytes": 397504,
+        "kb": 388.19,
+        "vertices": 9164,
+        "triangles": 8846,
+        "nodes": 7,
+        "meshes": 6,
+        "materials": 7,
+        "bboxMin": [
+          -1.12,
+          0,
+          -2.61
+        ],
+        "bboxMax": [
+          1.12,
+          1.96,
+          2.61
+        ]
+      }
+    },
+    {
+      "id": "P01",
+      "title": "Kiosko y Bancas de Hierro Forjado",
+      "category": "prop_pbr",
+      "license": "MIT",
+      "glbPath": "deliveries/P01_kiosko_bancas_hierro_forjado/P01_kiosko_bancas_hierro_forjado.glb",
+      "manifestPath": "deliveries/P01_kiosko_bancas_hierro_forjado/manifest.json",
+      "builderScript": "deliveries/P01_kiosko_bancas_hierro_forjado/build_P01.mjs",
+      "lat": 20.67618,
+      "lon": -103.34712,
+      "catedralOffsetM": [
+        39.5,
+        0,
+        59.8
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 18,
+        "heightY": 13.5,
+        "depthZ": 18
+      },
+      "uiAccentHex": "#D8914E",
+      "parts": [
+        "Kiosko_Root",
+        "Octagonal_Cantera_Plinth_And_Steps",
+        "Eight_Ornate_Cast_Iron_Columns",
+        "Wrought_Iron_Balustrade_And_Arches",
+        "Verdigris_Copper_Dome_And_Finial",
+        "Eight_Plaza_Benches_And_Lanterns"
+      ],
+      "stats": {
+        "bytes": 808948,
+        "kb": 789.99,
+        "vertices": 19042,
+        "triangles": 18716,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 6,
+        "bboxMin": [
+          -8.95,
+          0,
+          -8.95
+        ],
+        "bboxMax": [
+          8.95,
+          14.6,
+          8.95
+        ]
+      }
+    },
+    {
+      "id": "P02",
+      "title": "Puesto de Tacos y Tortas Ahogadas",
+      "category": "prop_pbr",
+      "license": "MIT",
+      "glbPath": "deliveries/P02_puesto_tacos_tortas_ahogadas/P02_puesto_tacos_tortas_ahogadas.glb",
+      "manifestPath": "deliveries/P02_puesto_tacos_tortas_ahogadas/manifest.json",
+      "builderScript": "deliveries/P02_puesto_tacos_tortas_ahogadas/build_P02.mjs",
+      "lat": 20.6758,
+      "lon": -103.3451,
+      "catedralOffsetM": [
+        249.5,
+        0,
+        101.9
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 4.2,
+        "heightY": 2.95,
+        "depthZ": 3.4
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "PuestoTacos_Root",
+        "Canopy_Frame_And_Striped_Tarp",
+        "Stainless_Plancha_And_Counter",
+        "Trompo_Al_Pastor_And_Salsa_Bar",
+        "Stools_And_Dining_Shelf",
+        "Warm_Hanging_Light_And_Menu_Board"
+      ],
+      "stats": {
+        "bytes": 386216,
+        "kb": 377.16,
+        "vertices": 8941,
+        "triangles": 8616,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 6,
+        "bboxMin": [
+          -2.06,
+          0,
+          -1.6525
+        ],
+        "bboxMax": [
+          2.06,
+          2.8825,
+          1.6525
+        ]
+      }
+    },
+    {
+      "id": "P03",
+      "title": "Luminarias Coloniales y Semáforos GDL",
+      "category": "prop_pbr",
+      "license": "MIT",
+      "glbPath": "deliveries/P03_luminarias_coloniales_semaforos_gdl/P03_luminarias_coloniales_semaforos_gdl.glb",
+      "manifestPath": "deliveries/P03_luminarias_coloniales_semaforos_gdl/manifest.json",
+      "builderScript": "deliveries/P03_luminarias_coloniales_semaforos_gdl/build_P03.mjs",
+      "lat": 20.67665,
+      "lon": -103.3464,
+      "catedralOffsetM": [
+        114.4,
+        0,
+        7.8
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 8,
+        "heightY": 6.4,
+        "depthZ": 4
+      },
+      "uiAccentHex": "#FFB74D",
+      "parts": [
+        "LuminariasKit_Root",
+        "Colonial_Double_Farol_Post",
+        "Hexagonal_Warm_Lantern_Heads",
+        "Cantilever_Traffic_Signal_Mast",
+        "Signal_Heads_And_Visors",
+        "Pedestrian_Post_And_Street_Plaque"
+      ],
+      "stats": {
+        "bytes": 275044,
+        "kb": 268.6,
+        "vertices": 6209,
+        "triangles": 6340,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 6,
+        "bboxMin": [
+          -3.8,
+          0,
+          -1.82
+        ],
+        "bboxMax": [
+          3.8,
+          6.28,
+          1.82
+        ]
+      }
+    },
+    {
+      "id": "P04",
+      "title": "Jacarandas y Tabachines de Guadalajara",
+      "category": "prop_pbr",
+      "license": "MIT",
+      "glbPath": "deliveries/P04_jacarandas_tabachines_gdl/P04_jacarandas_tabachines_gdl.glb",
+      "manifestPath": "deliveries/P04_jacarandas_tabachines_gdl/manifest.json",
+      "builderScript": "deliveries/P04_jacarandas_tabachines_gdl/build_P04.mjs",
+      "lat": 20.67462,
+      "lon": -103.36885,
+      "catedralOffsetM": [
+        -2219.7,
+        0,
+        232.5
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 18,
+        "heightY": 11.5,
+        "depthZ": 10
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "FloraGDL_Root",
+        "Jacaranda_Trunk_And_Branches",
+        "Jacaranda_Blossom_Canopy_Clusters",
+        "Tabachin_Trunk_And_Umbrella_Branches",
+        "Tabachin_Flame_Blossom_And_Leaves",
+        "Tree_Grate_And_Cantera_Planter"
+      ],
+      "stats": {
+        "bytes": 744680,
+        "kb": 727.23,
+        "vertices": 16831,
+        "triangles": 21564,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 6,
+        "bboxMin": [
+          -12.1652,
+          0,
+          -6.5506
+        ],
+        "bboxMax": [
+          11.5447,
+          12.3541,
+          7.1256
+        ]
+      }
+    },
+    {
+      "id": "P05",
+      "title": "Cantera Rosa y Adoquín PBR Tile Pack",
+      "category": "prop_pbr",
+      "license": "MIT",
+      "glbPath": "deliveries/P05_cantera_rosa_adoquin_pbr_pack/P05_cantera_rosa_adoquin_pbr_pack.glb",
+      "manifestPath": "deliveries/P05_cantera_rosa_adoquin_pbr_pack/manifest.json",
+      "builderScript": "deliveries/P05_cantera_rosa_adoquin_pbr_pack/build_P05.mjs",
+      "lat": 20.6769,
+      "lon": -103.3468,
+      "catedralOffsetM": [
+        72.8,
+        0,
+        -19.9
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 8,
+        "heightY": 2.4,
+        "depthZ": 8
+      },
+      "uiAccentHex": "#D8914E",
+      "parts": [
+        "PbrTilePack_Root",
+        "Calibration_Metric_Plinth",
+        "Tile_Cantera_Rosa_Ashlar",
+        "Tile_Cantera_Dorada_Molding",
+        "Tile_Adoquin_Volcanic_Cobble",
+        "Tile_Colonial_Terracotta_Trim"
+      ],
+      "stats": {
+        "bytes": 718472,
+        "kb": 701.63,
+        "vertices": 18024,
+        "triangles": 10060,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 6,
+        "bboxMin": [
+          -3.96,
+          0,
+          -3.96
+        ],
+        "bboxMax": [
+          3.96,
+          2.16,
+          3.96
+        ]
+      }
+    },
+    {
+      "id": "P06",
+      "title": "Parabús Cristal y Ciclovía Vallarta",
+      "category": "prop_pbr",
+      "license": "MIT",
+      "glbPath": "deliveries/P06_parabus_cristal_ciclovia_vallarta/P06_parabus_cristal_ciclovia_vallarta.glb",
+      "manifestPath": "deliveries/P06_parabus_cristal_ciclovia_vallarta/manifest.json",
+      "builderScript": "deliveries/P06_parabus_cristal_ciclovia_vallarta/build_P06.mjs",
+      "lat": 20.67465,
+      "lon": -103.3742,
+      "catedralOffsetM": [
+        -2775.9,
+        0,
+        229.2
+      ],
+      "yawDeg": 90,
+      "dimensionsM": {
+        "widthX": 6.8,
+        "heightY": 2.85,
+        "depthZ": 4.2
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "ParabusCiclovia_Root",
+        "Sidewalk_And_Tactile_Pad",
+        "Steel_Canopy_And_Glass_Backwall",
+        "Backlit_Route_Totem_And_Bench",
+        "Ciclovia_Curb_And_Bollards",
+        "MiBici_Dock_Posts_And_Sign"
+      ],
+      "stats": {
+        "bytes": 359856,
+        "kb": 351.42,
+        "vertices": 8328,
+        "triangles": 7490,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 6,
+        "bboxMin": [
+          -3.35,
+          0,
+          -2.05
+        ],
+        "bboxMax": [
+          3.35,
+          2.82,
+          2.05
+        ]
+      }
+    }
+  ]
+}

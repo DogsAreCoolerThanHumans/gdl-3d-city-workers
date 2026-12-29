@@ -262,6 +262,7 @@ export function validateGlbFile(glbPath, queueEntry = null) {
 
   let totalVerts = 0;
   let totalTris = 0;
+  let degenerateTris = 0;
   let hasColorOrTexture = false;
   let badNormals = 0;
   let nanPositions = 0;
@@ -332,10 +333,21 @@ export function validateGlbFile(glbPath, queueEntry = null) {
       if (prim.indices !== undefined) {
         const idxs = readIndices(doc, binBuf, prim.indices);
         totalTris += idxs.length / 3;
+        let oobFound = false;
         for (let i = 0; i < idxs.length; i++) {
           if (idxs[i] >= vCount) {
             errors.push(`Mesh[${mi}].prim[${pi}] index ${idxs[i]} out of bounds (vCount=${vCount})`);
+            oobFound = true;
             break;
+          }
+        }
+        if (!oobFound && pos) {
+          for (let i = 0; i + 2 < idxs.length; i += 3) {
+            const a = idxs[i] * 3, b = idxs[i + 1] * 3, c = idxs[i + 2] * 3;
+            const ux = pos[b] - pos[a], uy = pos[b + 1] - pos[a + 1], uz = pos[b + 2] - pos[a + 2];
+            const vx = pos[c] - pos[a], vy = pos[c + 1] - pos[a + 1], vz = pos[c + 2] - pos[a + 2];
+            const cx = uy * vz - uz * vy, cy = uz * vx - ux * vz, cz = ux * vy - uy * vx;
+            if (Math.hypot(cx, cy, cz) < 1e-8) degenerateTris++;
           }
         }
       } else {
@@ -404,6 +416,19 @@ export function validateGlbFile(glbPath, queueEntry = null) {
     }
   }
 
+  if (queueEntry?.requiredParts && Array.isArray(queueEntry.requiredParts)) {
+    const nodeNameSet = new Set(nodes.map((n) => n.name).filter(Boolean));
+    for (const reqPart of queueEntry.requiredParts) {
+      if (!nodeNameSet.has(reqPart)) {
+        errors.push(`Missing required named glTF node "${reqPart}" (declared in WORK_QUEUE.json)`);
+      }
+    }
+  }
+  const degenPct = totalTris > 0 ? (degenerateTris / totalTris) * 100 : 0;
+  if (degenPct > 2.0) {
+    errors.push(`Excessive degenerate zero-area triangles: ${degenerateTris}/${Math.round(totalTris)} (${degenPct.toFixed(1)}% > 2.0% cap)`);
+  }
+
   return {
     ok: errors.length === 0,
     errors,
@@ -413,6 +438,7 @@ export function validateGlbFile(glbPath, queueEntry = null) {
       kb: Number((buf.byteLength / 1024).toFixed(2)),
       vertices: totalVerts,
       triangles: tris,
+      degenerateTriangles: degenerateTris,
       nodes: nodes.length,
       meshes: meshes.length,
       bboxMin: worldMin.map((n) => Number(n.toFixed(4))),

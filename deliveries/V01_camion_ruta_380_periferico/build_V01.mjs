@@ -74,11 +74,18 @@ function addLatheAxisX(mb, xCenter, cy, cz, profile, segs, rgba, opts = {}) {
       mb.addVertex(xCenter + px1, y, z, nx, ny, nz, i / nSeg, (s + 1) * 0.25, shadeColor(rgba, ao));
     }
 
+    const deg0 = Math.abs(r0) < 1e-6;
+    const deg1 = Math.abs(r1) < 1e-6;
     for (let i = 0; i < nSeg; i++) {
+      if (deg0 && deg1) continue;
       if (!flip) {
-        mb.addQuad(vStart0 + i, vStart0 + i + 1, vStart1 + i + 1, vStart1 + i);
+        if (deg0) mb.addTriangle(vStart0 + i, vStart1 + i + 1, vStart1 + i);
+        else if (deg1) mb.addTriangle(vStart0 + i, vStart0 + i + 1, vStart1 + i);
+        else mb.addQuad(vStart0 + i, vStart0 + i + 1, vStart1 + i + 1, vStart1 + i);
       } else {
-        mb.addQuad(vStart0 + i, vStart1 + i, vStart1 + i + 1, vStart0 + i + 1);
+        if (deg0) mb.addTriangle(vStart0 + i, vStart1 + i, vStart1 + i + 1);
+        else if (deg1) mb.addTriangle(vStart0 + i, vStart1 + i, vStart0 + i + 1);
+        else mb.addQuad(vStart0 + i, vStart1 + i, vStart1 + i + 1, vStart0 + i + 1);
       }
     }
   }

@@ -32,10 +32,10 @@
     "Bronze_Crosses_And_Finials"
   ],
   "stats": {
-    "bytes": 2021728,
-    "kb": 1974.34,
+    "bytes": 2007040,
+    "kb": 1960,
     "vertices": 48041,
-    "triangles": 45964,
+    "triangles": 43516,
     "nodes": 8,
     "meshes": 7,
     "materials": 7,

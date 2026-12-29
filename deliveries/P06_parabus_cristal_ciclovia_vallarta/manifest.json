@@ -30,10 +30,10 @@
     "MiBici_Dock_Posts_And_Sign"
   ],
   "stats": {
-    "bytes": 360264,
-    "kb": 351.82,
+    "bytes": 359856,
+    "kb": 351.42,
     "vertices": 8328,
-    "triangles": 7558,
+    "triangles": 7490,
     "nodes": 6,
     "meshes": 5,
     "materials": 6,

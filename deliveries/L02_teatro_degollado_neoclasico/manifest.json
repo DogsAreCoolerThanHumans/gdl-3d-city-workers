@@ -32,10 +32,10 @@
     "Entrance_Bronze_Doors_And_Lanterns"
   ],
   "stats": {
-    "bytes": 1450656,
-    "kb": 1416.66,
-    "vertices": 34932,
-    "triangles": 30164,
+    "bytes": 1443132,
+    "kb": 1409.31,
+    "vertices": 34930,
+    "triangles": 28922,
     "nodes": 8,
     "meshes": 7,
     "materials": 6,

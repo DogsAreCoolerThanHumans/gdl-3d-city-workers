@@ -164,9 +164,15 @@ function buildArcos() {
         // Carved projecting keystone at arch crown
         mb.addBox(ax, springY + archR + 0.38, sz * 4.28, 0.72, 0.98, 0.46, colLight, { groundY: 8.0, aoStrength: 0.20 });
       }
-      // Coffered transverse barrel ribs recessed inside the vehicular vault soffit
-      for (const rz of [-2.4, 0.0, 2.4]) {
-        addVaultedArchZ(mb, ax, springY, rz, archR - 0.16, archR + 0.04, 0.36, 16, shadeColor(colWarm, 0.86), { groundY: 5.0, aoStrength: 0.32 });
+      // Coffered transverse & longitudinal barrel ribs recessed inside the vehicular vault soffit
+      for (const rz of [-3.0, -1.5, 0.0, 1.5, 3.0]) {
+        addVaultedArchZ(mb, ax, springY, rz, archR - 0.16, archR + 0.04, 0.32, 20, shadeColor(colWarm, 0.86), { groundY: 5.0, aoStrength: 0.32 });
+      }
+      for (let k = 1; k <= 5; k++) {
+        const a = (Math.PI * k) / 6;
+        const rx = ax + (archR - 0.10) * Math.cos(a);
+        const ry = springY + (archR - 0.10) * Math.sin(a);
+        mb.addBox(rx, ry, 0.0, 0.22, 0.22, 7.4, shadeColor(colWarm, 0.84), { groundY: 5.0, aoStrength: 0.32 });
       }
       // Spandrel wall fill connecting arch shoulders up to the main entablature at Y = 9.65 m
       for (const sx of [-1, 1]) {
@@ -270,29 +276,36 @@ function buildArcos() {
     const mbStone = grp.addPrimitive(matCanteraCarved, "central_crest_urns_stone");
     const mbTile = grp.addPrimitive(matTile, "crest_heraldic_accent");
 
-    // Sculpted central attic crest pedestal rising at Y = 15.15 .. 17.15 m
-    mbStone.addBox(0.0, 15.85, 0.0, 5.2, 1.45, 2.4, colStone, { groundY: 15.0, aoStrength: 0.20 });
-    mbStone.addLathe(0.0, 16.58, 0.0, [
-      [1.45, 0.0],
-      [1.15, 0.38],
-      [0.65, 0.72],
-      [0.14, 1.05],
-    ], 12, colLight, { groundY: 16.0, aoStrength: 0.16 });
-    // Heraldic shield medallions on both faces
+    // Sculpted central attic crest pedestal proportioned cleanly to ~15.8 m total height
+    mbStone.addBox(0.0, 15.32, 0.0, 5.2, 0.62, 2.4, colStone, { groundY: 15.0, aoStrength: 0.20 });
+    mbStone.addLathe(0.0, 15.62, 0.0, [
+      [1.35, 0.0],
+      [1.05, 0.22],
+      [0.55, 0.44],
+      [0.10, 0.68],
+    ], 16, colLight, { groundY: 15.0, aoStrength: 0.16 });
+    // Heraldic shield medallions & decorative scrolled volutes on both faces
     for (const sz of [-1, 1]) {
-      mbTile.addSphere(0.0, 15.88, sz * 1.24, 0.76, 0.92, 0.18, 8, 12, colOchre, { groundY: 15.0, aoStrength: 0.14 });
+      mbTile.addSphere(0.0, 15.42, sz * 1.24, 0.68, 0.72, 0.16, 8, 12, colOchre, { groundY: 15.0, aoStrength: 0.14 });
+      for (const sx of [-1, 1]) {
+        mbStone.addTube([
+          [sx * 2.6, 15.16, sz * 1.15],
+          [sx * 3.4, 15.48, sz * 1.15],
+          [sx * 4.4, 15.16, sz * 1.15],
+        ], 0.18, 8, colLight, { groundY: 15.0 });
+      }
     }
 
-    // 8 Carved neoclassical rooftop stone urn finials crowning the monument corners & piers
-    for (const ux of [-11.8, -8.8, 8.8, 11.8]) {
+    // 12 Carved neoclassical rooftop stone urn finials crowning the monument corners & piers
+    for (const ux of [-11.8, -8.8, -4.4, 4.4, 8.8, 11.8]) {
       for (const uz of [-3.3, 3.3]) {
         mbStone.addLathe(ux, 15.16, uz, [
-          [0.38, 0.0],
-          [0.24, 0.28],
-          [0.44, 0.68],
-          [0.16, 1.04],
-          [0.04, 1.32],
-        ], 10, colLight, { groundY: 15.0, aoStrength: 0.18 });
+          [0.34, 0.0],
+          [0.20, 0.22],
+          [0.38, 0.52],
+          [0.14, 0.78],
+          [0.03, 0.96],
+        ], 12, colLight, { groundY: 15.0, aoStrength: 0.18 });
       }
     }
 
@@ -314,20 +327,27 @@ function buildArcos() {
       addVaultedArchZ(mbStone, px, 4.4, 0.0, 0.92, 1.48, 6.8, 12, colStone, { groundY: 3.5, aoStrength: 0.28 });
       mbStone.addBox(px, 7.65, 0.0, 2.8, 4.1, 6.8, colStone, { groundY: 5.5, aoStrength: 0.26 });
 
-      // Decorative wrought-iron fanlight grille & pedestrian railings
+      // Decorative wrought-iron fanlight grille, concentric scroll ring & pedestrian gate pickets
       for (const sz of [-1, 1]) {
-        for (let k = 0; k < 7; k++) {
-          const a = (Math.PI * (k + 1)) / 8;
+        for (let k = 0; k < 9; k++) {
+          const a = (Math.PI * (k + 1)) / 10;
           mbIron.addTube([
             [px, 4.4, sz * 3.15],
-            [px + 0.90 * Math.cos(a), 4.4 + 0.90 * Math.sin(a), sz * 3.15],
-          ], 0.028, 4, colIron, { groundY: 4.0, aoStrength: 0.22 });
+            [px + 0.92 * Math.cos(a), 4.4 + 0.92 * Math.sin(a), sz * 3.15],
+          ], 0.028, 6, colIron, { groundY: 4.0, aoStrength: 0.22 });
         }
+        const ringPts = [];
+        for (let k = 0; k <= 12; k++) {
+          const a = (Math.PI * k) / 12;
+          ringPts.push([px + 0.56 * Math.cos(a), 4.4 + 0.56 * Math.sin(a), sz * 3.15]);
+        }
+        mbIron.addTube(ringPts, 0.026, 6, colIron, { groundY: 4.0 });
+        mbIron.addTube([[px - 0.92, 4.4, sz * 3.15], [px + 0.92, 4.4, sz * 3.15]], 0.036, 6, colIron, { groundY: 4.0 });
         // Warm colonial bracket lantern mounted on main piers facing road
         const lx = sx * 8.8;
         const lz = sz * 4.58;
-        mbIron.addTube([[lx, 4.6, sz * 4.20], [lx, 4.75, lz], [lx, 4.55, lz]], 0.036, 5, colIron, { groundY: 4.0, aoStrength: 0.22 });
-        mbGlow.addSphere(lx, 4.34, lz, 0.18, 0.24, 0.18, 8, 10, colAmber, { groundY: 4.0, aoStrength: 0.04 });
+        mbIron.addTube([[lx, 4.6, sz * 4.20], [lx, 4.75, lz], [lx, 4.55, lz]], 0.036, 6, colIron, { groundY: 4.0, aoStrength: 0.22 });
+        mbGlow.addSphere(lx, 4.34, lz, 0.18, 0.24, 0.18, 8, 12, colAmber, { groundY: 4.0, aoStrength: 0.04 });
       }
     }
 

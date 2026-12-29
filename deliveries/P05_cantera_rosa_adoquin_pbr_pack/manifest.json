@@ -30,10 +30,10 @@
     "Tile_Colonial_Terracotta_Trim"
   ],
   "stats": {
-    "bytes": 719336,
-    "kb": 702.48,
+    "bytes": 718472,
+    "kb": 701.63,
     "vertices": 18024,
-    "triangles": 10204,
+    "triangles": 10060,
     "nodes": 6,
     "meshes": 5,
     "materials": 6,

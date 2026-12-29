@@ -105,9 +105,18 @@ function buildCabanas() {
     for (let s = 0; s < 4; s++) {
       mb.addBox(-65.5 + s * 1.1, 0.42 + s * 0.20, 0.0, 1.25, 0.20, 28.0 - s * 0.5, colLight, { groundY: 0.0, aoStrength: 0.24 });
     }
-    // Esplanade sculptural stone benches / planter pedestals facing West (-X)
+    // Esplanade sculptural stone benches / planter pedestals + bronze esplanade sculptures facing West (-X)
+    const mbBronzeEsp = grp.addPrimitive(matBronze, "esplanade_bronze_sculptures");
     for (const pz of [-34, -18, 18, 34]) {
       mb.addBox(-69.0, 0.62, pz, 2.2, 0.60, 6.4, colLight, { groundY: 0.32, aoStrength: 0.28 });
+      // Sculptural bronze monument figures honoring the iconic Cabañas esplanade sculptures
+      mbBronzeEsp.addLathe(
+        -69.0, 0.92, pz,
+        [[0.62, 0.0], [0.44, 0.32], [0.38, 1.35], [0.58, 1.72], [0.22, 2.05], [0.28, 2.38], [0.06, 2.65]],
+        14,
+        colGold,
+        { groundY: 0.92, aoStrength: 0.24 }
+      );
     }
 
     childNodes.push(scene.addNode({ name: "Esplanade_Base_Plinth", mesh: grp.index }));
@@ -235,13 +244,39 @@ function buildCabanas() {
       mbWall.addBox(44.0, 4.92, iz, 32.0, 7.6, 4.8, colLight, { groundY: 1.12, aoStrength: 0.32 });
     }
 
-    // Tuscan perimeter cloister colonnades lining the main central courtyard (Patio Mayor)
+    // Tuscan perimeter cloister colonnades lining Patio Mayor (west) & Patio Este with semicircular arches!
     for (const sz of [-1, 1]) {
       for (let i = 0; i < 9; i++) {
         const cx = -44.0 + i * 4.4;
-        addDoricCol(mbStone, cx, 1.12, sz * 13.8, 0.30, 5.8, colMid, 8);
+        addDoricCol(mbStone, cx, 1.12, sz * 13.8, 0.30, 5.8, colMid, 10);
+        if (i < 8) {
+          // Semicircular courtyard cloister arch connecting adjacent Tuscan columns
+          const archPts = [];
+          const mx = cx + 2.2;
+          for (let s = 0; s <= 8; s++) {
+            const a = (Math.PI * s) / 8;
+            archPts.push([mx - 1.95 * Math.cos(a), 6.75 + 1.15 * Math.sin(a), sz * 13.8]);
+          }
+          mbStone.addTube(archPts, 0.24, 6, colLight, { groundY: 6.5, aoStrength: 0.24 });
+        }
       }
-      mbStone.addBox(-26.4, 7.45, sz * 13.8, 37.6, 1.05, 0.92, colLight, { groundY: 6.5, aoStrength: 0.26 });
+      mbStone.addBox(-26.4, 8.05, sz * 13.8, 37.6, 0.95, 0.96, colLight, { groundY: 6.5, aoStrength: 0.26 });
+
+      // Eastern patio colonnade bays (x = 28..56)
+      for (let i = 0; i < 7; i++) {
+        const cx = 30.0 + i * 4.4;
+        addDoricCol(mbStone, cx, 1.12, sz * 13.8, 0.30, 5.8, colMid, 10);
+        if (i < 6) {
+          const archPts = [];
+          const mx = cx + 2.2;
+          for (let s = 0; s <= 8; s++) {
+            const a = (Math.PI * s) / 8;
+            archPts.push([mx - 1.95 * Math.cos(a), 6.75 + 1.15 * Math.sin(a), sz * 13.8]);
+          }
+          mbStone.addTube(archPts, 0.24, 6, colLight, { groundY: 6.5, aoStrength: 0.24 });
+        }
+      }
+      mbStone.addBox(43.2, 8.05, sz * 13.8, 28.6, 0.95, 0.96, colLight, { groundY: 6.5, aoStrength: 0.26 });
     }
     // Central courtyard carved stone fountain basin (Patio Mayor at x = -34, z = 0)
     mbStone.addLathe(-34.0, 1.12, 0.0, [

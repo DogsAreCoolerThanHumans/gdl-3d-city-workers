@@ -106,14 +106,14 @@ function buildFloraGDL() {
       [0.32, 3.65],
     ], 14, colBark, { groundY: 0.0, aoStrength: 0.36 });
 
-    // 5 Exposed surface root buttresses gripping soil
+    // 5 Exposed surface root buttresses gripping soil cleanly above Y = 0.000 m
     for (let k = 0; k < 5; k++) {
       const a = (TAU * k) / 5 + 0.3;
       mb.addTube([
         [jx + 0.25 * Math.cos(a), 0.72, 0.25 * Math.sin(a)],
-        [jx + 0.62 * Math.cos(a), 0.24, 0.62 * Math.sin(a)],
-        [jx + 0.96 * Math.cos(a), 0.08, 0.96 * Math.sin(a)],
-      ], 0.13, 6, colBarkDark, { groundY: 0.0, aoStrength: 0.38 });
+        [jx + 0.62 * Math.cos(a), 0.28, 0.62 * Math.sin(a)],
+        [jx + 0.92 * Math.cos(a), 0.14, 0.92 * Math.sin(a)],
+      ], 0.11, 6, colBarkDark, { groundY: 0.0, aoStrength: 0.38 });
     }
 
     // 7 Sweeping primary boughs + 14 forked secondary limbs spreading into an airy vase crown

@@ -89,31 +89,37 @@ function buildLuminariasKit() {
     const fx = -2.55;
     const fz = 0.0;
 
-    // Ornate octagonal stepped cast-iron pedestal base (Y = 0.000 -> 1.18 m)
+    // Ornate octagonal stepped cast-iron pedestal base (Y = 0.000 -> 1.24 m) + decorative collars
     mbIron.addLathe(
       fx, 0.0, fz,
       [
-        [0.34, 0.00],
-        [0.34, 0.14],
-        [0.27, 0.26],
-        [0.24, 0.88],
-        [0.29, 0.98],
-        [0.20, 1.12],
-        [0.15, 1.24],
+        [0.36, 0.00],
+        [0.36, 0.14],
+        [0.29, 0.24],
+        [0.24, 0.36],
+        [0.26, 0.44],
+        [0.22, 0.88],
+        [0.30, 0.98],
+        [0.21, 1.12],
+        [0.16, 1.24],
       ],
-      12,
+      16,
       colIronDark,
       { groundY: 0.0, aoStrength: 0.34 }
     );
 
-    // 12-flute tapered cast-iron lamp shaft (Y = 1.22 -> 4.35 m)
-    mbIron.addCylinder(fx, 1.22, fz, 0.135, 0.075, 3.13, 24, colIronDark, {
-      flutes: 12,
-      fluteDepth: 0.085,
-      rings: 4,
+    // 16-flute tapered cast-iron lamp shaft (Y = 1.22 -> 4.35 m)
+    mbIron.addCylinder(fx, 1.22, fz, 0.135, 0.075, 3.13, 32, colIronDark, {
+      flutes: 16,
+      fluteDepth: 0.088,
+      rings: 5,
       groundY: 0.0,
       aoStrength: 0.28,
     });
+    // Mid-shaft bronze decorative astragal rings
+    for (const ry of [2.15, 3.35]) {
+      mbIron.addRing(fx, ry, fz, 0.09, 0.135, 0.06, 16, colSignalYellow, { groundY: 0.0 });
+    }
 
     // Decorative collar capital + central spire finial (Y = 4.35 -> 5.18 m)
     mbIron.addLathe(
@@ -216,16 +222,20 @@ function buildLuminariasKit() {
     const mx = 0.25;
     const mz = -0.65;
 
-    // Grounded concrete plinth + bolted square steel flange (Y = 0.000 m)
-    mbSteel.addBox(mx, 0.06, mz, 0.62, 0.12, 0.62, colSteelGrey, { groundY: 0.0 });
-    mbSteel.addCylinder(mx, 0.12, mz, 0.24, 0.24, 0.05, 16, colIronDark, { groundY: 0.0 });
+    // Grounded concrete plinth + bolted square steel flange + 8 gusset stiffeners (Y = 0.000 m)
+    mbSteel.addBox(mx, 0.06, mz, 0.68, 0.12, 0.68, colSteelGrey, { groundY: 0.0 });
+    mbSteel.addCylinder(mx, 0.12, mz, 0.26, 0.26, 0.05, 20, colIronDark, { groundY: 0.0 });
+    for (let g = 0; g < 8; g++) {
+      const a = (TAU * g) / 8;
+      mbSteel.addBox(mx + 0.20 * Math.cos(a), 0.24, mz + 0.20 * Math.sin(a), 0.14, 0.18, 0.03, colIronDark, { yaw: -a, groundY: 0.0 });
+    }
     // 4 anchor bolts on flange corners
-    for (const [bx, bz] of [[-0.22, -0.22], [0.22, -0.22], [0.22, 0.22], [-0.22, 0.22]]) {
-      mbSteel.addCylinder(mx + bx, 0.12, mz + bz, 0.025, 0.025, 0.08, 6, colIvory, { groundY: 0.0 });
+    for (const [bx, bz] of [[-0.24, -0.24], [0.24, -0.24], [0.24, 0.24], [-0.24, 0.24]]) {
+      mbSteel.addCylinder(mx + bx, 0.12, mz + bz, 0.026, 0.026, 0.09, 8, colIvory, { groundY: 0.0 });
     }
 
-    // Tall tapered octagonal arterial traffic mast (Y = 0.17 -> 6.18 m)
-    mbSteel.addCylinder(mx, 0.17, mz, 0.16, 0.095, 6.01, 12, colSteelGrey, { groundY: 0.0, aoStrength: 0.26 });
+    // Tall tapered 16-sided arterial traffic mast (Y = 0.17 -> 6.18 m)
+    mbSteel.addCylinder(mx, 0.17, mz, 0.16, 0.095, 6.01, 16, colSteelGrey, { groundY: 0.0, aoStrength: 0.26 });
     // High-visibility Guadalajara yellow/black reflector collars near bottom of pole
     mbYellow.addCylinder(mx, 1.15, mz, 0.152, 0.148, 0.42, 12, colSignalYellow, { groundY: 0.0 });
     mbSteel.addCylinder(mx, 1.57, mz, 0.148, 0.144, 0.26, 12, colIronDark, { groundY: 0.0 });
@@ -352,6 +362,21 @@ function buildLuminariasKit() {
     for (const [yaw, yOff] of [[0, 3.02], [Math.PI * 0.5, 3.22]]) {
       mbIron.addBox(px, yOff, pz, 1.04, 0.22, 0.05, colIronDark, { yaw, groundY: 2.5 });
       mbYellow.addBox(px, yOff, pz, 0.94, 0.14, 0.06, colIvory, { yaw, groundY: 2.5 });
+    }
+
+    // Modular Centro Histórico stone sidewalk curb & 4 cast-iron protective sidewalk bollards (fills Z = -1.75 .. +1.75 m)
+    mbIron.addBox(0.0, 0.055, 1.65, 7.60, 0.11, 0.34, colSteelGrey, { groundY: 0.0, aoStrength: 0.26 });
+    mbIron.addBox(0.0, 0.055, -1.65, 7.60, 0.11, 0.34, colSteelGrey, { groundY: 0.0, aoStrength: 0.26 });
+    for (const bx of [-3.25, -1.10, 1.10, 3.25]) {
+      for (const bz of [-1.65, 1.65]) {
+        mbIron.addLathe(
+          bx, 0.11, bz,
+          [[0.12, 0.0], [0.12, 0.08], [0.09, 0.14], [0.075, 0.64], [0.10, 0.72], [0.07, 0.80], [0.095, 0.88], [0.02, 0.95]],
+          12,
+          colIronDark,
+          { groundY: 0.11, aoStrength: 0.28 }
+        );
+      }
     }
 
     childNodes.push(scene.addNode({ name: "Pedestrian_Post_And_Street_Plaque", mesh: grp.index }));

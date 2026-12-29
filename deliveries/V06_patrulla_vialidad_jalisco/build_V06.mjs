@@ -120,55 +120,62 @@ function buildPatrullaVialidad() {
     mbDark.addBox(0, 0.50, -2.50, 1.94, 0.24, 0.22, colDark, { groundY: 0.0, aoStrength: 0.34 });
     mbAlloy.addBox(0, 0.625, -2.50, 1.56, 0.03, 0.16, colSteelGrey, { groundY: 0.0 });
 
-    // Helper: Rugged patrol pickup wheel with 10-spoke alloy rim & tread blocks (minY = 0.000)
+    // Helper: Rugged patrol pickup wheel with 10-spoke alloy rim & tread blocks (exact minY = 0.000)
     const addPatrolWheel = (wx, wz, sideSign) => {
-      const segs = 24;
+      const segs = 28;
       const tireTubeR = 0.105;
-      const torusR = wheelR - tireTubeR; // 0.285 -> lowest point = 0.39 - 0.285 - 0.105 = 0.000!
+      const torusR = wheelR - tireTubeR;
+      const wyCenter = wheelR; // Exact 0.0000 m ground contact with 12-sided tube profile
       const pts = [];
       for (let i = 0; i <= segs; i++) {
         const a = (TAU * i) / segs;
-        pts.push([wx, wheelR + torusR * Math.sin(a), wz + torusR * Math.cos(a)]);
+        pts.push([wx, wyCenter + torusR * Math.sin(a), wz + torusR * Math.cos(a)]);
       }
-      mbDark.addTube(pts, tireTubeR, 10, colDark, { groundY: 0.0, aoStrength: 0.36 });
+      mbDark.addTube(pts, tireTubeR, 12, colDark, { groundY: 0.0, aoStrength: 0.36 });
 
-      // Inner tire sidewall fill + alloy rim barrel
-      mbDark.addTube([[wx - 0.10, wheelR, wz], [wx + 0.10, wheelR, wz]], 0.23, 18, shadeColor(colDark, 0.92), { groundY: 0.0 });
-      mbAlloy.addTube([[wx - 0.09, wheelR, wz], [wx + 0.09, wheelR, wz]], 0.205, 18, colSilver, { groundY: 0.0, aoStrength: 0.22 });
+      // Inner tire sidewall fill + ventilated brake rotor + alloy rim barrel
+      mbDark.addTube([[wx - 0.10, wyCenter, wz], [wx + 0.10, wyCenter, wz]], 0.23, 20, shadeColor(colDark, 0.92), { groundY: 0.0 });
+      mbAlloy.addTube([[wx - 0.09, wyCenter, wz], [wx + 0.09, wyCenter, wz]], 0.205, 20, colSilver, { groundY: 0.0, aoStrength: 0.22 });
 
       // Outer sculpted alloy rim lip ring
       const lipPts = [];
-      for (let i = 0; i <= 20; i++) {
-        const a = (TAU * i) / 20;
-        lipPts.push([wx + sideSign * 0.095, wheelR + 0.20 * Math.sin(a), wz + 0.20 * Math.cos(a)]);
+      for (let i = 0; i <= 24; i++) {
+        const a = (TAU * i) / 24;
+        lipPts.push([wx + sideSign * 0.095, wyCenter + 0.20 * Math.sin(a), wz + 0.20 * Math.cos(a)]);
       }
       mbAlloy.addTube(lipPts, 0.022, 6, colSilver, { groundY: 0.0 });
 
-      // Center hubcap + 10 alloy wheel spokes
-      mbAlloy.addSphere(wx + sideSign * 0.10, wheelR, wz, 0.045, 0.065, 0.065, 6, 8, colSteelGrey, { groundY: 0.0 });
+      // Center hubcap + 5 lug nuts + 10 alloy wheel spokes
+      mbAlloy.addSphere(wx + sideSign * 0.10, wyCenter, wz, 0.045, 0.065, 0.065, 6, 8, colSteelGrey, { groundY: 0.0 });
       for (let s = 0; s < 10; s++) {
         const a = (TAU * s) / 10;
         mbAlloy.addTube(
           [
-            [wx + sideSign * 0.10, wheelR, wz],
-            [wx + sideSign * 0.09, wheelR + 0.195 * Math.sin(a), wz + 0.195 * Math.cos(a)],
+            [wx + sideSign * 0.10, wyCenter, wz],
+            [wx + sideSign * 0.09, wyCenter + 0.195 * Math.sin(a), wz + 0.195 * Math.cos(a)],
           ],
           0.017,
-          5,
+          6,
           colSilver,
           { groundY: 0.0, aoStrength: 0.20 }
         );
       }
 
-      // 16 subtle all-terrain shoulder tread lugs around tire crown (keeping minY >= 0.000)
-      for (let t = 0; t < 16; t++) {
-        const a = (TAU * t) / 16;
-        const ly = wheelR + (wheelR - 0.022) * Math.sin(a);
-        const lz = wz + (wheelR - 0.022) * Math.cos(a);
-        if (ly < 0.03) continue; // Keep ground contact strictly at Y = 0.000
-        mbDark.addBox(wx, ly, lz, 0.21, 0.036, 0.048, shadeColor(colDark, 0.88), { groundY: 0.0 });
+      // 20 all-terrain shoulder tread lugs around tire crown (keeping minY >= 0.000)
+      for (let t = 0; t < 20; t++) {
+        const a = (TAU * t) / 20;
+        const ly = wyCenter + (wheelR - 0.018) * Math.sin(a);
+        const lz = wz + (wheelR - 0.018) * Math.cos(a);
+        if (ly < 0.025) continue;
+        mbDark.addBox(wx, ly, lz, 0.21, 0.034, 0.046, shadeColor(colDark, 0.88), { groundY: 0.0 });
       }
     };
+
+    // Dual chrome exhaust tailpipes + rear suspension shock absorbers
+    for (const sx of [-0.54, 0.54]) {
+      mbAlloy.addTube([[sx, 0.44, -1.65], [sx, 0.42, -2.52]], 0.036, 8, colSilver, { groundY: 0.0 });
+      mbDark.addTube([[sx * 1.15, 0.42, zRearAxle + 0.14], [sx * 1.02, 0.72, zRearAxle - 0.10]], 0.030, 8, colVialOrange, { groundY: 0.0 });
+    }
 
     addPatrolWheel(-trackHalf, zFrontAxle, -1);
     addPatrolWheel(trackHalf, zFrontAxle, 1);
@@ -212,11 +219,34 @@ function buildPatrullaVialidad() {
       mbDark.addBox(sx * 0.86, 1.27, -1.66, 0.21, 0.04, 1.58, colDark, { groundY: 0.0 });
     }
     mbWhite.addBox(0, 0.92, -2.38, 1.88, 0.66, 0.12, colWhite, { groundY: 0.0, aoStrength: 0.28 });
-    // Matte-black ribbed pickup bedliner floor
+    // Matte-black ribbed pickup bedliner floor + police equipment (toolbox + 3 traffic cones + barricade)
     mbDark.addBox(0, 0.64, -1.64, 1.52, 0.08, 1.48, colDark, { groundY: 0.0, aoStrength: 0.34 });
     for (let r = -4; r <= 4; r++) {
       mbDark.addBox(r * 0.15, 0.69, -1.64, 0.05, 0.03, 1.42, colSteelGrey, { groundY: 0.0 });
     }
+    // Diamond-plate equipment toolbox mounted behind cab bulkhead
+    mbWhite.addBox(0, 0.96, -1.16, 1.44, 0.52, 0.42, colSilver, { groundY: 0.65, aoStrength: 0.24 });
+    // 3 High-visibility Jalisco orange traffic cones stored in rear pickup bed
+    for (const [cx, cz] of [[-0.44, -1.78], [0.0, -1.94], [0.44, -1.78]]) {
+      mbDark.addBox(cx, 0.72, cz, 0.30, 0.04, 0.30, colDark, { groundY: 0.68 });
+      mbLivery.addCylinder(cx, 0.74, cz, 0.11, 0.025, 0.52, 12, colVialOrange, { groundY: 0.68 });
+      mbWhite.addCylinder(cx, 0.96, cz, 0.072, 0.052, 0.12, 12, colWhite, { groundY: 0.68 });
+    }
+    // Interior double-cab seats, dashboard, radio console & steering wheel visible through glass
+    mbDark.addBox(0, 1.18, 0.72, 1.48, 0.22, 0.32, colDark, { groundY: 0.6 });
+    for (const sx of [-0.40, 0.40]) {
+      mbDark.addBox(sx, 1.02, 0.20, 0.48, 0.14, 0.46, colSteelGrey, { groundY: 0.6 });
+      mbDark.addBox(sx, 1.32, 0.02, 0.46, 0.54, 0.12, colSteelGrey, { groundY: 0.6 });
+      mbDark.addBox(sx, 1.62, 0.02, 0.22, 0.14, 0.10, colDark, { groundY: 0.6 });
+    }
+    mbDark.addBox(0, 1.02, -0.48, 1.42, 0.14, 0.44, colSteelGrey, { groundY: 0.6 });
+    mbDark.addBox(0, 1.32, -0.68, 1.42, 0.52, 0.12, colSteelGrey, { groundY: 0.6 });
+    const stPts = [];
+    for (let i = 0; i <= 14; i++) {
+      const a = (TAU * i) / 14;
+      stPts.push([0.40 + 0.16 * Math.cos(a), 1.28 + 0.16 * Math.sin(a), 0.52]);
+    }
+    mbDark.addTube(stPts, 0.018, 6, colDark, { groundY: 0.8 });
 
     // Matte-black rugged fender flares arching over all 4 wheel wells
     for (const sx of [-1, 1]) {

@@ -30,16 +30,16 @@
     "Tree_Grate_And_Cantera_Planter"
   ],
   "stats": {
-    "bytes": 765472,
-    "kb": 747.53,
+    "bytes": 744680,
+    "kb": 727.23,
     "vertices": 16831,
-    "triangles": 25028,
+    "triangles": 21564,
     "nodes": 6,
     "meshes": 5,
     "materials": 6,
     "bboxMin": [
       -12.1652,
-      -0.0219,
+      0,
       -6.5506
     ],
     "bboxMax": [

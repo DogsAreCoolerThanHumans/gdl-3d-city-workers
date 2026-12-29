@@ -30,22 +30,22 @@
     "Pedestrian_Post_And_Street_Plaque"
   ],
   "stats": {
-    "bytes": 183736,
-    "kb": 179.43,
-    "vertices": 3972,
-    "triangles": 4548,
+    "bytes": 275044,
+    "kb": 268.6,
+    "vertices": 6209,
+    "triangles": 6340,
     "nodes": 6,
     "meshes": 5,
     "materials": 6,
     "bboxMin": [
-      -3.66,
+      -3.8,
       0,
-      -0.96
+      -1.82
     ],
     "bboxMax": [
-      3.51,
+      3.8,
       6.28,
-      1.57
+      1.82
     ]
   }
 }

@@ -1,0 +1,65 @@
+{
+  "id": "C169",
+  "title": "Los Cedros 1050â€“1061 Contemporary Towers Corridor",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C169_cedros_1050_1061_residences.glb",
+  "builderScript": "build_C169.mjs",
+  "lat": 20.6844,
+  "lon": -103.4539,
+  "catedralOffsetM": [
+    -11061.9,
+    0,
+    -850.3
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 72,
+    "heightY": 27.4,
+    "depthZ": 40.56
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C169_Root",
+    "road_cobble_asphalt",
+    "banqueta_016m_curbs",
+    "entrance_main",
+    "facade_buildings_row",
+    "azotea_rooftops",
+    "tree_wells_jacaranda"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calzada de los Cedros",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 5
+    }
+  ],
+  "stats": {
+    "bytes": 3961424,
+    "kb": 3868.58,
+    "vertices": 91775,
+    "triangles": 106478,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 6,
+    "bboxMin": [
+      -36,
+      0,
+      -11.47
+    ],
+    "bboxMax": [
+      36,
+      27.4,
+      29.0923
+    ]
+  }
+}

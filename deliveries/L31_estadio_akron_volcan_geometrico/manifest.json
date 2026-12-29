@@ -1,0 +1,54 @@
+{
+  "id": "L31",
+  "title": "Estadio Akron Volcán Geométrico Complejo Exterior",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L31_estadio_akron_volcan_geometrico.glb",
+  "builderScript": "build_L31.mjs",
+  "lat": 20.6821,
+  "lon": -103.4622,
+  "catedralOffsetM": [
+    -11924.8,
+    0,
+    -595.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 215,
+    "heightY": 52,
+    "depthZ": 215
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "AkronGeometrico_Root",
+    "Volcanic_Crater_Earth_Berm",
+    "Radial_Concrete_Entry_Portals",
+    "Inclined_Steel_Canopy_Masts",
+    "Floating_Cloud_Roof_Ring",
+    "Spiral_Concourse_Bridges",
+    "Interior_Bowl_Upper_Tier",
+    "Ceremonial_Approach_Plaza",
+    "Perimeter_Floodlight_Crown"
+  ],
+  "stats": {
+    "bytes": 2342008,
+    "kb": 2287.12,
+    "vertices": 53405,
+    "triangles": 66804,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -107.2,
+      0,
+      -107.2
+    ],
+    "bboxMax": [
+      107.2,
+      51.7,
+      107.2
+    ]
+  }
+}

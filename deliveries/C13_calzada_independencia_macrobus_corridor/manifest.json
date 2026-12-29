@@ -1,0 +1,54 @@
+{
+  "id": "C13",
+  "title": "Calzada Independencia Corredor Mi Macro Calzada",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C13_calzada_independencia_macrobus_corridor.glb",
+  "builderScript": "build_C13.mjs",
+  "lat": 20.6768,
+  "lon": -103.3412,
+  "catedralOffsetM": [
+    655,
+    0,
+    -8.9
+  ],
+  "yawDeg": 5,
+  "dimensionsM": {
+    "widthX": 42,
+    "heightY": 18,
+    "depthZ": 185
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "CalzadaIndep_Root",
+    "Six_Lane_And_BRT_Lanes",
+    "MiMacro_Central_Station_Island",
+    "Pedestrian_Steel_Overpass",
+    "West_Historic_Commercial_Row",
+    "East_SanJuan_Facade_Row",
+    "Traffic_Signal_Gantries",
+    "Sidewalk_Arcade_Awnings",
+    "Median_Guardrails_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 2516496,
+    "kb": 2457.52,
+    "vertices": 58275,
+    "triangles": 65434,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -20.8,
+      0,
+      -92.2
+    ],
+    "bboxMax": [
+      20.88,
+      17.8,
+      92.2
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "I06",
+  "title": "Salón Luthier y Guitarras Acústicas Tapatío (Showroom Patrimonial)",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "I06_salon_luthier_guitarras_tapatio.glb",
+  "builderScript": "build_I06.mjs",
+  "lat": 20.67395,
+  "lon": -103.3466,
+  "catedralOffsetM": [
+    93.6,
+    0,
+    306.7
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 22,
+    "heightY": 7.5,
+    "depthZ": 28
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "SalonLuthier_Root",
+    "Herringbone_Timber_Floor",
+    "Cedar_Acoustic_Slat_Walls",
+    "Vaulted_Beam_Ceiling",
+    "Guitar_Display_Alcoves",
+    "Sculpted_Acoustic_Guitars_Row",
+    "Luthier_Craft_Workbench",
+    "Intimate_Recital_Stage",
+    "Warm_Amber_Track_Lights"
+  ],
+  "stats": {
+    "bytes": 2087912,
+    "kb": 2038.98,
+    "vertices": 48346,
+    "triangles": 55336,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -11,
+      0,
+      -18
+    ],
+    "bboxMax": [
+      11,
+      7.5,
+      14
+    ]
+  }
+}

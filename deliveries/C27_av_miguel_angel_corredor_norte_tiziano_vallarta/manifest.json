@@ -1,0 +1,53 @@
+{
+  "id": "C27",
+  "title": "Av. Miguel Angel Corredor Norte Tiziano a Av. Vallarta",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C27_av_miguel_angel_corredor_norte_tiziano_vallarta.glb",
+  "builderScript": "build_C27.mjs",
+  "lat": 20.67585,
+  "lon": -103.42478,
+  "catedralOffsetM": [
+    -8034.4,
+    0,
+    96.3
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 16.5,
+    "depthZ": 118
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "MiguelAngel_Norte_Root",
+    "Central_Camellon_Median_Curbed",
+    "Raised_Banquetas_016m_BothSides",
+    "Wheelchair_Ramps_And_Aprons",
+    "OffAsphalt_Corridor_TreePits",
+    "MultiVolume_West_And_East_Blocks",
+    "Azoteas_Waterproof_Coats_Parapets",
+    "Rooftop_Solar_And_HVAC_Units"
+  ],
+  "stats": {
+    "bytes": 2399892,
+    "kb": 2343.64,
+    "vertices": 56885,
+    "triangles": 56058,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -22,
+      -0.0005,
+      -59
+    ],
+    "bboxMax": [
+      22,
+      15.72,
+      59
+    ]
+  }
+}

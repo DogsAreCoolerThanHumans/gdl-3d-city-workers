@@ -1,0 +1,51 @@
+{
+  "id": "V04",
+  "title": "Calandria Eléctrica Centro",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "V04_calandria_electrica_centro.glb",
+  "builderScript": "build_V04.mjs",
+  "lat": 20.6763,
+  "lon": -103.34695,
+  "catedralOffsetM": [
+    57.2,
+    0,
+    46.5
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.85,
+    "heightY": 2.35,
+    "depthZ": 4.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Calandria_Root",
+    "Electric_Chassis_And_Axles",
+    "Spoked_Carriage_Wheels",
+    "Curved_Coach_Body_And_Seats",
+    "Folding_Canopy_Roof_And_Posts",
+    "Brass_Lanterns_And_Steering_Column"
+  ],
+  "stats": {
+    "bytes": 321820,
+    "kb": 314.28,
+    "vertices": 7227,
+    "triangles": 8160,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 6,
+    "bboxMin": [
+      -0.945,
+      0,
+      -2.0739
+    ],
+    "bboxMax": [
+      0.945,
+      2.32,
+      2.1159
+    ]
+  }
+}

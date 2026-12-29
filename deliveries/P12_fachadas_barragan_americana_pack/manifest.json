@@ -1,0 +1,51 @@
+{
+  "id": "P12",
+  "title": "Pack Modular Fachadas Escuela Tapatía / Col. Americana",
+  "category": "prop_pbr",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "P12_fachadas_barragan_americana_pack.glb",
+  "builderScript": "build_P12.mjs",
+  "lat": 20.6725,
+  "lon": -103.3645,
+  "catedralOffsetM": [
+    -1767.4,
+    0,
+    467.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 24,
+    "heightY": 10.5,
+    "depthZ": 8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "BarraganPack_Root",
+    "Sidewalk_And_Stone_Plinth",
+    "Terracotta_Stucco_Module",
+    "Ochre_Courtyard_Module",
+    "Rose_Balcony_Module",
+    "Timber_Shutters_And_Ironwork"
+  ],
+  "stats": {
+    "bytes": 498452,
+    "kb": 486.77,
+    "vertices": 11787,
+    "triangles": 10538,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 6,
+    "bboxMin": [
+      -11.9,
+      0,
+      -3.9
+    ],
+    "bboxMax": [
+      11.9,
+      10.475,
+      3.9
+    ]
+  }
+}

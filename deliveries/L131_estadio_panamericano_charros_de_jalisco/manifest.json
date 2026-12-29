@@ -1,0 +1,61 @@
+{
+  "id": "L131",
+  "title": "Estadio Panamericano Charros de Jalisco",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L131_estadio_panamericano_charros_de_jalisco.glb",
+  "builderScript": "build_L131.mjs",
+  "lat": 20.7286,
+  "lon": -103.3852,
+  "catedralOffsetM": [
+    -3919.5,
+    0,
+    -5743.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 88,
+    "heightY": 24,
+    "depthZ": 78
+  },
+  "uiAccentHex": "#D8914E",
+  "paletteHexes": [
+    "#DCD6CC",
+    "#A69B8D",
+    "#524D47",
+    "#D8914E",
+    "#2D6A4F",
+    "#FF6B00"
+  ],
+  "parts": [
+    "L131_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2075984,
+    "kb": 2027.33,
+    "vertices": 46196,
+    "triangles": 66208,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -44,
+      0,
+      -39
+    ],
+    "bboxMax": [
+      44,
+      23.8,
+      39
+    ]
+  }
+}

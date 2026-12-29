@@ -1,0 +1,67 @@
+{
+  "id": "L69",
+  "title": "Plaza Galerias Torre Reloj y Plaza Sur",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L69_plaza_galerias_torre_reloj_y_plaza_sur.glb",
+  "builderScript": "build_L69.mjs",
+  "lat": 20.6762,
+  "lon": -103.4318,
+  "catedralOffsetM": [
+    -8764.2,
+    0,
+    57.6
+  ],
+  "yawDeg": 4,
+  "streetFrontAzimuthDeg": 4,
+  "dimensionsM": {
+    "widthX": 54,
+    "heightY": 24,
+    "depthZ": 46
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L69_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Rafael Sanzio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7,
+      "widthM": 4.8,
+      "heightM": 4.6,
+      "hollowDepthM": 6.8
+    }
+  ],
+  "stats": {
+    "bytes": 2800628,
+    "kb": 2734.99,
+    "vertices": 67231,
+    "triangles": 58598,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -27,
+      0,
+      -23
+    ],
+    "bboxMax": [
+      27,
+      23.8,
+      23
+    ]
+  }
+}

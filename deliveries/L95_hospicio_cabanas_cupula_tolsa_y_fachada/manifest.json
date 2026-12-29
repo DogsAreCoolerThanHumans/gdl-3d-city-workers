@@ -1,0 +1,67 @@
+{
+  "id": "L95",
+  "title": "Hospicio Cabanas Cupula Tolsa y Fachada",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L95_hospicio_cabanas_cupula_tolsa_y_fachada.glb",
+  "builderScript": "build_L95.mjs",
+  "lat": 20.6769,
+  "lon": -103.3378,
+  "catedralOffsetM": [
+    1008.5,
+    0,
+    -19.9
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 72,
+    "heightY": 34,
+    "depthZ": 58
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L95_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Cabanas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 18,
+      "widthM": 5.2,
+      "heightM": 5.4,
+      "hollowDepthM": 8
+    }
+  ],
+  "stats": {
+    "bytes": 3353052,
+    "kb": 3274.46,
+    "vertices": 82002,
+    "triangles": 61912,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -36,
+      0,
+      -29
+    ],
+    "bboxMax": [
+      36,
+      34,
+      29
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V35",
+  "title": "Patrulla Policia Vial Jalisco Moto y Torretas",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V35_patrulla_policia_vial_jalisco_moto_y_torretas.glb",
+  "builderScript": "build_V35.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.94,
+    "heightY": 1.62,
+    "depthZ": 4.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V35_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 1116116,
+    "kb": 1089.96,
+    "vertices": 25107,
+    "triangles": 31804,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -0.965,
+      0,
+      -2.455
+    ],
+    "bboxMax": [
+      0.965,
+      1.62,
+      2.455
+    ]
+  }
+}

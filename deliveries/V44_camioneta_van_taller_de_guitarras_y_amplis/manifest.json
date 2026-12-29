@@ -1,0 +1,54 @@
+{
+  "id": "V44",
+  "title": "Camioneta Van Taller de Guitarras y Amplis",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V44_camioneta_van_taller_de_guitarras_y_amplis.glb",
+  "builderScript": "build_V44.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.06,
+    "heightY": 2.32,
+    "depthZ": 5.75
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V44_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 1409240,
+    "kb": 1376.21,
+    "vertices": 32354,
+    "triangles": 36742,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.03,
+      0,
+      -2.875
+    ],
+    "bboxMax": [
+      1.03,
+      2.31,
+      2.885
+    ]
+  }
+}

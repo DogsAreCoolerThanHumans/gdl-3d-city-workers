@@ -1,0 +1,53 @@
+{
+  "id": "P49",
+  "title": "Kit Vegetacion Parque Metropolitano Palmas y Bambu",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P49_kit_vegetacion_parque_metropolitano_palmas_y_b.glb",
+  "builderScript": "build_P49.mjs",
+  "lat": 20.6745,
+  "lon": -103.425,
+  "catedralOffsetM": [
+    -8057.3,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 26,
+    "heightY": 12.5,
+    "depthZ": 26
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "P49_Root",
+    "Module_A_Primary_Asset",
+    "Module_B_Corner_Or_Variant",
+    "Module_C_Secondary_Fixture",
+    "Module_D_Canopy_Or_Cover",
+    "Module_E_Signage_Or_Details",
+    "Module_F_Curb_Or_Base_Plinth",
+    "Module_G_Accent_Hardware"
+  ],
+  "stats": {
+    "bytes": 2510712,
+    "kb": 2451.87,
+    "vertices": 63207,
+    "triangles": 34908,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -12.8,
+      0,
+      -12.79
+    ],
+    "bboxMax": [
+      12.8,
+      12.1251,
+      12.79
+    ]
+  }
+}

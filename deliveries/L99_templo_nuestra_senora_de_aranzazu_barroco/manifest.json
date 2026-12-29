@@ -1,0 +1,67 @@
+{
+  "id": "L99",
+  "title": "Templo Nuestra Senora de Aranzazu Barroco",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L99_templo_nuestra_senora_de_aranzazu_barroco.glb",
+  "builderScript": "build_L99.mjs",
+  "lat": 20.6714,
+  "lon": -103.3479,
+  "catedralOffsetM": [
+    -41.6,
+    0,
+    589
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 32,
+    "heightY": 26,
+    "depthZ": 36
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L99_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Prisciliano Sanchez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.2,
+      "widthM": 3.6,
+      "heightM": 4.6,
+      "hollowDepthM": 6.4
+    }
+  ],
+  "stats": {
+    "bytes": 2838148,
+    "kb": 2771.63,
+    "vertices": 69518,
+    "triangles": 51706,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -16.1685,
+      0,
+      -18
+    ],
+    "bboxMax": [
+      16,
+      25.8,
+      18
+    ]
+  }
+}

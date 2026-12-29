@@ -1,0 +1,53 @@
+{
+  "id": "P47",
+  "title": "Kit Senaletica Vial Porticos Verdes y Placas de Calle",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P47_kit_senaletica_vial_porticos_verdes_y_placas_d.glb",
+  "builderScript": "build_P47.mjs",
+  "lat": 20.6745,
+  "lon": -103.425,
+  "catedralOffsetM": [
+    -8057.3,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 24,
+    "heightY": 7.2,
+    "depthZ": 16
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "P47_Root",
+    "Module_A_Primary_Asset",
+    "Module_B_Corner_Or_Variant",
+    "Module_C_Secondary_Fixture",
+    "Module_D_Canopy_Or_Cover",
+    "Module_E_Signage_Or_Details",
+    "Module_F_Curb_Or_Base_Plinth",
+    "Module_G_Accent_Hardware"
+  ],
+  "stats": {
+    "bytes": 1768220,
+    "kb": 1726.78,
+    "vertices": 42150,
+    "triangles": 37251,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -11.8,
+      0,
+      -7.8
+    ],
+    "bboxMax": [
+      11.8,
+      6.85,
+      7.8
+    ]
+  }
+}

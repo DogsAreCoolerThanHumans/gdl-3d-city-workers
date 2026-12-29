@@ -1,0 +1,53 @@
+{
+  "id": "V70",
+  "title": "Classic Urban Mexican Compact Hatchback (Full Cabin & Hatch)",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V70_chevy_compact_urban_gdl.glb",
+  "builderScript": "build_V70.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 1.48,
+    "depthZ": 3.85
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1279992,
+    "kb": 1249.99,
+    "vertices": 28097,
+    "triangles": 41608,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -0.93,
+      0,
+      -1.92
+    ],
+    "bboxMax": [
+      0.93,
+      1.47,
+      1.885
+    ]
+  }
+}

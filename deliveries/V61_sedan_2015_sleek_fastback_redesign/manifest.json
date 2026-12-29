@@ -1,0 +1,53 @@
+{
+  "id": "V61",
+  "title": "2015 Sleek Fastback Sedan High-Poly Aerodynamic Body & Flushed Spoiler",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V61_sedan_2015_sleek_fastback_redesign.glb",
+  "builderScript": "build_V61.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.98,
+    "heightY": 1.48,
+    "depthZ": 4.78
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1312160,
+    "kb": 1281.41,
+    "vertices": 28912,
+    "triangles": 42068,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -1.04,
+      0,
+      -2.38
+    ],
+    "bboxMax": [
+      1.04,
+      1.463,
+      2.365
+    ]
+  }
+}

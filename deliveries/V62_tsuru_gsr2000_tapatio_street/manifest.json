@@ -1,0 +1,53 @@
+{
+  "id": "V62",
+  "title": "Tuned Tapatio Tsuru GSR2000 Street/Taxi Spec (Detailed Interior)",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V62_tsuru_gsr2000_tapatio_street.glb",
+  "builderScript": "build_V62.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.9,
+    "heightY": 1.56,
+    "depthZ": 4.55
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1495700,
+    "kb": 1460.64,
+    "vertices": 33153,
+    "triangles": 47068,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -0.975,
+      0,
+      -2.281
+    ],
+    "bboxMax": [
+      0.975,
+      1.55,
+      2.342
+    ]
+  }
+}

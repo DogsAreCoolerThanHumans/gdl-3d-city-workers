@@ -1,0 +1,65 @@
+{
+  "id": "L154",
+  "title": "Midtown Jalisco â€” LÃ³pez Mateos Norte Mixed-Use Complex",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L154_midtown_jalisco_tower_plaza.glb",
+  "builderScript": "build_L154.mjs",
+  "lat": 20.6957,
+  "lon": -103.3746,
+  "catedralOffsetM": [
+    -2817.5,
+    0,
+    -2101.4
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 50,
+    "heightY": 38.42,
+    "depthZ": 40.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Acceso Principal",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8,
+      "widthM": 2.8,
+      "heightM": 3.4,
+      "hollowDepthM": 6
+    }
+  ],
+  "parts": [
+    "L154_Root",
+    "primary_structure",
+    "entrance_main",
+    "walkable_floor_slab",
+    "architectural_canopy",
+    "interior_furniture_or_facade",
+    "warm_oled_lighting"
+  ],
+  "stats": {
+    "bytes": 2660116,
+    "kb": 2597.77,
+    "vertices": 57732,
+    "triangles": 94100,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -25,
+      0,
+      -23.5
+    ],
+    "bboxMax": [
+      25,
+      38.42,
+      17.4
+    ]
+  }
+}

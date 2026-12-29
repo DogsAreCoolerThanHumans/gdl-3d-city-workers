@@ -1,0 +1,65 @@
+{
+  "id": "I65",
+  "title": "Walkable Mi Macro Elevated Glass Concourse & Turnstiles",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I65_interior_estadio_chivas_concourse.glb",
+  "builderScript": "build_I65.mjs",
+  "lat": 20.6849,
+  "lon": -103.4501,
+  "catedralOffsetM": [
+    -10666.8,
+    0,
+    -905.6
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 21,
+    "heightY": 7.61,
+    "depthZ": 47.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "I65_Root",
+    "primary_structure",
+    "entrance_main",
+    "walkable_floor_slab",
+    "architectural_canopy",
+    "interior_furniture_or_facade",
+    "warm_oled_lighting"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Acceso Principal",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8,
+      "widthM": 2.8,
+      "heightM": 3.4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3061884,
+    "kb": 2990.12,
+    "vertices": 66328,
+    "triangles": 110048,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -10.5,
+      0,
+      -32
+    ],
+    "bboxMax": [
+      10.5,
+      7.6149,
+      15.5
+    ]
+  }
+}

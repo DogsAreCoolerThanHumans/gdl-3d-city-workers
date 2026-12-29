@@ -1,0 +1,53 @@
+{
+  "id": "L05",
+  "title": "Glorieta La Minerva",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L05_glorieta_la_minerva.glb",
+  "builderScript": "build_L05.mjs",
+  "lat": 20.67441,
+  "lon": -103.38742,
+  "catedralOffsetM": [
+    -4150.3,
+    0,
+    255.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 74,
+    "heightY": 18.5,
+    "depthZ": 74
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Minerva_Root",
+    "Circular_Fountain_Basin_And_Curb",
+    "Water_Mirror_And_Jet_Nozzles",
+    "Curved_Inscribed_Cantera_Wall",
+    "Central_Stepped_Pedestal",
+    "Bronze_Minerva_Sculpture_Spear_Shield",
+    "Perimeter_Garden_Ring_And_Curbs",
+    "Warm_Architectural_Uplights"
+  ],
+  "stats": {
+    "bytes": 999128,
+    "kb": 975.71,
+    "vertices": 23396,
+    "triangles": 23812,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -36.85,
+      0,
+      -36.85
+    ],
+    "bboxMax": [
+      36.85,
+      18.67,
+      36.85
+    ]
+  }
+}

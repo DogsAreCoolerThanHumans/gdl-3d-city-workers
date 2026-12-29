@@ -1,0 +1,53 @@
+{
+  "id": "V02",
+  "title": "Mi Macro Articulado",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "V02_mi_macro_articulado.glb",
+  "builderScript": "build_V02.mjs",
+  "lat": 20.67595,
+  "lon": -103.3414,
+  "catedralOffsetM": [
+    634.2,
+    0,
+    85.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.6,
+    "heightY": 3.4,
+    "depthZ": 18.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "MiMacro_Root",
+    "Front_Cabin_Body_And_Nose",
+    "Articulation_Accordion_Bellows",
+    "Rear_Cabin_Body",
+    "Glazed_Window_Band_And_Doors",
+    "Rooftop_HVAC_Fairings",
+    "Three_Axle_Wheel_Assemblies",
+    "Bumpers_Lights_And_Mirrors"
+  ],
+  "stats": {
+    "bytes": 458344,
+    "kb": 447.6,
+    "vertices": 10586,
+    "triangles": 10294,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 8,
+    "bboxMin": [
+      -1.55,
+      0,
+      -9.17
+    ],
+    "bboxMax": [
+      1.55,
+      3.41,
+      9.22
+    ]
+  }
+}

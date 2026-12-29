@@ -1,0 +1,54 @@
+{
+  "id": "C19",
+  "title": "Santa Tere Corredor Comercial y Mercado Tradicional",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C19_santa_tere_commercial_corridor.glb",
+  "builderScript": "build_C19.mjs",
+  "lat": 20.6845,
+  "lon": -103.3642,
+  "catedralOffsetM": [
+    -1736.2,
+    0,
+    -861.4
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 32,
+    "heightY": 14.5,
+    "depthZ": 170
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "SantaTere_Root",
+    "Asphalt_And_Busy_Sidewalks",
+    "North_Storefront_Facade_Row",
+    "South_Market_Portal_Row",
+    "Colorful_Shop_Awnings",
+    "HandPainted_Signage_Fascias",
+    "Sidewalk_Fruit_And_Taco_Stalls",
+    "Neighborhood_Shade_Trees",
+    "Utility_Poles_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 3852740,
+    "kb": 3762.44,
+    "vertices": 95231,
+    "triangles": 66424,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 11,
+    "bboxMin": [
+      -16,
+      0,
+      -85
+    ],
+    "bboxMax": [
+      16,
+      14.469,
+      85
+    ]
+  }
+}

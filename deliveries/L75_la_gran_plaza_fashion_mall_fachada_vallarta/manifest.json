@@ -1,0 +1,53 @@
+{
+  "id": "L75",
+  "title": "La Gran Plaza Fashion Mall Fachada Vallarta",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L75_la_gran_plaza_fashion_mall_fachada_vallarta.glb",
+  "builderScript": "build_L75.mjs",
+  "lat": 20.6744,
+  "lon": -103.4042,
+  "catedralOffsetM": [
+    -5894.8,
+    0,
+    256.9
+  ],
+  "yawDeg": 88,
+  "dimensionsM": {
+    "widthX": 72,
+    "heightY": 20,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L75_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2204944,
+    "kb": 2153.27,
+    "vertices": 49034,
+    "triangles": 71304,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -36.3562,
+      0,
+      -27.5309
+    ],
+    "bboxMax": [
+      37.0605,
+      20.0944,
+      24
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "L82",
+  "title": "World Trade Center Guadalajara Torre Norte",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L82_world_trade_center_guadalajara_torre_norte.glb",
+  "builderScript": "build_L82.mjs",
+  "lat": 20.6542,
+  "lon": -103.3908,
+  "catedralOffsetM": [
+    -4501.7,
+    0,
+    2493.3
+  ],
+  "yawDeg": 22,
+  "dimensionsM": {
+    "widthX": 38,
+    "heightY": 56,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L82_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 1944168,
+    "kb": 1898.6,
+    "vertices": 43695,
+    "triangles": 60008,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -22.1559,
+      0,
+      -21.9305
+    ],
+    "bboxMax": [
+      23.2995,
+      56.03,
+      21.6367
+    ]
+  }
+}

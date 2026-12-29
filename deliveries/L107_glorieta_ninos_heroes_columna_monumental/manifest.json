@@ -1,0 +1,53 @@
+{
+  "id": "L107",
+  "title": "Glorieta Ninos Heroes Columna Monumental",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L107_glorieta_ninos_heroes_columna_monumental.glb",
+  "builderScript": "build_L107.mjs",
+  "lat": 20.6664,
+  "lon": -103.3694,
+  "catedralOffsetM": [
+    -2276.8,
+    0,
+    1142.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 42,
+    "heightY": 38,
+    "depthZ": 42
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L107_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 1624348,
+    "kb": 1586.28,
+    "vertices": 36422,
+    "triangles": 50348,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -20.8,
+      0,
+      -20.8
+    ],
+    "bboxMax": [
+      20.8,
+      38.16,
+      21.2633
+    ]
+  }
+}

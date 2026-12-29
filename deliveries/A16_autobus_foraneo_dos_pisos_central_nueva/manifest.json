@@ -1,0 +1,53 @@
+{
+  "id": "A16",
+  "title": "Autobus Foraneo Dos Pisos Central Nueva",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "A16_autobus_foraneo_dos_pisos_central_nueva.glb",
+  "builderScript": "build_A16.mjs",
+  "lat": 20.6767,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    2.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.58,
+    "heightY": 4.18,
+    "depthZ": 14.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "A16_Root",
+    "Lead_Module_Chassis",
+    "Articulated_Bellows_Or_Fuselage",
+    "Trailing_Module_Or_Tail",
+    "Bogies_Wheels_Or_Skids",
+    "Cabin_Glazing_And_Doors",
+    "Roof_Pantograph_Rotors_Or_HVAC",
+    "LED_Destination_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 1250832,
+    "kb": 1221.52,
+    "vertices": 28104,
+    "triangles": 37444,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.5032,
+      0,
+      -7.31
+    ],
+    "bboxMax": [
+      1.5032,
+      4.2,
+      7.41
+    ]
+  }
+}

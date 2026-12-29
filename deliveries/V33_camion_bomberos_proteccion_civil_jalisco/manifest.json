@@ -1,0 +1,54 @@
+{
+  "id": "V33",
+  "title": "Camion Bomberos Proteccion Civil Jalisco",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V33_camion_bomberos_proteccion_civil_jalisco.glb",
+  "builderScript": "build_V33.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.35,
+    "depthZ": 9.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V33_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 1027972,
+    "kb": 1003.88,
+    "vertices": 22998,
+    "triangles": 30116,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.34,
+      0,
+      -4.64
+    ],
+    "bboxMax": [
+      1.34,
+      3.3678,
+      4.66
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "L117",
+  "title": "Biblioteca Publica Juan Jose Arreola Torre",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L117_biblioteca_publica_juan_jose_arreola_torre.glb",
+  "builderScript": "build_L117.mjs",
+  "lat": 20.7392,
+  "lon": -103.3824,
+  "catedralOffsetM": [
+    -3628.4,
+    0,
+    -6917.5
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 58,
+    "heightY": 34,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L117_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2212844,
+    "kb": 2160.98,
+    "vertices": 49296,
+    "triangles": 71202,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -30.8443,
+      0,
+      -25.4734
+    ],
+    "bboxMax": [
+      31.1132,
+      34,
+      24
+    ]
+  }
+}

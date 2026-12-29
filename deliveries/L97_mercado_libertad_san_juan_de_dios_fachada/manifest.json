@@ -1,0 +1,53 @@
+{
+  "id": "L97",
+  "title": "Mercado Libertad San Juan de Dios Fachada",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L97_mercado_libertad_san_juan_de_dios_fachada.glb",
+  "builderScript": "build_L97.mjs",
+  "lat": 20.6754,
+  "lon": -103.3396,
+  "catedralOffsetM": [
+    821.3,
+    0,
+    146.1
+  ],
+  "yawDeg": 4,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 20,
+    "depthZ": 56
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L97_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2486432,
+    "kb": 2428.16,
+    "vertices": 56073,
+    "triangles": 75968,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -36.7673,
+      0,
+      -29.5523
+    ],
+    "bboxMax": [
+      37.0591,
+      19.75,
+      28
+    ]
+  }
+}

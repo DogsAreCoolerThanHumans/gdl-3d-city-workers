@@ -1,0 +1,53 @@
+{
+  "id": "I21",
+  "title": "Paseo Andares Atrio Central y Pasarelas",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "I21_paseo_andares_atrio_central_y_pasarelas.glb",
+  "builderScript": "build_I21.mjs",
+  "lat": 20.7104,
+  "lon": -103.4126,
+  "catedralOffsetM": [
+    -6768.1,
+    0,
+    -3728.9
+  ],
+  "yawDeg": 20,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "I21_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves"
+  ],
+  "stats": {
+    "bytes": 1674716,
+    "kb": 1635.46,
+    "vertices": 37230,
+    "triangles": 53168,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.7365,
+      19
+    ]
+  }
+}

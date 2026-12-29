@@ -1,0 +1,54 @@
+{
+  "id": "C96",
+  "title": "Jardines de Guadalupe Bloque Av Patria y Guadalupe",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C96_jardines_de_guadalupe_bloque_av_patria_y_guada.glb",
+  "builderScript": "build_C96.mjs",
+  "lat": 20.6686,
+  "lon": -103.4162,
+  "catedralOffsetM": [
+    -7142.4,
+    0,
+    899
+  ],
+  "yawDeg": 5,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C96_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3456920,
+    "kb": 3375.9,
+    "vertices": 80372,
+    "triangles": 90602,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.427,
+      46
+    ]
+  }
+}

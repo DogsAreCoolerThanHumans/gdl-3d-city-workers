@@ -1,0 +1,52 @@
+{
+  "id": "V03",
+  "title": "Tren Ligero SITEUR Línea 3",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "V03_tren_ligero_siteur_l3.glb",
+  "builderScript": "build_V03.mjs",
+  "lat": 20.67622,
+  "lon": -103.34795,
+  "catedralOffsetM": [
+    -46.8,
+    0,
+    55.4
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.9,
+    "heightY": 3.85,
+    "depthZ": 29
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "SiteurL3_Root",
+    "Ballasted_Rail_Track_Plinth",
+    "Lead_Cab_Aerodynamic_Car",
+    "Center_Coach_And_Gangways",
+    "Bogies_And_Steel_Wheels",
+    "Rooftop_Pantograph_And_HVAC",
+    "Glazed_Doors_Windows_And_Headlamps"
+  ],
+  "stats": {
+    "bytes": 894536,
+    "kb": 873.57,
+    "vertices": 21660,
+    "triangles": 16712,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -1.45,
+      0,
+      -14.52
+    ],
+    "bboxMax": [
+      1.45,
+      4.326,
+      14.52
+    ]
+  }
+}

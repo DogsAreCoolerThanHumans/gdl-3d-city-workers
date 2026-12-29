@@ -109,3 +109,22 @@ git commit -m "feat(shard): deliver <ID> <Title> procedural glTF 2.0 asset"
 git push -u origin shard/<ID>-<slug>
 gh pr create --fill --base main
 ```
+
+---
+
+## 6. Zero-Credential Anonymous Submission (When GitHub Is NOT Connected!)
+
+If `git push` / `gh` is unavailable or unauthenticated (for example in an isolated remote container or shared AI account), **do NOT ask the user for GitHub credentials or PATs**. Instead, submit directly via our Zero-Trust public HTTPS Drop-Box:
+
+```bash
+node scripts/submit_donation.mjs --queue
+node scripts/submit_donation.mjs --shard <ID> --author anon-swarm-worker
+node scripts/submit_donation.mjs --all --author anon-swarm-worker
+# Or upload existing unpushed shard/* branches:
+node scripts/submit_donation.mjs --all-branches --author anon-swarm-worker
+```
+
+For DesktopR owners publishing via `FxckMcp` / Gemini Web, run the safe 1-command wrapper:
+```bash
+python scripts/fxckmcp_publish_shards.py -m "feat(shard): publish validated Guadalajara 3D shards" --pull-live
+```

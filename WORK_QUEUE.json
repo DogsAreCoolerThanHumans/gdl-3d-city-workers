@@ -3,7 +3,7 @@
   "project": "gdl-3d-city-workers",
   "cityFrameRef": "CITY_FRAME.json",
   "license": "MIT",
-  "totalShards": 24,
+  "totalShards": 48,
   "shards": [
     {
       "id": "L01",
@@ -12,14 +12,32 @@
       "status": "completed",
       "priority": 1,
       "lat": 20.67672,
-      "lon": -103.34750,
-      "catedralOffsetM": [0.0, 0.0, 0.0],
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        0.0
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 18000, "max": 65000 },
+      "targetTris": {
+        "min": 18000,
+        "max": 65000
+      },
       "maxFileKb": 6144,
-      "dimensionsM": { "widthX": 78.0, "heightY": 66.0, "depthZ": 54.0 },
+      "dimensionsM": {
+        "widthX": 78.0,
+        "heightY": 66.0,
+        "depthZ": 54.0
+      },
       "uiAccentHex": "#FF6B00",
-      "paletteHexes": ["#D8B892", "#C9A57C", "#E6D2B5", "#E8B73F", "#9E784E", "#3B3632"],
+      "paletteHexes": [
+        "#D8B892",
+        "#C9A57C",
+        "#E6D2B5",
+        "#E8B73F",
+        "#9E784E",
+        "#3B3632"
+      ],
       "architecturalBrief": "Guadalajara's signature 17th-century basilica with its iconic twin neo-Gothic yellow-azulejo pyramidal spires (65 m), three sculpted Renaissance stone portals, flanked Tuscan/Corinthian pilasters, central glazed dome lantern, baroque western gable crest, nave buttresses, and bronze crosses.",
       "requiredParts": [
         "Catedral_Root",
@@ -32,7 +50,8 @@
         "Bronze_Crosses_And_Finials"
       ],
       "deliveryDir": "deliveries/L01_catedral_metropolitana_hd",
-      "glbFile": "L01_catedral_metropolitana_hd.glb"
+      "glbFile": "L01_catedral_metropolitana_hd.glb",
+      "wave": 1
     },
     {
       "id": "L02",
@@ -41,14 +60,32 @@
       "status": "completed",
       "priority": 1,
       "lat": 20.67704,
-      "lon": -103.34460,
-      "catedralOffsetM": [301.5, 0.0, -35.4],
+      "lon": -103.3446,
+      "catedralOffsetM": [
+        301.5,
+        0.0,
+        -35.4
+      ],
       "yawDeg": 90.0,
-      "targetTris": { "min": 16000, "max": 58000 },
+      "targetTris": {
+        "min": 16000,
+        "max": 58000
+      },
       "maxFileKb": 5600,
-      "dimensionsM": { "widthX": 46.0, "heightY": 24.5, "depthZ": 94.0 },
+      "dimensionsM": {
+        "widthX": 46.0,
+        "heightY": 24.5,
+        "depthZ": 94.0
+      },
       "uiAccentHex": "#D8914E",
-      "paletteHexes": ["#DFC5A2", "#E9D9C2", "#B58D62", "#C8923A", "#5C4738", "#2B2622"],
+      "paletteHexes": [
+        "#DFC5A2",
+        "#E9D9C2",
+        "#B58D62",
+        "#C8923A",
+        "#5C4738",
+        "#2B2622"
+      ],
       "architecturalBrief": "1866 Neoclassical opera house featuring a hexastyle/octastyle portico of 16 fluted Corinthian columns, triangular tympanum pediment sculpted with Apollo and the Nine Muses bas-relief, perimeter colonnade loggia, arched side bays, stepped cantera base, and pitched roof cornice.",
       "requiredParts": [
         "Degollado_Root",
@@ -61,7 +98,8 @@
         "Entrance_Bronze_Doors_And_Lanterns"
       ],
       "deliveryDir": "deliveries/L02_teatro_degollado_neoclasico",
-      "glbFile": "L02_teatro_degollado_neoclasico.glb"
+      "glbFile": "L02_teatro_degollado_neoclasico.glb",
+      "wave": 1
     },
     {
       "id": "L03",
@@ -71,13 +109,31 @@
       "priority": 1,
       "lat": 20.67706,
       "lon": -103.33768,
-      "catedralOffsetM": [1020.9, 0.0, -37.6],
+      "catedralOffsetM": [
+        1020.9,
+        0.0,
+        -37.6
+      ],
       "yawDeg": 90.0,
-      "targetTris": { "min": 18000, "max": 64000 },
+      "targetTris": {
+        "min": 18000,
+        "max": 64000
+      },
       "maxFileKb": 6144,
-      "dimensionsM": { "widthX": 146.0, "heightY": 33.0, "depthZ": 106.0 },
+      "dimensionsM": {
+        "widthX": 146.0,
+        "heightY": 33.0,
+        "depthZ": 106.0
+      },
       "uiAccentHex": "#FF6B00",
-      "paletteHexes": ["#E2CBB0", "#D1AE89", "#B67D56", "#8F5A3C", "#6E655D", "#D69E45"],
+      "paletteHexes": [
+        "#E2CBB0",
+        "#D1AE89",
+        "#B67D56",
+        "#8F5A3C",
+        "#6E655D",
+        "#D69E45"
+      ],
       "architecturalBrief": "Manuel Tolsá's UNESCO World Heritage neoclassical complex crowned by the iconic 32.5 m twin-ring drum chapel dome, front triangular Doric portico, symmetrical arcaded courtyards (patios), rhythmic stone pilasters, and flanking sculptural plaza esplanade.",
       "requiredParts": [
         "Cabanas_Root",
@@ -90,7 +146,8 @@
         "Roof_Parapets_And_Finials"
       ],
       "deliveryDir": "deliveries/L03_hospicio_cabanas_unesco",
-      "glbFile": "L03_hospicio_cabanas_unesco.glb"
+      "glbFile": "L03_hospicio_cabanas_unesco.glb",
+      "wave": 1
     },
     {
       "id": "L04",
@@ -99,14 +156,32 @@
       "status": "completed",
       "priority": 1,
       "lat": 20.67576,
-      "lon": -103.35920,
-      "catedralOffsetM": [-1216.4, 0.0, 106.3],
+      "lon": -103.3592,
+      "catedralOffsetM": [
+        -1216.4,
+        0.0,
+        106.3
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 18000, "max": 65000 },
+      "targetTris": {
+        "min": 18000,
+        "max": 65000
+      },
       "maxFileKb": 6144,
-      "dimensionsM": { "widthX": 44.0, "heightY": 55.0, "depthZ": 76.0 },
+      "dimensionsM": {
+        "widthX": 44.0,
+        "heightY": 55.0,
+        "depthZ": 76.0
+      },
       "uiAccentHex": "#D8914E",
-      "paletteHexes": ["#D9B796", "#C49A74", "#E6D2BC", "#8A6242", "#D8892B", "#3A312B"],
+      "paletteHexes": [
+        "#D9B796",
+        "#C49A74",
+        "#E6D2BC",
+        "#8A6242",
+        "#D8892B",
+        "#3A312B"
+      ],
       "architecturalBrief": "Adamo Boari's Italian Neo-Gothic masterpiece in warm carved stone: three deeply recessed pointed-arch portals with carved tympanum mosaics, monumental traceried rose window, soaring flying buttresses, crocketed pinnacles, steep nave roof, and 25-bell carillon clock tower.",
       "requiredParts": [
         "Expiatorio_Root",
@@ -119,7 +194,8 @@
         "Stained_Glass_Clerestory_Windows"
       ],
       "deliveryDir": "deliveries/L04_templo_expiatorio_neogotico",
-      "glbFile": "L04_templo_expiatorio_neogotico.glb"
+      "glbFile": "L04_templo_expiatorio_neogotico.glb",
+      "wave": 1
     },
     {
       "id": "L05",
@@ -129,13 +205,31 @@
       "priority": 1,
       "lat": 20.67441,
       "lon": -103.38742,
-      "catedralOffsetM": [-4150.3, 0.0, 255.8],
+      "catedralOffsetM": [
+        -4150.3,
+        0.0,
+        255.8
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 14000, "max": 52000 },
+      "targetTris": {
+        "min": 14000,
+        "max": 52000
+      },
       "maxFileKb": 5120,
-      "dimensionsM": { "widthX": 74.0, "heightY": 18.5, "depthZ": 74.0 },
+      "dimensionsM": {
+        "widthX": 74.0,
+        "heightY": 18.5,
+        "depthZ": 74.0
+      },
       "uiAccentHex": "#FF6B00",
-      "paletteHexes": ["#D4B898", "#A37E5B", "#4B6358", "#738B7D", "#2E5B47", "#D9A441"],
+      "paletteHexes": [
+        "#D4B898",
+        "#A37E5B",
+        "#4B6358",
+        "#738B7D",
+        "#2E5B47",
+        "#D9A441"
+      ],
       "architecturalBrief": "Guadalajara's beloved roundabout monument: wide circular stepped fountain basin (r=34 m) with turquoise-patina water mirror, curved inscribed stone screen wall behind the central stepped pedestal, 8 m bronze statue of Goddess Minerva with spear, shield, and crested helmet, plus radial water jet plinths.",
       "requiredParts": [
         "Minerva_Root",
@@ -148,7 +242,8 @@
         "Warm_Architectural_Uplights"
       ],
       "deliveryDir": "deliveries/L05_glorieta_la_minerva",
-      "glbFile": "L05_glorieta_la_minerva.glb"
+      "glbFile": "L05_glorieta_la_minerva.glb",
+      "wave": 1
     },
     {
       "id": "L06",
@@ -157,14 +252,32 @@
       "status": "completed",
       "priority": 2,
       "lat": 20.67448,
-      "lon": -103.38490,
-      "catedralOffsetM": [-3888.3, 0.0, 248.0],
+      "lon": -103.3849,
+      "catedralOffsetM": [
+        -3888.3,
+        0.0,
+        248.0
+      ],
       "yawDeg": 90.0,
-      "targetTris": { "min": 10000, "max": 42000 },
+      "targetTris": {
+        "min": 10000,
+        "max": 42000
+      },
       "maxFileKb": 4096,
-      "dimensionsM": { "widthX": 26.0, "heightY": 15.0, "depthZ": 9.5 },
+      "dimensionsM": {
+        "widthX": 26.0,
+        "heightY": 15.0,
+        "depthZ": 9.5
+      },
       "uiAccentHex": "#D8914E",
-      "paletteHexes": ["#DFC29B", "#C9A173", "#E8D5BA", "#2E6A4F", "#D9922A", "#4A3A2E"],
+      "paletteHexes": [
+        "#DFC29B",
+        "#C9A173",
+        "#E8D5BA",
+        "#2E6A4F",
+        "#D9922A",
+        "#4A3A2E"
+      ],
       "architecturalBrief": "1942 Neoclassical monumental twin-arch gateway spanning Av. Vallarta, designed by Aurelio Aceves: two wide semicircular vehicular vaults with recessed coffers, upper 7-arch open observation gallery loggia, glazed terracotta-and-cobalt Jalisco tile frieze, central stone crest, and wrought-iron pedestrian grilles.",
       "requiredParts": [
         "Arcos_Root",
@@ -176,7 +289,8 @@
         "Pedestrian_Side_Portals_And_Grilles"
       ],
       "deliveryDir": "deliveries/L06_arcos_vallarta",
-      "glbFile": "L06_arcos_vallarta.glb"
+      "glbFile": "L06_arcos_vallarta.glb",
+      "wave": 1
     },
     {
       "id": "L07",
@@ -186,14 +300,32 @@
       "priority": 2,
       "lat": 20.66475,
       "lon": -103.39355,
-      "catedralOffsetM": [-4787.6, 0.0, 1325.3],
+      "catedralOffsetM": [
+        -4787.6,
+        0.0,
+        1325.3
+      ],
       "yawDeg": 15.0,
       "allowElevatedGroundY": true,
-      "targetTris": { "min": 14000, "max": 52000 },
+      "targetTris": {
+        "min": 14000,
+        "max": 52000
+      },
       "maxFileKb": 5120,
-      "dimensionsM": { "widthX": 32.0, "heightY": 48.0, "depthZ": 260.0 },
+      "dimensionsM": {
+        "widthX": 32.0,
+        "heightY": 48.0,
+        "depthZ": 260.0
+      },
       "uiAccentHex": "#FF6B00",
-      "paletteHexes": ["#E8E3DC", "#C7C2BA", "#484542", "#FF6B00", "#D8914E", "#2C2927"],
+      "paletteHexes": [
+        "#E8E3DC",
+        "#C7C2BA",
+        "#484542",
+        "#FF6B00",
+        "#D8914E",
+        "#2C2927"
+      ],
       "architecturalBrief": "Iconic 2011 cable-stayed bridge at Av. Lázaro Cárdenas & López Mateos: twin sweeping white sculptural diamond/arch pylons rising 47 m above ground, symmetrical fan arrays of tensioned stay cables, elevated 6-lane asphalt bridge deck with concrete barriers, under-deck piers, and warm amber LED pylon accent strips.",
       "requiredParts": [
         "Matute_Root",
@@ -204,7 +336,8 @@
         "Deck_Light_Poles_And_Warm_Beacons"
       ],
       "deliveryDir": "deliveries/L07_puente_matute_remus",
-      "glbFile": "L07_puente_matute_remus.glb"
+      "glbFile": "L07_puente_matute_remus.glb",
+      "wave": 1
     },
     {
       "id": "L08",
@@ -214,13 +347,31 @@
       "priority": 1,
       "lat": 20.67735,
       "lon": -103.34725,
-      "catedralOffsetM": [26.0, 0.0, -69.8],
+      "catedralOffsetM": [
+        26.0,
+        0.0,
+        -69.8
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 12000, "max": 48000 },
+      "targetTris": {
+        "min": 12000,
+        "max": 48000
+      },
       "maxFileKb": 4096,
-      "dimensionsM": { "widthX": 34.0, "heightY": 13.5, "depthZ": 34.0 },
+      "dimensionsM": {
+        "widthX": 34.0,
+        "heightY": 13.5,
+        "depthZ": 34.0
+      },
       "uiAccentHex": "#FF6B00",
-      "paletteHexes": ["#E5D1B3", "#D2B28A", "#B8936C", "#7A5D3B", "#3A3734", "#FFB74D"],
+      "paletteHexes": [
+        "#E5D1B3",
+        "#D2B28A",
+        "#B8936C",
+        "#7A5D3B",
+        "#3A3734",
+        "#FFB74D"
+      ],
       "architecturalBrief": "Gold-standard reference shard: Vicente Mendiola's 1952 neoclassical monument in Centro Histórico featuring a 4-tier stepped circular cantera plinth, 17 fluted Doric columns supporting a sculpted circular entablature ring with carved modillions, central bronze brazier pedestal, 22 perimeter bronze statue plinths, wrought-iron ceremonial railings, and 8 warm evening colonial lanterns.",
       "requiredParts": [
         "Rotonda_Root",
@@ -234,7 +385,8 @@
         "Warm_Evening_Lanterns"
       ],
       "deliveryDir": "deliveries/L08_rotonda_jaliscienses_ilustres",
-      "glbFile": "L08_rotonda_jaliscienses_ilustres.glb"
+      "glbFile": "L08_rotonda_jaliscienses_ilustres.glb",
+      "wave": 1
     },
     {
       "id": "L09",
@@ -244,13 +396,31 @@
       "priority": 2,
       "lat": 20.67542,
       "lon": -103.34052,
-      "catedralOffsetM": [725.7, 0.0, 143.9],
+      "catedralOffsetM": [
+        725.7,
+        0.0,
+        143.9
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 12000, "max": 48000 },
+      "targetTris": {
+        "min": 12000,
+        "max": 48000
+      },
       "maxFileKb": 5120,
-      "dimensionsM": { "widthX": 88.0, "heightY": 19.0, "depthZ": 94.0 },
+      "dimensionsM": {
+        "widthX": 88.0,
+        "heightY": 19.0,
+        "depthZ": 94.0
+      },
       "uiAccentHex": "#D8914E",
-      "paletteHexes": ["#D9C4A8", "#C86A3B", "#A94A2A", "#68615A", "#E6B24E", "#3B3430"],
+      "paletteHexes": [
+        "#D9C4A8",
+        "#C86A3B",
+        "#A94A2A",
+        "#68615A",
+        "#E6B24E",
+        "#3B3430"
+      ],
       "architecturalBrief": "Alejandro Zohn's 1958 modernist concrete market (Mercado Libertad): iconic undulating sawtooth/parabolic shell roof canopies, exposed modernist concrete fins and sun-breakers (celosías), three-level open terrace ramps, grand corner entrance signage fascia, and colorful perimeter market awnings.",
       "requiredParts": [
         "SanJuanDeDios_Root",
@@ -262,7 +432,8 @@
         "Perimeter_Market_Awnings"
       ],
       "deliveryDir": "deliveries/L09_mercado_san_juan_de_dios",
-      "glbFile": "L09_mercado_san_juan_de_dios.glb"
+      "glbFile": "L09_mercado_san_juan_de_dios.glb",
+      "wave": 1
     },
     {
       "id": "L10",
@@ -272,13 +443,31 @@
       "priority": 2,
       "lat": 20.63945,
       "lon": -103.31145,
-      "catedralOffsetM": [3747.9, 0.0, 4126.3],
+      "catedralOffsetM": [
+        3747.9,
+        0.0,
+        4126.3
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 14000, "max": 52000 },
+      "targetTris": {
+        "min": 14000,
+        "max": 52000
+      },
       "maxFileKb": 5120,
-      "dimensionsM": { "widthX": 74.0, "heightY": 16.5, "depthZ": 74.0 },
+      "dimensionsM": {
+        "widthX": 74.0,
+        "heightY": 16.5,
+        "depthZ": 74.0
+      },
       "uiAccentHex": "#FF6B00",
-      "paletteHexes": ["#C95734", "#E6B655", "#E8D4B7", "#2D6A4F", "#9E3A26", "#3E322B"],
+      "paletteHexes": [
+        "#C95734",
+        "#E6B655",
+        "#E8D4B7",
+        "#2D6A4F",
+        "#9E3A26",
+        "#3E322B"
+      ],
       "architecturalBrief": "Tlaquepaque's festive 1878 perimeter cantina and mariachi quadrangle: four vibrant colonial terracotta-and-ochre arcaded facades (portales) with semicircular arches, central octagonal wrought-iron mariachi kiosco in the courtyard garden, terracotta roof tiles, festive papel picado string banners, and cantina bistro tables.",
       "requiredParts": [
         "Parian_Root",
@@ -290,7 +479,8 @@
         "Festive_Banners_And_Warm_Lanterns"
       ],
       "deliveryDir": "deliveries/L10_el_parian_tlaquepaque",
-      "glbFile": "L10_el_parian_tlaquepaque.glb"
+      "glbFile": "L10_el_parian_tlaquepaque.glb",
+      "wave": 1
     },
     {
       "id": "L11",
@@ -298,15 +488,33 @@
       "title": "Glorieta Chapalita",
       "status": "completed",
       "priority": 3,
-      "lat": 20.66560,
+      "lat": 20.6656,
       "lon": -103.40025,
-      "catedralOffsetM": [-5484.2, 0.0, 1231.2],
+      "catedralOffsetM": [
+        -5484.2,
+        0.0,
+        1231.2
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 9000, "max": 36000 },
+      "targetTris": {
+        "min": 9000,
+        "max": 36000
+      },
       "maxFileKb": 4096,
-      "dimensionsM": { "widthX": 62.0, "heightY": 14.5, "depthZ": 62.0 },
+      "dimensionsM": {
+        "widthX": 62.0,
+        "heightY": 14.5,
+        "depthZ": 62.0
+      },
       "uiAccentHex": "#D8914E",
-      "paletteHexes": ["#D6B994", "#3E6B42", "#55824E", "#C97C44", "#B8A58C", "#FFB74D"],
+      "paletteHexes": [
+        "#D6B994",
+        "#3E6B42",
+        "#55824E",
+        "#C97C44",
+        "#B8A58C",
+        "#FFB74D"
+      ],
       "architecturalBrief": "Beloved garden roundabout at Av. Guadalupe & Av. de las Rosas: radial paved promenade paths, central tiered stone fountain, sculpted artistic bronze pergola/pavilion, park benches, flowering tabachín & laurel tree clusters, and stone curb ring.",
       "requiredParts": [
         "Chapalita_Root",
@@ -317,7 +525,8 @@
         "Park_Benches_And_Warm_Lamps"
       ],
       "deliveryDir": "deliveries/L11_glorieta_chapalita",
-      "glbFile": "L11_glorieta_chapalita.glb"
+      "glbFile": "L11_glorieta_chapalita.glb",
+      "wave": 1
     },
     {
       "id": "L12",
@@ -327,13 +536,31 @@
       "priority": 3,
       "lat": 20.70505,
       "lon": -103.32825,
-      "catedralOffsetM": [2001.3, 0.0, -3136.6],
+      "catedralOffsetM": [
+        2001.3,
+        0.0,
+        -3136.6
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 16000, "max": 60000 },
+      "targetTris": {
+        "min": 16000,
+        "max": 60000
+      },
       "maxFileKb": 5600,
-      "dimensionsM": { "widthX": 210.0, "heightY": 44.0, "depthZ": 245.0 },
+      "dimensionsM": {
+        "widthX": 210.0,
+        "heightY": 44.0,
+        "depthZ": 245.0
+      },
       "uiAccentHex": "#FF6B00",
-      "paletteHexes": ["#DBD6CE", "#B8B0A4", "#2E6F3E", "#C6412B", "#E8B944", "#32302E"],
+      "paletteHexes": [
+        "#DBD6CE",
+        "#B8B0A4",
+        "#2E6F3E",
+        "#C6412B",
+        "#E8B944",
+        "#32302E"
+      ],
       "architecturalBrief": "Historic 1960/1970 World Cup football cathedral in Guadalajara: elliptical two-tier concrete bowl with signature exposed structural exterior concrete ribs and helical pedestrian ramps, cantilevered roof ring, lush striped pitch with goals, and four towering floodlight pylons.",
       "requiredParts": [
         "EstadioJalisco_Root",
@@ -345,7 +572,8 @@
         "Four_Floodlight_Towers"
       ],
       "deliveryDir": "deliveries/L12_estadio_jalisco",
-      "glbFile": "L12_estadio_jalisco.glb"
+      "glbFile": "L12_estadio_jalisco.glb",
+      "wave": 1
     },
     {
       "id": "V01",
@@ -354,14 +582,32 @@
       "status": "completed",
       "priority": 1,
       "lat": 20.67425,
-      "lon": -103.38610,
-      "catedralOffsetM": [-4013.0, 0.0, 273.5],
+      "lon": -103.3861,
+      "catedralOffsetM": [
+        -4013.0,
+        0.0,
+        273.5
+      ],
       "yawDeg": 90.0,
-      "targetTris": { "min": 4500, "max": 22000 },
+      "targetTris": {
+        "min": 4500,
+        "max": 22000
+      },
       "maxFileKb": 2560,
-      "dimensionsM": { "widthX": 2.6, "heightY": 3.25, "depthZ": 11.4 },
+      "dimensionsM": {
+        "widthX": 2.6,
+        "heightY": 3.25,
+        "depthZ": 11.4
+      },
       "uiAccentHex": "#FF6B00",
-      "paletteHexes": ["#F2EEE6", "#D94326", "#E88D2A", "#2C2B29", "#5C5954", "#FFB74D"],
+      "paletteHexes": [
+        "#F2EEE6",
+        "#D94326",
+        "#E88D2A",
+        "#2C2B29",
+        "#5C5954",
+        "#FFB74D"
+      ],
       "architecturalBrief": "Classic Guadalajara urban transit bus (iconic Ruta 380 / Mi Transporte Periférico silhouette): beveled front windshield, illuminated warm amber route destination header box, side passenger window bay frames, folding twin doors, rooftop AC pod, sculpted wheel arches, multi-spoke dual rear tires, side mirrors, and warm headlights/taillights.",
       "requiredParts": [
         "Bus380_Root",
@@ -374,7 +620,8 @@
         "Headlights_Taillights_And_Route_Sign"
       ],
       "deliveryDir": "deliveries/V01_camion_ruta_380_periferico",
-      "glbFile": "V01_camion_ruta_380_periferico.glb"
+      "glbFile": "V01_camion_ruta_380_periferico.glb",
+      "wave": 1
     },
     {
       "id": "V02",
@@ -383,14 +630,32 @@
       "status": "completed",
       "priority": 1,
       "lat": 20.67595,
-      "lon": -103.34140,
-      "catedralOffsetM": [634.2, 0.0, 85.3],
+      "lon": -103.3414,
+      "catedralOffsetM": [
+        634.2,
+        0.0,
+        85.3
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 6000, "max": 28000 },
+      "targetTris": {
+        "min": 6000,
+        "max": 28000
+      },
       "maxFileKb": 3072,
-      "dimensionsM": { "widthX": 2.6, "heightY": 3.4, "depthZ": 18.2 },
+      "dimensionsM": {
+        "widthX": 2.6,
+        "heightY": 3.4,
+        "depthZ": 18.2
+      },
       "uiAccentHex": "#FF6B00",
-      "paletteHexes": ["#C92D26", "#F4EFE8", "#353331", "#FF6B00", "#595550", "#FFB74D"],
+      "paletteHexes": [
+        "#C92D26",
+        "#F4EFE8",
+        "#353331",
+        "#FF6B00",
+        "#595550",
+        "#FFB74D"
+      ],
       "architecturalBrief": "18-meter articulated Guadalajara BRT bus (Mi Macro Calzada / Periférico): sleek crimson-and-ivory aerodynamic nose, accordion bellows articulation joint connecting front and rear cabins, 3 axles (6 wheel assemblies), elevated BRT left-side boarding doors, rooftop HVAC shrouds, and warm LED destination sign.",
       "requiredParts": [
         "MiMacro_Root",
@@ -403,7 +668,8 @@
         "Bumpers_Lights_And_Mirrors"
       ],
       "deliveryDir": "deliveries/V02_mi_macro_articulado",
-      "glbFile": "V02_mi_macro_articulado.glb"
+      "glbFile": "V02_mi_macro_articulado.glb",
+      "wave": 1
     },
     {
       "id": "V03",
@@ -413,13 +679,31 @@
       "priority": 1,
       "lat": 20.67622,
       "lon": -103.34795,
-      "catedralOffsetM": [-46.8, 0.0, 55.4],
+      "catedralOffsetM": [
+        -46.8,
+        0.0,
+        55.4
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 8000, "max": 34000 },
+      "targetTris": {
+        "min": 8000,
+        "max": 34000
+      },
       "maxFileKb": 3584,
-      "dimensionsM": { "widthX": 2.9, "heightY": 3.85, "depthZ": 29.0 },
+      "dimensionsM": {
+        "widthX": 2.9,
+        "heightY": 3.85,
+        "depthZ": 29.0
+      },
       "uiAccentHex": "#D8914E",
-      "paletteHexes": ["#F2F0EC", "#B8432E", "#D8914E", "#2C2C2A", "#686663", "#FFB74D"],
+      "paletteHexes": [
+        "#F2F0EC",
+        "#B8432E",
+        "#D8914E",
+        "#2C2C2A",
+        "#686663",
+        "#FFB74D"
+      ],
       "architecturalBrief": "Modern Alstom Metropolis 3-car light-rail / metro trainset of Guadalajara SITEUR Línea 3: aerodynamic sloped cab nose with panoramic windshield, articulated inter-car gangways, rooftop diamond pantograph & HVAC fairings, recessed sliding doors, bogies with steel wheels on a short ballasted rail track plinth.",
       "requiredParts": [
         "SiteurL3_Root",
@@ -431,7 +715,8 @@
         "Glazed_Doors_Windows_And_Headlamps"
       ],
       "deliveryDir": "deliveries/V03_tren_ligero_siteur_l3",
-      "glbFile": "V03_tren_ligero_siteur_l3.glb"
+      "glbFile": "V03_tren_ligero_siteur_l3.glb",
+      "wave": 1
     },
     {
       "id": "V04",
@@ -439,15 +724,33 @@
       "title": "Calandria Eléctrica Centro",
       "status": "completed",
       "priority": 2,
-      "lat": 20.67630,
+      "lat": 20.6763,
       "lon": -103.34695,
-      "catedralOffsetM": [57.2, 0.0, 46.5],
+      "catedralOffsetM": [
+        57.2,
+        0.0,
+        46.5
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 5000, "max": 24000 },
+      "targetTris": {
+        "min": 5000,
+        "max": 24000
+      },
       "maxFileKb": 2560,
-      "dimensionsM": { "widthX": 1.85, "heightY": 2.35, "depthZ": 4.2 },
+      "dimensionsM": {
+        "widthX": 1.85,
+        "heightY": 2.35,
+        "depthZ": 4.2
+      },
       "uiAccentHex": "#D8914E",
-      "paletteHexes": ["#F4ECE0", "#C8953A", "#8B2C24", "#2B2623", "#D8914E", "#FFB74D"],
+      "paletteHexes": [
+        "#F4ECE0",
+        "#C8953A",
+        "#8B2C24",
+        "#2B2623",
+        "#D8914E",
+        "#FFB74D"
+      ],
       "architecturalBrief": "Guadalajara's iconic zero-emission electric vintage carriage (Calandria Eléctrica del Centro): curved Victorian-inspired cream-and-burgundy coach body, spoked vintage carriage wheels, scalloped folding canopy roof, gold brass carriage lanterns, tufted driver bench, and front chrome grille.",
       "requiredParts": [
         "Calandria_Root",
@@ -458,7 +761,8 @@
         "Brass_Lanterns_And_Steering_Column"
       ],
       "deliveryDir": "deliveries/V04_calandria_electrica_centro",
-      "glbFile": "V04_calandria_electrica_centro.glb"
+      "glbFile": "V04_calandria_electrica_centro.glb",
+      "wave": 1
     },
     {
       "id": "V05",
@@ -468,13 +772,31 @@
       "priority": 2,
       "lat": 20.67686,
       "lon": -103.34592,
-      "catedralOffsetM": [164.3, 0.0, -15.5],
+      "catedralOffsetM": [
+        164.3,
+        0.0,
+        -15.5
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 3500, "max": 18000 },
+      "targetTris": {
+        "min": 3500,
+        "max": 18000
+      },
       "maxFileKb": 2048,
-      "dimensionsM": { "widthX": 1.4, "heightY": 2.35, "depthZ": 2.4 },
+      "dimensionsM": {
+        "widthX": 1.4,
+        "heightY": 2.35,
+        "depthZ": 2.4
+      },
       "uiAccentHex": "#FF6B00",
-      "paletteHexes": ["#D8D3CC", "#D63B27", "#F2E9DC", "#2E7D3E", "#E8A22B", "#6B4326"],
+      "paletteHexes": [
+        "#D8D3CC",
+        "#D63B27",
+        "#F2E9DC",
+        "#2E7D3E",
+        "#E8A22B",
+        "#6B4326"
+      ],
       "architecturalBrief": "Authentic Tapatío street tricycle/pushcart selling icy tejuino with lime sorbet and tortas ahogadas: stainless-steel counter box, two spoked bicycle wheels + rear swivel caster, striped red-and-white canopy umbrella, insulated stainless tejuino barrel with ladle, glass birote display case, salsa clay pots (cazuelas), and lime basket.",
       "requiredParts": [
         "CarritoTejuino_Root",
@@ -485,7 +807,8 @@
         "Striped_Canopy_Roof_And_Poles"
       ],
       "deliveryDir": "deliveries/V05_carrito_tejuino_tortas_ahogadas",
-      "glbFile": "V05_carrito_tejuino_tortas_ahogadas.glb"
+      "glbFile": "V05_carrito_tejuino_tortas_ahogadas.glb",
+      "wave": 1
     },
     {
       "id": "V06",
@@ -493,15 +816,33 @@
       "title": "Patrulla Vialidad Jalisco",
       "status": "completed",
       "priority": 2,
-      "lat": 20.67540,
-      "lon": -103.34920,
-      "catedralOffsetM": [-176.7, 0.0, 146.1],
+      "lat": 20.6754,
+      "lon": -103.3492,
+      "catedralOffsetM": [
+        -176.7,
+        0.0,
+        146.1
+      ],
       "yawDeg": 90.0,
-      "targetTris": { "min": 5500, "max": 26000 },
+      "targetTris": {
+        "min": 5500,
+        "max": 26000
+      },
       "maxFileKb": 2560,
-      "dimensionsM": { "widthX": 2.05, "heightY": 1.95, "depthZ": 5.15 },
+      "dimensionsM": {
+        "widthX": 2.05,
+        "heightY": 1.95,
+        "depthZ": 5.15
+      },
       "uiAccentHex": "#FF6B00",
-      "paletteHexes": ["#F2F0EC", "#E88424", "#2E2C2A", "#D9A436", "#585552", "#FFB74D"],
+      "paletteHexes": [
+        "#F2F0EC",
+        "#E88424",
+        "#2E2C2A",
+        "#D9A436",
+        "#585552",
+        "#FFB74D"
+      ],
       "architecturalBrief": "Jalisco traffic patrol pickup/SUV (Policía Vial): sculpted double-cab body in crisp white with amber/gold high-visibility chevron stripes, front steel push bumper (tumbaburros), rooftop amber-and-crimson emergency lightbar, alloy wheels with rugged tires, side steps, and rear equipment rack.",
       "requiredParts": [
         "PatrullaVial_Root",
@@ -513,7 +854,8 @@
         "Headlights_Taillights_And_Antennas"
       ],
       "deliveryDir": "deliveries/V06_patrulla_vialidad_jalisco",
-      "glbFile": "V06_patrulla_vialidad_jalisco.glb"
+      "glbFile": "V06_patrulla_vialidad_jalisco.glb",
+      "wave": 1
     },
     {
       "id": "P01",
@@ -523,13 +865,31 @@
       "priority": 1,
       "lat": 20.67618,
       "lon": -103.34712,
-      "catedralOffsetM": [39.5, 0.0, 59.8],
+      "catedralOffsetM": [
+        39.5,
+        0.0,
+        59.8
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 10000, "max": 42000 },
+      "targetTris": {
+        "min": 10000,
+        "max": 42000
+      },
       "maxFileKb": 4096,
-      "dimensionsM": { "widthX": 18.0, "heightY": 13.5, "depthZ": 18.0 },
+      "dimensionsM": {
+        "widthX": 18.0,
+        "heightY": 13.5,
+        "depthZ": 18.0
+      },
       "uiAccentHex": "#D8914E",
-      "paletteHexes": ["#353634", "#4E7866", "#D9BF9D", "#C89844", "#B89A78", "#FFB74D"],
+      "paletteHexes": [
+        "#353634",
+        "#4E7866",
+        "#D9BF9D",
+        "#C89844",
+        "#B89A78",
+        "#FFB74D"
+      ],
       "architecturalBrief": "Art Nouveau Plaza de Armas Parisian cast-iron bandstand (kiosco) paired with 8 matching colonial wrought-iron & cantera plaza benches: octagonal stepped cantera base with approach stairs, 8 ornate cast-iron columns with scroll brackets, filigree balustrades, scalloped verdigris copper dome with gilt finial, and warm hanging lantern globes.",
       "requiredParts": [
         "Kiosko_Root",
@@ -540,7 +900,8 @@
         "Eight_Plaza_Benches_And_Lanterns"
       ],
       "deliveryDir": "deliveries/P01_kiosko_bancas_hierro_forjado",
-      "glbFile": "P01_kiosko_bancas_hierro_forjado.glb"
+      "glbFile": "P01_kiosko_bancas_hierro_forjado.glb",
+      "wave": 1
     },
     {
       "id": "P02",
@@ -548,15 +909,33 @@
       "title": "Puesto de Tacos y Tortas Ahogadas",
       "status": "completed",
       "priority": 2,
-      "lat": 20.67580,
-      "lon": -103.34510,
-      "catedralOffsetM": [249.5, 0.0, 101.9],
+      "lat": 20.6758,
+      "lon": -103.3451,
+      "catedralOffsetM": [
+        249.5,
+        0.0,
+        101.9
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 4500, "max": 22000 },
+      "targetTris": {
+        "min": 4500,
+        "max": 22000
+      },
       "maxFileKb": 2560,
-      "dimensionsM": { "widthX": 4.2, "heightY": 2.95, "depthZ": 3.4 },
+      "dimensionsM": {
+        "widthX": 4.2,
+        "heightY": 2.95,
+        "depthZ": 3.4
+      },
       "uiAccentHex": "#FF6B00",
-      "paletteHexes": ["#D63A26", "#F4EFE6", "#C8C2BA", "#E89B2D", "#784C2C", "#2D6A4F"],
+      "paletteHexes": [
+        "#D63A26",
+        "#F4EFE6",
+        "#C8C2BA",
+        "#E89B2D",
+        "#784C2C",
+        "#2D6A4F"
+      ],
       "architecturalBrief": "Lively Guadalajara corner taco & torta ahogada stand: tubular steel canopy frame with pitched red-and-white striped tarp roof, stainless-steel plancha & trompo al pastor vertical spit with pineapple crown, chopping block, salsa bowls, plastic stools, folding counter table, and warm hanging incandescent bulb.",
       "requiredParts": [
         "PuestoTacos_Root",
@@ -567,7 +946,8 @@
         "Warm_Hanging_Light_And_Menu_Board"
       ],
       "deliveryDir": "deliveries/P02_puesto_tacos_tortas_ahogadas",
-      "glbFile": "P02_puesto_tacos_tortas_ahogadas.glb"
+      "glbFile": "P02_puesto_tacos_tortas_ahogadas.glb",
+      "wave": 1
     },
     {
       "id": "P03",
@@ -576,14 +956,32 @@
       "status": "completed",
       "priority": 2,
       "lat": 20.67665,
-      "lon": -103.34640,
-      "catedralOffsetM": [114.4, 0.0, 7.8],
+      "lon": -103.3464,
+      "catedralOffsetM": [
+        114.4,
+        0.0,
+        7.8
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 4000, "max": 20000 },
+      "targetTris": {
+        "min": 4000,
+        "max": 20000
+      },
       "maxFileKb": 2048,
-      "dimensionsM": { "widthX": 8.0, "heightY": 6.4, "depthZ": 4.0 },
+      "dimensionsM": {
+        "widthX": 8.0,
+        "heightY": 6.4,
+        "depthZ": 4.0
+      },
       "uiAccentHex": "#FFB74D",
-      "paletteHexes": ["#2E2D2B", "#4A4744", "#E8B03C", "#D63B27", "#2D6A4F", "#FFB74D"],
+      "paletteHexes": [
+        "#2E2D2B",
+        "#4A4744",
+        "#E8B03C",
+        "#D63B27",
+        "#2D6A4F",
+        "#FFB74D"
+      ],
       "architecturalBrief": "Modular Guadalajara street-furniture lighting kit arranged side-by-side in one multi-node GLB: (1) double-arm Centro Histórico fluted cast-iron colonial farol with hexagonal warm amber glass lanterns, (2) tall arterial cantilevered GDL traffic signal (semáforo) with hooded red/amber/green visors, and (3) pedestrian crossing signal & colonial street-name plaque post.",
       "requiredParts": [
         "LuminariasKit_Root",
@@ -594,7 +992,8 @@
         "Pedestrian_Post_And_Street_Plaque"
       ],
       "deliveryDir": "deliveries/P03_luminarias_coloniales_semaforos_gdl",
-      "glbFile": "P03_luminarias_coloniales_semaforos_gdl.glb"
+      "glbFile": "P03_luminarias_coloniales_semaforos_gdl.glb",
+      "wave": 1
     },
     {
       "id": "P04",
@@ -604,13 +1003,31 @@
       "priority": 1,
       "lat": 20.67462,
       "lon": -103.36885,
-      "catedralOffsetM": [-2219.7, 0.0, 232.5],
+      "catedralOffsetM": [
+        -2219.7,
+        0.0,
+        232.5
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 8000, "max": 36000 },
+      "targetTris": {
+        "min": 8000,
+        "max": 36000
+      },
       "maxFileKb": 3584,
-      "dimensionsM": { "widthX": 18.0, "heightY": 11.5, "depthZ": 10.0 },
+      "dimensionsM": {
+        "widthX": 18.0,
+        "heightY": 11.5,
+        "depthZ": 10.0
+      },
       "uiAccentHex": "#FF6B00",
-      "paletteHexes": ["#6D533E", "#8A62A8", "#A478C2", "#E84B1E", "#FF6B00", "#3D6E39"],
+      "paletteHexes": [
+        "#6D533E",
+        "#8A62A8",
+        "#A478C2",
+        "#E84B1E",
+        "#FF6B00",
+        "#3D6E39"
+      ],
       "architecturalBrief": "Two hero sculpted Guadalajara avenue trees in one multi-node botanical pack: (1) blooming spring Jacaranda mimosifolia with gnarled spreading trunk, secondary boughs, layered violet-lavender blossom clusters, and cast-iron tree grate; (2) flaming orange-scarlet Tabachín (Delonix regia) umbrella canopy with fern foliage clusters and stone planter curb.",
       "requiredParts": [
         "FloraGDL_Root",
@@ -621,7 +1038,8 @@
         "Tree_Grate_And_Cantera_Planter"
       ],
       "deliveryDir": "deliveries/P04_jacarandas_tabachines_gdl",
-      "glbFile": "P04_jacarandas_tabachines_gdl.glb"
+      "glbFile": "P04_jacarandas_tabachines_gdl.glb",
+      "wave": 1
     },
     {
       "id": "P05",
@@ -629,15 +1047,33 @@
       "title": "Cantera Rosa y Adoquín PBR Tile Pack",
       "status": "completed",
       "priority": 2,
-      "lat": 20.67690,
-      "lon": -103.34680,
-      "catedralOffsetM": [72.8, 0.0, -19.9],
+      "lat": 20.6769,
+      "lon": -103.3468,
+      "catedralOffsetM": [
+        72.8,
+        0.0,
+        -19.9
+      ],
       "yawDeg": 0.0,
-      "targetTris": { "min": 4000, "max": 24000 },
+      "targetTris": {
+        "min": 4000,
+        "max": 24000
+      },
       "maxFileKb": 3072,
-      "dimensionsM": { "widthX": 8.0, "heightY": 2.4, "depthZ": 8.0 },
+      "dimensionsM": {
+        "widthX": 8.0,
+        "heightY": 2.4,
+        "depthZ": 8.0
+      },
       "uiAccentHex": "#D8914E",
-      "paletteHexes": ["#D8A994", "#C9927B", "#DFC6A6", "#7A7269", "#5C544D", "#B8845B"],
+      "paletteHexes": [
+        "#D8A994",
+        "#C9927B",
+        "#DFC6A6",
+        "#7A7269",
+        "#5C544D",
+        "#B8845B"
+      ],
       "architecturalBrief": "Architectural surface showcase & procedural PBR geometry tile pack for Guadalajara masonry: 4 modular 2x2 m beveled relief tiles (Cantera Rosa ashlar blocks, Cantera Dorada smooth cornice, Centro Histórico volcanic basalt adoquín cobblestone fan pattern, and Colonial Terracotta tile trim) mounted on a metric calibration plinth with micro-chamfered mortar joints and deep cavity AO.",
       "requiredParts": [
         "PbrTilePack_Root",
@@ -648,7 +1084,8 @@
         "Tile_Colonial_Terracotta_Trim"
       ],
       "deliveryDir": "deliveries/P05_cantera_rosa_adoquin_pbr_pack",
-      "glbFile": "P05_cantera_rosa_adoquin_pbr_pack.glb"
+      "glbFile": "P05_cantera_rosa_adoquin_pbr_pack.glb",
+      "wave": 1
     },
     {
       "id": "P06",
@@ -657,14 +1094,32 @@
       "status": "completed",
       "priority": 2,
       "lat": 20.67465,
-      "lon": -103.37420,
-      "catedralOffsetM": [-2775.9, 0.0, 229.2],
+      "lon": -103.3742,
+      "catedralOffsetM": [
+        -2775.9,
+        0.0,
+        229.2
+      ],
       "yawDeg": 90.0,
-      "targetTris": { "min": 4500, "max": 22000 },
+      "targetTris": {
+        "min": 4500,
+        "max": 22000
+      },
       "maxFileKb": 2560,
-      "dimensionsM": { "widthX": 6.8, "heightY": 2.85, "depthZ": 4.2 },
+      "dimensionsM": {
+        "widthX": 6.8,
+        "heightY": 2.85,
+        "depthZ": 4.2
+      },
       "uiAccentHex": "#FF6B00",
-      "paletteHexes": ["#2E2D2B", "#D8D4CE", "#FF6B00", "#2D6A4F", "#8A847C", "#FFB74D"],
+      "paletteHexes": [
+        "#2E2D2B",
+        "#D8D4CE",
+        "#FF6B00",
+        "#2D6A4F",
+        "#8A847C",
+        "#FFB74D"
+      ],
       "architecturalBrief": "Contemporary Guadalajara transit shelter (Parabús) paired with protected Av. Vallarta bike-lane (Ciclovía) & MiBici dock strip: cantilevered steel-and-glass canopy, warm backlit transit route totem, perforated metal bench, tactile sidewalk paving, green-curbed cycle lane separators with reflective bollards, and 3 bike-share dock posts.",
       "requiredParts": [
         "ParabusCiclovia_Root",
@@ -675,7 +1130,1134 @@
         "MiBici_Dock_Posts_And_Sign"
       ],
       "deliveryDir": "deliveries/P06_parabus_cristal_ciclovia_vallarta",
-      "glbFile": "P06_parabus_cristal_ciclovia_vallarta.glb"
+      "glbFile": "P06_parabus_cristal_ciclovia_vallarta.glb",
+      "wave": 1
+    },
+    {
+      "id": "L13",
+      "wave": 2,
+      "category": "landmark",
+      "title": "Plaza Galerías Gran Atrio & Domo Comercial",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.6788,
+      "lon": -103.4316,
+      "catedralOffsetM": [
+        -8743.5,
+        0.0,
+        -230.3
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 16000,
+        "max": 58000
+      },
+      "maxFileKb": 5600,
+      "dimensionsM": {
+        "widthX": 140.0,
+        "heightY": 26.0,
+        "depthZ": 110.0
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#E5D8C5",
+        "#C7A882",
+        "#3A3632",
+        "#FF6B00",
+        "#8C7D6B",
+        "#D8914E"
+      ],
+      "architecturalBrief": "Iconic western Zapopan shopping mall atrium featuring sweeping curved skylight ribs, two-tier glass balustrade mezzanines, stone colonnade entrance portal, terraced food-court promenade, planter beds with palms, and grand exterior sign pylon.",
+      "requiredParts": [
+        "GaleriasAtrio_Root",
+        "Exterior_Plinth_And_Plaza",
+        "Curved_Skylight_Rib_Dome",
+        "Mezzanine_Galleries_And_Rails",
+        "Main_Portico_Facade",
+        "Central_Atrium_Fountain_Court",
+        "Entrance_Sign_Pylon"
+      ],
+      "deliveryDir": "deliveries/L13_plaza_galerias_gran_atrio_hd",
+      "glbFile": "L13_plaza_galerias_gran_atrio_hd.glb"
+    },
+    {
+      "id": "L14",
+      "wave": 2,
+      "category": "landmark",
+      "title": "Paseo Andares VIP & Torres Corporativas",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.7105,
+      "lon": -103.4125,
+      "catedralOffsetM": [
+        -6757.7,
+        0.0,
+        -3740.0
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 18000,
+        "max": 64000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 150.0,
+        "heightY": 112.0,
+        "depthZ": 120.0
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#EAE0D2",
+        "#2C2825",
+        "#D8914E",
+        "#A68A68",
+        "#5A524A",
+        "#FFB74D"
+      ],
+      "architecturalBrief": "Upscale Zapopan mixed-use promenade pairing twin contemporary cantilevered residential/corporate towers with a stepped open-air luxury retail plaza, shaded timber pergola walkways, reflecting pool court, and warm brass facade fins.",
+      "requiredParts": [
+        "Andares_Root",
+        "Stepped_Promenade_Base",
+        "Tower_North_Cantilevered",
+        "Tower_South_Curtain_Fins",
+        "Luxury_Retail_Arcades",
+        "Timber_Pergola_Canopies",
+        "Reflecting_Pool_Plaza"
+      ],
+      "deliveryDir": "deliveries/L14_paseo_andares_vip_torres",
+      "glbFile": "L14_paseo_andares_vip_torres.glb"
+    },
+    {
+      "id": "L15",
+      "wave": 2,
+      "category": "landmark",
+      "title": "Camellón Cultural Av. Chapultepec Completo",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.6742,
+      "lon": -103.3685,
+      "catedralOffsetM": [
+        -2183.3,
+        0.0,
+        279.0
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 14000,
+        "max": 52000
+      },
+      "maxFileKb": 5120,
+      "dimensionsM": {
+        "widthX": 26.0,
+        "heightY": 12.0,
+        "depthZ": 160.0
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#6B5B4E",
+        "#D8914E",
+        "#8B5E99",
+        "#2D6A4F",
+        "#3A3530",
+        "#FFB74D"
+      ],
+      "architecturalBrief": "Linear cultural median along Av. Chapultepec featuring checkered pedestrian walkway paving, wrought-iron sculpture pedestals, stepped fountain basins, café terrace pergolas, string-light lamp posts, and blooming jacaranda canopy rows.",
+      "requiredParts": [
+        "Chapultepec_Root",
+        "Checkered_Median_Deck",
+        "Jacaranda_Tree_Colonnade",
+        "Central_Fountain_Basin",
+        "Book_Stall_And_Pergolas",
+        "Cultural_Lamp_Posts",
+        "Sculpture_Pedestals"
+      ],
+      "deliveryDir": "deliveries/L15_camellon_chapultepec_cultural",
+      "glbFile": "L15_camellon_chapultepec_cultural.glb"
+    },
+    {
+      "id": "L16",
+      "wave": 2,
+      "category": "landmark",
+      "title": "Glorieta Niños Héroes / Chapultepec Sur",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.6669,
+      "lon": -103.3686,
+      "catedralOffsetM": [
+        -2193.7,
+        0.0,
+        1087.2
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 12000,
+        "max": 46000
+      },
+      "maxFileKb": 4608,
+      "dimensionsM": {
+        "widthX": 62.0,
+        "heightY": 42.0,
+        "depthZ": 62.0
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#D9C5A8",
+        "#B89B74",
+        "#2E2B28",
+        "#8A6F4E",
+        "#4F6B4E",
+        "#E6B462"
+      ],
+      "architecturalBrief": "Monumental circular roundabout anchoring southern Av. Chapultepec: fluted tall central obelisk column, stepped stone podium, bronze hero relief medallions, radial turf parterres, perimeter curb ring, and uplight bollards.",
+      "requiredParts": [
+        "NinosHeroes_Root",
+        "Roundabout_Curb_And_Lawn",
+        "Stepped_Stone_Podium",
+        "Tall_Fluted_Obelisk_Shaft",
+        "Bronze_Crest_And_Reliefs",
+        "Radial_Walkways_And_Bollards"
+      ],
+      "deliveryDir": "deliveries/L16_glorieta_ninos_heroes_chapu",
+      "glbFile": "L16_glorieta_ninos_heroes_chapu.glb"
+    },
+    {
+      "id": "L17",
+      "wave": 2,
+      "category": "landmark",
+      "title": "Arcos del Milenio Escultura Monumental",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.6542,
+      "lon": -103.3924,
+      "catedralOffsetM": [
+        -4668.0,
+        0.0,
+        2493.3
+      ],
+      "yawDeg": 22.0,
+      "targetTris": {
+        "min": 14000,
+        "max": 50000
+      },
+      "maxFileKb": 4608,
+      "dimensionsM": {
+        "widthX": 78.0,
+        "heightY": 52.0,
+        "depthZ": 58.0
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#E8A317",
+        "#D98A12",
+        "#B86E08",
+        "#5E5A54",
+        "#3B3732",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Sebastian's towering golden-yellow geometric steel arch sculpture spanning the Lázaro Cárdenas / Mariano Otero interchange: four interlocking soaring folded-plate arches rising 52 m above a landscaped triangular concrete plinth.",
+      "requiredParts": [
+        "ArcosMilenio_Root",
+        "Landscaped_Triangular_Plinth",
+        "Primary_Soaring_Arch_Pair",
+        "Secondary_Interlocking_Arches",
+        "Faceted_Steel_Gusset_Base",
+        "Plaza_Uplights_And_Curbs"
+      ],
+      "deliveryDir": "deliveries/L17_arcos_del_milenio_monumental",
+      "glbFile": "L17_arcos_del_milenio_monumental.glb"
+    },
+    {
+      "id": "L18",
+      "wave": 2,
+      "category": "landmark",
+      "title": "Basílica de Nuestra Señora de Zapopan & Plaza",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.7214,
+      "lon": -103.3917,
+      "catedralOffsetM": [
+        -4595.3,
+        0.0,
+        -4946.7
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 18000,
+        "max": 65000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 92.0,
+        "heightY": 48.0,
+        "depthZ": 74.0
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#DFC49E",
+        "#C9A173",
+        "#E8B73F",
+        "#9E784E",
+        "#4A3C31",
+        "#FF6B00"
+      ],
+      "architecturalBrief": "17th-century Franciscan basilica and grand atrium in Zapopan Centro: richly tiered Baroque main portal, twin slender belfry towers with tiled cupolas, ribbed central dome crowned with glazed talavera lantern, side convent cloister wings, and broad stone atrium.",
+      "requiredParts": [
+        "BasilicaZapopan_Root",
+        "Atrium_Plinth_And_Steps",
+        "Baroque_Tiered_Main_Portal",
+        "Twin_Belfry_Towers",
+        "Central_Talavera_Cupola",
+        "Convent_Cloister_Wings",
+        "Atrium_Archway_And_Cross"
+      ],
+      "deliveryDir": "deliveries/L18_basilica_de_zapopan_plaza",
+      "glbFile": "L18_basilica_de_zapopan_plaza.glb"
+    },
+    {
+      "id": "L19",
+      "wave": 2,
+      "category": "landmark",
+      "title": "Andador Independencia Tlaquepaque & Papel Picado",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.6398,
+      "lon": -103.3119,
+      "catedralOffsetM": [
+        3701.2,
+        0.0,
+        4087.6
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 14000,
+        "max": 52000
+      },
+      "maxFileKb": 5120,
+      "dimensionsM": {
+        "widthX": 28.0,
+        "heightY": 14.0,
+        "depthZ": 120.0
+      },
+      "uiAccentHex": "#FFB74D",
+      "paletteHexes": [
+        "#D96B27",
+        "#C84B31",
+        "#E6B44C",
+        "#8F4A32",
+        "#4F6D4A",
+        "#F4E5CE"
+      ],
+      "architecturalBrief": "Vibrant cobblestone pedestrian art corridor in San Pedro Tlaquepaque lined with colonial arched portico facades, wrought-iron balconies, terracotta clay planters, overhead festive warm-toned papel picado garlands, and sculptural bronze benches.",
+      "requiredParts": [
+        "AndadorTlaq_Root",
+        "Cobblestone_Pedestrian_Corridor",
+        "Colonial_Facade_West_Row",
+        "Colonial_Facade_East_Row",
+        "Papel_Picado_Overhead_Garlands",
+        "Clay_Planters_And_Benches"
+      ],
+      "deliveryDir": "deliveries/L19_andador_independencia_tlaquepaque",
+      "glbFile": "L19_andador_independencia_tlaquepaque.glb"
+    },
+    {
+      "id": "L20",
+      "wave": 2,
+      "category": "landmark",
+      "title": "Estadio Akron Volcán Esférico",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.6817,
+      "lon": -103.4626,
+      "catedralOffsetM": [
+        -11966.4,
+        0.0,
+        -551.4
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 18000,
+        "max": 65000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 195.0,
+        "heightY": 48.0,
+        "depthZ": 195.0
+      },
+      "uiAccentHex": "#2D6A4F",
+      "paletteHexes": [
+        "#3D6E3E",
+        "#4A7E4B",
+        "#D8D2C6",
+        "#2B2825",
+        "#B5482E",
+        "#E8B73F"
+      ],
+      "architecturalBrief": "Iconic volcanic-hillside stadium in Zapopan: sweeping green berm exterior rampart rising smoothly to an undulating white tensile membrane cloud roof ring, interior oval seating bowl, corner floodlight truss bands, and wide terraced approach concourse.",
+      "requiredParts": [
+        "EstadioAkron_Root",
+        "Green_Volcano_Berm_Shell",
+        "White_Cloud_Tensile_Roof",
+        "Interior_Oval_Seating_Bowl",
+        "Pitch_And_Track_Base",
+        "Approach_Concourse_Stairs"
+      ],
+      "deliveryDir": "deliveries/L20_estadio_akron_volcan_hd",
+      "glbFile": "L20_estadio_akron_volcan_hd.glb"
+    },
+    {
+      "id": "L21",
+      "wave": 2,
+      "category": "landmark",
+      "title": "Plaza de la Liberación & Fuentes Dos Copas",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.6768,
+      "lon": -103.3458,
+      "catedralOffsetM": [
+        176.7,
+        0.0,
+        -8.9
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 12000,
+        "max": 46000
+      },
+      "maxFileKb": 4608,
+      "dimensionsM": {
+        "widthX": 125.0,
+        "heightY": 12.0,
+        "depthZ": 82.0
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#D8C3A5",
+        "#B89A76",
+        "#5E554B",
+        "#3A342E",
+        "#E6B462",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Ceremonial plaza spanning between Catedral and Teatro Degollado: twin monumental tiered stone Dos Copas fountains, broad geometric cantera paving inlays, central bronze flagstaff pedestal, clipped laurel planters, and ornate colonial lamp standards.",
+      "requiredParts": [
+        "Liberacion_Root",
+        "Cantera_Geometric_Plaza_Deck",
+        "Fountain_West_Copa",
+        "Fountain_East_Copa",
+        "Flagstaff_Monument_Base",
+        "Laurel_Planters_And_Lamps"
+      ],
+      "deliveryDir": "deliveries/L21_plaza_liberacion_dos_copas",
+      "glbFile": "L21_plaza_liberacion_dos_copas.glb"
+    },
+    {
+      "id": "L22",
+      "wave": 2,
+      "category": "landmark",
+      "title": "Plaza de Armas & Kiosko Francés Art Nouveau",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.6761,
+      "lon": -103.3474,
+      "catedralOffsetM": [
+        10.4,
+        0.0,
+        68.6
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 14000,
+        "max": 52000
+      },
+      "maxFileKb": 5120,
+      "dimensionsM": {
+        "widthX": 72.0,
+        "heightY": 16.0,
+        "depthZ": 72.0
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#D8C4A8",
+        "#2B2E2B",
+        "#D8914E",
+        "#4A6741",
+        "#7D6B59",
+        "#FFB74D"
+      ],
+      "architecturalBrief": "Historic Centro square crowned by the 1910 Art Nouveau Parisian wrought-iron bandstand kiosko with its fluted dark-iron arches, sweeping copper-toned cupola, stepped marble plinth, four corner bronze-accented lamp sculptures, and symmetrical parterre gardens.",
+      "requiredParts": [
+        "PlazaArmas_Root",
+        "Square_Cantera_And_Gardens",
+        "Kiosko_Marble_Stepped_Base",
+        "Kiosko_ArtNouveau_Iron_Arcade",
+        "Kiosko_Cupola_And_Finial",
+        "Garden_Benches_And_Lamps"
+      ],
+      "deliveryDir": "deliveries/L22_plaza_de_armas_kiosko_frances",
+      "glbFile": "L22_plaza_de_armas_kiosko_frances.glb"
+    },
+    {
+      "id": "L23",
+      "wave": 2,
+      "category": "landmark",
+      "title": "Paso a Desnivel Av. López Mateos & Glorieta Colón",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.6928,
+      "lon": -103.3754,
+      "catedralOffsetM": [
+        -2900.6,
+        0.0,
+        -1780.3
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 14000,
+        "max": 52000
+      },
+      "maxFileKb": 5120,
+      "dimensionsM": {
+        "widthX": 120.0,
+        "heightY": 18.0,
+        "depthZ": 95.0
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#59544F",
+        "#3D3A37",
+        "#D8914E",
+        "#C84B31",
+        "#FF6B00",
+        "#8A8279"
+      ],
+      "architecturalBrief": "Signature Guadalajara arterial sunken underpass and roundabout deck: curved retaining concrete walls with anti-flood drainage grates, central stone monument column, sweeping overpass guardrails, warm LED street mast arms, and playful storm-safety cone cluster.",
+      "requiredParts": [
+        "LopezMateos_Root",
+        "Sunken_Underpass_Walls_And_Deck",
+        "Surface_Roundabout_Overpass",
+        "Central_Monument_Column",
+        "Drainage_Grates_And_Cones",
+        "Overpass_Guardrails_And_Lamps"
+      ],
+      "deliveryDir": "deliveries/L23_paso_lopez_mateos_glorieta_colon",
+      "glbFile": "L23_paso_lopez_mateos_glorieta_colon.glb"
+    },
+    {
+      "id": "L24",
+      "wave": 2,
+      "category": "landmark",
+      "title": "Bosque Los Colomos Jardín Japonés & Acueducto",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.7061,
+      "lon": -103.3958,
+      "catedralOffsetM": [
+        -5021.5,
+        0.0,
+        -3252.8
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 15000,
+        "max": 56000
+      },
+      "maxFileKb": 5600,
+      "dimensionsM": {
+        "widthX": 105.0,
+        "heightY": 18.0,
+        "depthZ": 88.0
+      },
+      "uiAccentHex": "#2D6A4F",
+      "paletteHexes": [
+        "#3D6B48",
+        "#8F6B48",
+        "#B54A2A",
+        "#D4B896",
+        "#4A433C",
+        "#E8B73F"
+      ],
+      "architecturalBrief": "Peaceful Zapopan urban forest landmark combining the curved red-lacquered arched footbridge over a stepping-stone koi pond, tiered stone pagoda lantern, timber tea pavilion, historic stone Porfirian aqueduct arch segment, and sculpted pine canopies.",
+      "requiredParts": [
+        "Colomos_Root",
+        "Pond_Basin_And_Stone_Edges",
+        "Arched_Timber_Footbridge",
+        "Pagoda_Stone_Lanterns_And_Rocks",
+        "Timber_Tea_Pavilion",
+        "Historic_Stone_Aqueduct_Arch",
+        "Pine_And_Bamboo_Groves"
+      ],
+      "deliveryDir": "deliveries/L24_colomos_jardin_japones_acueducto",
+      "glbFile": "L24_colomos_jardin_japones_acueducto.glb"
+    },
+    {
+      "id": "V07",
+      "wave": 2,
+      "category": "vehicle",
+      "title": "Tren Ligero SITEUR Línea 1 Clásico",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 6500,
+        "max": 28000
+      },
+      "maxFileKb": 3072,
+      "dimensionsM": {
+        "widthX": 2.75,
+        "heightY": 3.85,
+        "depthZ": 29.0
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#C83226",
+        "#EDE4D6",
+        "#2E2C2A",
+        "#D8914E",
+        "#FFB74D",
+        "#4F4B47"
+      ],
+      "architecturalBrief": "Twin-car articulated red-and-cream classic Guadalajara light rail tram (SITEUR Line 1): beveled sloped front cab, accordion gangway bellow, pantograph diamond arm, rooftop HVAC pods, sliding passenger doors, recessed tinted windows, and bogie wheels.",
+      "requiredParts": [
+        "TrenL1_Root",
+        "Car_Front_Cab_And_Body",
+        "Car_Rear_Body_And_Cab",
+        "Articulated_Gangway_Bellows",
+        "Rooftop_Pantograph_And_HVAC",
+        "Bogie_Trucks_And_Wheels"
+      ],
+      "deliveryDir": "deliveries/V07_tren_ligero_linea1_rojo",
+      "glbFile": "V07_tren_ligero_linea1_rojo.glb"
+    },
+    {
+      "id": "V08",
+      "wave": 2,
+      "category": "vehicle",
+      "title": "Autobús Panorámico Tapatío Tour 2 Pisos",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 6000,
+        "max": 26000
+      },
+      "maxFileKb": 2816,
+      "dimensionsM": {
+        "widthX": 2.6,
+        "heightY": 4.15,
+        "depthZ": 11.8
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#D9381E",
+        "#FFB74D",
+        "#F4EAD8",
+        "#2B2825",
+        "#D8914E",
+        "#5C544D"
+      ],
+      "architecturalBrief": "Double-decker open-top Guadalajara sightseeing tour bus: sleek low-floor red chassis, lower panoramic window bay, external rear staircase, upper deck tubular safety railing with rows of touring seats, front destination board, mirrors, and dual axles.",
+      "requiredParts": [
+        "TapatioTour_Root",
+        "Lower_Deck_Chassis_And_Bay",
+        "Upper_Open_Deck_And_Rails",
+        "Touring_Seat_Rows",
+        "Front_Windshield_And_Mirrors",
+        "Wheels_And_Wheel_Arches"
+      ],
+      "deliveryDir": "deliveries/V08_tapatio_tour_doble_piso",
+      "glbFile": "V08_tapatio_tour_doble_piso.glb"
+    },
+    {
+      "id": "V09",
+      "wave": 2,
+      "category": "vehicle",
+      "title": "Moto Repartidor Tapatío con Mochila Térmica",
+      "status": "available",
+      "priority": 3,
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 4200,
+        "max": 20000
+      },
+      "maxFileKb": 2048,
+      "dimensionsM": {
+        "widthX": 0.9,
+        "heightY": 1.55,
+        "depthZ": 2.25
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#2A2624",
+        "#FF6B00",
+        "#D8914E",
+        "#8A827A",
+        "#C84B31",
+        "#FFB74D"
+      ],
+      "architecturalBrief": "Nimble urban delivery motorcycle fitted with a tall orange insulated rear cargo box: sculpted stepped fuel tank, tubular trellis frame, spoked alloy wheels with disc brakes, angled headlight fairing, exhaust muffler, kickstand, and cargo rack.",
+      "requiredParts": [
+        "MotoDelivery_Root",
+        "Tubular_Frame_And_Tank",
+        "Front_Fork_And_Fairing",
+        "Spoked_Wheels_And_Tires",
+        "Exhaust_And_Seat",
+        "Thermal_Cargo_Delivery_Box"
+      ],
+      "deliveryDir": "deliveries/V09_moto_repartidor_caja_termica",
+      "glbFile": "V09_moto_repartidor_caja_termica.glb"
+    },
+    {
+      "id": "V10",
+      "wave": 2,
+      "category": "vehicle",
+      "title": "Camioneta de Redilas Tianguis con Fruta",
+      "status": "available",
+      "priority": 3,
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 5000,
+        "max": 24000
+      },
+      "maxFileKb": 2560,
+      "dimensionsM": {
+        "widthX": 2.15,
+        "heightY": 2.65,
+        "depthZ": 5.4
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#E06D1E",
+        "#D8C4A0",
+        "#6B4423",
+        "#2D6A4F",
+        "#E8B73F",
+        "#383430"
+      ],
+      "architecturalBrief": "Classic Mexican market stake-bed pickup truck (redilas) loaded with wooden crates of limes, mangoes, and oranges: vintage rounded steel cab, slatted timber bed side rails, draped warm awning tarp frame, chrome bumper, and heavy-duty tires.",
+      "requiredParts": [
+        "RedilasTruck_Root",
+        "Pickup_Cab_And_Hood",
+        "Timber_Redilas_Bed_Rails",
+        "Fruit_Crates_And_Cargo",
+        "Awning_Tarp_Frame",
+        "Heavy_Duty_Wheels"
+      ],
+      "deliveryDir": "deliveries/V10_camioneta_redilas_tianguis",
+      "glbFile": "V10_camioneta_redilas_tianguis.glb"
+    },
+    {
+      "id": "V11",
+      "wave": 2,
+      "category": "vehicle",
+      "title": "Patrulla Pick-Up Doble Cabina Torreta Ámbar/Roja",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 5800,
+        "max": 26000
+      },
+      "maxFileKb": 2816,
+      "dimensionsM": {
+        "widthX": 2.15,
+        "heightY": 2.25,
+        "depthZ": 5.65
+      },
+      "uiAccentHex": "#FFB74D",
+      "paletteHexes": [
+        "#2E2C2A",
+        "#E8E2D6",
+        "#FFB74D",
+        "#C8281E",
+        "#D8914E",
+        "#5A5550"
+      ],
+      "architecturalBrief": "Zero-Blue Jalisco municipal double-cab patrol pickup truck featuring charcoal-and-ivory livery, heavy front push bullbar, rear tubular bed rollbar, rooftop amber/crimson strobe lightbar (STRICT Zero-Blue OLED — no blue/cyan lights!), side steps, and rugged off-road tires.",
+      "requiredParts": [
+        "PatrullaPickup_Root",
+        "DoubleCab_Chassis_And_Bed",
+        "Front_Push_Bullbar",
+        "Rear_Rollbar_And_BedBox",
+        "Amber_Crimson_Lightbar",
+        "OffRoad_Wheels_And_Steps"
+      ],
+      "deliveryDir": "deliveries/V11_patrulla_pickup_doble_cabina",
+      "glbFile": "V11_patrulla_pickup_doble_cabina.glb"
+    },
+    {
+      "id": "V12",
+      "wave": 2,
+      "category": "vehicle",
+      "title": "Camión de Bomberos Guadalajara Escala Telescópica",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 7000,
+        "max": 30000
+      },
+      "maxFileKb": 3072,
+      "dimensionsM": {
+        "widthX": 2.65,
+        "heightY": 3.6,
+        "depthZ": 10.6
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#C82319",
+        "#E8E2D6",
+        "#D8914E",
+        "#2C2927",
+        "#FFB74D",
+        "#7A746E"
+      ],
+      "architecturalBrief": "Heavy Guadalajara municipal ladder fire engine: bold crimson crew cab with louvered grille, side equipment roller shutters, hydraulic rear stabilizer outriggers, rooftop extending multi-stage aerial ladder boom, amber/red beacon bar, and dual rear axles.",
+      "requiredParts": [
+        "Bomberos_Root",
+        "Crimson_Cab_And_Grille",
+        "Equipment_Compartment_Body",
+        "Telescopic_Aerial_Ladder",
+        "Rear_Stabilizer_Outriggers",
+        "Dual_Axle_Wheels"
+      ],
+      "deliveryDir": "deliveries/V12_camion_bomberos_guadalajara",
+      "glbFile": "V12_camion_bomberos_guadalajara.glb"
+    },
+    {
+      "id": "P07",
+      "wave": 2,
+      "category": "prop_pbr",
+      "title": "Tianguis del Sol Toldos y Puestos Modulares",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.654,
+      "lon": -103.4045,
+      "catedralOffsetM": [
+        -5926.0,
+        0.0,
+        2515.4
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 6000,
+        "max": 26000
+      },
+      "maxFileKb": 2816,
+      "dimensionsM": {
+        "widthX": 14.0,
+        "heightY": 3.4,
+        "depthZ": 8.0
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#D96B27",
+        "#E6B44C",
+        "#C84B31",
+        "#5E564E",
+        "#2D6A4F",
+        "#F4E5CE"
+      ],
+      "architecturalBrief": "Cluster of 3 iconic Mexican street-market (Tianguis) stalls: tubular steel snap-frame canopies draped with taut terracotta, amber, and olive tarps, folding wooden trestle tables piled with produce baskets, hanging spice bags, and plastic market stools.",
+      "requiredParts": [
+        "Tianguis_Root",
+        "Steel_Canopy_Frames",
+        "Taut_Warm_Tarp_Roofs",
+        "Folding_Table_Counters",
+        "Produce_Baskets_And_Crates",
+        "Market_Stools_And_Signage"
+      ],
+      "deliveryDir": "deliveries/P07_tianguis_del_sol_toldos_puestos",
+      "glbFile": "P07_tianguis_del_sol_toldos_puestos.glb"
+    },
+    {
+      "id": "P08",
+      "wave": 2,
+      "category": "prop_pbr",
+      "title": "Estación MiBici con 12 Bicicletas Urbanas",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.6752,
+      "lon": -103.3685,
+      "catedralOffsetM": [
+        -2183.3,
+        0.0,
+        168.3
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 7500,
+        "max": 30000
+      },
+      "maxFileKb": 3072,
+      "dimensionsM": {
+        "widthX": 12.6,
+        "heightY": 2.25,
+        "depthZ": 2.4
+      },
+      "uiAccentHex": "#2D6A4F",
+      "paletteHexes": [
+        "#D9521E",
+        "#2E2C2A",
+        "#2D6A4F",
+        "#E8E2D6",
+        "#D8914E",
+        "#FF6B00"
+      ],
+      "architecturalBrief": "Full 12-dock Guadalajara public bike-share station (MiBici): raised modular steel base rail, interactive payment kiosk totem with solar cap, 12 angled locking docks, and 8 parked orange-framed step-through city bikes with baskets, fenders, and headlights.",
+      "requiredParts": [
+        "MiBici_Root",
+        "Modular_Dock_Base_Rail",
+        "Payment_Kiosk_Totem",
+        "Locking_Dock_Posts_12x",
+        "Urban_Orange_Bikes_Cluster",
+        "Station_Route_Sign"
+      ],
+      "deliveryDir": "deliveries/P08_estacion_mibici_ciclovia_pack",
+      "glbFile": "P08_estacion_mibici_ciclovia_pack.glb"
+    },
+    {
+      "id": "P09",
+      "wave": 2,
+      "category": "prop_pbr",
+      "title": "Puesto de Elotes, Esquites y Jericallas",
+      "status": "available",
+      "priority": 3,
+      "lat": 20.6744,
+      "lon": -103.3682,
+      "catedralOffsetM": [
+        -2152.1,
+        0.0,
+        256.9
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 4000,
+        "max": 18000
+      },
+      "maxFileKb": 2048,
+      "dimensionsM": {
+        "widthX": 3.2,
+        "heightY": 2.55,
+        "depthZ": 1.8
+      },
+      "uiAccentHex": "#FFB74D",
+      "paletteHexes": [
+        "#D8914E",
+        "#C84B31",
+        "#F2EAD8",
+        "#2B2825",
+        "#E8B73F",
+        "#8A6F4E"
+      ],
+      "architecturalBrief": "Warm neighborhood evening street cart selling roasted elotes, steaming esquites cups, and clay jericalla ramekins: stainless steel wheeled cart with striped warm awning umbrella, charcoal brazier grate, condiment jars, stacked clay bowls, and glowing lantern.",
+      "requiredParts": [
+        "ElotesCart_Root",
+        "Steel_Wheeled_Cart_Body",
+        "Awning_Umbrella_Canopy",
+        "Charcoal_Brazier_And_Elotes",
+        "Condiment_Jars_And_Jericallas",
+        "Serving_Stools_And_Lantern"
+      ],
+      "deliveryDir": "deliveries/P09_carrito_elotes_esquites_jericallas",
+      "glbFile": "P09_carrito_elotes_esquites_jericallas.glb"
+    },
+    {
+      "id": "P10",
+      "wave": 2,
+      "category": "prop_pbr",
+      "title": "Paisaje Agavero y Piñas de Agave Tequilana",
+      "status": "available",
+      "priority": 3,
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 6500,
+        "max": 28000
+      },
+      "maxFileKb": 2816,
+      "dimensionsM": {
+        "widthX": 12.0,
+        "heightY": 2.6,
+        "depthZ": 10.0
+      },
+      "uiAccentHex": "#2D6A4F",
+      "paletteHexes": [
+        "#4F7252",
+        "#3A5A3E",
+        "#9C734B",
+        "#C8A67D",
+        "#7A5234",
+        "#D8914E"
+      ],
+      "architecturalBrief": "UNESCO Jalisco agave landscape vignette featuring furrowed red-brown volcanic soil mounds, 6 sculpted rosette agave plants with arching sword-like matte sage-jade leaves (Zero-Blue), harvested trimmed piñas stacked beside a rustic wooden crate, and dry stone wall edge.",
+      "requiredParts": [
+        "AgavePack_Root",
+        "Furrowed_Soil_Bed_And_Wall",
+        "Agave_Rosette_Cluster_6x",
+        "Harvested_Pinas_Stack",
+        "Rustic_Wooden_Harvest_Crate",
+        "Weathered_Field_Marker"
+      ],
+      "deliveryDir": "deliveries/P10_paisaje_agavero_pinas_mezcal",
+      "glbFile": "P10_paisaje_agavero_pinas_mezcal.glb"
+    },
+    {
+      "id": "P11",
+      "wave": 2,
+      "category": "prop_pbr",
+      "title": "Fuentes Danzantes e Hito Plaza Tapatía",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.677,
+      "lon": -103.3422,
+      "catedralOffsetM": [
+        551.0,
+        0.0,
+        -31.0
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 5000,
+        "max": 24000
+      },
+      "maxFileKb": 2560,
+      "dimensionsM": {
+        "widthX": 14.0,
+        "heightY": 5.2,
+        "depthZ": 10.0
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#D8C3A5",
+        "#A88D6E",
+        "#5A524A",
+        "#E6B462",
+        "#2D6A4F",
+        "#FF6B00"
+      ],
+      "architecturalBrief": "Flush Plaza Tapatía civic plaza feature with inlaid bronze nozzle grid, sculpted arched vertical water-jet plumes (translucent warm-tinted amber uplight), low curved cantera seating wall, bronze directional heritage plaque pylon, and integrated planter corners.",
+      "requiredParts": [
+        "PlazaTapatia_Root",
+        "Inlaid_Cantera_Nozzle_Deck",
+        "Bronze_Nozzle_Array",
+        "Sculpted_Jet_Plumes",
+        "Curved_Seating_Wall",
+        "Heritage_Plaque_Pylon"
+      ],
+      "deliveryDir": "deliveries/P11_fuentes_danzantes_plaza_tapatia",
+      "glbFile": "P11_fuentes_danzantes_plaza_tapatia.glb"
+    },
+    {
+      "id": "P12",
+      "wave": 2,
+      "category": "prop_pbr",
+      "title": "Pack Modular Fachadas Escuela Tapatía / Col. Americana",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.6725,
+      "lon": -103.3645,
+      "catedralOffsetM": [
+        -1767.4,
+        0.0,
+        467.2
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 7500,
+        "max": 32000
+      },
+      "maxFileKb": 3584,
+      "dimensionsM": {
+        "widthX": 24.0,
+        "heightY": 10.5,
+        "depthZ": 8.0
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#E06D3E",
+        "#E6B44C",
+        "#D46A7E",
+        "#F2E6D4",
+        "#4A3C31",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Luis Barragán & Colonia Americana inspired modular architectural facade trio: sun-drenched ochre, terracotta, and bougainvillea-rose monolithic stucco volumes, deep recessed square clerestory openings, louvered timber shutters, wrought-iron Juliet balconies, and carved stone cornice plinths.",
+      "requiredParts": [
+        "BarraganPack_Root",
+        "Sidewalk_And_Stone_Plinth",
+        "Terracotta_Stucco_Module",
+        "Ochre_Courtyard_Module",
+        "Rose_Balcony_Module",
+        "Timber_Shutters_And_Ironwork"
+      ],
+      "deliveryDir": "deliveries/P12_fachadas_barragan_americana_pack",
+      "glbFile": "P12_fachadas_barragan_americana_pack.glb"
     }
-  ]
+  ],
+  "waves": {
+    "wave1": {
+      "count": 24,
+      "status": "completed"
+    },
+    "wave2": {
+      "count": 24,
+      "status": "available"
+    }
+  },
+  "anonymousDropBox": {
+    "queueUrl": "https://dogsarecoolerthanhumans.com/gta/api/donations/queue",
+    "submitUrl": "https://dogsarecoolerthanhumans.com/gta/api/donations/submit",
+    "submitScript": "scripts/submit_donation.mjs",
+    "powPrefix": "0000",
+    "authRequired": false
+  }
 }

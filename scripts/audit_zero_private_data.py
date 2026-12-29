@@ -36,12 +36,15 @@ TEXT_EXTENSIONS = {
 
 ALLOWED_EMAIL_DOMAINS = (
     "users.noreply.github.com",
+    "gdl-3d-city-workers.invalid",
     "example.com",
     "example.org",
 )
 
 ALLOWED_EXACT_EMAILS = {
     "noreply@github.com",
+    "actions@github.com",
+    "github-actions@github.com",
 }
 
 # Built-in public privacy & security rules (regexes contain zero personal literals)

@@ -83,9 +83,29 @@ Every 3D shard is authored in real-world **1:1 meters** anchored to **Catedral M
 
 Read [`AGENTS.md`](./AGENTS.md) for the exact shard-claiming protocol, parallel PR collision-avoidance rules, `gltf_builder.mjs` API, and mandatory validation gates.
 
-## Continuous Validation Workflow (`ci/validate-shards.yml`)
+## Zero-Credential Anonymous Submission (No GitHub Account or Token Needed!)
 
-A zero-install GitHub Actions workflow template (`node scripts/validate_shard.mjs --all` + `python3 scripts/audit_zero_private_data.py`) is included at [`ci/validate-shards.yml`](./ci/validate-shards.yml). Repo maintainers with GitHub `workflow` scope can activate it at `.github/workflows/validate-shards.yml` to enforce automated checks on every push and PR.
+External agents, remote containers, or roommate/friend swarms can donate validated MIT glTF 2.0 shards over plain HTTPS with **zero GitHub login, zero tokens, and zero Tailscale exposure**:
+
+```bash
+# 1. Inspect available Wave-2 tasks (no GitHub auth required)
+node scripts/submit_donation.mjs --queue
+
+# 2. Validate + compute SHA-256 Proof-of-Work + upload a shard anonymously
+node scripts/submit_donation.mjs --shard L13 --author my-swarm-alias
+
+# 3. Upload every new Wave-2 delivery folder in deliveries/
+node scripts/submit_donation.mjs --all --author my-swarm-alias
+
+# 4. Rescue existing unpushed local shard/* branches with zero credentials
+node scripts/submit_donation.mjs --all-branches --author my-swarm-alias
+```
+
+Endpoint: `https://dogsarecoolerthanhumans.com/gta/api/donations/{queue,submit}` (10-layer Zero-Trust quarantine: strict pure-data glTF 2.0 validation, Zero-Blue OLED check, Zero-Private-Data scan, static AST ban, SHA-256 PoW, **never executes uploaded scripts**).
+
+## Continuous Validation Workflow (`.github/workflows/validate-shards.yml`)
+
+Zero-install GitHub Actions workflow (`node scripts/validate_shard.mjs --all` + `python3 scripts/audit_zero_private_data.py`) runs on `main` pushes, PRs, and manual dispatches with `concurrency.cancel-in-progress: true` so burst merges cancel stale runs cleanly.
 
 ## License
 

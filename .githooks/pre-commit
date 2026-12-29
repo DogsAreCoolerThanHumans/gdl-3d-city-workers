@@ -1,0 +1,10 @@
+#!/bin/sh
+set -e
+node scripts/validate_shard.mjs --all
+if command -v python3 >/dev/null 2>&1 && python3 --version >/dev/null 2>&1; then
+  python3 scripts/audit_zero_private_data.py --skip-git
+elif [ -x "$HOME/Documents/Le-IA/Multimedia/Python312/python.exe" ]; then
+  "$HOME/Documents/Le-IA/Multimedia/Python312/python.exe" scripts/audit_zero_private_data.py --skip-git
+elif command -v python >/dev/null 2>&1 && python --version >/dev/null 2>&1; then
+  python scripts/audit_zero_private_data.py --skip-git
+fi

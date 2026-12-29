@@ -1,0 +1,54 @@
+{
+  "id": "I12",
+  "title": "Claustro Barroco Museo Regional de Guadalajara",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I12_claustro_museo_regional_guadalajara.glb",
+  "builderScript": "build_I12.mjs",
+  "lat": 20.67768,
+  "lon": -103.34602,
+  "catedralOffsetM": [
+    153.9,
+    0,
+    -106.3
+  ],
+  "yawDeg": 270,
+  "dimensionsM": {
+    "widthX": 42,
+    "heightY": 16,
+    "depthZ": 42
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "ClaustroRegional_Root",
+    "Vaulted_Ambulatory_Walkways",
+    "Ground_Story_40_Arch_Cloister",
+    "Upper_Story_Balustraded_Arcade",
+    "Sunken_Courtyard_Garden",
+    "Central_Carved_Stone_Fountain",
+    "Courtyard_Orange_Trees",
+    "Archaeological_Pedestal_Displays",
+    "Wrought_Iron_Cloister_Lamps"
+  ],
+  "stats": {
+    "bytes": 2655184,
+    "kb": 2592.95,
+    "vertices": 64906,
+    "triangles": 50010,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -21,
+      0,
+      -21
+    ],
+    "bboxMax": [
+      21,
+      15.7132,
+      21
+    ]
+  }
+}

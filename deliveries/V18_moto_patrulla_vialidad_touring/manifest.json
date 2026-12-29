@@ -1,0 +1,53 @@
+{
+  "id": "V18",
+  "title": "Moto Patrulla Vialidad Jalisco Touring",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V18_moto_patrulla_vialidad_touring.glb",
+  "builderScript": "build_V18.mjs",
+  "lat": 20.6748,
+  "lon": -103.36895,
+  "catedralOffsetM": [
+    -2230,
+    0,
+    212.6
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.05,
+    "heightY": 1.55,
+    "depthZ": 2.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "MotoVialidad_Root",
+    "Chassis_Boxer_Engine_Guards",
+    "Front_Touring_Fairing_Screen",
+    "Spoked_Alloy_Wheels_And_Brakes",
+    "Fuel_Tank_And_Patrol_Saddle",
+    "Dual_Hard_Side_Panniers",
+    "Rear_Radio_Box_And_Light_Mast",
+    "Handlebars_Mirrors_And_Exhaust"
+  ],
+  "stats": {
+    "bytes": 1324676,
+    "kb": 1293.63,
+    "vertices": 30772,
+    "triangles": 30928,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 9,
+    "bboxMin": [
+      -0.518,
+      0,
+      -1.175
+    ],
+    "bboxMax": [
+      0.518,
+      1.545,
+      1.2235
+    ]
+  }
+}

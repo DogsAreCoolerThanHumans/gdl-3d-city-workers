@@ -1,0 +1,55 @@
+{
+  "id": "C02",
+  "title": "Paseo Fray Antonio Alcalde Centro (Rotonda–Catedral)",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C02_paseo_alcalde_centro_catedral.glb",
+  "builderScript": "build_C02.mjs",
+  "lat": 20.6776,
+  "lon": -103.34785,
+  "catedralOffsetM": [
+    -36.4,
+    0,
+    -97.4
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 38,
+    "heightY": 18,
+    "depthZ": 185
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "AlcaldeCentro_Root",
+    "Geometric_Cantera_Paving",
+    "West_Portales_Arcade_Block",
+    "East_Heritage_Facade_Block",
+    "Cafe_Pergola_Terraces",
+    "Flush_Plaza_Fountain_Strip",
+    "Bronze_Sculpture_Plinths",
+    "Double_Arm_Colonial_Lamps",
+    "Planter_Boxes_And_Laurels",
+    "Ceremonial_Stone_Bollards"
+  ],
+  "stats": {
+    "bytes": 4028144,
+    "kb": 3933.73,
+    "vertices": 99361,
+    "triangles": 70918,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -19,
+      0,
+      -92.5
+    ],
+    "bboxMax": [
+      19,
+      17.89,
+      92.5
+    ]
+  }
+}

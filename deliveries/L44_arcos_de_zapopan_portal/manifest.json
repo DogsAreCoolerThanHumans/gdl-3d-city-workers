@@ -1,0 +1,54 @@
+{
+  "id": "L44",
+  "title": "Arcos de Zapopan Portal Monumental",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L44_arcos_de_zapopan_portal.glb",
+  "builderScript": "build_L44.mjs",
+  "lat": 20.72042,
+  "lon": -103.38862,
+  "catedralOffsetM": [
+    -4275,
+    0,
+    -4838.2
+  ],
+  "yawDeg": 135,
+  "dimensionsM": {
+    "widthX": 28,
+    "heightY": 21,
+    "depthZ": 10.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "ArcosZapopan_Root",
+    "Stepped_Cantera_Plinth",
+    "Central_Triumphal_Vault_Arch",
+    "Pedestrian_Side_Portals",
+    "Paired_Corinthian_Pilasters",
+    "Carved_Spandrel_Reliefs",
+    "Crowning_Entablature_And_Crest",
+    "Roof_Balustrade_And_Urns",
+    "Warm_Architectural_Uplights"
+  ],
+  "stats": {
+    "bytes": 2046216,
+    "kb": 1998.26,
+    "vertices": 48404,
+    "triangles": 47456,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -14,
+      0,
+      -5.25
+    ],
+    "bboxMax": [
+      14,
+      20.94,
+      5.25
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "A21",
+  "title": "Ruta 380 Urban Bus with Walkable Interior, Seats & Folding Doors",
+  "category": "articulated",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "A21_ruta380_bus_walkable_interior.glb",
+  "builderScript": "build_A21.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.93,
+    "heightY": 3.26,
+    "depthZ": 11.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "A21_Root",
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1726160,
+    "kb": 1685.7,
+    "vertices": 38041,
+    "triangles": 56734,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.465,
+      0,
+      -5.5638
+    ],
+    "bboxMax": [
+      1.465,
+      3.26,
+      5.64
+    ]
+  }
+}

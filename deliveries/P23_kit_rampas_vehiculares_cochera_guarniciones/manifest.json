@@ -1,0 +1,52 @@
+{
+  "id": "P23",
+  "title": "Kit Rampas Vehiculares Accesos de Cochera y Guarniciones Biseladas",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P23_kit_rampas_vehiculares_cochera_guarniciones.glb",
+  "builderScript": "build_P23.mjs",
+  "lat": 20.67475,
+  "lon": -103.42435,
+  "catedralOffsetM": [
+    -7989.7,
+    0,
+    218.1
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 26,
+    "heightY": 2.2,
+    "depthZ": 12
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "DrivewayAprons_Root",
+    "Banqueta_016m_Threshold_Modules",
+    "Sloped_Driveway_Apron_Ramps",
+    "Flared_Beveled_Curb_Wings",
+    "Galvanized_Trench_Drain_Grates",
+    "Stone_Paver_Commercial_Aprons",
+    "Utility_Meter_Pedestals"
+  ],
+  "stats": {
+    "bytes": 2338720,
+    "kb": 2283.91,
+    "vertices": 59035,
+    "triangles": 33628,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 5,
+    "bboxMin": [
+      -13.84,
+      0,
+      -6
+    ],
+    "bboxMax": [
+      13.84,
+      2.25,
+      6
+    ]
+  }
+}

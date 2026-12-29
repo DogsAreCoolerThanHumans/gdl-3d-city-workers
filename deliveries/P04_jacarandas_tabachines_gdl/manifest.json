@@ -1,0 +1,51 @@
+{
+  "id": "P04",
+  "title": "Jacarandas y Tabachines de Guadalajara",
+  "category": "prop_pbr",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "P04_jacarandas_tabachines_gdl.glb",
+  "builderScript": "build_P04.mjs",
+  "lat": 20.67462,
+  "lon": -103.36885,
+  "catedralOffsetM": [
+    -2219.7,
+    0,
+    232.5
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 18,
+    "heightY": 11.5,
+    "depthZ": 10
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "FloraGDL_Root",
+    "Jacaranda_Trunk_And_Branches",
+    "Jacaranda_Blossom_Canopy_Clusters",
+    "Tabachin_Trunk_And_Umbrella_Branches",
+    "Tabachin_Flame_Blossom_And_Leaves",
+    "Tree_Grate_And_Cantera_Planter"
+  ],
+  "stats": {
+    "bytes": 765472,
+    "kb": 747.53,
+    "vertices": 16831,
+    "triangles": 25028,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 6,
+    "bboxMin": [
+      -12.1652,
+      -0.0219,
+      -6.5506
+    ],
+    "bboxMax": [
+      11.5447,
+      12.3541,
+      7.1256
+    ]
+  }
+}

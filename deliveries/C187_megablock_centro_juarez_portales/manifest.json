@@ -1,0 +1,74 @@
+{
+  "id": "C187",
+  "title": "Megablock Centro Historico — Av. Juarez Portales",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C187_megablock_centro_juarez_portales.glb",
+  "builderScript": "build_C187.mjs",
+  "lat": 20.6752,
+  "lon": -103.3471,
+  "catedralOffsetM": [
+    41.6,
+    0,
+    168.3
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 17.2,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "street_asphalt_markings",
+    "banqueta_016m_ramps",
+    "entrance_main",
+    "entrance_secondary",
+    "hollow_foyer_ground",
+    "buildings_4_facades",
+    "azotea_waterproof_parapets"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Juarez",
+      "side": "+Z",
+      "localX": -6,
+      "localZ": 12,
+      "widthM": 2.4,
+      "heightM": 3.2,
+      "hollowDepthM": 5.5
+    },
+    {
+      "id": "entrance_secondary",
+      "streetName": "Av. Juarez",
+      "side": "+Z",
+      "localX": 8,
+      "localZ": 12,
+      "widthM": 2.2,
+      "heightM": 3,
+      "hollowDepthM": 4.5
+    }
+  ],
+  "stats": {
+    "bytes": 4300856,
+    "kb": 4200.05,
+    "vertices": 97692,
+    "triangles": 127816,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -36.2586,
+      0,
+      -21.742
+    ],
+    "bboxMax": [
+      36.1014,
+      17.469,
+      20.166
+    ]
+  }
+}

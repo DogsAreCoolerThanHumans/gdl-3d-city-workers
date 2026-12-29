@@ -1,0 +1,54 @@
+{
+  "id": "V14",
+  "title": "Autobomba Escala Telescópica Bomberos GDL HD",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "V14_autobomba_escala_bomberos_gdl.glb",
+  "builderScript": "build_V14.mjs",
+  "lat": 20.6629,
+  "lon": -103.3479,
+  "catedralOffsetM": [
+    -41.6,
+    0,
+    1530.1
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.65,
+    "heightY": 3.75,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "AutobombaGDL_Root",
+    "Heavy_Triple_Axle_Chassis",
+    "Crimson_Crew_Cab_And_Grille",
+    "Pump_Panel_And_Shutters",
+    "Hydraulic_Stabilizer_Jacks",
+    "ThreeStage_Lattice_Ladder",
+    "Rescue_Basket_And_Monitor",
+    "Wheels_Tires_And_Fenders",
+    "Amber_Red_Strobe_Lightbar"
+  ],
+  "stats": {
+    "bytes": 1000936,
+    "kb": 977.48,
+    "vertices": 23045,
+    "triangles": 24824,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -1.525,
+      0.0056,
+      -5.558
+    ],
+    "bboxMax": [
+      1.525,
+      3.8817,
+      5.8446
+    ]
+  }
+}

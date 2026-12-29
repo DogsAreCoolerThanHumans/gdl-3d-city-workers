@@ -1,0 +1,54 @@
+{
+  "id": "V21",
+  "title": "Food-Truck Birria y Tortas Ahogadas Deluxe",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "V21_food_truck_birria_tortas_deluxe.glb",
+  "builderScript": "build_V21.mjs",
+  "lat": 20.67315,
+  "lon": -103.3684,
+  "catedralOffsetM": [
+    -2172.9,
+    0,
+    395.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.45,
+    "heightY": 3.2,
+    "depthZ": 6.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "FoodTruckBirria_Root",
+    "StepVan_Chassis_And_Wheels",
+    "Striped_Van_Body_And_Cab",
+    "Hydraulic_Serving_Awning",
+    "FoldDown_Counter_And_Stools",
+    "Interior_Stainless_Kitchen",
+    "Salsa_Cazuelas_And_Hood_Vent",
+    "Rooftop_Illuminated_Sign_Board",
+    "Sidewalk_Menu_And_Lights"
+  ],
+  "stats": {
+    "bytes": 973424,
+    "kb": 950.61,
+    "vertices": 22271,
+    "triangles": 25048,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -1.36,
+      0,
+      -3.49
+    ],
+    "bboxMax": [
+      2.17,
+      3.21,
+      3.49
+    ]
+  }
+}

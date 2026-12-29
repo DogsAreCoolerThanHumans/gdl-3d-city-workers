@@ -1,0 +1,54 @@
+{
+  "id": "P13",
+  "title": "Pack 24 Señalamientos y Nomenclatura Urbana GDL",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P13_pack_24_senalamientos_nomenclatura_gdl.glb",
+  "builderScript": "build_P13.mjs",
+  "lat": 20.67645,
+  "lon": -103.3502,
+  "catedralOffsetM": [
+    -280.7,
+    0,
+    29.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 16,
+    "heightY": 4.8,
+    "depthZ": 12
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "SignagePackGDL_Root",
+    "Calibration_Grid_Base",
+    "Regulatory_Alto_And_Speed_Signs",
+    "Amber_Warning_Diamond_Posts",
+    "Jade_Highway_Directional_Gantry",
+    "Colonial_Street_Name_Plaques",
+    "Ciclovia_And_Transit_Totems",
+    "Heritage_Backlit_Map_Kiosks",
+    "Reflective_Curb_Bollards"
+  ],
+  "stats": {
+    "bytes": 1568704,
+    "kb": 1531.94,
+    "vertices": 36087,
+    "triangles": 41802,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 5,
+    "bboxMin": [
+      -8,
+      0,
+      -6
+    ],
+    "bboxMax": [
+      8,
+      4.739,
+      6
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "A03",
+  "title": "Tráiler Plataforma Sonora Mariachi Festival",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "A03_trailer_plataforma_mariachi_festival.glb",
+  "builderScript": "build_A03.mjs",
+  "lat": 20.67685,
+  "lon": -103.3441,
+  "catedralOffsetM": [
+    353.5,
+    0,
+    -14.4
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 4.8,
+    "heightY": 5.2,
+    "depthZ": 20.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "TrailerMariachi_Root",
+    "LongNose_Tractor_Cab",
+    "Tractor_Tandem_Axles_And_Pipes",
+    "FifthWheel_Stage_Trailer_Bed",
+    "Hydraulic_Folding_Wing_Decks",
+    "Overhead_Aluminum_Light_Truss",
+    "Dual_LineArray_Sound_Towers",
+    "Stage_Stairs_And_Guardrails",
+    "Festive_Banner_And_Spotlights"
+  ],
+  "stats": {
+    "bytes": 1615996,
+    "kb": 1578.12,
+    "vertices": 38809,
+    "triangles": 32276,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 9,
+    "bboxMin": [
+      -2.4,
+      0,
+      -10.28
+    ],
+    "bboxMax": [
+      2.4,
+      5.19,
+      10.26
+    ]
+  }
+}

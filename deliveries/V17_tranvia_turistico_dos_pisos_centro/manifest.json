@@ -1,0 +1,54 @@
+{
+  "id": "V17",
+  "title": "Tranvía Turístico Dos Pisos Centro Histórico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V17_tranvia_turistico_dos_pisos_centro.glb",
+  "builderScript": "build_V17.mjs",
+  "lat": 20.67638,
+  "lon": -103.34655,
+  "catedralOffsetM": [
+    98.8,
+    0,
+    37.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 4.1,
+    "depthZ": 10.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "TranviaTuristico_Root",
+    "Chassis_And_Vintage_Wheels",
+    "Lower_Burgundy_Coach_Deck",
+    "Arched_Timber_Windows_And_Doors",
+    "Rear_Spiral_Staircase",
+    "Upper_Open_Sightseeing_Deck",
+    "Slatted_Benches_And_Brass_Rails",
+    "Striped_Sun_Canopy_Roof",
+    "Brass_Headlamps_And_Bell"
+  ],
+  "stats": {
+    "bytes": 1637816,
+    "kb": 1599.43,
+    "vertices": 39361,
+    "triangles": 32648,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -1.32,
+      0,
+      -5.39
+    ],
+    "bboxMax": [
+      1.32,
+      4.115,
+      5.4615
+    ]
+  }
+}

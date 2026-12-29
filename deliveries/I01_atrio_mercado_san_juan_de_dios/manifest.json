@@ -1,0 +1,54 @@
+{
+  "id": "I01",
+  "title": "Atrio Mercado Libertad San Juan de Dios Interior",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "I01_atrio_mercado_san_juan_de_dios.glb",
+  "builderScript": "build_I01.mjs",
+  "lat": 20.67542,
+  "lon": -103.34048,
+  "catedralOffsetM": [
+    729.8,
+    0,
+    143.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 16,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "AtrioSanJuan_Root",
+    "Terrazzo_Market_Floor",
+    "Parabolic_Concrete_Shell_Roof",
+    "Helical_Mezzanine_Ramps",
+    "Upper_Balcony_Galleries",
+    "Artisan_And_Fonda_Stalls",
+    "Concrete_Celosia_Screens",
+    "Central_Courtyard_Fountain",
+    "Hanging_Warm_Market_Lamps"
+  ],
+  "stats": {
+    "bytes": 2179488,
+    "kb": 2128.41,
+    "vertices": 52269,
+    "triangles": 47300,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -24,
+      0,
+      -24.1787
+    ],
+    "bboxMax": [
+      24,
+      16.39,
+      24.1787
+    ]
+  }
+}

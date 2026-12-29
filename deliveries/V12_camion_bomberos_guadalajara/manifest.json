@@ -1,0 +1,51 @@
+{
+  "id": "V12",
+  "title": "Camión de Bomberos Guadalajara Escala Telescópica",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "roomies-wave2-swarm",
+  "glbFile": "V12_camion_bomberos_guadalajara.glb",
+  "builderScript": "build_V12.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.65,
+    "heightY": 3.6,
+    "depthZ": 10.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Bomberos_Root",
+    "Crimson_Cab_And_Grille",
+    "Equipment_Compartment_Body",
+    "Telescopic_Aerial_Ladder",
+    "Rear_Stabilizer_Outriggers",
+    "Dual_Axle_Wheels"
+  ],
+  "stats": {
+    "bytes": 1043396,
+    "kb": 1018.94,
+    "vertices": 25078,
+    "triangles": 19130,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -1.3316,
+      0,
+      -5.31
+    ],
+    "bboxMax": [
+      1.3316,
+      3.6233,
+      5.33
+    ]
+  }
+}

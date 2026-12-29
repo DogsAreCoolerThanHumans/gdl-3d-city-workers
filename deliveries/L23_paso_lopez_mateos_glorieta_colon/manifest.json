@@ -1,0 +1,51 @@
+{
+  "id": "L23",
+  "title": "Paso a Desnivel Av. López Mateos & Glorieta Colón",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "roomies-wave2-swarm",
+  "glbFile": "L23_paso_lopez_mateos_glorieta_colon.glb",
+  "builderScript": "build_L23.mjs",
+  "lat": 20.6928,
+  "lon": -103.3754,
+  "catedralOffsetM": [
+    -2900.6,
+    0,
+    -1780.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 120,
+    "heightY": 18,
+    "depthZ": 95
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "LopezMateos_Root",
+    "Sunken_Underpass_Walls_And_Deck",
+    "Surface_Roundabout_Overpass",
+    "Central_Monument_Column",
+    "Drainage_Grates_And_Cones",
+    "Overpass_Guardrails_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 1373972,
+    "kb": 1341.77,
+    "vertices": 33887,
+    "triangles": 22188,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -59.2,
+      0,
+      -46.3
+    ],
+    "bboxMax": [
+      59.2,
+      17.88,
+      46.3
+    ]
+  }
+}

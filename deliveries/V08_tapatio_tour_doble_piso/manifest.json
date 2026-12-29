@@ -1,0 +1,51 @@
+{
+  "id": "V08",
+  "title": "Autobús Panorámico Tapatío Tour 2 Pisos",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "roomies-wave2-swarm",
+  "glbFile": "V08_tapatio_tour_doble_piso.glb",
+  "builderScript": "build_V08.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.6,
+    "heightY": 4.15,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "TapatioTour_Root",
+    "Lower_Deck_Chassis_And_Bay",
+    "Upper_Open_Deck_And_Rails",
+    "Touring_Seat_Rows",
+    "Front_Windshield_And_Mirrors",
+    "Wheels_And_Wheel_Arches"
+  ],
+  "stats": {
+    "bytes": 1282948,
+    "kb": 1252.88,
+    "vertices": 31226,
+    "triangles": 22296,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -1.46,
+      0,
+      -5.872
+    ],
+    "bboxMax": [
+      1.46,
+      4.1456,
+      6.065
+    ]
+  }
+}

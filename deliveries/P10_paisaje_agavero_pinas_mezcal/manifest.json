@@ -1,0 +1,51 @@
+{
+  "id": "P10",
+  "title": "Paisaje Agavero y Piñas de Agave Tequilana",
+  "category": "prop_pbr",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "roomies-wave2-swarm",
+  "glbFile": "P10_paisaje_agavero_pinas_mezcal.glb",
+  "builderScript": "build_P10.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 12,
+    "heightY": 2.6,
+    "depthZ": 10
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "AgavePack_Root",
+    "Furrowed_Soil_Bed_And_Wall",
+    "Agave_Rosette_Cluster_6x",
+    "Harvested_Pinas_Stack",
+    "Rustic_Wooden_Harvest_Crate",
+    "Weathered_Field_Marker"
+  ],
+  "stats": {
+    "bytes": 1752080,
+    "kb": 1711.02,
+    "vertices": 44659,
+    "triangles": 21434,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.9,
+      0,
+      -4.9
+    ],
+    "bboxMax": [
+      5.9,
+      2.4703,
+      4.9
+    ]
+  }
+}

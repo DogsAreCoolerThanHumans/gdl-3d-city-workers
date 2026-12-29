@@ -1,0 +1,51 @@
+{
+  "id": "L19",
+  "title": "Andador Independencia Tlaquepaque & Papel Picado",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "roomies-wave2-swarm",
+  "glbFile": "L19_andador_independencia_tlaquepaque.glb",
+  "builderScript": "build_L19.mjs",
+  "lat": 20.6398,
+  "lon": -103.3119,
+  "catedralOffsetM": [
+    3701.2,
+    0,
+    4087.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 28,
+    "heightY": 14,
+    "depthZ": 120
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "AndadorTlaq_Root",
+    "Cobblestone_Pedestrian_Corridor",
+    "Colonial_Facade_West_Row",
+    "Colonial_Facade_East_Row",
+    "Papel_Picado_Overhead_Garlands",
+    "Clay_Planters_And_Benches"
+  ],
+  "stats": {
+    "bytes": 3338392,
+    "kb": 3260.15,
+    "vertices": 84172,
+    "triangles": 47108,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 11,
+    "bboxMin": [
+      -13.97,
+      0,
+      -59.94
+    ],
+    "bboxMax": [
+      13.97,
+      13.69,
+      59.94
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "V11",
+  "title": "Patrulla Pick-Up Doble Cabina Torreta Ámbar/Roja",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "roomies-wave2-swarm",
+  "glbFile": "V11_patrulla_pickup_doble_cabina.glb",
+  "builderScript": "build_V11.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.15,
+    "heightY": 2.25,
+    "depthZ": 5.65
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "PatrullaPickup_Root",
+    "DoubleCab_Chassis_And_Bed",
+    "Front_Push_Bullbar",
+    "Rear_Rollbar_And_BedBox",
+    "Amber_Crimson_Lightbar",
+    "OffRoad_Wheels_And_Steps"
+  ],
+  "stats": {
+    "bytes": 720908,
+    "kb": 704.01,
+    "vertices": 17354,
+    "triangles": 12175,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -1.08,
+      0,
+      -2.85
+    ],
+    "bboxMax": [
+      1.08,
+      2.24,
+      2.8375
+    ]
+  }
+}

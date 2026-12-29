@@ -1,0 +1,52 @@
+{
+  "id": "L18",
+  "title": "Basílica de Nuestra Señora de Zapopan & Plaza",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "roomies-wave2-swarm",
+  "glbFile": "L18_basilica_de_zapopan_plaza.glb",
+  "builderScript": "build_L18.mjs",
+  "lat": 20.7214,
+  "lon": -103.3917,
+  "catedralOffsetM": [
+    -4595.3,
+    0,
+    -4946.7
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 92,
+    "heightY": 48,
+    "depthZ": 74
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "BasilicaZapopan_Root",
+    "Atrium_Plinth_And_Steps",
+    "Baroque_Tiered_Main_Portal",
+    "Twin_Belfry_Towers",
+    "Central_Talavera_Cupola",
+    "Convent_Cloister_Wings",
+    "Atrium_Archway_And_Cross"
+  ],
+  "stats": {
+    "bytes": 2525424,
+    "kb": 2466.23,
+    "vertices": 60704,
+    "triangles": 51936,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 8,
+    "bboxMin": [
+      -43,
+      0,
+      -37.2
+    ],
+    "bboxMax": [
+      43,
+      47.2803,
+      35.2
+    ]
+  }
+}

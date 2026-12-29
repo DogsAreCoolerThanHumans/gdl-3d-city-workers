@@ -1,0 +1,52 @@
+{
+  "id": "L13",
+  "title": "Plaza Galerías Gran Atrio & Domo Comercial",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "roomies-wave2-swarm",
+  "glbFile": "L13_plaza_galerias_gran_atrio_hd.glb",
+  "builderScript": "build_L13.mjs",
+  "lat": 20.6788,
+  "lon": -103.4316,
+  "catedralOffsetM": [
+    -8743.5,
+    0,
+    -230.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 140,
+    "heightY": 26,
+    "depthZ": 110
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "GaleriasAtrio_Root",
+    "Exterior_Plinth_And_Plaza",
+    "Curved_Skylight_Rib_Dome",
+    "Mezzanine_Galleries_And_Rails",
+    "Main_Portico_Facade",
+    "Central_Atrium_Fountain_Court",
+    "Entrance_Sign_Pylon"
+  ],
+  "stats": {
+    "bytes": 2588480,
+    "kb": 2527.81,
+    "vertices": 62066,
+    "triangles": 53124,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 12,
+    "bboxMin": [
+      -68,
+      0,
+      -52
+    ],
+    "bboxMax": [
+      68,
+      25.81,
+      52.1726
+    ]
+  }
+}

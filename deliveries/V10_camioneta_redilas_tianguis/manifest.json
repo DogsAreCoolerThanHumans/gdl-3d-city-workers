@@ -1,0 +1,51 @@
+{
+  "id": "V10",
+  "title": "Camioneta de Redilas Tianguis con Fruta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "roomies-wave2-swarm",
+  "glbFile": "V10_camioneta_redilas_tianguis.glb",
+  "builderScript": "build_V10.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.15,
+    "heightY": 2.65,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "RedilasTruck_Root",
+    "Pickup_Cab_And_Hood",
+    "Timber_Redilas_Bed_Rails",
+    "Fruit_Crates_And_Cargo",
+    "Awning_Tarp_Frame",
+    "Heavy_Duty_Wheels"
+  ],
+  "stats": {
+    "bytes": 1172040,
+    "kb": 1144.57,
+    "vertices": 28515,
+    "triangles": 21045,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 11,
+    "bboxMin": [
+      -1.0764,
+      0,
+      -2.7025
+    ],
+    "bboxMax": [
+      1.0764,
+      2.6492,
+      2.758
+    ]
+  }
+}

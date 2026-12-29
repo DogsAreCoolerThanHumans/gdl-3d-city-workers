@@ -1,0 +1,51 @@
+{
+  "id": "V07",
+  "title": "Tren Ligero SITEUR Línea 1 Clásico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "roomies-wave2-swarm",
+  "glbFile": "V07_tren_ligero_linea1_rojo.glb",
+  "builderScript": "build_V07.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.75,
+    "heightY": 3.85,
+    "depthZ": 29
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "TrenL1_Root",
+    "Car_Front_Cab_And_Body",
+    "Car_Rear_Body_And_Cab",
+    "Articulated_Gangway_Bellows",
+    "Rooftop_Pantograph_And_HVAC",
+    "Bogie_Trucks_And_Wheels"
+  ],
+  "stats": {
+    "bytes": 1403044,
+    "kb": 1370.16,
+    "vertices": 34248,
+    "triangles": 24616,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -1.405,
+      0,
+      -14.53
+    ],
+    "bboxMax": [
+      1.405,
+      4.053,
+      14.53
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "L28",
+  "title": "Panteón de Belén Mausoleo Central Neoclásico",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L28_panteon_de_belen_mausoleo.glb",
+  "builderScript": "build_L28.mjs",
+  "lat": 20.68812,
+  "lon": -103.34525,
+  "catedralOffsetM": [
+    233.9,
+    0,
+    -1262.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 92,
+    "heightY": 26,
+    "depthZ": 78
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "PanteonBelen_Root",
+    "Cemetery_Stone_Walkways",
+    "Central_Mausoleum_Chapel",
+    "Stepped_Pyramid_Roof_Cross",
+    "Perimeter_Arched_Niche_Galleries",
+    "Triumphal_Entry_Arch_Gate",
+    "Historic_Stone_Cenotaphs",
+    "Cypress_And_Laurel_Groves",
+    "Wrought_Iron_Gate_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 2464736,
+    "kb": 2406.97,
+    "vertices": 59735,
+    "triangles": 50072,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 5,
+    "bboxMin": [
+      -46,
+      0,
+      -39
+    ],
+    "bboxMax": [
+      46,
+      25.68,
+      39
+    ]
+  }
+}

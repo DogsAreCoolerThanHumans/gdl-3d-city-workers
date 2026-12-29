@@ -1,0 +1,54 @@
+{
+  "id": "P17",
+  "title": "Pack Tianguis Cultural Toldos y Módulos",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P17_pack_tianguis_cultural_toldos_modulos.glb",
+  "builderScript": "build_P17.mjs",
+  "lat": 20.6618,
+  "lon": -103.3498,
+  "catedralOffsetM": [
+    -239.1,
+    0,
+    1651.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 22,
+    "heightY": 3.8,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "TianguisCultural_Root",
+    "Paved_Market_Grid_Base",
+    "Tubular_Steel_Booth_Frames_6x",
+    "Warm_Canvas_Tarp_Canopies",
+    "Vinyl_And_Print_Display_Racks",
+    "Handicraft_And_Textile_Tables",
+    "Acoustic_Busker_Gear_Corner",
+    "Folding_Stools_And_Crates",
+    "Festoon_Warm_Bulb_Garlands"
+  ],
+  "stats": {
+    "bytes": 1984360,
+    "kb": 1937.85,
+    "vertices": 45697,
+    "triangles": 53380,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -11,
+      0,
+      -7
+    ],
+    "bboxMax": [
+      11,
+      3.775,
+      7
+    ]
+  }
+}

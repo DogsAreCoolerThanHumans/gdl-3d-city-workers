@@ -1,0 +1,53 @@
+{
+  "id": "V19",
+  "title": "Camión Repartidor Agave y Cerveza Tapatío",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V19_camion_repartidor_agave_cerveza.glb",
+  "builderScript": "build_V19.mjs",
+  "lat": 20.67255,
+  "lon": -103.3578,
+  "catedralOffsetM": [
+    -1070.8,
+    0,
+    461.7
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 8.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "CamionRepartidor_Root",
+    "Truck_Chassis_And_Dual_Wheels",
+    "CabOver_Tilt_Cab_And_Grille",
+    "Eight_Bay_Beverage_Body",
+    "Stacked_Crates_And_Kegs_Cargo",
+    "Rollup_Shutters_And_Catwalk",
+    "Rear_Dolly_Rack_And_Bumper",
+    "Mirrors_Exhaust_And_Lights"
+  ],
+  "stats": {
+    "bytes": 1829380,
+    "kb": 1786.5,
+    "vertices": 44482,
+    "triangles": 33602,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 12,
+    "bboxMin": [
+      -1.2675,
+      0,
+      -4.298
+    ],
+    "bboxMax": [
+      1.2675,
+      3.2356,
+      4.3
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "C22",
+  "title": "Av. Guadalupe Corredor Arbolado Chapalita–Patria",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C22_av_guadalupe_corridor_chapalita.glb",
+  "builderScript": "build_C22.mjs",
+  "lat": 20.6651,
+  "lon": -103.4048,
+  "catedralOffsetM": [
+    -5957.2,
+    0,
+    1286.5
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 38,
+    "heightY": 15,
+    "depthZ": 175
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "AvGuadalupe_Root",
+    "Four_Lane_Arterial_Deck",
+    "Planted_Tree_Median",
+    "North_Neighborhood_Plaza_Row",
+    "South_Brick_Retail_Row",
+    "Laurel_And_Primavera_Trees",
+    "Transit_Parabus_Shelters",
+    "Sidewalk_Planter_Curbs",
+    "Arterial_Amber_Lamps"
+  ],
+  "stats": {
+    "bytes": 2490772,
+    "kb": 2432.39,
+    "vertices": 59325,
+    "triangles": 56426,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -19,
+      0,
+      -87.5
+    ],
+    "bboxMax": [
+      19,
+      14.64,
+      87.5
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "C03",
+  "title": "Paseo Fray Antonio Alcalde Sur (Dos Templos–San Francisco)",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C03_paseo_alcalde_sur_dos_templos.glb",
+  "builderScript": "build_C03.mjs",
+  "lat": 20.6722,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    500.4
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 36,
+    "heightY": 16.5,
+    "depthZ": 175
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "AlcaldeSur_Root",
+    "Basalt_And_Cantera_Deck",
+    "East_Baroque_Facade_Row",
+    "West_Ochre_Portales_Row",
+    "Book_Kiosk_Pavilions",
+    "Tabachin_Shade_Allee",
+    "Colonial_Wayfinding_Totems",
+    "Wrought_Iron_Benches",
+    "Stone_Drainage_Channels"
+  ],
+  "stats": {
+    "bytes": 2595872,
+    "kb": 2535.03,
+    "vertices": 62242,
+    "triangles": 57188,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 5,
+    "bboxMin": [
+      -18.75,
+      0,
+      -87
+    ],
+    "bboxMax": [
+      18.75,
+      14.88,
+      87.63
+    ]
+  }
+}

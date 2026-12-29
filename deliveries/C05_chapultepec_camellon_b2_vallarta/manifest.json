@@ -1,0 +1,54 @@
+{
+  "id": "C05",
+  "title": "Av. Chapultepec Sur Camellón Cultural Bloque 2 (Vallarta–La Paz)",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C05_chapultepec_camellon_b2_vallarta.glb",
+  "builderScript": "build_C05.mjs",
+  "lat": 20.6736,
+  "lon": -103.3685,
+  "catedralOffsetM": [
+    -2183.3,
+    0,
+    345.4
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 34,
+    "heightY": 15,
+    "depthZ": 155
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "ChapuB2_Root",
+    "Avenue_Roadways_And_Crosswalks",
+    "Stepped_Median_Fountain",
+    "Artisan_Bookstall_Row",
+    "West_Mansion_Gallery_Row",
+    "East_Bistro_Pergola_Row",
+    "Jacaranda_And_Ficus_Trees",
+    "Warm_Uplight_Bollards",
+    "Cultural_Kiosk_Stage"
+  ],
+  "stats": {
+    "bytes": 2069028,
+    "kb": 2020.54,
+    "vertices": 48742,
+    "triangles": 49958,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -17.68,
+      0,
+      -77
+    ],
+    "bboxMax": [
+      17.68,
+      14.46,
+      81.4843
+    ]
+  }
+}

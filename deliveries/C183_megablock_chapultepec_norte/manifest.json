@@ -1,0 +1,76 @@
+{
+  "id": "C183",
+  "title": "Megablock Av. Chapultepec Norte â€” Cultural CamellÃ³n",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C183_megablock_chapultepec_norte.glb",
+  "builderScript": "build_C183.mjs",
+  "lat": 20.6768,
+  "lon": -103.3692,
+  "catedralOffsetM": [
+    -2256,
+    0,
+    -8.9
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 57,
+    "heightY": 24.4,
+    "depthZ": 49.74
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C183_Root",
+    "street_asphalt_markings",
+    "banqueta_016m_ramps",
+    "entrance_main",
+    "entrance_secondary",
+    "hollow_foyer_ground",
+    "buildings_4_facades",
+    "azotea_waterproof_parapets"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Chapultepec",
+      "side": "+Z",
+      "localX": -6,
+      "localZ": 12,
+      "widthM": 2.4,
+      "heightM": 3.2,
+      "hollowDepthM": 5.5
+    },
+    {
+      "id": "entrance_secondary",
+      "streetName": "Av. Chapultepec",
+      "side": "+Z",
+      "localX": 8,
+      "localZ": 12,
+      "widthM": 2.2,
+      "heightM": 3,
+      "hollowDepthM": 4.5
+    }
+  ],
+  "stats": {
+    "bytes": 4465088,
+    "kb": 4360.44,
+    "vertices": 101049,
+    "triangles": 133424,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 8,
+    "bboxMin": [
+      -28.5,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      28.5,
+      24.4,
+      27.7438
+    ]
+  }
+}

@@ -28,12 +28,12 @@
     "jade": "#2D6A4F"
   },
   "summary": {
-    "totalShards": 24,
-    "totalTriangles": 474350,
-    "totalVertices": 561530,
-    "totalNodes": 167,
-    "totalBytes": 23384936,
-    "totalMb": 22.3
+    "totalShards": 48,
+    "totalTriangles": 1001925,
+    "totalVertices": 1236687,
+    "totalNodes": 316,
+    "totalBytes": 51290492,
+    "totalMb": 48.91
   },
   "shards": [
     {
@@ -1256,6 +1256,1211 @@
           3.35,
           2.82,
           2.05
+        ]
+      }
+    },
+    {
+      "id": "L13",
+      "title": "Plaza Galerías Gran Atrio & Domo Comercial",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L13_plaza_galerias_gran_atrio_hd/L13_plaza_galerias_gran_atrio_hd.glb",
+      "manifestPath": "deliveries/L13_plaza_galerias_gran_atrio_hd/manifest.json",
+      "builderScript": "deliveries/L13_plaza_galerias_gran_atrio_hd/build_L13.mjs",
+      "lat": 20.6788,
+      "lon": -103.4316,
+      "catedralOffsetM": [
+        -8743.5,
+        0,
+        -230.3
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 140,
+        "heightY": 26,
+        "depthZ": 110
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "GaleriasAtrio_Root",
+        "Exterior_Plinth_And_Plaza",
+        "Curved_Skylight_Rib_Dome",
+        "Mezzanine_Galleries_And_Rails",
+        "Main_Portico_Facade",
+        "Central_Atrium_Fountain_Court",
+        "Entrance_Sign_Pylon"
+      ],
+      "stats": {
+        "bytes": 2588480,
+        "kb": 2527.81,
+        "vertices": 62066,
+        "triangles": 53124,
+        "nodes": 7,
+        "meshes": 6,
+        "materials": 12,
+        "bboxMin": [
+          -68,
+          0,
+          -52
+        ],
+        "bboxMax": [
+          68,
+          25.81,
+          52.1726
+        ]
+      }
+    },
+    {
+      "id": "L14",
+      "title": "Paseo Andares VIP & Torres Corporativas",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L14_paseo_andares_vip_torres/L14_paseo_andares_vip_torres.glb",
+      "manifestPath": "deliveries/L14_paseo_andares_vip_torres/manifest.json",
+      "builderScript": "deliveries/L14_paseo_andares_vip_torres/build_L14.mjs",
+      "lat": 20.7105,
+      "lon": -103.4125,
+      "catedralOffsetM": [
+        -6757.7,
+        0,
+        -3740
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 150,
+        "heightY": 112,
+        "depthZ": 120
+      },
+      "uiAccentHex": "#D8914E",
+      "parts": [
+        "Andares_Root",
+        "Stepped_Promenade_Base",
+        "Tower_North_Cantilevered",
+        "Tower_South_Curtain_Fins",
+        "Luxury_Retail_Arcades",
+        "Timber_Pergola_Canopies",
+        "Reflecting_Pool_Plaza"
+      ],
+      "stats": {
+        "bytes": 1140420,
+        "kb": 1113.69,
+        "vertices": 26803,
+        "triangles": 25836,
+        "nodes": 7,
+        "meshes": 6,
+        "materials": 7,
+        "bboxMin": [
+          -74,
+          0,
+          -59
+        ],
+        "bboxMax": [
+          74,
+          111.325,
+          59
+        ]
+      }
+    },
+    {
+      "id": "L15",
+      "title": "Camellón Cultural Av. Chapultepec Completo",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L15_camellon_chapultepec_cultural/L15_camellon_chapultepec_cultural.glb",
+      "manifestPath": "deliveries/L15_camellon_chapultepec_cultural/manifest.json",
+      "builderScript": "deliveries/L15_camellon_chapultepec_cultural/build_L15.mjs",
+      "lat": 20.6742,
+      "lon": -103.3685,
+      "catedralOffsetM": [
+        -2183.3,
+        0,
+        279
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 26,
+        "heightY": 12,
+        "depthZ": 160
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "Chapultepec_Root",
+        "Checkered_Median_Deck",
+        "Jacaranda_Tree_Colonnade",
+        "Central_Fountain_Basin",
+        "Book_Stall_And_Pergolas",
+        "Cultural_Lamp_Posts",
+        "Sculpture_Pedestals"
+      ],
+      "stats": {
+        "bytes": 1139844,
+        "kb": 1113.13,
+        "vertices": 26881,
+        "triangles": 26104,
+        "nodes": 7,
+        "meshes": 6,
+        "materials": 7,
+        "bboxMin": [
+          -15.1016,
+          0,
+          -88.8
+        ],
+        "bboxMax": [
+          15.1095,
+          10.488,
+          88.8
+        ]
+      }
+    },
+    {
+      "id": "L16",
+      "title": "Glorieta Niños Héroes / Chapultepec Sur",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L16_glorieta_ninos_heroes_chapu/L16_glorieta_ninos_heroes_chapu.glb",
+      "manifestPath": "deliveries/L16_glorieta_ninos_heroes_chapu/manifest.json",
+      "builderScript": "deliveries/L16_glorieta_ninos_heroes_chapu/build_L16.mjs",
+      "lat": 20.6669,
+      "lon": -103.3686,
+      "catedralOffsetM": [
+        -2193.7,
+        0,
+        1087.2
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 62,
+        "heightY": 42,
+        "depthZ": 62
+      },
+      "uiAccentHex": "#D8914E",
+      "parts": [
+        "NinosHeroes_Root",
+        "Roundabout_Curb_And_Lawn",
+        "Stepped_Stone_Podium",
+        "Tall_Fluted_Obelisk_Shaft",
+        "Bronze_Crest_And_Reliefs",
+        "Radial_Walkways_And_Bollards"
+      ],
+      "stats": {
+        "bytes": 667888,
+        "kb": 652.23,
+        "vertices": 15662,
+        "triangles": 15924,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 6,
+        "bboxMin": [
+          -30.8,
+          0,
+          -30.8
+        ],
+        "bboxMax": [
+          30.8,
+          42.27,
+          30.8
+        ]
+      }
+    },
+    {
+      "id": "L17",
+      "title": "Arcos del Milenio Escultura Monumental",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L17_arcos_del_milenio_monumental/L17_arcos_del_milenio_monumental.glb",
+      "manifestPath": "deliveries/L17_arcos_del_milenio_monumental/manifest.json",
+      "builderScript": "deliveries/L17_arcos_del_milenio_monumental/build_L17.mjs",
+      "lat": 20.6542,
+      "lon": -103.3924,
+      "catedralOffsetM": [
+        -4668,
+        0,
+        2493.3
+      ],
+      "yawDeg": 22,
+      "dimensionsM": {
+        "widthX": 78,
+        "heightY": 52,
+        "depthZ": 58
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "ArcosMilenio_Root",
+        "Landscaped_Triangular_Plinth",
+        "Primary_Soaring_Arch_Pair",
+        "Secondary_Interlocking_Arches",
+        "Faceted_Steel_Gusset_Base",
+        "Plaza_Uplights_And_Curbs"
+      ],
+      "stats": {
+        "bytes": 817772,
+        "kb": 798.61,
+        "vertices": 19540,
+        "triangles": 17365,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 5,
+        "bboxMin": [
+          -38.025,
+          0,
+          -37.8
+        ],
+        "bboxMax": [
+          38.025,
+          52.7,
+          28.025
+        ]
+      }
+    },
+    {
+      "id": "L18",
+      "title": "Basílica de Nuestra Señora de Zapopan & Plaza",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L18_basilica_de_zapopan_plaza/L18_basilica_de_zapopan_plaza.glb",
+      "manifestPath": "deliveries/L18_basilica_de_zapopan_plaza/manifest.json",
+      "builderScript": "deliveries/L18_basilica_de_zapopan_plaza/build_L18.mjs",
+      "lat": 20.7214,
+      "lon": -103.3917,
+      "catedralOffsetM": [
+        -4595.3,
+        0,
+        -4946.7
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 92,
+        "heightY": 48,
+        "depthZ": 74
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "BasilicaZapopan_Root",
+        "Atrium_Plinth_And_Steps",
+        "Baroque_Tiered_Main_Portal",
+        "Twin_Belfry_Towers",
+        "Central_Talavera_Cupola",
+        "Convent_Cloister_Wings",
+        "Atrium_Archway_And_Cross"
+      ],
+      "stats": {
+        "bytes": 2525424,
+        "kb": 2466.23,
+        "vertices": 60704,
+        "triangles": 51936,
+        "nodes": 7,
+        "meshes": 6,
+        "materials": 8,
+        "bboxMin": [
+          -43,
+          0,
+          -37.2
+        ],
+        "bboxMax": [
+          43,
+          47.2803,
+          35.2
+        ]
+      }
+    },
+    {
+      "id": "L19",
+      "title": "Andador Independencia Tlaquepaque & Papel Picado",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L19_andador_independencia_tlaquepaque/L19_andador_independencia_tlaquepaque.glb",
+      "manifestPath": "deliveries/L19_andador_independencia_tlaquepaque/manifest.json",
+      "builderScript": "deliveries/L19_andador_independencia_tlaquepaque/build_L19.mjs",
+      "lat": 20.6398,
+      "lon": -103.3119,
+      "catedralOffsetM": [
+        3701.2,
+        0,
+        4087.6
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 28,
+        "heightY": 14,
+        "depthZ": 120
+      },
+      "uiAccentHex": "#FFB74D",
+      "parts": [
+        "AndadorTlaq_Root",
+        "Cobblestone_Pedestrian_Corridor",
+        "Colonial_Facade_West_Row",
+        "Colonial_Facade_East_Row",
+        "Papel_Picado_Overhead_Garlands",
+        "Clay_Planters_And_Benches"
+      ],
+      "stats": {
+        "bytes": 3338392,
+        "kb": 3260.15,
+        "vertices": 84172,
+        "triangles": 47108,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 11,
+        "bboxMin": [
+          -13.97,
+          0,
+          -59.94
+        ],
+        "bboxMax": [
+          13.97,
+          13.69,
+          59.94
+        ]
+      }
+    },
+    {
+      "id": "L20",
+      "title": "Estadio Akron Volcán Esférico",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L20_estadio_akron_volcan_hd/L20_estadio_akron_volcan_hd.glb",
+      "manifestPath": "deliveries/L20_estadio_akron_volcan_hd/manifest.json",
+      "builderScript": "deliveries/L20_estadio_akron_volcan_hd/build_L20.mjs",
+      "lat": 20.6817,
+      "lon": -103.4626,
+      "catedralOffsetM": [
+        -11966.4,
+        0,
+        -551.4
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 195,
+        "heightY": 48,
+        "depthZ": 195
+      },
+      "uiAccentHex": "#2D6A4F",
+      "parts": [
+        "EstadioAkron_Root",
+        "Green_Volcano_Berm_Shell",
+        "White_Cloud_Tensile_Roof",
+        "Interior_Oval_Seating_Bowl",
+        "Pitch_And_Track_Base",
+        "Approach_Concourse_Stairs"
+      ],
+      "stats": {
+        "bytes": 1963616,
+        "kb": 1917.59,
+        "vertices": 48206,
+        "triangles": 34160,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 12,
+        "bboxMin": [
+          -96.94,
+          0,
+          -93.34
+        ],
+        "bboxMax": [
+          96.94,
+          46.9714,
+          93.34
+        ]
+      }
+    },
+    {
+      "id": "L21",
+      "title": "Plaza de la Liberación & Fuentes Dos Copas",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L21_plaza_liberacion_dos_copas/L21_plaza_liberacion_dos_copas.glb",
+      "manifestPath": "deliveries/L21_plaza_liberacion_dos_copas/manifest.json",
+      "builderScript": "deliveries/L21_plaza_liberacion_dos_copas/build_L21.mjs",
+      "lat": 20.6768,
+      "lon": -103.3458,
+      "catedralOffsetM": [
+        176.7,
+        0,
+        -8.9
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 125,
+        "heightY": 12,
+        "depthZ": 82
+      },
+      "uiAccentHex": "#D8914E",
+      "parts": [
+        "Liberacion_Root",
+        "Cantera_Geometric_Plaza_Deck",
+        "Fountain_West_Copa",
+        "Fountain_East_Copa",
+        "Flagstaff_Monument_Base",
+        "Laurel_Planters_And_Lamps"
+      ],
+      "stats": {
+        "bytes": 803564,
+        "kb": 784.73,
+        "vertices": 18903,
+        "triangles": 18256,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 6,
+        "bboxMin": [
+          -62,
+          0,
+          -40
+        ],
+        "bboxMax": [
+          62,
+          11.95,
+          40
+        ]
+      }
+    },
+    {
+      "id": "L22",
+      "title": "Plaza de Armas & Kiosko Francés Art Nouveau",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L22_plaza_de_armas_kiosko_frances/L22_plaza_de_armas_kiosko_frances.glb",
+      "manifestPath": "deliveries/L22_plaza_de_armas_kiosko_frances/manifest.json",
+      "builderScript": "deliveries/L22_plaza_de_armas_kiosko_frances/build_L22.mjs",
+      "lat": 20.6761,
+      "lon": -103.3474,
+      "catedralOffsetM": [
+        10.4,
+        0,
+        68.6
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 72,
+        "heightY": 16,
+        "depthZ": 72
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "PlazaArmas_Root",
+        "Square_Cantera_And_Gardens",
+        "Kiosko_Marble_Stepped_Base",
+        "Kiosko_ArtNouveau_Iron_Arcade",
+        "Kiosko_Cupola_And_Finial",
+        "Garden_Benches_And_Lamps"
+      ],
+      "stats": {
+        "bytes": 715232,
+        "kb": 698.47,
+        "vertices": 16588,
+        "triangles": 17552,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 6,
+        "bboxMin": [
+          -36,
+          0,
+          -36
+        ],
+        "bboxMax": [
+          36,
+          15.85,
+          36
+        ]
+      }
+    },
+    {
+      "id": "L23",
+      "title": "Paso a Desnivel Av. López Mateos & Glorieta Colón",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L23_paso_lopez_mateos_glorieta_colon/L23_paso_lopez_mateos_glorieta_colon.glb",
+      "manifestPath": "deliveries/L23_paso_lopez_mateos_glorieta_colon/manifest.json",
+      "builderScript": "deliveries/L23_paso_lopez_mateos_glorieta_colon/build_L23.mjs",
+      "lat": 20.6928,
+      "lon": -103.3754,
+      "catedralOffsetM": [
+        -2900.6,
+        0,
+        -1780.3
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 120,
+        "heightY": 18,
+        "depthZ": 95
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "LopezMateos_Root",
+        "Sunken_Underpass_Walls_And_Deck",
+        "Surface_Roundabout_Overpass",
+        "Central_Monument_Column",
+        "Drainage_Grates_And_Cones",
+        "Overpass_Guardrails_And_Lamps"
+      ],
+      "stats": {
+        "bytes": 1373972,
+        "kb": 1341.77,
+        "vertices": 33887,
+        "triangles": 22188,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 10,
+        "bboxMin": [
+          -59.2,
+          0,
+          -46.3
+        ],
+        "bboxMax": [
+          59.2,
+          17.88,
+          46.3
+        ]
+      }
+    },
+    {
+      "id": "L24",
+      "title": "Bosque Los Colomos Jardín Japonés & Acueducto",
+      "category": "landmark",
+      "license": "MIT",
+      "glbPath": "deliveries/L24_colomos_jardin_japones_acueducto/L24_colomos_jardin_japones_acueducto.glb",
+      "manifestPath": "deliveries/L24_colomos_jardin_japones_acueducto/manifest.json",
+      "builderScript": "deliveries/L24_colomos_jardin_japones_acueducto/build_L24.mjs",
+      "lat": 20.7061,
+      "lon": -103.3958,
+      "catedralOffsetM": [
+        -5021.5,
+        0,
+        -3252.8
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 105,
+        "heightY": 18,
+        "depthZ": 88
+      },
+      "uiAccentHex": "#2D6A4F",
+      "parts": [
+        "Colomos_Root",
+        "Pond_Basin_And_Stone_Edges",
+        "Arched_Timber_Footbridge",
+        "Pagoda_Stone_Lanterns_And_Rocks",
+        "Timber_Tea_Pavilion",
+        "Historic_Stone_Aqueduct_Arch",
+        "Pine_And_Bamboo_Groves"
+      ],
+      "stats": {
+        "bytes": 841436,
+        "kb": 821.71,
+        "vertices": 20044,
+        "triangles": 17542,
+        "nodes": 7,
+        "meshes": 6,
+        "materials": 7,
+        "bboxMin": [
+          -52,
+          -0.0608,
+          -43
+        ],
+        "bboxMax": [
+          52,
+          17.7615,
+          43
+        ]
+      }
+    },
+    {
+      "id": "V07",
+      "title": "Tren Ligero SITEUR Línea 1 Clásico",
+      "category": "vehicle",
+      "license": "MIT",
+      "glbPath": "deliveries/V07_tren_ligero_linea1_rojo/V07_tren_ligero_linea1_rojo.glb",
+      "manifestPath": "deliveries/V07_tren_ligero_linea1_rojo/manifest.json",
+      "builderScript": "deliveries/V07_tren_ligero_linea1_rojo/build_V07.mjs",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0,
+        0,
+        0
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 2.75,
+        "heightY": 3.85,
+        "depthZ": 29
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "TrenL1_Root",
+        "Car_Front_Cab_And_Body",
+        "Car_Rear_Body_And_Cab",
+        "Articulated_Gangway_Bellows",
+        "Rooftop_Pantograph_And_HVAC",
+        "Bogie_Trucks_And_Wheels"
+      ],
+      "stats": {
+        "bytes": 1403044,
+        "kb": 1370.16,
+        "vertices": 34248,
+        "triangles": 24616,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 9,
+        "bboxMin": [
+          -1.405,
+          0,
+          -14.53
+        ],
+        "bboxMax": [
+          1.405,
+          4.053,
+          14.53
+        ]
+      }
+    },
+    {
+      "id": "V08",
+      "title": "Autobús Panorámico Tapatío Tour 2 Pisos",
+      "category": "vehicle",
+      "license": "MIT",
+      "glbPath": "deliveries/V08_tapatio_tour_doble_piso/V08_tapatio_tour_doble_piso.glb",
+      "manifestPath": "deliveries/V08_tapatio_tour_doble_piso/manifest.json",
+      "builderScript": "deliveries/V08_tapatio_tour_doble_piso/build_V08.mjs",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0,
+        0,
+        0
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 2.6,
+        "heightY": 4.15,
+        "depthZ": 11.8
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "TapatioTour_Root",
+        "Lower_Deck_Chassis_And_Bay",
+        "Upper_Open_Deck_And_Rails",
+        "Touring_Seat_Rows",
+        "Front_Windshield_And_Mirrors",
+        "Wheels_And_Wheel_Arches"
+      ],
+      "stats": {
+        "bytes": 1282948,
+        "kb": 1252.88,
+        "vertices": 31226,
+        "triangles": 22296,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 10,
+        "bboxMin": [
+          -1.46,
+          0,
+          -5.872
+        ],
+        "bboxMax": [
+          1.46,
+          4.1456,
+          6.065
+        ]
+      }
+    },
+    {
+      "id": "V09",
+      "title": "Moto Repartidor Tapatío con Mochila Térmica",
+      "category": "vehicle",
+      "license": "MIT",
+      "glbPath": "deliveries/V09_moto_repartidor_caja_termica/V09_moto_repartidor_caja_termica.glb",
+      "manifestPath": "deliveries/V09_moto_repartidor_caja_termica/manifest.json",
+      "builderScript": "deliveries/V09_moto_repartidor_caja_termica/build_V09.mjs",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0,
+        0,
+        0
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 0.9,
+        "heightY": 1.55,
+        "depthZ": 2.25
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "MotoDelivery_Root",
+        "Tubular_Frame_And_Tank",
+        "Front_Fork_And_Fairing",
+        "Spoked_Wheels_And_Tires",
+        "Exhaust_And_Seat",
+        "Thermal_Cargo_Delivery_Box"
+      ],
+      "stats": {
+        "bytes": 174588,
+        "kb": 170.5,
+        "vertices": 3703,
+        "triangles": 4528,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 5,
+        "bboxMin": [
+          -0.42,
+          0,
+          -1.0707
+        ],
+        "bboxMax": [
+          0.42,
+          1.5,
+          1.0913
+        ]
+      }
+    },
+    {
+      "id": "V10",
+      "title": "Camioneta de Redilas Tianguis con Fruta",
+      "category": "vehicle",
+      "license": "MIT",
+      "glbPath": "deliveries/V10_camioneta_redilas_tianguis/V10_camioneta_redilas_tianguis.glb",
+      "manifestPath": "deliveries/V10_camioneta_redilas_tianguis/manifest.json",
+      "builderScript": "deliveries/V10_camioneta_redilas_tianguis/build_V10.mjs",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0,
+        0,
+        0
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 2.15,
+        "heightY": 2.65,
+        "depthZ": 5.4
+      },
+      "uiAccentHex": "#D8914E",
+      "parts": [
+        "RedilasTruck_Root",
+        "Pickup_Cab_And_Hood",
+        "Timber_Redilas_Bed_Rails",
+        "Fruit_Crates_And_Cargo",
+        "Awning_Tarp_Frame",
+        "Heavy_Duty_Wheels"
+      ],
+      "stats": {
+        "bytes": 1172040,
+        "kb": 1144.57,
+        "vertices": 28515,
+        "triangles": 21045,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 11,
+        "bboxMin": [
+          -1.0764,
+          0,
+          -2.7025
+        ],
+        "bboxMax": [
+          1.0764,
+          2.6492,
+          2.758
+        ]
+      }
+    },
+    {
+      "id": "V11",
+      "title": "Patrulla Pick-Up Doble Cabina Torreta Ámbar/Roja",
+      "category": "vehicle",
+      "license": "MIT",
+      "glbPath": "deliveries/V11_patrulla_pickup_doble_cabina/V11_patrulla_pickup_doble_cabina.glb",
+      "manifestPath": "deliveries/V11_patrulla_pickup_doble_cabina/manifest.json",
+      "builderScript": "deliveries/V11_patrulla_pickup_doble_cabina/build_V11.mjs",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0,
+        0,
+        0
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 2.15,
+        "heightY": 2.25,
+        "depthZ": 5.65
+      },
+      "uiAccentHex": "#FFB74D",
+      "parts": [
+        "PatrullaPickup_Root",
+        "DoubleCab_Chassis_And_Bed",
+        "Front_Push_Bullbar",
+        "Rear_Rollbar_And_BedBox",
+        "Amber_Crimson_Lightbar",
+        "OffRoad_Wheels_And_Steps"
+      ],
+      "stats": {
+        "bytes": 720908,
+        "kb": 704.01,
+        "vertices": 17354,
+        "triangles": 12175,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 9,
+        "bboxMin": [
+          -1.08,
+          0,
+          -2.85
+        ],
+        "bboxMax": [
+          1.08,
+          2.24,
+          2.8375
+        ]
+      }
+    },
+    {
+      "id": "V12",
+      "title": "Camión de Bomberos Guadalajara Escala Telescópica",
+      "category": "vehicle",
+      "license": "MIT",
+      "glbPath": "deliveries/V12_camion_bomberos_guadalajara/V12_camion_bomberos_guadalajara.glb",
+      "manifestPath": "deliveries/V12_camion_bomberos_guadalajara/manifest.json",
+      "builderScript": "deliveries/V12_camion_bomberos_guadalajara/build_V12.mjs",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0,
+        0,
+        0
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 2.65,
+        "heightY": 3.6,
+        "depthZ": 10.6
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "Bomberos_Root",
+        "Crimson_Cab_And_Grille",
+        "Equipment_Compartment_Body",
+        "Telescopic_Aerial_Ladder",
+        "Rear_Stabilizer_Outriggers",
+        "Dual_Axle_Wheels"
+      ],
+      "stats": {
+        "bytes": 1043396,
+        "kb": 1018.94,
+        "vertices": 25078,
+        "triangles": 19130,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 10,
+        "bboxMin": [
+          -1.3316,
+          0,
+          -5.31
+        ],
+        "bboxMax": [
+          1.3316,
+          3.6233,
+          5.33
+        ]
+      }
+    },
+    {
+      "id": "P07",
+      "title": "Tianguis del Sol Toldos y Puestos Modulares",
+      "category": "prop_pbr",
+      "license": "MIT",
+      "glbPath": "deliveries/P07_tianguis_del_sol_toldos_puestos/P07_tianguis_del_sol_toldos_puestos.glb",
+      "manifestPath": "deliveries/P07_tianguis_del_sol_toldos_puestos/manifest.json",
+      "builderScript": "deliveries/P07_tianguis_del_sol_toldos_puestos/build_P07.mjs",
+      "lat": 20.654,
+      "lon": -103.4045,
+      "catedralOffsetM": [
+        -5926,
+        0,
+        2515.4
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 14,
+        "heightY": 3.4,
+        "depthZ": 8
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "Tianguis_Root",
+        "Steel_Canopy_Frames",
+        "Taut_Warm_Tarp_Roofs",
+        "Folding_Table_Counters",
+        "Produce_Baskets_And_Crates",
+        "Market_Stools_And_Signage"
+      ],
+      "stats": {
+        "bytes": 638112,
+        "kb": 623.16,
+        "vertices": 14919,
+        "triangles": 15180,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 5,
+        "bboxMin": [
+          -6.714,
+          0,
+          -3.5765
+        ],
+        "bboxMax": [
+          6.714,
+          3.2708,
+          3.5765
+        ]
+      }
+    },
+    {
+      "id": "P08",
+      "title": "Estación MiBici con 12 Bicicletas Urbanas",
+      "category": "prop_pbr",
+      "license": "MIT",
+      "glbPath": "deliveries/P08_estacion_mibici_ciclovia_pack/P08_estacion_mibici_ciclovia_pack.glb",
+      "manifestPath": "deliveries/P08_estacion_mibici_ciclovia_pack/manifest.json",
+      "builderScript": "deliveries/P08_estacion_mibici_ciclovia_pack/build_P08.mjs",
+      "lat": 20.6752,
+      "lon": -103.3685,
+      "catedralOffsetM": [
+        -2183.3,
+        0,
+        168.3
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 12.6,
+        "heightY": 2.25,
+        "depthZ": 2.4
+      },
+      "uiAccentHex": "#2D6A4F",
+      "parts": [
+        "MiBici_Root",
+        "Modular_Dock_Base_Rail",
+        "Payment_Kiosk_Totem",
+        "Locking_Dock_Posts_12x",
+        "Urban_Orange_Bikes_Cluster",
+        "Station_Route_Sign"
+      ],
+      "stats": {
+        "bytes": 424864,
+        "kb": 414.91,
+        "vertices": 9634,
+        "triangles": 10536,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 5,
+        "bboxMin": [
+          -6.2,
+          0,
+          -1.01
+        ],
+        "bboxMax": [
+          6.22,
+          2.21,
+          1.2
+        ]
+      }
+    },
+    {
+      "id": "P09",
+      "title": "Puesto de Elotes, Esquites y Jericallas",
+      "category": "prop_pbr",
+      "license": "MIT",
+      "glbPath": "deliveries/P09_carrito_elotes_esquites_jericallas/P09_carrito_elotes_esquites_jericallas.glb",
+      "manifestPath": "deliveries/P09_carrito_elotes_esquites_jericallas/manifest.json",
+      "builderScript": "deliveries/P09_carrito_elotes_esquites_jericallas/build_P09.mjs",
+      "lat": 20.6744,
+      "lon": -103.3682,
+      "catedralOffsetM": [
+        -2152.1,
+        0,
+        256.9
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 3.2,
+        "heightY": 2.55,
+        "depthZ": 1.8
+      },
+      "uiAccentHex": "#FFB74D",
+      "parts": [
+        "ElotesCart_Root",
+        "Steel_Wheeled_Cart_Body",
+        "Awning_Umbrella_Canopy",
+        "Charcoal_Brazier_And_Elotes",
+        "Condiment_Jars_And_Jericallas",
+        "Serving_Stools_And_Lantern"
+      ],
+      "stats": {
+        "bytes": 220152,
+        "kb": 214.99,
+        "vertices": 4908,
+        "triangles": 5026,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 5,
+        "bboxMin": [
+          -1.4855,
+          0,
+          -1.3255
+        ],
+        "bboxMax": [
+          1.45,
+          2.615,
+          1.2455
+        ]
+      }
+    },
+    {
+      "id": "P10",
+      "title": "Paisaje Agavero y Piñas de Agave Tequilana",
+      "category": "prop_pbr",
+      "license": "MIT",
+      "glbPath": "deliveries/P10_paisaje_agavero_pinas_mezcal/P10_paisaje_agavero_pinas_mezcal.glb",
+      "manifestPath": "deliveries/P10_paisaje_agavero_pinas_mezcal/manifest.json",
+      "builderScript": "deliveries/P10_paisaje_agavero_pinas_mezcal/build_P10.mjs",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0,
+        0,
+        0
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 12,
+        "heightY": 2.6,
+        "depthZ": 10
+      },
+      "uiAccentHex": "#2D6A4F",
+      "parts": [
+        "AgavePack_Root",
+        "Furrowed_Soil_Bed_And_Wall",
+        "Agave_Rosette_Cluster_6x",
+        "Harvested_Pinas_Stack",
+        "Rustic_Wooden_Harvest_Crate",
+        "Weathered_Field_Marker"
+      ],
+      "stats": {
+        "bytes": 1752080,
+        "kb": 1711.02,
+        "vertices": 44659,
+        "triangles": 21434,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 9,
+        "bboxMin": [
+          -5.9,
+          0,
+          -4.9
+        ],
+        "bboxMax": [
+          5.9,
+          2.4703,
+          4.9
+        ]
+      }
+    },
+    {
+      "id": "P11",
+      "title": "Fuentes Danzantes e Hito Plaza Tapatía",
+      "category": "prop_pbr",
+      "license": "MIT",
+      "glbPath": "deliveries/P11_fuentes_danzantes_plaza_tapatia/P11_fuentes_danzantes_plaza_tapatia.glb",
+      "manifestPath": "deliveries/P11_fuentes_danzantes_plaza_tapatia/manifest.json",
+      "builderScript": "deliveries/P11_fuentes_danzantes_plaza_tapatia/build_P11.mjs",
+      "lat": 20.677,
+      "lon": -103.3422,
+      "catedralOffsetM": [
+        551,
+        0,
+        -31
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 14,
+        "heightY": 5.2,
+        "depthZ": 10
+      },
+      "uiAccentHex": "#D8914E",
+      "parts": [
+        "PlazaTapatia_Root",
+        "Inlaid_Cantera_Nozzle_Deck",
+        "Bronze_Nozzle_Array",
+        "Sculpted_Jet_Plumes",
+        "Curved_Seating_Wall",
+        "Heritage_Plaque_Pylon"
+      ],
+      "stats": {
+        "bytes": 658932,
+        "kb": 643.49,
+        "vertices": 15670,
+        "triangles": 13976,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 6,
+        "bboxMin": [
+          -6.9,
+          0,
+          -4.9
+        ],
+        "bboxMax": [
+          6.9,
+          5.14,
+          4.9
+        ]
+      }
+    },
+    {
+      "id": "P12",
+      "title": "Pack Modular Fachadas Escuela Tapatía / Col. Americana",
+      "category": "prop_pbr",
+      "license": "MIT",
+      "glbPath": "deliveries/P12_fachadas_barragan_americana_pack/P12_fachadas_barragan_americana_pack.glb",
+      "manifestPath": "deliveries/P12_fachadas_barragan_americana_pack/manifest.json",
+      "builderScript": "deliveries/P12_fachadas_barragan_americana_pack/build_P12.mjs",
+      "lat": 20.6725,
+      "lon": -103.3645,
+      "catedralOffsetM": [
+        -1767.4,
+        0,
+        467.2
+      ],
+      "yawDeg": 0,
+      "dimensionsM": {
+        "widthX": 24,
+        "heightY": 10.5,
+        "depthZ": 8
+      },
+      "uiAccentHex": "#FF6B00",
+      "parts": [
+        "BarraganPack_Root",
+        "Sidewalk_And_Stone_Plinth",
+        "Terracotta_Stucco_Module",
+        "Ochre_Courtyard_Module",
+        "Rose_Balcony_Module",
+        "Timber_Shutters_And_Ironwork"
+      ],
+      "stats": {
+        "bytes": 498452,
+        "kb": 486.77,
+        "vertices": 11787,
+        "triangles": 10538,
+        "nodes": 6,
+        "meshes": 5,
+        "materials": 6,
+        "bboxMin": [
+          -11.9,
+          0,
+          -3.9
+        ],
+        "bboxMax": [
+          11.9,
+          10.475,
+          3.9
         ]
       }
     }

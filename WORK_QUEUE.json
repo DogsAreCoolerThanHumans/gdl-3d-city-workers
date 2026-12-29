@@ -14,20 +14,20 @@
       "lat": 20.67672,
       "lon": -103.3475,
       "catedralOffsetM": [
-        0.0,
-        0.0,
-        0.0
+        0,
+        0,
+        0
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 18000,
         "max": 65000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 78.0,
-        "heightY": 66.0,
-        "depthZ": 54.0
+        "widthX": 78,
+        "heightY": 66,
+        "depthZ": 54
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -63,19 +63,19 @@
       "lon": -103.3446,
       "catedralOffsetM": [
         301.5,
-        0.0,
+        0,
         -35.4
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 16000,
         "max": 58000
       },
       "maxFileKb": 5600,
       "dimensionsM": {
-        "widthX": 46.0,
+        "widthX": 46,
         "heightY": 24.5,
-        "depthZ": 94.0
+        "depthZ": 94
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -111,19 +111,19 @@
       "lon": -103.33768,
       "catedralOffsetM": [
         1020.9,
-        0.0,
+        0,
         -37.6
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 18000,
         "max": 64000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 146.0,
-        "heightY": 33.0,
-        "depthZ": 106.0
+        "widthX": 146,
+        "heightY": 33,
+        "depthZ": 106
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -159,19 +159,19 @@
       "lon": -103.3592,
       "catedralOffsetM": [
         -1216.4,
-        0.0,
+        0,
         106.3
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 18000,
         "max": 65000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 44.0,
-        "heightY": 55.0,
-        "depthZ": 76.0
+        "widthX": 44,
+        "heightY": 55,
+        "depthZ": 76
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -207,19 +207,19 @@
       "lon": -103.38742,
       "catedralOffsetM": [
         -4150.3,
-        0.0,
+        0,
         255.8
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 14000,
         "max": 52000
       },
       "maxFileKb": 5120,
       "dimensionsM": {
-        "widthX": 74.0,
+        "widthX": 74,
         "heightY": 18.5,
-        "depthZ": 74.0
+        "depthZ": 74
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -255,18 +255,18 @@
       "lon": -103.3849,
       "catedralOffsetM": [
         -3888.3,
-        0.0,
-        248.0
+        0,
+        248
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 10000,
         "max": 42000
       },
       "maxFileKb": 4096,
       "dimensionsM": {
-        "widthX": 26.0,
-        "heightY": 15.0,
+        "widthX": 26,
+        "heightY": 15,
         "depthZ": 9.5
       },
       "uiAccentHex": "#D8914E",
@@ -302,10 +302,10 @@
       "lon": -103.39355,
       "catedralOffsetM": [
         -4787.6,
-        0.0,
+        0,
         1325.3
       ],
-      "yawDeg": 15.0,
+      "yawDeg": 15,
       "allowElevatedGroundY": true,
       "targetTris": {
         "min": 14000,
@@ -313,9 +313,9 @@
       },
       "maxFileKb": 5120,
       "dimensionsM": {
-        "widthX": 32.0,
-        "heightY": 48.0,
-        "depthZ": 260.0
+        "widthX": 32,
+        "heightY": 48,
+        "depthZ": 260
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -348,20 +348,20 @@
       "lat": 20.67735,
       "lon": -103.34725,
       "catedralOffsetM": [
-        26.0,
-        0.0,
+        26,
+        0,
         -69.8
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 12000,
         "max": 48000
       },
       "maxFileKb": 4096,
       "dimensionsM": {
-        "widthX": 34.0,
+        "widthX": 34,
         "heightY": 13.5,
-        "depthZ": 34.0
+        "depthZ": 34
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -398,19 +398,19 @@
       "lon": -103.34052,
       "catedralOffsetM": [
         725.7,
-        0.0,
+        0,
         143.9
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 12000,
         "max": 48000
       },
       "maxFileKb": 5120,
       "dimensionsM": {
-        "widthX": 88.0,
-        "heightY": 19.0,
-        "depthZ": 94.0
+        "widthX": 88,
+        "heightY": 19,
+        "depthZ": 94
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -445,19 +445,19 @@
       "lon": -103.31145,
       "catedralOffsetM": [
         3747.9,
-        0.0,
+        0,
         4126.3
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 14000,
         "max": 52000
       },
       "maxFileKb": 5120,
       "dimensionsM": {
-        "widthX": 74.0,
+        "widthX": 74,
         "heightY": 16.5,
-        "depthZ": 74.0
+        "depthZ": 74
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -492,19 +492,19 @@
       "lon": -103.40025,
       "catedralOffsetM": [
         -5484.2,
-        0.0,
+        0,
         1231.2
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 9000,
         "max": 36000
       },
       "maxFileKb": 4096,
       "dimensionsM": {
-        "widthX": 62.0,
+        "widthX": 62,
         "heightY": 14.5,
-        "depthZ": 62.0
+        "depthZ": 62
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -538,19 +538,19 @@
       "lon": -103.32825,
       "catedralOffsetM": [
         2001.3,
-        0.0,
+        0,
         -3136.6
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 16000,
         "max": 60000
       },
       "maxFileKb": 5600,
       "dimensionsM": {
-        "widthX": 210.0,
-        "heightY": 44.0,
-        "depthZ": 245.0
+        "widthX": 210,
+        "heightY": 44,
+        "depthZ": 245
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -584,11 +584,11 @@
       "lat": 20.67425,
       "lon": -103.3861,
       "catedralOffsetM": [
-        -4013.0,
-        0.0,
+        -4013,
+        0,
         273.5
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 4500,
         "max": 22000
@@ -633,10 +633,10 @@
       "lon": -103.3414,
       "catedralOffsetM": [
         634.2,
-        0.0,
+        0,
         85.3
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 6000,
         "max": 28000
@@ -681,10 +681,10 @@
       "lon": -103.34795,
       "catedralOffsetM": [
         -46.8,
-        0.0,
+        0,
         55.4
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 8000,
         "max": 34000
@@ -693,7 +693,7 @@
       "dimensionsM": {
         "widthX": 2.9,
         "heightY": 3.85,
-        "depthZ": 29.0
+        "depthZ": 29
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -728,10 +728,10 @@
       "lon": -103.34695,
       "catedralOffsetM": [
         57.2,
-        0.0,
+        0,
         46.5
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 5000,
         "max": 24000
@@ -774,10 +774,10 @@
       "lon": -103.34592,
       "catedralOffsetM": [
         164.3,
-        0.0,
+        0,
         -15.5
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 3500,
         "max": 18000
@@ -820,10 +820,10 @@
       "lon": -103.3492,
       "catedralOffsetM": [
         -176.7,
-        0.0,
+        0,
         146.1
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 5500,
         "max": 26000
@@ -867,19 +867,19 @@
       "lon": -103.34712,
       "catedralOffsetM": [
         39.5,
-        0.0,
+        0,
         59.8
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 10000,
         "max": 42000
       },
       "maxFileKb": 4096,
       "dimensionsM": {
-        "widthX": 18.0,
+        "widthX": 18,
         "heightY": 13.5,
-        "depthZ": 18.0
+        "depthZ": 18
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -913,10 +913,10 @@
       "lon": -103.3451,
       "catedralOffsetM": [
         249.5,
-        0.0,
+        0,
         101.9
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 4500,
         "max": 22000
@@ -959,19 +959,19 @@
       "lon": -103.3464,
       "catedralOffsetM": [
         114.4,
-        0.0,
+        0,
         7.8
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 4000,
         "max": 20000
       },
       "maxFileKb": 2048,
       "dimensionsM": {
-        "widthX": 8.0,
+        "widthX": 8,
         "heightY": 6.4,
-        "depthZ": 4.0
+        "depthZ": 4
       },
       "uiAccentHex": "#FFB74D",
       "paletteHexes": [
@@ -1005,19 +1005,19 @@
       "lon": -103.36885,
       "catedralOffsetM": [
         -2219.7,
-        0.0,
+        0,
         232.5
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 8000,
         "max": 36000
       },
       "maxFileKb": 3584,
       "dimensionsM": {
-        "widthX": 18.0,
+        "widthX": 18,
         "heightY": 11.5,
-        "depthZ": 10.0
+        "depthZ": 10
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -1051,19 +1051,19 @@
       "lon": -103.3468,
       "catedralOffsetM": [
         72.8,
-        0.0,
+        0,
         -19.9
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 4000,
         "max": 24000
       },
       "maxFileKb": 3072,
       "dimensionsM": {
-        "widthX": 8.0,
+        "widthX": 8,
         "heightY": 2.4,
-        "depthZ": 8.0
+        "depthZ": 8
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -1097,10 +1097,10 @@
       "lon": -103.3742,
       "catedralOffsetM": [
         -2775.9,
-        0.0,
+        0,
         229.2
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 4500,
         "max": 22000
@@ -1144,19 +1144,19 @@
       "lon": -103.4316,
       "catedralOffsetM": [
         -8743.5,
-        0.0,
+        0,
         -230.3
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 16000,
         "max": 58000
       },
       "maxFileKb": 5600,
       "dimensionsM": {
-        "widthX": 140.0,
-        "heightY": 26.0,
-        "depthZ": 110.0
+        "widthX": 140,
+        "heightY": 26,
+        "depthZ": 110
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -1185,25 +1185,25 @@
       "wave": 2,
       "category": "landmark",
       "title": "Paseo Andares VIP & Torres Corporativas",
-      "status": "available",
+      "status": "completed",
       "priority": 1,
       "lat": 20.7105,
       "lon": -103.4125,
       "catedralOffsetM": [
         -6757.7,
-        0.0,
-        -3740.0
+        0,
+        -3740
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 18000,
         "max": 64000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 150.0,
-        "heightY": 112.0,
-        "depthZ": 120.0
+        "widthX": 150,
+        "heightY": 112,
+        "depthZ": 120
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -1232,25 +1232,25 @@
       "wave": 2,
       "category": "landmark",
       "title": "Camellón Cultural Av. Chapultepec Completo",
-      "status": "available",
+      "status": "completed",
       "priority": 1,
       "lat": 20.6742,
       "lon": -103.3685,
       "catedralOffsetM": [
         -2183.3,
-        0.0,
-        279.0
+        0,
+        279
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 14000,
         "max": 52000
       },
       "maxFileKb": 5120,
       "dimensionsM": {
-        "widthX": 26.0,
-        "heightY": 12.0,
-        "depthZ": 160.0
+        "widthX": 26,
+        "heightY": 12,
+        "depthZ": 160
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -1279,25 +1279,25 @@
       "wave": 2,
       "category": "landmark",
       "title": "Glorieta Niños Héroes / Chapultepec Sur",
-      "status": "available",
+      "status": "completed",
       "priority": 2,
       "lat": 20.6669,
       "lon": -103.3686,
       "catedralOffsetM": [
         -2193.7,
-        0.0,
+        0,
         1087.2
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 12000,
         "max": 46000
       },
       "maxFileKb": 4608,
       "dimensionsM": {
-        "widthX": 62.0,
-        "heightY": 42.0,
-        "depthZ": 62.0
+        "widthX": 62,
+        "heightY": 42,
+        "depthZ": 62
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -1325,25 +1325,25 @@
       "wave": 2,
       "category": "landmark",
       "title": "Arcos del Milenio Escultura Monumental",
-      "status": "available",
+      "status": "completed",
       "priority": 1,
       "lat": 20.6542,
       "lon": -103.3924,
       "catedralOffsetM": [
-        -4668.0,
-        0.0,
+        -4668,
+        0,
         2493.3
       ],
-      "yawDeg": 22.0,
+      "yawDeg": 22,
       "targetTris": {
         "min": 14000,
         "max": 50000
       },
       "maxFileKb": 4608,
       "dimensionsM": {
-        "widthX": 78.0,
-        "heightY": 52.0,
-        "depthZ": 58.0
+        "widthX": 78,
+        "heightY": 52,
+        "depthZ": 58
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -1377,19 +1377,19 @@
       "lon": -103.3917,
       "catedralOffsetM": [
         -4595.3,
-        0.0,
+        0,
         -4946.7
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 18000,
         "max": 65000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 92.0,
-        "heightY": 48.0,
-        "depthZ": 74.0
+        "widthX": 92,
+        "heightY": 48,
+        "depthZ": 74
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -1424,19 +1424,19 @@
       "lon": -103.3119,
       "catedralOffsetM": [
         3701.2,
-        0.0,
+        0,
         4087.6
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 14000,
         "max": 52000
       },
       "maxFileKb": 5120,
       "dimensionsM": {
-        "widthX": 28.0,
-        "heightY": 14.0,
-        "depthZ": 120.0
+        "widthX": 28,
+        "heightY": 14,
+        "depthZ": 120
       },
       "uiAccentHex": "#FFB74D",
       "paletteHexes": [
@@ -1470,19 +1470,19 @@
       "lon": -103.4626,
       "catedralOffsetM": [
         -11966.4,
-        0.0,
+        0,
         -551.4
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 18000,
         "max": 65000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 195.0,
-        "heightY": 48.0,
-        "depthZ": 195.0
+        "widthX": 195,
+        "heightY": 48,
+        "depthZ": 195
       },
       "uiAccentHex": "#2D6A4F",
       "paletteHexes": [
@@ -1510,25 +1510,25 @@
       "wave": 2,
       "category": "landmark",
       "title": "Plaza de la Liberación & Fuentes Dos Copas",
-      "status": "available",
+      "status": "completed",
       "priority": 1,
       "lat": 20.6768,
       "lon": -103.3458,
       "catedralOffsetM": [
         176.7,
-        0.0,
+        0,
         -8.9
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 12000,
         "max": 46000
       },
       "maxFileKb": 4608,
       "dimensionsM": {
-        "widthX": 125.0,
-        "heightY": 12.0,
-        "depthZ": 82.0
+        "widthX": 125,
+        "heightY": 12,
+        "depthZ": 82
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -1556,25 +1556,25 @@
       "wave": 2,
       "category": "landmark",
       "title": "Plaza de Armas & Kiosko Francés Art Nouveau",
-      "status": "available",
+      "status": "completed",
       "priority": 1,
       "lat": 20.6761,
       "lon": -103.3474,
       "catedralOffsetM": [
         10.4,
-        0.0,
+        0,
         68.6
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 14000,
         "max": 52000
       },
       "maxFileKb": 5120,
       "dimensionsM": {
-        "widthX": 72.0,
-        "heightY": 16.0,
-        "depthZ": 72.0
+        "widthX": 72,
+        "heightY": 16,
+        "depthZ": 72
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -1608,19 +1608,19 @@
       "lon": -103.3754,
       "catedralOffsetM": [
         -2900.6,
-        0.0,
+        0,
         -1780.3
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 14000,
         "max": 52000
       },
       "maxFileKb": 5120,
       "dimensionsM": {
-        "widthX": 120.0,
-        "heightY": 18.0,
-        "depthZ": 95.0
+        "widthX": 120,
+        "heightY": 18,
+        "depthZ": 95
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -1648,25 +1648,25 @@
       "wave": 2,
       "category": "landmark",
       "title": "Bosque Los Colomos Jardín Japonés & Acueducto",
-      "status": "available",
+      "status": "completed",
       "priority": 2,
       "lat": 20.7061,
       "lon": -103.3958,
       "catedralOffsetM": [
         -5021.5,
-        0.0,
+        0,
         -3252.8
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 15000,
         "max": 56000
       },
       "maxFileKb": 5600,
       "dimensionsM": {
-        "widthX": 105.0,
-        "heightY": 18.0,
-        "depthZ": 88.0
+        "widthX": 105,
+        "heightY": 18,
+        "depthZ": 88
       },
       "uiAccentHex": "#2D6A4F",
       "paletteHexes": [
@@ -1700,11 +1700,11 @@
       "lat": 20.67672,
       "lon": -103.3475,
       "catedralOffsetM": [
-        0.0,
-        0.0,
-        0.0
+        0,
+        0,
+        0
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 6500,
         "max": 28000
@@ -1713,7 +1713,7 @@
       "dimensionsM": {
         "widthX": 2.75,
         "heightY": 3.85,
-        "depthZ": 29.0
+        "depthZ": 29
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -1746,11 +1746,11 @@
       "lat": 20.67672,
       "lon": -103.3475,
       "catedralOffsetM": [
-        0.0,
-        0.0,
-        0.0
+        0,
+        0,
+        0
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 6000,
         "max": 26000
@@ -1787,16 +1787,16 @@
       "wave": 2,
       "category": "vehicle",
       "title": "Moto Repartidor Tapatío con Mochila Térmica",
-      "status": "available",
+      "status": "completed",
       "priority": 3,
       "lat": 20.67672,
       "lon": -103.3475,
       "catedralOffsetM": [
-        0.0,
-        0.0,
-        0.0
+        0,
+        0,
+        0
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 4200,
         "max": 20000
@@ -1838,11 +1838,11 @@
       "lat": 20.67672,
       "lon": -103.3475,
       "catedralOffsetM": [
-        0.0,
-        0.0,
-        0.0
+        0,
+        0,
+        0
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 5000,
         "max": 24000
@@ -1884,11 +1884,11 @@
       "lat": 20.67672,
       "lon": -103.3475,
       "catedralOffsetM": [
-        0.0,
-        0.0,
-        0.0
+        0,
+        0,
+        0
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 5800,
         "max": 26000
@@ -1930,11 +1930,11 @@
       "lat": 20.67672,
       "lon": -103.3475,
       "catedralOffsetM": [
-        0.0,
-        0.0,
-        0.0
+        0,
+        0,
+        0
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 7000,
         "max": 30000
@@ -1971,25 +1971,25 @@
       "wave": 2,
       "category": "prop_pbr",
       "title": "Tianguis del Sol Toldos y Puestos Modulares",
-      "status": "available",
+      "status": "completed",
       "priority": 2,
       "lat": 20.654,
       "lon": -103.4045,
       "catedralOffsetM": [
-        -5926.0,
-        0.0,
+        -5926,
+        0,
         2515.4
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 6000,
         "max": 26000
       },
       "maxFileKb": 2816,
       "dimensionsM": {
-        "widthX": 14.0,
+        "widthX": 14,
         "heightY": 3.4,
-        "depthZ": 8.0
+        "depthZ": 8
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -2017,16 +2017,16 @@
       "wave": 2,
       "category": "prop_pbr",
       "title": "Estación MiBici con 12 Bicicletas Urbanas",
-      "status": "available",
+      "status": "completed",
       "priority": 2,
       "lat": 20.6752,
       "lon": -103.3685,
       "catedralOffsetM": [
         -2183.3,
-        0.0,
+        0,
         168.3
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 7500,
         "max": 30000
@@ -2063,16 +2063,16 @@
       "wave": 2,
       "category": "prop_pbr",
       "title": "Puesto de Elotes, Esquites y Jericallas",
-      "status": "available",
+      "status": "completed",
       "priority": 3,
       "lat": 20.6744,
       "lon": -103.3682,
       "catedralOffsetM": [
         -2152.1,
-        0.0,
+        0,
         256.9
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 4000,
         "max": 18000
@@ -2114,20 +2114,20 @@
       "lat": 20.67672,
       "lon": -103.3475,
       "catedralOffsetM": [
-        0.0,
-        0.0,
-        0.0
+        0,
+        0,
+        0
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 6500,
         "max": 28000
       },
       "maxFileKb": 2816,
       "dimensionsM": {
-        "widthX": 12.0,
+        "widthX": 12,
         "heightY": 2.6,
-        "depthZ": 10.0
+        "depthZ": 10
       },
       "uiAccentHex": "#2D6A4F",
       "paletteHexes": [
@@ -2155,25 +2155,25 @@
       "wave": 2,
       "category": "prop_pbr",
       "title": "Fuentes Danzantes e Hito Plaza Tapatía",
-      "status": "available",
+      "status": "completed",
       "priority": 2,
       "lat": 20.677,
       "lon": -103.3422,
       "catedralOffsetM": [
-        551.0,
-        0.0,
-        -31.0
+        551,
+        0,
+        -31
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 5000,
         "max": 24000
       },
       "maxFileKb": 2560,
       "dimensionsM": {
-        "widthX": 14.0,
+        "widthX": 14,
         "heightY": 5.2,
-        "depthZ": 10.0
+        "depthZ": 10
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -2201,25 +2201,25 @@
       "wave": 2,
       "category": "prop_pbr",
       "title": "Pack Modular Fachadas Escuela Tapatía / Col. Americana",
-      "status": "available",
+      "status": "completed",
       "priority": 2,
       "lat": 20.6725,
       "lon": -103.3645,
       "catedralOffsetM": [
         -1767.4,
-        0.0,
+        0,
         467.2
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 7500,
         "max": 32000
       },
       "maxFileKb": 3584,
       "dimensionsM": {
-        "widthX": 24.0,
+        "widthX": 24,
         "heightY": 10.5,
-        "depthZ": 8.0
+        "depthZ": 8
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -2253,19 +2253,19 @@
       "lon": -103.3484,
       "catedralOffsetM": [
         -93.6,
-        0.0,
+        0,
         -894.6
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 48000,
         "max": 102000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 36.0,
-        "heightY": 16.0,
-        "depthZ": 180.0
+        "widthX": 36,
+        "heightY": 16,
+        "depthZ": 180
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -2302,19 +2302,19 @@
       "lon": -103.34785,
       "catedralOffsetM": [
         -36.4,
-        0.0,
+        0,
         -97.4
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 52000,
         "max": 110000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 38.0,
-        "heightY": 18.0,
-        "depthZ": 185.0
+        "widthX": 38,
+        "heightY": 18,
+        "depthZ": 185
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -2351,20 +2351,20 @@
       "lat": 20.6722,
       "lon": -103.3475,
       "catedralOffsetM": [
-        0.0,
-        0.0,
+        0,
+        0,
         500.4
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 48000,
         "max": 100000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 36.0,
+        "widthX": 36,
         "heightY": 16.5,
-        "depthZ": 175.0
+        "depthZ": 175
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -2401,19 +2401,19 @@
       "lon": -103.3685,
       "catedralOffsetM": [
         -2183.3,
-        0.0,
+        0,
         68.6
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 46000,
         "max": 96000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 34.0,
+        "widthX": 34,
         "heightY": 14.5,
-        "depthZ": 150.0
+        "depthZ": 150
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -2450,19 +2450,19 @@
       "lon": -103.3685,
       "catedralOffsetM": [
         -2183.3,
-        0.0,
+        0,
         345.4
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 48000,
         "max": 102000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 34.0,
-        "heightY": 15.0,
-        "depthZ": 155.0
+        "widthX": 34,
+        "heightY": 15,
+        "depthZ": 155
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -2499,19 +2499,19 @@
       "lon": -103.3685,
       "catedralOffsetM": [
         -2183.3,
-        0.0,
+        0,
         622.2
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 47000,
         "max": 98000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 34.0,
+        "widthX": 34,
         "heightY": 14.5,
-        "depthZ": 150.0
+        "depthZ": 150
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -2548,19 +2548,19 @@
       "lon": -103.3686,
       "catedralOffsetM": [
         -2193.7,
-        0.0,
+        0,
         921.1
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 46000,
         "max": 98000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 36.0,
+        "widthX": 36,
         "heightY": 15.5,
-        "depthZ": 155.0
+        "depthZ": 155
       },
       "uiAccentHex": "#FFB74D",
       "paletteHexes": [
@@ -2597,19 +2597,19 @@
       "lon": -103.3652,
       "catedralOffsetM": [
         -1840.2,
-        0.0,
+        0,
         511.5
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 50000,
         "max": 108000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 34.0,
-        "heightY": 17.0,
-        "depthZ": 170.0
+        "widthX": 34,
+        "heightY": 17,
+        "depthZ": 170
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -2646,19 +2646,19 @@
       "lon": -103.38615,
       "catedralOffsetM": [
         -4018.2,
-        0.0,
+        0,
         251.3
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 52000,
         "max": 110000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 44.0,
-        "heightY": 19.0,
-        "depthZ": 195.0
+        "widthX": 44,
+        "heightY": 19,
+        "depthZ": 195
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -2694,20 +2694,20 @@
       "lat": 20.6403,
       "lon": -103.3127,
       "catedralOffsetM": [
-        3618.0,
-        0.0,
+        3618,
+        0,
         4032.2
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 50000,
         "max": 108000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 30.0,
-        "heightY": 15.0,
-        "depthZ": 180.0
+        "widthX": 30,
+        "heightY": 15,
+        "depthZ": 180
       },
       "uiAccentHex": "#FFB74D",
       "paletteHexes": [
@@ -2744,19 +2744,19 @@
       "lon": -103.4112,
       "catedralOffsetM": [
         -6622.6,
-        0.0,
-        -3596.0
+        0,
+        -3596
       ],
-      "yawDeg": 35.0,
+      "yawDeg": 35,
       "targetTris": {
         "min": 54000,
         "max": 110000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 46.0,
-        "heightY": 34.0,
-        "depthZ": 190.0
+        "widthX": 46,
+        "heightY": 34,
+        "depthZ": 190
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -2793,19 +2793,19 @@
       "lon": -103.3832,
       "catedralOffsetM": [
         -3711.6,
-        0.0,
+        0,
         -418.5
       ],
-      "yawDeg": 82.0,
+      "yawDeg": 82,
       "targetTris": {
         "min": 48000,
         "max": 102000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 38.0,
-        "heightY": 16.0,
-        "depthZ": 180.0
+        "widthX": 38,
+        "heightY": 16,
+        "depthZ": 180
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -2841,20 +2841,20 @@
       "lat": 20.6768,
       "lon": -103.3412,
       "catedralOffsetM": [
-        655.0,
-        0.0,
+        655,
+        0,
         -8.9
       ],
-      "yawDeg": 5.0,
+      "yawDeg": 5,
       "targetTris": {
         "min": 50000,
         "max": 106000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 42.0,
-        "heightY": 18.0,
-        "depthZ": 185.0
+        "widthX": 42,
+        "heightY": 18,
+        "depthZ": 185
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -2891,19 +2891,19 @@
       "lon": -103.34115,
       "catedralOffsetM": [
         660.2,
-        0.0,
+        0,
         -36.5
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 52000,
         "max": 110000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 54.0,
-        "heightY": 17.0,
-        "depthZ": 195.0
+        "widthX": 54,
+        "heightY": 17,
+        "depthZ": 195
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -2940,19 +2940,19 @@
       "lon": -103.3941,
       "catedralOffsetM": [
         -4844.8,
-        0.0,
+        0,
         -3153.2
       ],
-      "yawDeg": 20.0,
+      "yawDeg": 20,
       "targetTris": {
         "min": 48000,
         "max": 104000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 44.0,
-        "heightY": 20.0,
-        "depthZ": 175.0
+        "widthX": 44,
+        "heightY": 20,
+        "depthZ": 175
       },
       "uiAccentHex": "#2D6A4F",
       "paletteHexes": [
@@ -2989,19 +2989,19 @@
       "lon": -103.3746,
       "catedralOffsetM": [
         -2817.5,
-        0.0,
+        0,
         -2223.2
       ],
-      "yawDeg": 14.0,
+      "yawDeg": 14,
       "targetTris": {
         "min": 52000,
         "max": 108000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 44.0,
-        "heightY": 46.0,
-        "depthZ": 185.0
+        "widthX": 44,
+        "heightY": 46,
+        "depthZ": 185
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -3038,19 +3038,19 @@
       "lon": -103.3996,
       "catedralOffsetM": [
         -5416.6,
-        0.0,
+        0,
         1231.2
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 46000,
         "max": 98000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 82.0,
-        "heightY": 15.0,
-        "depthZ": 82.0
+        "widthX": 82,
+        "heightY": 15,
+        "depthZ": 82
       },
       "uiAccentHex": "#FFB74D",
       "paletteHexes": [
@@ -3087,19 +3087,19 @@
       "lon": -103.3502,
       "catedralOffsetM": [
         -280.7,
-        0.0,
-        899.0
+        0,
+        899
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 46000,
         "max": 96000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 34.0,
-        "heightY": 16.0,
-        "depthZ": 165.0
+        "widthX": 34,
+        "heightY": 16,
+        "depthZ": 165
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -3136,19 +3136,19 @@
       "lon": -103.3642,
       "catedralOffsetM": [
         -1736.2,
-        0.0,
+        0,
         -861.4
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 47000,
         "max": 100000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 32.0,
+        "widthX": 32,
         "heightY": 14.5,
-        "depthZ": 170.0
+        "depthZ": 170
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -3185,19 +3185,19 @@
       "lon": -103.2428,
       "catedralOffsetM": [
         10885.1,
-        0.0,
+        0,
         5814.8
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 46000,
         "max": 98000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 32.0,
-        "heightY": 14.0,
-        "depthZ": 170.0
+        "widthX": 32,
+        "heightY": 14,
+        "depthZ": 170
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -3234,19 +3234,19 @@
       "lon": -103.3489,
       "catedralOffsetM": [
         -145.6,
-        0.0,
+        0,
         1784.7
       ],
-      "yawDeg": 25.0,
+      "yawDeg": 25,
       "targetTris": {
         "min": 48000,
         "max": 104000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 46.0,
-        "heightY": 18.0,
-        "depthZ": 165.0
+        "widthX": 46,
+        "heightY": 18,
+        "depthZ": 165
       },
       "uiAccentHex": "#2D6A4F",
       "paletteHexes": [
@@ -3284,19 +3284,19 @@
       "lon": -103.4048,
       "catedralOffsetM": [
         -5957.2,
-        0.0,
+        0,
         1286.5
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 46000,
         "max": 96000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 38.0,
-        "heightY": 15.0,
-        "depthZ": 175.0
+        "widthX": 38,
+        "heightY": 15,
+        "depthZ": 175
       },
       "uiAccentHex": "#2D6A4F",
       "paletteHexes": [
@@ -3333,19 +3333,19 @@
       "lon": -103.4006,
       "catedralOffsetM": [
         -5520.5,
-        0.0,
+        0,
         -2953.9
       ],
-      "yawDeg": 45.0,
+      "yawDeg": 45,
       "targetTris": {
         "min": 48000,
         "max": 102000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 40.0,
-        "heightY": 19.0,
-        "depthZ": 180.0
+        "widthX": 40,
+        "heightY": 19,
+        "depthZ": 180
       },
       "uiAccentHex": "#2D6A4F",
       "paletteHexes": [
@@ -3382,19 +3382,19 @@
       "lon": -103.3624,
       "catedralOffsetM": [
         -1549.1,
-        0.0,
+        0,
         428.5
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 48000,
         "max": 104000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 36.0,
+        "widthX": 36,
         "heightY": 16.5,
-        "depthZ": 175.0
+        "depthZ": 175
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -3431,19 +3431,19 @@
       "lon": -103.35962,
       "catedralOffsetM": [
         -1260.1,
-        0.0,
+        0,
         137.3
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 42000,
         "max": 92000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 78.0,
-        "heightY": 26.0,
-        "depthZ": 56.0
+        "widthX": 78,
+        "heightY": 26,
+        "depthZ": 56
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -3480,19 +3480,19 @@
       "lon": -103.34908,
       "catedralOffsetM": [
         -164.3,
-        0.0,
+        0,
         95.2
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 38000,
         "max": 86000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 56.0,
-        "heightY": 28.0,
-        "depthZ": 44.0
+        "widthX": 56,
+        "heightY": 28,
+        "depthZ": 44
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -3529,19 +3529,19 @@
       "lon": -103.34632,
       "catedralOffsetM": [
         122.7,
-        0.0,
+        0,
         68.6
       ],
-      "yawDeg": 270.0,
+      "yawDeg": 270,
       "targetTris": {
         "min": 44000,
         "max": 95000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 74.0,
-        "heightY": 24.0,
-        "depthZ": 62.0
+        "widthX": 74,
+        "heightY": 24,
+        "depthZ": 62
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -3578,19 +3578,19 @@
       "lon": -103.34525,
       "catedralOffsetM": [
         233.9,
-        0.0,
+        0,
         -1262.2
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 40000,
         "max": 88000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 92.0,
-        "heightY": 26.0,
-        "depthZ": 78.0
+        "widthX": 92,
+        "heightY": 26,
+        "depthZ": 78
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -3627,19 +3627,19 @@
       "lon": -103.38125,
       "catedralOffsetM": [
         -3508.8,
-        0.0,
-        -6613.0
+        0,
+        -6613
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 44000,
         "max": 95000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 115.0,
-        "heightY": 32.0,
-        "depthZ": 88.0
+        "widthX": 115,
+        "heightY": 32,
+        "depthZ": 88
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -3676,19 +3676,19 @@
       "lon": -103.43165,
       "catedralOffsetM": [
         -8748.7,
-        0.0,
+        0,
         -5987.5
       ],
-      "yawDeg": 180.0,
+      "yawDeg": 180,
       "targetTris": {
         "min": 42000,
         "max": 92000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 108.0,
-        "heightY": 30.0,
-        "depthZ": 82.0
+        "widthX": 108,
+        "heightY": 30,
+        "depthZ": 82
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -3725,19 +3725,19 @@
       "lon": -103.4622,
       "catedralOffsetM": [
         -11924.8,
-        0.0,
+        0,
         -595.6
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 46000,
         "max": 95000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 215.0,
-        "heightY": 52.0,
-        "depthZ": 215.0
+        "widthX": 215,
+        "heightY": 52,
+        "depthZ": 215
       },
       "uiAccentHex": "#2D6A4F",
       "paletteHexes": [
@@ -3774,19 +3774,19 @@
       "lon": -103.34712,
       "catedralOffsetM": [
         39.5,
-        0.0,
+        0,
         564.6
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 40000,
         "max": 90000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 52.0,
-        "heightY": 42.0,
-        "depthZ": 68.0
+        "widthX": 52,
+        "heightY": 42,
+        "depthZ": 68
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -3823,19 +3823,19 @@
       "lon": -103.34848,
       "catedralOffsetM": [
         -101.9,
-        0.0,
+        0,
         -1036.3
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 40000,
         "max": 90000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 48.0,
-        "heightY": 38.0,
-        "depthZ": 64.0
+        "widthX": 48,
+        "heightY": 38,
+        "depthZ": 64
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -3872,19 +3872,19 @@
       "lon": -103.34788,
       "catedralOffsetM": [
         -39.5,
-        0.0,
+        0,
         575.7
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 38000,
         "max": 86000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 36.0,
-        "heightY": 26.0,
-        "depthZ": 48.0
+        "widthX": 36,
+        "heightY": 26,
+        "depthZ": 48
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -3921,19 +3921,19 @@
       "lon": -103.34832,
       "catedralOffsetM": [
         -85.3,
-        0.0,
+        0,
         -243.6
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 40000,
         "max": 88000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 44.0,
-        "heightY": 40.0,
-        "depthZ": 58.0
+        "widthX": 44,
+        "heightY": 40,
+        "depthZ": 58
       },
       "uiAccentHex": "#FFB74D",
       "paletteHexes": [
@@ -3970,19 +3970,19 @@
       "lon": -103.35342,
       "catedralOffsetM": [
         -615.5,
-        0.0,
+        0,
         140.6
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 38000,
         "max": 85000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 42.0,
-        "heightY": 34.0,
-        "depthZ": 54.0
+        "widthX": 42,
+        "heightY": 34,
+        "depthZ": 54
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -4019,19 +4019,19 @@
       "lon": -103.35145,
       "catedralOffsetM": [
         -410.7,
-        0.0,
+        0,
         793.8
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 36000,
         "max": 82000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 24.0,
-        "heightY": 12.0,
-        "depthZ": 68.0
+        "widthX": 24,
+        "heightY": 12,
+        "depthZ": 68
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -4069,19 +4069,19 @@
       "lon": -103.32665,
       "catedralOffsetM": [
         2167.7,
-        0.0,
+        0,
         -2956.1
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 44000,
         "max": 94000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 124.0,
-        "heightY": 32.0,
-        "depthZ": 124.0
+        "widthX": 124,
+        "heightY": 32,
+        "depthZ": 124
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -4118,19 +4118,19 @@
       "lon": -103.35022,
       "catedralOffsetM": [
         -282.8,
-        0.0,
+        0,
         -1796.9
       ],
-      "yawDeg": 15.0,
+      "yawDeg": 15,
       "targetTris": {
         "min": 38000,
         "max": 86000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 82.0,
-        "heightY": 18.0,
-        "depthZ": 64.0
+        "widthX": 82,
+        "heightY": 18,
+        "depthZ": 64
       },
       "uiAccentHex": "#2D6A4F",
       "paletteHexes": [
@@ -4167,19 +4167,19 @@
       "lon": -103.35135,
       "catedralOffsetM": [
         -400.3,
-        0.0,
+        0,
         -2295.1
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 38000,
         "max": 86000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 74.0,
-        "heightY": 24.0,
-        "depthZ": 68.0
+        "widthX": 74,
+        "heightY": 24,
+        "depthZ": 68
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -4216,19 +4216,19 @@
       "lon": -103.3802,
       "catedralOffsetM": [
         -3399.7,
-        0.0,
+        0,
         -6845.5
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 44000,
         "max": 94000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 112.0,
-        "heightY": 34.0,
-        "depthZ": 74.0
+        "widthX": 112,
+        "heightY": 34,
+        "depthZ": 74
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -4265,19 +4265,19 @@
       "lon": -103.3145,
       "catedralOffsetM": [
         3430.8,
-        0.0,
+        0,
         -5389.6
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 36000,
         "max": 82000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 46.0,
-        "heightY": 44.0,
-        "depthZ": 46.0
+        "widthX": 46,
+        "heightY": 44,
+        "depthZ": 46
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -4314,19 +4314,19 @@
       "lon": -103.36278,
       "catedralOffsetM": [
         -1588.6,
-        0.0,
+        0,
         265.7
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 38000,
         "max": 85000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 32.0,
+        "widthX": 32,
         "heightY": 12.5,
-        "depthZ": 42.0
+        "depthZ": 42
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -4362,19 +4362,19 @@
       "lat": 20.72042,
       "lon": -103.38862,
       "catedralOffsetM": [
-        -4275.0,
-        0.0,
+        -4275,
+        0,
         -4838.2
       ],
-      "yawDeg": 135.0,
+      "yawDeg": 135,
       "targetTris": {
         "min": 36000,
         "max": 82000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 28.0,
-        "heightY": 21.0,
+        "widthX": 28,
+        "heightY": 21,
         "depthZ": 10.5
       },
       "uiAccentHex": "#D8914E",
@@ -4412,19 +4412,19 @@
       "lon": -103.3902,
       "catedralOffsetM": [
         -4439.3,
-        0.0,
+        0,
         -4885.9
       ],
-      "yawDeg": 135.0,
+      "yawDeg": 135,
       "targetTris": {
         "min": 42000,
         "max": 92000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 96.0,
-        "heightY": 14.0,
-        "depthZ": 118.0
+        "widthX": 96,
+        "heightY": 14,
+        "depthZ": 118
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -4461,19 +4461,19 @@
       "lon": -103.34618,
       "catedralOffsetM": [
         137.2,
-        0.0,
+        0,
         -106.3
       ],
-      "yawDeg": 270.0,
+      "yawDeg": 270,
       "targetTris": {
         "min": 42000,
         "max": 92000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 68.0,
-        "heightY": 20.0,
-        "depthZ": 62.0
+        "widthX": 68,
+        "heightY": 20,
+        "depthZ": 62
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -4510,19 +4510,19 @@
       "lon": -103.35045,
       "catedralOffsetM": [
         -306.7,
-        0.0,
+        0,
         -457.3
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 42000,
         "max": 94000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 46.0,
-        "heightY": 32.0,
-        "depthZ": 64.0
+        "widthX": 46,
+        "heightY": 32,
+        "depthZ": 64
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -4559,19 +4559,19 @@
       "lon": -103.35395,
       "catedralOffsetM": [
         -670.6,
-        0.0,
+        0,
         162.8
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 38000,
         "max": 86000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 58.0,
-        "heightY": 18.0,
-        "depthZ": 52.0
+        "widthX": 58,
+        "heightY": 18,
+        "depthZ": 52
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -4608,19 +4608,19 @@
       "lon": -103.41395,
       "catedralOffsetM": [
         -6908.5,
-        0.0,
+        0,
         -3490.8
       ],
-      "yawDeg": 20.0,
+      "yawDeg": 20,
       "targetTris": {
         "min": 44000,
         "max": 95000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 48.0,
-        "heightY": 74.0,
-        "depthZ": 48.0
+        "widthX": 48,
+        "heightY": 74,
+        "depthZ": 48
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -4657,19 +4657,19 @@
       "lon": -103.38065,
       "catedralOffsetM": [
         -3446.4,
-        0.0,
+        0,
         -6317.4
       ],
-      "yawDeg": 180.0,
+      "yawDeg": 180,
       "targetTris": {
         "min": 44000,
         "max": 95000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 132.0,
-        "heightY": 34.0,
-        "depthZ": 98.0
+        "widthX": 132,
+        "heightY": 34,
+        "depthZ": 98
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -4706,19 +4706,19 @@
       "lon": -103.38215,
       "catedralOffsetM": [
         -3602.4,
-        0.0,
+        0,
         229.2
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 38000,
         "max": 86000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 96.0,
-        "heightY": 26.0,
-        "depthZ": 68.0
+        "widthX": 96,
+        "heightY": 26,
+        "depthZ": 68
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -4754,20 +4754,20 @@
       "lat": 20.67682,
       "lon": -103.34978,
       "catedralOffsetM": [
-        -237.0,
-        0.0,
+        -237,
+        0,
         -11.1
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 42000,
         "max": 92000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 68.0,
-        "heightY": 28.0,
-        "depthZ": 68.0
+        "widthX": 68,
+        "heightY": 28,
+        "depthZ": 68
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -4804,19 +4804,19 @@
       "lon": -103.34048,
       "catedralOffsetM": [
         729.8,
-        0.0,
+        0,
         143.9
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 40000,
         "max": 88000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 48.0,
-        "heightY": 16.0,
-        "depthZ": 48.0
+        "widthX": 48,
+        "heightY": 16,
+        "depthZ": 48
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -4853,19 +4853,19 @@
       "lon": -103.33758,
       "catedralOffsetM": [
         1031.3,
-        0.0,
+        0,
         -37.6
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 44000,
         "max": 90000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 34.0,
+        "widthX": 34,
         "heightY": 32.5,
-        "depthZ": 42.0
+        "depthZ": 42
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -4902,19 +4902,19 @@
       "lon": -103.34618,
       "catedralOffsetM": [
         137.2,
-        0.0,
+        0,
         68.6
       ],
-      "yawDeg": 270.0,
+      "yawDeg": 270,
       "targetTris": {
         "min": 42000,
         "max": 88000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 38.0,
-        "heightY": 18.0,
-        "depthZ": 38.0
+        "widthX": 38,
+        "heightY": 18,
+        "depthZ": 38
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -4951,19 +4951,19 @@
       "lon": -103.3114,
       "catedralOffsetM": [
         3753.1,
-        0.0,
+        0,
         4126.3
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 40000,
         "max": 86000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 56.0,
-        "heightY": 15.0,
-        "depthZ": 56.0
+        "widthX": 56,
+        "heightY": 15,
+        "depthZ": 56
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -5000,19 +5000,19 @@
       "lon": -103.34742,
       "catedralOffsetM": [
         8.3,
-        0.0,
+        0,
         85.3
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 38000,
         "max": 84000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 36.0,
-        "heightY": 12.0,
-        "depthZ": 72.0
+        "widthX": 36,
+        "heightY": 12,
+        "depthZ": 72
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -5049,19 +5049,19 @@
       "lon": -103.3466,
       "catedralOffsetM": [
         93.6,
-        0.0,
+        0,
         306.7
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 38000,
         "max": 84000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 22.0,
+        "widthX": 22,
         "heightY": 7.5,
-        "depthZ": 28.0
+        "depthZ": 28
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -5098,19 +5098,19 @@
       "lon": -103.3448,
       "catedralOffsetM": [
         280.7,
-        0.0,
+        0,
         22.1
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 36000,
         "max": 80000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 24.0,
+        "widthX": 24,
         "heightY": 8.5,
-        "depthZ": 86.0
+        "depthZ": 86
       },
       "uiAccentHex": "#FFB74D",
       "paletteHexes": [
@@ -5147,19 +5147,19 @@
       "lon": -103.35145,
       "catedralOffsetM": [
         -410.7,
-        0.0,
+        0,
         -1708.3
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 40000,
         "max": 88000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 34.0,
+        "widthX": 34,
         "heightY": 16.5,
-        "depthZ": 48.0
+        "depthZ": 48
       },
       "uiAccentHex": "#2D6A4F",
       "paletteHexes": [
@@ -5196,19 +5196,19 @@
       "lon": -103.34442,
       "catedralOffsetM": [
         320.2,
-        0.0,
+        0,
         -35.4
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 45000,
         "max": 90000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 32.0,
-        "heightY": 22.0,
-        "depthZ": 44.0
+        "widthX": 32,
+        "heightY": 22,
+        "depthZ": 44
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -5245,19 +5245,19 @@
       "lon": -103.38005,
       "catedralOffsetM": [
         -3384.1,
-        0.0,
+        0,
         -6845.5
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 40000,
         "max": 86000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 42.0,
-        "heightY": 26.0,
-        "depthZ": 46.0
+        "widthX": 42,
+        "heightY": 26,
+        "depthZ": 46
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -5294,19 +5294,19 @@
       "lon": -103.35905,
       "catedralOffsetM": [
         -1200.8,
-        0.0,
+        0,
         106.3
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 44000,
         "max": 90000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 34.0,
-        "heightY": 32.0,
-        "depthZ": 62.0
+        "widthX": 34,
+        "heightY": 32,
+        "depthZ": 62
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -5343,19 +5343,19 @@
       "lon": -103.34602,
       "catedralOffsetM": [
         153.9,
-        0.0,
+        0,
         -106.3
       ],
-      "yawDeg": 270.0,
+      "yawDeg": 270,
       "targetTris": {
         "min": 40000,
         "max": 86000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 42.0,
-        "heightY": 16.0,
-        "depthZ": 42.0
+        "widthX": 42,
+        "heightY": 16,
+        "depthZ": 42
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -5392,19 +5392,19 @@
       "lon": -103.36265,
       "catedralOffsetM": [
         -1575.1,
-        0.0,
+        0,
         265.7
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 36000,
         "max": 82000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 24.0,
+        "widthX": 24,
         "heightY": 10.5,
-        "depthZ": 32.0
+        "depthZ": 32
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -5441,19 +5441,19 @@
       "lon": -103.39115,
       "catedralOffsetM": [
         -4538.1,
-        0.0,
+        0,
         2576.3
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 42000,
         "max": 90000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 74.0,
-        "heightY": 18.0,
-        "depthZ": 96.0
+        "widthX": 74,
+        "heightY": 18,
+        "depthZ": 96
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -5490,19 +5490,19 @@
       "lon": -103.34135,
       "catedralOffsetM": [
         639.4,
-        0.0,
+        0,
         118.5
       ],
-      "yawDeg": 5.0,
+      "yawDeg": 5,
       "targetTris": {
         "min": 35000,
         "max": 78000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 14.0,
-        "heightY": 8.0,
-        "depthZ": 58.0
+        "widthX": 14,
+        "heightY": 8,
+        "depthZ": 58
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -5539,19 +5539,19 @@
       "lon": -103.38085,
       "catedralOffsetM": [
         -3467.2,
-        0.0,
+        0,
         -6463.5
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 36000,
         "max": 82000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 48.0,
-        "heightY": 12.0,
-        "depthZ": 52.0
+        "widthX": 48,
+        "heightY": 12,
+        "depthZ": 52
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -5588,10 +5588,10 @@
       "lon": -103.3522,
       "catedralOffsetM": [
         -488.6,
-        0.0,
+        0,
         -1669.6
       ],
-      "yawDeg": 45.0,
+      "yawDeg": 45,
       "targetTris": {
         "min": 22000,
         "max": 52000
@@ -5637,10 +5637,10 @@
       "lon": -103.3479,
       "catedralOffsetM": [
         -41.6,
-        0.0,
+        0,
         1530.1
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 24000,
         "max": 55000
@@ -5686,10 +5686,10 @@
       "lon": -103.3768,
       "catedralOffsetM": [
         -3046.2,
-        0.0,
+        0,
         243.6
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 20000,
         "max": 48000
@@ -5735,10 +5735,10 @@
       "lon": -103.3435,
       "catedralOffsetM": [
         415.9,
-        0.0,
+        0,
         -1204.6
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 20000,
         "max": 46000
@@ -5784,10 +5784,10 @@
       "lon": -103.34655,
       "catedralOffsetM": [
         98.8,
-        0.0,
+        0,
         37.6
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 22000,
         "max": 52000
@@ -5832,11 +5832,11 @@
       "lat": 20.6748,
       "lon": -103.36895,
       "catedralOffsetM": [
-        -2230.0,
-        0.0,
+        -2230,
+        0,
         212.6
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 18000,
         "max": 42000
@@ -5881,10 +5881,10 @@
       "lon": -103.3578,
       "catedralOffsetM": [
         -1070.8,
-        0.0,
+        0,
         461.7
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 20000,
         "max": 48000
@@ -5928,11 +5928,11 @@
       "lat": 20.67725,
       "lon": -103.3432,
       "catedralOffsetM": [
-        447.0,
-        0.0,
+        447,
+        0,
         -58.7
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 22000,
         "max": 50000
@@ -5977,10 +5977,10 @@
       "lon": -103.3684,
       "catedralOffsetM": [
         -2172.9,
-        0.0,
+        0,
         395.3
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 22000,
         "max": 50000
@@ -6026,10 +6026,10 @@
       "lon": -103.3895,
       "catedralOffsetM": [
         -4366.5,
-        0.0,
+        0,
         1197.9
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 21000,
         "max": 48000
@@ -6074,10 +6074,10 @@
       "lon": -103.3474,
       "catedralOffsetM": [
         10.4,
-        0.0,
+        0,
         -136.2
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 18000,
         "max": 44000
@@ -6122,10 +6122,10 @@
       "lon": -103.3564,
       "catedralOffsetM": [
         -925.3,
-        0.0,
+        0,
         -606.7
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 22000,
         "max": 50000
@@ -6170,10 +6170,10 @@
       "lon": -103.3551,
       "catedralOffsetM": [
         -790.1,
-        0.0,
+        0,
         101.9
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 26000,
         "max": 55000
@@ -6182,7 +6182,7 @@
       "dimensionsM": {
         "widthX": 2.75,
         "heightY": 3.9,
-        "depthZ": 44.0
+        "depthZ": 44
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -6219,10 +6219,10 @@
       "lon": -103.3852,
       "catedralOffsetM": [
         -3919.5,
-        0.0,
+        0,
         -5732.8
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 26000,
         "max": 55000
@@ -6231,7 +6231,7 @@
       "dimensionsM": {
         "widthX": 2.6,
         "heightY": 3.45,
-        "depthZ": 27.0
+        "depthZ": 27
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -6268,10 +6268,10 @@
       "lon": -103.3441,
       "catedralOffsetM": [
         353.5,
-        0.0,
+        0,
         -14.4
       ],
-      "yawDeg": 90.0,
+      "yawDeg": 90,
       "targetTris": {
         "min": 25000,
         "max": 54000
@@ -6317,10 +6317,10 @@
       "lon": -103.3098,
       "catedralOffsetM": [
         3919.5,
-        0.0,
+        0,
         -5832.5
       ],
-      "yawDeg": 30.0,
+      "yawDeg": 30,
       "targetTris": {
         "min": 24000,
         "max": 52000
@@ -6329,7 +6329,7 @@
       "dimensionsM": {
         "widthX": 4.2,
         "heightY": 8.8,
-        "depthZ": 22.0
+        "depthZ": 22
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -6366,19 +6366,19 @@
       "lon": -103.3502,
       "catedralOffsetM": [
         -280.7,
-        0.0,
+        0,
         29.9
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 30000,
         "max": 70000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 16.0,
+        "widthX": 16,
         "heightY": 4.8,
-        "depthZ": 12.0
+        "depthZ": 12
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -6415,19 +6415,19 @@
       "lon": -103.3724,
       "catedralOffsetM": [
         -2588.7,
-        0.0,
+        0,
         -307.8
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 32000,
         "max": 74000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 18.0,
+        "widthX": 18,
         "heightY": 3.8,
-        "depthZ": 14.0
+        "depthZ": 14
       },
       "uiAccentHex": "#2D6A4F",
       "paletteHexes": [
@@ -6464,19 +6464,19 @@
       "lon": -103.3491,
       "catedralOffsetM": [
         -166.3,
-        0.0,
+        0,
         -53.1
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 32000,
         "max": 74000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 16.0,
+        "widthX": 16,
         "heightY": 5.5,
-        "depthZ": 10.0
+        "depthZ": 10
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -6513,19 +6513,19 @@
       "lon": -103.3568,
       "catedralOffsetM": [
         -966.9,
-        0.0,
+        0,
         290.1
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 30000,
         "max": 72000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 16.0,
+        "widthX": 16,
         "heightY": 4.4,
-        "depthZ": 14.0
+        "depthZ": 14
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -6562,19 +6562,19 @@
       "lon": -103.3498,
       "catedralOffsetM": [
         -239.1,
-        0.0,
+        0,
         1651.9
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 32000,
         "max": 74000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 22.0,
+        "widthX": 22,
         "heightY": 3.8,
-        "depthZ": 14.0
+        "depthZ": 14
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [
@@ -6611,19 +6611,19 @@
       "lon": -103.3452,
       "catedralOffsetM": [
         239.1,
-        0.0,
+        0,
         -19.9
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 32000,
         "max": 74000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 20.0,
+        "widthX": 20,
         "heightY": 5.2,
-        "depthZ": 16.0
+        "depthZ": 16
       },
       "uiAccentHex": "#D8914E",
       "paletteHexes": [
@@ -6660,19 +6660,19 @@
       "lon": -103.3688,
       "catedralOffsetM": [
         -2214.5,
-        0.0,
+        0,
         201.5
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 34000,
         "max": 75000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 26.0,
+        "widthX": 26,
         "heightY": 14.5,
-        "depthZ": 18.0
+        "depthZ": 18
       },
       "uiAccentHex": "#FFB74D",
       "paletteHexes": [
@@ -6709,19 +6709,19 @@
       "lon": -103.3665,
       "catedralOffsetM": [
         -1975.3,
-        0.0,
+        0,
         146.1
       ],
-      "yawDeg": 0.0,
+      "yawDeg": 0,
       "targetTris": {
         "min": 30000,
         "max": 72000
       },
       "maxFileKb": 6144,
       "dimensionsM": {
-        "widthX": 18.0,
+        "widthX": 18,
         "heightY": 3.2,
-        "depthZ": 12.0
+        "depthZ": 12
       },
       "uiAccentHex": "#FF6B00",
       "paletteHexes": [

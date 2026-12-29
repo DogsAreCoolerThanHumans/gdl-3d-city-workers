@@ -1,0 +1,53 @@
+{
+  "id": "A08",
+  "title": "Mi Macro Calzada Articulado BRT",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "A08_mi_macro_calzada_articulado_brt.glb",
+  "builderScript": "build_A08.mjs",
+  "lat": 20.6767,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    2.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.56,
+    "heightY": 3.28,
+    "depthZ": 18.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "A08_Root",
+    "Lead_Module_Chassis",
+    "Articulated_Bellows_Or_Fuselage",
+    "Trailing_Module_Or_Tail",
+    "Bogies_Wheels_Or_Skids",
+    "Cabin_Glazing_And_Doors",
+    "Roof_Pantograph_Rotors_Or_HVAC",
+    "LED_Destination_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 1673924,
+    "kb": 1634.69,
+    "vertices": 38853,
+    "triangles": 42300,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.28,
+      0,
+      -9.25
+    ],
+    "bboxMax": [
+      1.28,
+      3.28,
+      9.25
+    ]
+  }
+}

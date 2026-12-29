@@ -1,0 +1,52 @@
+{
+  "id": "L24",
+  "title": "Bosque Los Colomos Jardín Japonés & Acueducto",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L24_colomos_jardin_japones_acueducto.glb",
+  "builderScript": "build_L24.mjs",
+  "lat": 20.7061,
+  "lon": -103.3958,
+  "catedralOffsetM": [
+    -5021.5,
+    0,
+    -3252.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 105,
+    "heightY": 18,
+    "depthZ": 88
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "Colomos_Root",
+    "Pond_Basin_And_Stone_Edges",
+    "Arched_Timber_Footbridge",
+    "Pagoda_Stone_Lanterns_And_Rocks",
+    "Timber_Tea_Pavilion",
+    "Historic_Stone_Aqueduct_Arch",
+    "Pine_And_Bamboo_Groves"
+  ],
+  "stats": {
+    "bytes": 841436,
+    "kb": 821.71,
+    "vertices": 20044,
+    "triangles": 17542,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -52,
+      -0.0608,
+      -43
+    ],
+    "bboxMax": [
+      52,
+      17.7615,
+      43
+    ]
+  }
+}

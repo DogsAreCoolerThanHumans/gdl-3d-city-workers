@@ -1,0 +1,53 @@
+{
+  "id": "L56",
+  "title": "Plaza Galerias Estacionamiento Multinivel y Rampa Helicoidal Poniente",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L56_plaza_galerias_estacionamiento_rampa_helicoidal.glb",
+  "builderScript": "build_L56.mjs",
+  "lat": 20.67715,
+  "lon": -103.43395,
+  "catedralOffsetM": [
+    -8987.8,
+    0,
+    -47.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 84,
+    "heightY": 18.5,
+    "depthZ": 68
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Galerias_ParkingWest_Root",
+    "Perimeter_Sidewalks_016m_Aprons",
+    "Ground_Entry_Booths_Barriers",
+    "MultiLevel_Concrete_Decks_Louvers",
+    "Helical_TwinLane_Access_Ramp",
+    "Corner_Stair_Elevator_Towers",
+    "Rooftop_Solar_Shade_Canopies",
+    "Parking_LightMasts_Wayfinding"
+  ],
+  "stats": {
+    "bytes": 2375028,
+    "kb": 2319.36,
+    "vertices": 53515,
+    "triangles": 72620,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -44.8408,
+      0,
+      -36.3233
+    ],
+    "bboxMax": [
+      42,
+      18.32,
+      36.7623
+    ]
+  }
+}

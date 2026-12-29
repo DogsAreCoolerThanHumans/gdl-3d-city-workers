@@ -1,0 +1,53 @@
+{
+  "id": "L63",
+  "title": "Plaza Comercial Esquina Av. Patria y Av. Vallarta",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L63_plaza_comercial_esquina_patria_vallarta.glb",
+  "builderScript": "build_L63.mjs",
+  "lat": 20.67745,
+  "lon": -103.42025,
+  "catedralOffsetM": [
+    -7563.5,
+    0,
+    -80.8
+  ],
+  "yawDeg": 16,
+  "dimensionsM": {
+    "widthX": 74,
+    "heightY": 17.5,
+    "depthZ": 58
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "PlazaPatriaVallarta_Root",
+    "Corner_Banquetas_016m_BeveledCurbs",
+    "Wheelchair_Ramps_Driveway_Aprons",
+    "OffAsphalt_Ornamental_TreePits",
+    "Chamfered_Glazed_Corner_Atrium",
+    "MultiVolume_Retail_Wings_Eaves",
+    "White_Waterproof_Azotea_Parapets",
+    "Rooftop_Solar_Skylights_HVAC"
+  ],
+  "stats": {
+    "bytes": 1924564,
+    "kb": 1879.46,
+    "vertices": 42996,
+    "triangles": 60336,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -38.1591,
+      0,
+      -30.7194
+    ],
+    "bboxMax": [
+      38.0518,
+      17.125,
+      31.1572
+    ]
+  }
+}

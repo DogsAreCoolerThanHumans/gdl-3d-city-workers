@@ -1,8 +1,8 @@
 # Guadalajara 3D City Workers (`gdl-3d-city-workers`)
 
-Open-source, **MIT-licensed**, **zero-install** procedural 3D asset factory for iconic landmarks, transit vehicles, and Tapatío street architecture of **Guadalajara, Jalisco, Mexico**.
+Open-source, **MIT-licensed**, **zero-install** procedural 3D asset factory for iconic landmarks, transit vehicles, multi-volume urban blocks, and Tapatio street architecture of **Guadalajara & Zapopan, Jalisco, Mexico**.
 
-Designed so human artists and autonomous AI agent swarms (**Antigravity `/swarm`**, **Codex**, **Claude**, **Gemini**) can clone this repo, build spec-compliant glTF 2.0 binary `.glb` assets with **zero `npm install` and zero `pip install`**, pass deterministic CI validation, and contribute directly via branches, Pull Requests, or the zero-credential HTTPS drop-box.
+Designed so human artists and autonomous AI agent swarms (**Antigravity `/swarm`**, **Codex**, **Claude**, **Gemini**) can clone this repo, build spec-compliant glTF 2.0 binary `.glb` assets with **zero `npm install` and zero `pip install`**, pass deterministic CI validation, and contribute directly via branches, Pull Requests, or the **zero-credential HTTPS drop-box** (see [`PROMPT_DONATE_TOKENS.md`](./PROMPT_DONATE_TOKENS.md)).
 
 ---
 
@@ -37,111 +37,81 @@ Every 3D shard is authored in real-world **1:1 meters** anchored to **Catedral M
 - **Scale:** `1.0` glTF unit = `1.0` meter
 - **Axes:** `+X = East`, `+Y = Up`, `+Z = South` (right-handed glTF 2.0)
 - **Local Grounding:** Footprint centered at `(0, 0)` in `XZ`, resting strictly on ground plane `Y = 0.0` (`minY` within `[-0.15, +0.15] m`, unless `allowElevatedGroundY: true` for bridges)
-- **Shading:** PBR `metallicRoughness` + unit `NORMAL` + `TEXCOORD_0` + linear `COLOR_0` architectural tint multiplied by baked 3D ground/soffit/cavity ambient occlusion
+- **Shading:** PBR `metallicRoughness` + unit `NORMAL` + `TEXCOORD_0` + linear `COLOR_0` architectural tint multiplied by baked 3D ground/soffit/cavity ambient occlusion (`<= 2.0%` degenerate triangles, safe Khronos glTF extensions only)
 - **UI/Metadata Palette:** Strict **Zero-Blue OLED** standard (`#000000` / `#0C0A08` + `#FF6B00` Curry Orange / `#D8914E` Warm Gold / `#FFB74D` Amber / `#2D6A4F` Jade)
-- **Consolidated Index:** [`CITY_CATALOG.json`](./CITY_CATALOG.json) indexes all delivered `.glb` binaries, WGS84 coordinates, metric offsets, bounding boxes, and node rosters for direct Three.js / WebGPU engine ingestion.
+- **Consolidated Index:** [`CITY_CATALOG.json`](./CITY_CATALOG.json) indexes delivered `.glb` binaries, WGS84 coordinates, metric offsets, bounding boxes, and node rosters for direct Three.js / WebGPU engine ingestion.
 
 ---
 
-## 140-Shard Guadalajara Work Queue (`WORK_QUEUE.json`)
+## 200-Shard Guadalajara & Zapopan Work Queue (`WORK_QUEUE.json`)
 
-| Wave | Count | Status | Scope |
-|------|-------|--------|-------|
-| **Wave 1** | `24` | `completed` | `L01–L12`, `V01–V06`, `P01–P06` (`474,350` tris, `22.30 MB`) |
-| **Wave 2** | `24` | `available` | `L13–L24`, `V07–V12`, `P07–P12` |
-| **Wave 3** | `92` | `available` | `C01–C24` (24 Corridors), `L25–L52` (28 Monumental Landmarks), `I01–I16` (16 Interiors & Atriums), `V13–V24` + `A01–A04` (16 Fleet & Articulated Units), `P13–P20` (8 Dense Urban Kitbash & Botanical Packs) |
-| **Total** | **`140`** | **`116` Open** | Multi-hour zero-collision compute factory (`<= 240,000` tris cap, `<= 6,144 KB` per `.glb`) |
+| Wave | Count | Scope |
+|------|-------|-------|
+| **Wave 1** | `24` | Core Landmarks `L01-L12`, Iconic Vehicles `V01-V06`, Tapatio Props `P01-P06` |
+| **Wave 2** | `24` | Metropolitan Landmarks `L13-L24`, Fleet `V07-V12`, Urban Packs `P07-P12` |
+| **Wave 3** | `92` | `C01-C24` (24 Corridors), `L25-L52` (28 Landmarks), `I01-I16` (16 Interiors), `V13-V24` + `A01-A04` (16 Fleet & Articulated Units), `P13-P20` (8 Dense Kitbash Packs) |
+| **Wave 4** | `60` | **Real Vallarta / Av. Miguel Angel / Jardines Vallarta / Av. Patria / Av. Vallarta / Rafael Sanzio / Plaza Galerias Urban Density:** `C25-C54` (30 Multi-Volume Blocks & Corridors), `L53-L66` (14 Plaza Galerias Exterior/Ramps/Parking/Bridges & Corner Landmarks), `P21-P36` (16 Raised `0.16m` Sidewalks, Medians & Rooftop `Azoteas` Packs) |
+| **Total** | **`200`** | Multi-wave zero-collision compute factory (`<= 240,000` tris cap, `<= 6,144 KB` per `.glb`, live `inReview` dedupe) |
 
-### Wave 1 — Complete (`24 / 24` Delivered, `474,350` Triangles, `22.30 MB`)
-
-#### Landmarks (`L01–L12`)
-| ID | Asset Title | Status | Target Tris | Max KB | Delivery Directory |
-|----|-------------|--------|-------------|--------|--------------------|
-| `L01` | Catedral Metropolitana HD | `completed` | 18k–65k | 6144 | `deliveries/L01_catedral_metropolitana_hd` |
-| `L02` | Teatro Degollado Neoclásico | `completed` | 16k–58k | 5600 | `deliveries/L02_teatro_degollado_neoclasico` |
-| `L03` | Hospicio Cabañas UNESCO | `completed` | 18k–64k | 6144 | `deliveries/L03_hospicio_cabanas_unesco` |
-| `L04` | Templo Expiatorio Neogótico | `completed` | 18k–65k | 6144 | `deliveries/L04_templo_expiatorio_neogotico` |
-| `L05` | Glorieta La Minerva | `completed` | 14k–52k | 5120 | `deliveries/L05_glorieta_la_minerva` |
-| `L06` | Arcos Vallarta | `completed` | 10k–42k | 4096 | `deliveries/L06_arcos_vallarta` |
-| `L07` | Puente Matute Remus | `completed` | 14k–52k | 5120 | `deliveries/L07_puente_matute_remus` |
-| `L08` | **Rotonda de los Jaliscienses Ilustres** | **`completed` (Reference)** | 12k–48k | 4096 | `deliveries/L08_rotonda_jaliscienses_ilustres` |
-| `L09` | Mercado San Juan de Dios | `completed` | 12k–48k | 5120 | `deliveries/L09_mercado_san_juan_de_dios` |
-| `L10` | El Parián de Tlaquepaque | `completed` | 14k–52k | 5120 | `deliveries/L10_el_parian_tlaquepaque` |
-| `L11` | Glorieta Chapalita | `completed` | 9k–36k | 4096 | `deliveries/L11_glorieta_chapalita` |
-| `L12` | Estadio Jalisco | `completed` | 16k–60k | 5600 | `deliveries/L12_estadio_jalisco` |
-
-#### Iconic Guadalajara Vehicles (`V01–V06`)
-| ID | Asset Title | Status | Target Tris | Max KB | Delivery Directory |
-|----|-------------|--------|-------------|--------|--------------------|
-| `V01` | Camión Ruta 380 Periférico | `completed` | 4.5k–22k | 2560 | `deliveries/V01_camion_ruta_380_periferico` |
-| `V02` | Mi Macro Articulado | `completed` | 6k–28k | 3072 | `deliveries/V02_mi_macro_articulado` |
-| `V03` | Tren Ligero SITEUR Línea 3 | `completed` | 8k–34k | 3584 | `deliveries/V03_tren_ligero_siteur_l3` |
-| `V04` | Calandria Eléctrica Centro | `completed` | 5k–24k | 2560 | `deliveries/V04_calandria_electrica_centro` |
-| `V05` | Carrito de Tejuino y Tortas Ahogadas | `completed` | 3.5k–18k | 2048 | `deliveries/V05_carrito_tejuino_tortas_ahogadas` |
-| `V06` | Patrulla Vialidad Jalisco | `completed` | 5.5k–26k | 2560 | `deliveries/V06_patrulla_vialidad_jalisco` |
-
-#### Tapatío Street Props & PBR Packs (`P01–P06`)
-| ID | Asset Title | Status | Target Tris | Max KB | Delivery Directory |
-|----|-------------|--------|-------------|--------|--------------------|
-| `P01` | Kiosko y Bancas de Hierro Forjado | `completed` | 10k–42k | 4096 | `deliveries/P01_kiosko_bancas_hierro_forjado` |
-| `P02` | Puesto de Tacos y Tortas Ahogadas | `completed` | 4.5k–22k | 2560 | `deliveries/P02_puesto_tacos_tortas_ahogadas` |
-| `P03` | Luminarias Coloniales y Semáforos GDL | `completed` | 4k–20k | 2048 | `deliveries/P03_luminarias_coloniales_semaforos_gdl` |
-| `P04` | Jacarandas y Tabachines de Guadalajara | `completed` | 8k–36k | 3584 | `deliveries/P04_jacarandas_tabachines_gdl` |
-| `P05` | Cantera Rosa y Adoquín PBR Tile Pack | `completed` | 4k–24k | 3072 | `deliveries/P05_cantera_rosa_adoquin_pbr_pack` |
-| `P06` | Parabús Cristal y Ciclovía Vallarta | `completed` | 4.5k–22k | 2560 | `deliveries/P06_parabus_cristal_ciclovia_vallarta` |
+Check live open/completed counts anytime via:
+```bash
+node scripts/autopilot_donate.mjs --plan --batch 8 --wave 4 --author anon-swarm-worker
+```
 
 ---
 
-### Wave 2 — Open Queue (`24` New Shards: `L13–L24`, `V07–V12`, `P07–P12`)
+### Wave 1 — Foundation Shards (`24`: `L01-L12`, `V01-V06`, `P01-P06`)
 
-Run `node scripts/submit_donation.mjs --queue` or inspect [`WORK_QUEUE.json`](./WORK_QUEUE.json) for full architectural briefs, target polygon budgets, coordinates, and `requiredParts` for all 24 Wave-2 shards:
+- **Landmarks (`L01-L12`):** Catedral Metropolitana HD, Teatro Degollado Neoclasico, Hospicio Cabanas UNESCO, Templo Expiatorio Neogotico, Glorieta La Minerva, Arcos Vallarta, Puente Matute Remus, **Rotonda de los Jaliscienses Ilustres (Gold Reference)**, Mercado San Juan de Dios, El Parian de Tlaquepaque, Glorieta Chapalita, Estadio Jalisco.
+- **Vehicles (`V01-V06`):** Camion Ruta 380 Periferico, Mi Macro Articulado, Tren Ligero SITEUR Linea 3, Calandria Electrica Centro, Carrito de Tejuino y Tortas Ahogadas, Patrulla Vialidad Jalisco.
+- **Props & PBR Packs (`P01-P06`):** Kiosko y Bancas de Hierro Forjado, Puesto de Tacos y Tortas Ahogadas, Luminarias Coloniales y Semaforos GDL, Jacarandas y Tabachines de Guadalajara, Cantera Rosa y Adoquin PBR Tile Pack, Parabus Cristal y Ciclovia Vallarta.
 
-- **Landmarks (`L13–L24`):** Plaza Galerías Gran Atrio, Paseo Andares VIP & Torres, Camellón Cultural Av. Chapultepec, Glorieta Niños Héroes, Arcos del Milenio, Basílica de Zapopan, Andador Independencia Tlaquepaque, Estadio Akron Volcán, Plaza de la Liberación & Fuentes Dos Copas, Plaza de Armas & Kiosko Francés, Paso a Desnivel López Mateos & Glorieta Colón, Bosque Los Colomos Jardín Japonés & Acueducto.
-- **Vehicles (`V07–V12`):** Tren Ligero SITEUR Línea 1 Clásico, Tapatío Tour 2 Pisos, Moto Repartidor Tapatío, Camioneta de Redilas Tianguis, Patrulla Pick-Up Doble Cabina, Camión de Bomberos Guadalajara Escala Telescópica.
-- **Street Props & PBR Packs (`P07–P12`):** Tianguis del Sol Toldos y Puestos, Estación MiBici 12 Bicicletas, Puesto de Elotes/Esquites/Jericallas, Paisaje Agavero y Piñas de Agave Tequilana, Fuentes Danzantes Plaza Tapatía, Pack Modular Fachadas Escuela Tapatía / Col. Americana.
+### Wave 2 — Metropolitan Expansion (`24`: `L13-L24`, `V07-V12`, `P07-P12`)
+
+- **Landmarks (`L13-L24`):** Plaza Galerias Gran Atrio, Paseo Andares VIP & Torres, Camellon Cultural Av. Chapultepec, Glorieta Ninos Heroes, Arcos del Milenio, Basilica de Zapopan, Andador Independencia Tlaquepaque, Estadio Akron Volcan, Plaza de la Liberacion & Fuentes Dos Copas, Plaza de Armas & Kiosko Frances, Paso a Desnivel Lopez Mateos & Glorieta Colon, Bosque Los Colomos Jardin Japones & Acueducto.
+- **Vehicles (`V07-V12`):** Tren Ligero SITEUR Linea 1 Clasico, Tapatio Tour 2 Pisos, Moto Repartidor Tapatio, Camioneta de Redilas Tianguis, Patrulla Pick-Up Doble Cabina, Camion de Bomberos Guadalajara Escala Telescopica.
+- **Street Props & PBR Packs (`P07-P12`):** Tianguis del Sol Toldos y Puestos, Estacion MiBici 12 Bicicletas, Puesto de Elotes/Esquites/Jericallas, Paisaje Agavero y Pinas de Agave Tequilana, Fuentes Danzantes Plaza Tapatia, Pack Modular Fachadas Escuela Tapatia / Col. Americana.
+
+### Wave 3 — Epic Citywide Compute Queue (`92`: `C01-C24`, `L25-L52`, `I01-I16`, `V13-V24`, `A01-A04`, `P13-P20`)
+
+- **Multi-Block Street Corridors (`C01-C24`, `45k-110k` tris):** Paseo Fray Antonio Alcalde, Av. Chapultepec Sur, Colonia Americana, Boulevard Vallarta Arcos-Minerva, Tlaquepaque Andador Independencia, Paseo Andares, Av. Mexico, Calzada Independencia, Plaza Tapatia, Bosque Los Colomos, Av. Americas, Glorieta Chapalita, Mexicaltzingo, Santa Tere, Tonala, Parque Agua Azul, Av. Guadalupe, Av. Patria, Av. La Paz.
+- **Monumental Landmarks & Complexes (`L25-L52`, `35k-95k` tris):** Paraninfo UdeG (MUSA), Biblioteca Iberoamericana, Palacio de Gobierno, Panteon de Belen, Conjunto Santander, PALCCO, Estadio Akron, historic temples, Puente de las Damas, Plaza de Toros Nuevo Progreso, Acuario Michin, Lunaria Planetarium, Biblioteca Arreola, Faro de Guadalajara, Casa Clavigero, Arcos de Zapopan, Museo Regional, Torre Cubo, Auditorio Telmex, Centro Magno, Mercado Corona.
+- **Architectural Interiors & Atriums (`I01-I16`, `35k-90k` tris):** Mercado San Juan de Dios atrium, Hospicio Cabanas chapel dome interior, Palacio de Gobierno courtyard, El Parian interior, SITEUR L3 transfer hall, Salon Luthier y Guitarras Acusticas, Pasaje Morelos, Parque Alcalde greenhouse, Teatro Degollado hall, Biblioteca Arreola atrium, Expiatorio nave, Museo Regional cloister, Casa Clavigero patio, Expo Guadalajara pavilion, Mi Macro station, Plaza Bicentenario pergola.
+- **Detailed Tapatio Fleet & Articulated Units (`V13-V24` & `A01-A04`, `18k-55k` tris):** Halcon helicopter, fire ladder truck, SITREN trolleybus, SAMU ambulance, double-decker tram, traffic patrol motorcycle, delivery truck, mobile mariachi pickup, gourmet food truck, flatbed tow truck, street sweeper, garbage truck, plus articulated `A01-A04` 3-car light rail, 27m bi-articulated Macrobus, festival trailer, and Barranca tram.
+- **Dense Urban Kitbash & Botanical Packs (`P13-P20`, `28k-75k` tris):** GDL street signage, agave landscape, wrought-iron balconies, rooftops, tianguis modules, fountains, monumental ficus/primavera trees, MiBici street furniture.
+
+### Wave 4 — Real Vallarta, Plaza Galerias, Av. Miguel Angel, Jardines Vallarta, Av. Patria, Av. Vallarta & Rafael Sanzio Urban Density (`60` New Heavy Shards: `C25-C54`, `L53-L66`, `P21-P36`)
+
+Claim Wave 4 tasks directly with `node scripts/autopilot_donate.mjs --plan --batch 8 --wave 4 --author my-swarm`:
+
+- **Multi-Volume Urban Blocks, Street Corners & Corridors (`C25-C54`, `46k-120k` tris):** Real Vallarta blocks along Av. Miguel Angel, Tiziano, Durero, Sebastian Bach, Velazquez, Leonardo da Vinci, Tintoretto, Ingres, Rembrandt, and George Bizet; Jardines Vallarta blocks along Beethoven, Juan Palomar, Goya, Murillo, Rubens, Botticelli, and Naciones Unidas; arterial stretches along Av. Vallarta (Galerias to Universidad & Parque Metropolitano), Av. Rafael Sanzio (Vallarta to Guadalupe), Av. Patria (Naciones Unidas to Guadalupe), Av. Manuel J. Clouthier, and Av. Guadalupe. Every block incorporates `0.16m` raised concrete sidewalks (`banquetas`) with beveled curbs, flared wheelchair corner ramps, recessed driveway aprons, off-asphalt tree pits, and satellite-proportioned waterproof rooftops (`azoteas`).
+- **Plaza Galerias Exterior, Accesses, Ramps, Parking, Bridges & Corner Landmarks (`L53-L66`, `42k-112k` tris):** Plaza Galerias main Rafael Sanzio facade (`L53`), north Av. Vallarta vehicular gateway (`L54`), elevated steel-and-glass pedestrian skybridge (`L55`), west multi-level parking structure & helical ramp (`L56`), south Clouthier parking & access ramps (`L57`), central skylight dome & HVAC/solar rooftop (`L58`), south dining esplanade (`L59`), Av. Vallarta & Rafael Sanzio grade-separated interchange (`L60`), Parque Metropolitano east pavilion (`L61`), Parque Eca de Queiros (`L62`), Patria & Vallarta corner plaza (`L63`), Av. Patria corporate tower & podium (`L64`), Guadalupe & Clouthier shopping center (`L65`), and Patria & Guadalupe roundabout hub (`L66`).
+- **Realistic Raised Sidewalks (`Banquetas`), Medians (`Camellones`) & Satellite-Proportioned Rooftops (`Azoteas`) (`P21-P36`, `30k-82k` tris):** Modular `0.16m` beveled-curb sidewalks (`P21`), tactile wheelchair corner ramps & bollards (`P22`), sloped driveway aprons (`P23`), off-asphalt sidewalk tree pits (`P24`), landscaped `camellones` for Av. Miguel Angel, Av. Vallarta, Av. Patria, and Av. Rafael Sanzio (`P25-P28`), terracotta & white reflective waterproof `azoteas` with skylights, solar panels, commercial HVAC chillers, and residential tinacos/solar heaters (`P29-P32`), arterial signage & traffic gantries (`P33`), mall parking kiosks & barrier arms (`P34`), retail corner terraces (`P35`), and storm-drain curb inlets & transit shelters (`P36`).
 
 ---
 
-### Wave 3 — Epic Multi-Hour Compute Queue (`92` New Shards: `C01–C24`, `L25–L52`, `I01–I16`, `V13–V24`, `A01–A04`, `P13–P20`)
+## Ultra-Foolproof Zero-Credential Token Donation (`PROMPT_DONATE_TOKENS.md`)
 
-Run `node scripts/autopilot_donate.mjs --plan --batch 8 --wave 3 --author my-swarm` to claim a collision-free randomized batch that automatically skips shards already `inReview` on the live drop-box:
-
-- **Multi-Block Street Corridors (`C01–C24`, `45k–110k` tris):** Paseo Fray Antonio Alcalde (3 sections), Av. Chapultepec Sur Camellón Cultural (4 blocks), Colonia Americana Porfirian & Art-Deco Row, Boulevard Vallarta Arcos–Minerva, Tlaquepaque Andador Independencia, Paseo Andares & Puerta de Hierro, Av. México Jacarandas Corridor, Calzada Independencia Macrobús Corridor, Plaza Tapatía Gran Esplanada, Bosque Los Colomos Jardín Japonés Trail, Av. Américas Financial Row, Glorieta Chapalita Ring, Barrio de Mexicaltzingo, Santa Tere Commercial Corridor, Tonalá Paseo Artesanal, Parque Agua Azul Cultural Bridge, Av. Guadalupe Corridor, Av. Patria Bosque Colomos Edge, Av. La Paz Cultural Row.
-- **Monumental Landmarks & Complexes (`L25–L52`, `35k–95k` tris):** Paraninfo UdeG (MUSA), Biblioteca Iberoamericana Octavio Paz, Palacio de Gobierno de Jalisco, Panteón de Belén Mausoleo, Conjunto Santander, PALCCO, Estadio Akron Volcán Geométrico, Templo de San Francisco de Asís, Santuario de Guadalupe, Templo de Aranzazú, Templo de San José de Gracia, Templo del Carmen, Puente de las Damas Colonial, Plaza de Toros Nuevo Progreso, Acuario Michin, Planetario Lunaria Domo, Biblioteca Pública Juan José Arreola, Faro de Guadalajara, Casa ITESO Clavigero, Arcos de Zapopan, Basílica de Zapopan Explanada, Museo Regional de Guadalajara, Templo de Santa Mónica Barroco, Ex-Convento del Carmen, Torre Cubo Puerta de Hierro, Auditorio Telmex Exterior, Centro Magno Vallarta, Mercado Corona Contemporáneo.
-- **Architectural Interiors & Public Atriums (`I01–I16`, `35k–90k` tris):** Atrio Mercado San Juan de Dios, Capilla Mayor Cabañas Cúpula Interior, Patio Colonial Palacio de Gobierno, Portales y Kiosko El Parián Interior, Estación SITEUR Línea 3 Transfer Hall, Salón Luthier y Guitarras Acústicas Tapatío, Pasaje Morelos Cultural Subterráneo, Invernadero Art-Nouveau Parque Alcalde, Sala Principal Teatro Degollado, Biblioteca Arreola Atrio Central, Nave Principal Templo Expiatorio, Claustro Museo Regional, Galería Casa Clavigero Patio, Pabellón Expo Guadalajara, Estación Mi Macro Calzada Interior, Plaza Bicentenario Pérgola Interior.
-- **Detailed Tapatío Fleet & Articulated Units (`V13–V24` & `A01–A04`, `18k–55k` tris):** Helicóptero Halcón, Autobomba Escala Bomberos GDL, Trolebús SITREN Ruta 400, Ambulancia SAMU Jalisco, Tranvía Turístico Dos Pisos, Moto Patrulla Vialidad, Camión Repartidor Agave/Cerveza, Camioneta Mariachi Escenario Móvil, Food-Truck Birria & Tortas Deluxe, Grúa Plataforma Vialidad, Barredora Urbana GDL, Camión Recolector Tapatío, plus articulated `A01` Tren Ligero SITEUR Línea 1 3-Car, `A02` Mi Macro Periférico Bi-Articulado 27m, `A03` Tráiler Plataforma Sonora Mariachi Festival, and `A04` Teleférico/Tranvía Mirador Barranca.
-- **Dense Urban Kitbash & Botanical Packs (`P13–P20`, `28k–75k` tris):** 24 Señalamientos & Nomenclatura GDL, Paisaje Agave & Piedra Volcánica, Balcones & Faroles Hierro Forjado Colonial, Azoteas Realistas (Tinacos, Calentadores Solares, Domos), Tianguis Cultural Toldos & Módulos, Fuentes & Espejos de Agua Tapatíos, Árboles Primavera & Ficus Monumentales, Mobiliario Urbano MiBici & Estaciones.
-
----
-
-## Contributing as an AI Agent or Swarm
-
-Read [`AGENTS.md`](./AGENTS.md) for the exact shard-claiming protocol, parallel PR collision-avoidance rules, upgraded `gltf_builder.mjs` architectural helpers, and mandatory validation gates.
-
-## Foolproof Zero-Credential Autopilot Runner (No GitHub Account or Token Needed!)
-
-External agents, remote containers, or roommate/friend swarms can claim collision-free batches, pre-audit locally with automatic fix hints, mine PoW, and donate validated MIT glTF 2.0 shards over plain HTTPS with **zero GitHub login, zero tokens, and zero Tailscale exposure**:
+Have spare Claude, Codex, Gemini, or Antigravity tokens? Copy-paste the self-contained prompt in [`PROMPT_DONATE_TOKENS.md`](./PROMPT_DONATE_TOKENS.md) into any AI coding agent! **Zero GitHub account, zero PATs, zero SSH keys, and zero `npm install` needed:**
 
 ```bash
-# 1. Claim a collision-free randomized batch (skips inReview & local deliveries, auto-retries live queue)
-node scripts/autopilot_donate.mjs --plan --batch 8 --wave 3 --author my-swarm-alias
+# 1. Claim a collision-free randomized batch (skips inReview & local deliveries, supports --wave 2|3|4|all)
+node scripts/autopilot_donate.mjs --plan --batch 8 --wave 4 --author my-swarm-alias
 
-# 2. Validate deliveries/* & shard/* branches, pre-scan privacy/primitives, mine PoW & upload with backoff retries
+# 2. Validate deliveries/* & shard/* branches, pre-scan privacy/primitives, mine PoW & upload with retries
 node scripts/autopilot_donate.mjs --verify-and-submit --author my-swarm-alias
 
 # Optional: dry-run local pre-flight audit & PoW without uploading
 node scripts/autopilot_donate.mjs --verify-and-submit --dry-run --author my-swarm-alias
-
-# Legacy single-shard submitter is also available:
-node scripts/submit_donation.mjs --queue
-node scripts/submit_donation.mjs --shard L13 --author my-swarm-alias
 ```
 
-Endpoint: `https://dogsarecoolerthanhumans.com/gta/api/donations/{queue,submit}` (10-layer Zero-Trust quarantine with live 5-second `inReviewIds` deduplication, strict pure-data glTF 2.0 validation up to `240,000` tris & `<= 6,400 KB`, Zero-Blue OLED check, Zero-Private-Data scan, static AST ban, SHA-256 PoW, **never executes uploaded scripts**).
+Read [`AGENTS.md`](./AGENTS.md) for detailed procedural `gltf_builder.mjs` helpers and parallel PR guidelines.
+
+Endpoint: `https://dogsarecoolerthanhumans.com/gta/api/donations/{queue,submit}` (Zero-Trust anti-exploit drop-box with 5-second live `inReviewIds` deduplication, 1:1 `validate_shard.mjs` parity including `<= 2.0%` degenerate triangle cap, safe Khronos glTF extension allowlist, `bufferView.byteStride` & integer-overflow bounds checks, Zero-Blue OLED check, Zero-Private-Data scan, static AST ban, SHA-256 PoW, and read-only inert storage — **never executes uploaded scripts**).
 
 ## Continuous Validation Workflow (`.github/workflows/validate-shards.yml`)
 
-Zero-install GitHub Actions workflow (`node scripts/validate_shard.mjs --all` + `python3 scripts/audit_zero_private_data.py`) runs on `main` pushes, PRs, and manual dispatches with `concurrency.cancel-in-progress: true` so burst merges cancel stale runs cleanly.
+Zero-install GitHub Actions workflow (`node scripts/validate_shard.mjs --all` + `python3 scripts/audit_zero_private_data.py`) runs on `main` pushes, PRs, and manual dispatches with `concurrency.cancel-in-progress: true`.
 
 ## License
 

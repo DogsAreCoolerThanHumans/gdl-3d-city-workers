@@ -3,7 +3,7 @@
   "project": "gdl-3d-city-workers",
   "cityFrameRef": "CITY_FRAME.json",
   "license": "MIT",
-  "totalShards": 140,
+  "totalShards": 200,
   "shards": [
     {
       "id": "L01",
@@ -6746,6 +6746,2867 @@
       ],
       "deliveryDir": "deliveries/P20_pack_mobiliario_urbano_mibici_pack",
       "glbFile": "P20_pack_mobiliario_urbano_mibici_pack.glb"
+    },
+    {
+      "id": "C25",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Real Vallarta Bloque Norte Av. Miguel Angel y Tiziano",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67462,
+      "lon": -103.42512,
+      "catedralOffsetM": [
+        -8069.8,
+        0,
+        232.5
+      ],
+      "yawDeg": 14.5,
+      "targetTris": {
+        "min": 52000,
+        "max": 112000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 64,
+        "heightY": 15.5,
+        "depthZ": 42
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#E8DEC8",
+        "#D6C5AA",
+        "#B86B43",
+        "#F2EFE9",
+        "#4A4845",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Multi-volume Real Vallarta corner urban block at Av. Miguel Angel and Calle Tiziano. Features three stepped 2-to-4-story residential and boutique storefront volumes, continuous 0.16m raised concrete sidewalks (banquetas) with crisp beveled curbs, flared wheelchair corner ramps with yellow tactile pads, recessed concrete driveway aprons, deep off-asphalt tree pits with jacaranda canopies, wrought-iron balconies, and satellite-proportioned azoteas with terracotta and white elastomeric waterproof coats, skylights, solar panels, and screened HVAC units.",
+      "requiredParts": [
+        "RealVallarta_Norte_Root",
+        "Sidewalk_Banqueta_016m_BeveledCurb",
+        "Wheelchair_Corner_Ramps_Tactile",
+        "Driveway_Aprons_Recessed",
+        "OffAsphalt_TreePits_Jacarandas",
+        "MultiVolume_Corner_Buildings",
+        "Terracotta_White_Azoteas_Parapets",
+        "Rooftop_Solar_Skylights_HVAC"
+      ],
+      "deliveryDir": "deliveries/C25_real_vallarta_bloque_norte_miguel_angel_tiziano",
+      "glbFile": "C25_real_vallarta_bloque_norte_miguel_angel_tiziano.glb"
+    },
+    {
+      "id": "C26",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Real Vallarta Bloque Sur Av. Miguel Angel y Sebastian Bach",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67288,
+      "lon": -103.42542,
+      "catedralOffsetM": [
+        -8101.0,
+        0,
+        425.1
+      ],
+      "yawDeg": 14.5,
+      "targetTris": {
+        "min": 52000,
+        "max": 112000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 68,
+        "heightY": 14.0,
+        "depthZ": 44
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#E5D6BF",
+        "#C89D72",
+        "#A95B3B",
+        "#EFECE6",
+        "#3E3B38",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Multi-volume commercial and residential street-corner block at Av. Miguel Angel and Av. Sebastian Bach. Includes chamfered corner storefront bays, cantilevered shade awnings, continuous 0.16m raised concrete sidewalks (banquetas) with beveled curbs, tactile wheelchair corner ramps, sloped residential driveway aprons, off-asphalt tree pits with sculpted ficus canopies, and satellite-proportioned azoteas featuring terracotta waterproof membranes, parapet walls, rooftop skylights, tinacos, and HVAC condensers.",
+      "requiredParts": [
+        "RealVallarta_Sur_Root",
+        "Sidewalk_Banqueta_016m_Curbs",
+        "Chamfered_Wheelchair_Corner_Ramps",
+        "Driveway_Aprons_And_Drains",
+        "OffAsphalt_Ficus_TreePits",
+        "MultiVolume_Corner_Storefronts",
+        "Azoteas_Terracotta_Waterproof_Roofs",
+        "Rooftop_Skylights_And_HVAC"
+      ],
+      "deliveryDir": "deliveries/C26_real_vallarta_bloque_sur_miguel_angel_sebastian_bach",
+      "glbFile": "C26_real_vallarta_bloque_sur_miguel_angel_sebastian_bach.glb"
+    },
+    {
+      "id": "C27",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Miguel Angel Corredor Norte Tiziano a Av. Vallarta",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67585,
+      "lon": -103.42478,
+      "catedralOffsetM": [
+        -8034.4,
+        0,
+        96.3
+      ],
+      "yawDeg": 14.5,
+      "targetTris": {
+        "min": 56000,
+        "max": 118000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 44,
+        "heightY": 16.5,
+        "depthZ": 118
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#E4DAC8",
+        "#C8B8A2",
+        "#B5623D",
+        "#F1EEE8",
+        "#3B3937",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Complete northern arterial approach corridor along Av. Miguel Angel between Calle Tiziano and Av. Vallarta. Combines flanking multi-volume 2-to-4-story commercial/residential blocks, a landscaped central camellon median with beveled 0.16m curbs and warm double-arm streetlamps, continuous 0.16m raised concrete banquetas, wheelchair corner ramps, driveway aprons, off-asphalt tree pits strictly clear of asphalt lanes, and satellite-proportioned white and terracotta waterproof rooftops with solar panels and HVAC packs.",
+      "requiredParts": [
+        "MiguelAngel_Norte_Root",
+        "Central_Camellon_Median_Curbed",
+        "Raised_Banquetas_016m_BothSides",
+        "Wheelchair_Ramps_And_Aprons",
+        "OffAsphalt_Corridor_TreePits",
+        "MultiVolume_West_And_East_Blocks",
+        "Azoteas_Waterproof_Coats_Parapets",
+        "Rooftop_Solar_And_HVAC_Units"
+      ],
+      "deliveryDir": "deliveries/C27_av_miguel_angel_corredor_norte_tiziano_vallarta",
+      "glbFile": "C27_av_miguel_angel_corredor_norte_tiziano_vallarta.glb"
+    },
+    {
+      "id": "C28",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Miguel Angel Corredor Sur Sebastian Bach a George Bizet",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67195,
+      "lon": -103.42565,
+      "catedralOffsetM": [
+        -8124.9,
+        0,
+        528.1
+      ],
+      "yawDeg": 14.5,
+      "targetTris": {
+        "min": 54000,
+        "max": 115000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 44,
+        "heightY": 14.5,
+        "depthZ": 112
+      },
+      "uiAccentHex": "#FFB74D",
+      "paletteHexes": [
+        "#E6D9C5",
+        "#CEAB84",
+        "#B66642",
+        "#ECEAE4",
+        "#403D3A",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Southern Av. Miguel Angel neighborhood corridor from Av. Sebastian Bach to Calle George Bizet. Sculpted with a tree-lined central camellon median, 0.16m raised concrete banquetas with beveled curbs, flared wheelchair corner cuts, sloped residential driveway aprons, off-asphalt tree pits with tabachin canopies, stepped multi-volume residential/retail buildings, and realistic azoteas coated in terracotta and white elastomeric waterproofing with skylights and HVAC boxes.",
+      "requiredParts": [
+        "MiguelAngel_Sur_Root",
+        "Camellon_Median_Landscaped",
+        "Raised_Banquetas_016m_Beveled",
+        "Wheelchair_Corner_Cuts_Aprons",
+        "OffAsphalt_Tabachin_TreePits",
+        "Stepped_Neighborhood_Volumes",
+        "Terracotta_White_Azoteas",
+        "Rooftop_Skylights_HVAC_Pack"
+      ],
+      "deliveryDir": "deliveries/C28_av_miguel_angel_corredor_sur_bach_bizet",
+      "glbFile": "C28_av_miguel_angel_corredor_sur_bach_bizet.glb"
+    },
+    {
+      "id": "C29",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Sebastian Bach Esquina Velazquez Bloque Poniente",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67335,
+      "lon": -103.42715,
+      "catedralOffsetM": [
+        -8280.8,
+        0,
+        373.1
+      ],
+      "yawDeg": 104.5,
+      "targetTris": {
+        "min": 48000,
+        "max": 106000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 66,
+        "heightY": 14.0,
+        "depthZ": 40
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#E7DAC6",
+        "#C9A882",
+        "#AD5D3B",
+        "#F0EDE6",
+        "#45413D",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "West Real Vallarta multi-volume street-corner block at Av. Sebastian Bach and Calle Velazquez. Models varied contemporary Zapopan townhouses and corner retail suites, continuous 0.16m raised concrete sidewalks (banquetas) with beveled curbs, wheelchair corner ramps, recessed garage driveway aprons, off-asphalt sidewalk tree pits, architectural louver balconies, and satellite-proportioned waterproof azoteas with skylights, solar panels, and rooftop HVAC units.",
+      "requiredParts": [
+        "SebastianBach_Velazquez_Root",
+        "Raised_Banquetas_016m_Curbs",
+        "Wheelchair_Ramps_Corner",
+        "Garage_Driveway_Aprons",
+        "OffAsphalt_Sidewalk_TreePits",
+        "MultiVolume_Townhouse_Corner",
+        "Azoteas_Terracotta_White_Coats",
+        "Rooftop_Solar_Skylights_HVAC"
+      ],
+      "deliveryDir": "deliveries/C29_av_sebastian_bach_esquina_velazquez_poniente",
+      "glbFile": "C29_av_sebastian_bach_esquina_velazquez_poniente.glb"
+    },
+    {
+      "id": "C30",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Sebastian Bach Corredor Oriente hacia Av. Patria",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67262,
+      "lon": -103.42325,
+      "catedralOffsetM": [
+        -7875.3,
+        0,
+        453.9
+      ],
+      "yawDeg": 104.5,
+      "targetTris": {
+        "min": 54000,
+        "max": 115000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 112,
+        "heightY": 16.0,
+        "depthZ": 42
+      },
+      "uiAccentHex": "#2D6A4F",
+      "paletteHexes": [
+        "#E5DAC8",
+        "#CCB394",
+        "#B86743",
+        "#F3F0EA",
+        "#3D3A37",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Eastward corridor along Av. Sebastian Bach linking Real Vallarta toward Av. Patria. Features a landscaped camellon divider with stone borders, continuous 0.16m raised concrete sidewalks with beveled curbs, wheelchair corner ramps, commercial driveway aprons, off-asphalt tree pits, multi-volume 2-to-5-story apartments and corner cafes, and realistic azoteas with white/terracotta waterproof coatings, solar arrays, and screened HVAC units.",
+      "requiredParts": [
+        "SebastianBach_Oriente_Root",
+        "Central_Camellon_Green_Strip",
+        "Raised_Banquetas_016m_Beveled",
+        "Wheelchair_Ramps_Driveway_Aprons",
+        "OffAsphalt_TreePits_Canopies",
+        "MultiVolume_Apartment_Corner_Blocks",
+        "Azoteas_Waterproof_Parapets",
+        "Rooftop_Solar_HVAC_Skylights"
+      ],
+      "deliveryDir": "deliveries/C30_av_sebastian_bach_corredor_oriente_patria",
+      "glbFile": "C30_av_sebastian_bach_corredor_oriente_patria.glb"
+    },
+    {
+      "id": "C31",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Calle Durero Bloque Poniente hacia Velazquez",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67408,
+      "lon": -103.42675,
+      "catedralOffsetM": [
+        -8239.2,
+        0,
+        292.3
+      ],
+      "yawDeg": 104.5,
+      "targetTris": {
+        "min": 48000,
+        "max": 102000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 64,
+        "heightY": 13.5,
+        "depthZ": 38
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#EAE0CE",
+        "#D1B592",
+        "#B2613F",
+        "#F2EFE9",
+        "#46433F",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Residential multi-volume block along Calle Durero approaching Calle Velazquez in Real Vallarta. Crafted with 0.16m raised concrete sidewalks (banquetas), crisp beveled curbs, flared wheelchair corner ramps, sloped stone-textured driveway aprons, recessed off-asphalt tree pits, varied garden walls and wrought-iron gates, and authentic satellite-proportioned azoteas with terracotta waterproof coats, skylights, solar heaters, and HVAC units.",
+      "requiredParts": [
+        "Durero_Poniente_Root",
+        "Banquetas_016m_Beveled_Curbs",
+        "Wheelchair_Corner_Ramps",
+        "Residential_Driveway_Aprons",
+        "OffAsphalt_TreePits_Canopies",
+        "MultiVolume_Residential_Facades",
+        "Terracotta_Azoteas_Parapets",
+        "Rooftop_Skylights_Solar_HVAC"
+      ],
+      "deliveryDir": "deliveries/C31_calle_durero_bloque_poniente_velazquez",
+      "glbFile": "C31_calle_durero_bloque_poniente_velazquez.glb"
+    },
+    {
+      "id": "C32",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Calle Durero Bloque Oriente Real Vallarta a Jardines Vallarta",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67332,
+      "lon": -103.42355,
+      "catedralOffsetM": [
+        -7906.5,
+        0,
+        376.4
+      ],
+      "yawDeg": 104.5,
+      "targetTris": {
+        "min": 48000,
+        "max": 104000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 66,
+        "heightY": 14.5,
+        "depthZ": 38
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#E6DAC6",
+        "#C8A67F",
+        "#AE5D3B",
+        "#EFECE6",
+        "#403D39",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Transitional multi-volume urban block along eastern Calle Durero bridging Real Vallarta and Jardines Vallarta. Incorporates 0.16m raised concrete banquetas with beveled curbs, tactile wheelchair corner cuts, recessed driveway aprons, off-asphalt ficus tree wells, stepped 2-to-4-story stucco and brick facades, and satellite-proportioned rooftops with terracotta/white waterproof layers, skylights, and solar panels.",
+      "requiredParts": [
+        "Durero_Oriente_Root",
+        "Raised_Banquetas_016m_Curbs",
+        "Tactile_Wheelchair_Corner_Ramps",
+        "Sloped_Driveway_Aprons",
+        "OffAsphalt_Ficus_TreeWells",
+        "MultiVolume_Stucco_Brick_Blocks",
+        "Azoteas_Waterproof_Decks",
+        "Rooftop_Solar_Skylights_HVAC"
+      ],
+      "deliveryDir": "deliveries/C32_calle_durero_bloque_oriente_jardines_vallarta",
+      "glbFile": "C32_calle_durero_bloque_oriente_jardines_vallarta.glb"
+    },
+    {
+      "id": "C33",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Calle Tiziano Esquina Velazquez Bloque Residencial",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67488,
+      "lon": -103.42685,
+      "catedralOffsetM": [
+        -8249.6,
+        0,
+        203.7
+      ],
+      "yawDeg": 104.5,
+      "targetTris": {
+        "min": 46000,
+        "max": 98000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 62,
+        "heightY": 13.5,
+        "depthZ": 38
+      },
+      "uiAccentHex": "#FFB74D",
+      "paletteHexes": [
+        "#E8DDCA",
+        "#CFAF89",
+        "#B46441",
+        "#F3F0EA",
+        "#47433F",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Quiet multi-volume Zapopan residential corner block at Calle Tiziano and Calle Velazquez. Features continuous 0.16m raised concrete sidewalks (banquetas) with beveled curbs, wheelchair corner ramps, driveway aprons with drainage grates, off-asphalt tree pits clear of asphalt lanes, shaded timber pergolas, and satellite-proportioned terracotta and white waterproof azoteas with skylights and solar panels.",
+      "requiredParts": [
+        "Tiziano_Velazquez_Root",
+        "Banquetas_016m_Beveled",
+        "Wheelchair_Corner_Ramps",
+        "Driveway_Aprons_Grates",
+        "OffAsphalt_TreePits",
+        "MultiVolume_Corner_Residences",
+        "Azoteas_Terracotta_White_Coats",
+        "Rooftop_Skylights_Solar_Units"
+      ],
+      "deliveryDir": "deliveries/C33_calle_tiziano_esquina_velazquez_bloque",
+      "glbFile": "C33_calle_tiziano_esquina_velazquez_bloque.glb"
+    },
+    {
+      "id": "C34",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Vallarta Tramo Galerias a Rafael Sanzio Calzada Sur",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67805,
+      "lon": -103.43095,
+      "catedralOffsetM": [
+        -8675.9,
+        0,
+        -147.3
+      ],
+      "yawDeg": 92.0,
+      "targetTris": {
+        "min": 58000,
+        "max": 118000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 124,
+        "heightY": 19.0,
+        "depthZ": 44
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#EAE4DA",
+        "#D4C2AB",
+        "#B8663E",
+        "#F5F2EC",
+        "#393634",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "High-visibility commercial frontage along the south side of Av. Vallarta between Plaza Galerias and Av. Rafael Sanzio. Sculpted with multi-volume glazed showrooms and retail plazas, wide 0.16m raised concrete sidewalks (banquetas) with beveled curbs, tactile wheelchair corner ramps, recessed vehicle drop-off and driveway aprons, off-asphalt palm and ficus tree pits, and satellite-proportioned white elastomeric rooftops with skylights, solar panels, and screened HVAC arrays.",
+      "requiredParts": [
+        "Vallarta_Galerias_Sur_Root",
+        "Wide_Banquetas_016m_BeveledCurbs",
+        "Wheelchair_Corner_Ramps_Tactile",
+        "Commercial_Driveway_Aprons",
+        "OffAsphalt_Palm_TreePits",
+        "MultiVolume_Showroom_Blocks",
+        "White_Elastomeric_Azoteas",
+        "Rooftop_Skylights_Solar_HVAC"
+      ],
+      "deliveryDir": "deliveries/C34_av_vallarta_tramo_galerias_rafael_sanzio_sur",
+      "glbFile": "C34_av_vallarta_tramo_galerias_rafael_sanzio_sur.glb"
+    },
+    {
+      "id": "C35",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Vallarta Tramo Rafael Sanzio a Miguel Angel Calzada Norte",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67885,
+      "lon": -103.42725,
+      "catedralOffsetM": [
+        -8291.2,
+        0,
+        -235.8
+      ],
+      "yawDeg": 92.0,
+      "targetTris": {
+        "min": 56000,
+        "max": 116000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 120,
+        "heightY": 18.0,
+        "depthZ": 42
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#E7DFD2",
+        "#CDB69B",
+        "#B3633F",
+        "#F4F1EB",
+        "#3C3936",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "North-side Av. Vallarta commercial corridor spanning from Av. Rafael Sanzio to Av. Miguel Angel. Features multi-volume retail and corporate corner buildings, continuous 0.16m raised concrete banquetas with beveled curbs, wheelchair ramps at cross-streets, broad driveway aprons, off-asphalt tree pits clear of traffic lanes, backlit warm fascia canopies, and satellite-proportioned white and terracotta waterproof roofs with solar arrays and HVAC chillers.",
+      "requiredParts": [
+        "Vallarta_Sanzio_MiguelAngel_Root",
+        "Banquetas_016m_Beveled_Curbs",
+        "Wheelchair_Corner_Cuts",
+        "Retail_Driveway_Aprons",
+        "OffAsphalt_TreePits_Canopies",
+        "MultiVolume_Commercial_Frontage",
+        "Azoteas_Reflective_Waterproof",
+        "Rooftop_Solar_HVAC_Skylights"
+      ],
+      "deliveryDir": "deliveries/C35_av_vallarta_rafael_sanzio_miguel_angel_norte",
+      "glbFile": "C35_av_vallarta_rafael_sanzio_miguel_angel_norte.glb"
+    },
+    {
+      "id": "C36",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Vallarta Tramo Miguel Angel a Av. Patria Camellon Central",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67818,
+      "lon": -103.42265,
+      "catedralOffsetM": [
+        -7813.0,
+        0,
+        -161.6
+      ],
+      "yawDeg": 92.0,
+      "targetTris": {
+        "min": 60000,
+        "max": 120000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 132,
+        "heightY": 18.5,
+        "depthZ": 48
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#E9E1D4",
+        "#D0B99E",
+        "#B86842",
+        "#F4F1EB",
+        "#383533",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Signature Av. Vallarta arterial corridor between Av. Miguel Angel and Av. Patria featuring its monumental landscaped central camellon median, pedestrian refuge islands, 0.16m raised concrete sidewalks with beveled curbs on both edges, wheelchair corner ramps, recessed commercial driveway aprons, off-asphalt tree pits, flanking multi-volume corner commercial buildings, and detailed waterproof rooftops with skylights, solar panels, and HVAC equipment.",
+      "requiredParts": [
+        "Vallarta_Patria_Corridor_Root",
+        "Arterial_Camellon_Median_Refuge",
+        "Raised_Banquetas_016m_BothSides",
+        "Wheelchair_Ramps_Driveway_Aprons",
+        "OffAsphalt_Sidewalk_TreePits",
+        "MultiVolume_Arterial_Buildings",
+        "Waterproof_Azoteas_Parapets",
+        "Rooftop_Solar_Skylights_HVAC"
+      ],
+      "deliveryDir": "deliveries/C36_av_vallarta_miguel_angel_patria_camellon",
+      "glbFile": "C36_av_vallarta_miguel_angel_patria_camellon.glb"
+    },
+    {
+      "id": "C37",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Rafael Sanzio Tramo Norte Av. Vallarta a Plaza Galerias",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67715,
+      "lon": -103.43045,
+      "catedralOffsetM": [
+        -8623.9,
+        0,
+        -47.6
+      ],
+      "yawDeg": 14.0,
+      "targetTris": {
+        "min": 58000,
+        "max": 118000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 48,
+        "heightY": 20.0,
+        "depthZ": 116
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#EAE2D5",
+        "#D2B89B",
+        "#B5643D",
+        "#F5F2EC",
+        "#373432",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Grand commercial boulevard approach along northern Av. Rafael Sanzio from Av. Vallarta directly into Plaza Galerias. Includes a wide sculpted central camellon median with ornamental palms and warm light masts, 0.16m raised concrete sidewalks with beveled curbs, flared wheelchair corner ramps, multi-lane mall approach aprons, off-asphalt tree pits, flanking multi-volume retail/hotel blocks, and white elastomeric rooftops with skylights and HVAC chiller screens.",
+      "requiredParts": [
+        "RafaelSanzio_Norte_Root",
+        "Central_Camellon_Palm_Median",
+        "Raised_Banquetas_016m_Curbs",
+        "Wheelchair_Ramps_Mall_Aprons",
+        "OffAsphalt_TreePits",
+        "MultiVolume_Commercial_Blocks",
+        "White_Waterproof_Azoteas",
+        "Rooftop_Skylights_HVAC_Solar"
+      ],
+      "deliveryDir": "deliveries/C37_av_rafael_sanzio_norte_vallarta_galerias",
+      "glbFile": "C37_av_rafael_sanzio_norte_vallarta_galerias.glb"
+    },
+    {
+      "id": "C38",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Rafael Sanzio Tramo Medio Plaza Galerias a Sebastian Bach",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67465,
+      "lon": -103.43072,
+      "catedralOffsetM": [
+        -8652.0,
+        0,
+        229.2
+      ],
+      "yawDeg": 14.0,
+      "targetTris": {
+        "min": 56000,
+        "max": 116000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 48,
+        "heightY": 17.5,
+        "depthZ": 114
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#E6DBCA",
+        "#CCB091",
+        "#B05E3A",
+        "#F1EEE8",
+        "#3D3A37",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Mid-corridor stretch of Av. Rafael Sanzio linking Plaza Galerias south plaza to Av. Sebastian Bach. Sculpted with a continuous curbed camellon median, 0.16m raised concrete sidewalks (banquetas) with beveled curbs, wheelchair corner ramps, commercial driveway aprons, off-asphalt tree pits, multi-volume mixed-use retail/office blocks, and satellite-proportioned terracotta/white waterproof rooftops with skylights, solar panels, and HVAC enclosures.",
+      "requiredParts": [
+        "RafaelSanzio_Medio_Root",
+        "Curbed_Camellon_Median",
+        "Raised_Banquetas_016m_Beveled",
+        "Wheelchair_Corner_Ramps_Aprons",
+        "OffAsphalt_Sidewalk_Trees",
+        "MultiVolume_MixedUse_Blocks",
+        "Terracotta_White_Azoteas",
+        "Rooftop_Solar_Skylights_HVAC"
+      ],
+      "deliveryDir": "deliveries/C38_av_rafael_sanzio_medio_galerias_sebastian_bach",
+      "glbFile": "C38_av_rafael_sanzio_medio_galerias_sebastian_bach.glb"
+    },
+    {
+      "id": "C39",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Rafael Sanzio Tramo Sur Sebastian Bach a Av. Guadalupe",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67125,
+      "lon": -103.43105,
+      "catedralOffsetM": [
+        -8686.3,
+        0,
+        605.6
+      ],
+      "yawDeg": 14.0,
+      "targetTris": {
+        "min": 54000,
+        "max": 114000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 46,
+        "heightY": 15.5,
+        "depthZ": 116
+      },
+      "uiAccentHex": "#FFB74D",
+      "paletteHexes": [
+        "#E5D9C7",
+        "#C9A782",
+        "#AF5D3B",
+        "#EFECE6",
+        "#403D3A",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Southern Av. Rafael Sanzio corridor between Av. Sebastian Bach and Av. Guadalupe. Combines a green central camellon median, 0.16m raised concrete banquetas with beveled curbs, wheelchair corner ramps, neighborhood shop driveway aprons, off-asphalt jacaranda tree pits, multi-volume corner retail and apartment blocks, and terracotta/white waterproof azoteas with skylights and rooftop HVAC boxes.",
+      "requiredParts": [
+        "RafaelSanzio_Sur_Root",
+        "Green_Camellon_Median",
+        "Raised_Banquetas_016m_Curbs",
+        "Wheelchair_Ramps_And_Aprons",
+        "OffAsphalt_Jacaranda_TreePits",
+        "MultiVolume_Corner_Blocks",
+        "Azoteas_Waterproof_Roofs",
+        "Rooftop_HVAC_And_Skylights"
+      ],
+      "deliveryDir": "deliveries/C39_av_rafael_sanzio_sur_bach_guadalupe",
+      "glbFile": "C39_av_rafael_sanzio_sur_bach_guadalupe.glb"
+    },
+    {
+      "id": "C40",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Jardines Vallarta Bloque Poniente Av. Patria y Beethoven",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67435,
+      "lon": -103.42145,
+      "catedralOffsetM": [
+        -7688.2,
+        0,
+        262.4
+      ],
+      "yawDeg": 102.0,
+      "targetTris": {
+        "min": 52000,
+        "max": 112000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 68,
+        "heightY": 16.0,
+        "depthZ": 44
+      },
+      "uiAccentHex": "#2D6A4F",
+      "paletteHexes": [
+        "#E8DEC9",
+        "#D1B694",
+        "#B66541",
+        "#F2EFE9",
+        "#423F3C",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Multi-volume corner block in western Jardines Vallarta at Av. Patria and Calle Beethoven. Features stepped residential apartments and corner boutiques, continuous 0.16m raised concrete sidewalks (banquetas) with beveled curbs, tactile wheelchair corner ramps, recessed stone-trimmed driveway aprons, off-asphalt jacaranda tree pits, and satellite-proportioned terracotta/white waterproof rooftops with skylights, solar panels, and HVAC units.",
+      "requiredParts": [
+        "JardinesVallarta_Beethoven_Root",
+        "Banquetas_016m_Beveled_Curbs",
+        "Tactile_Wheelchair_Ramps",
+        "StoneTrim_Driveway_Aprons",
+        "OffAsphalt_Jacaranda_TreePits",
+        "MultiVolume_Patria_Corner_Block",
+        "Terracotta_White_Azoteas",
+        "Rooftop_Solar_Skylights_HVAC"
+      ],
+      "deliveryDir": "deliveries/C40_jardines_vallarta_patria_beethoven_bloque",
+      "glbFile": "C40_jardines_vallarta_patria_beethoven_bloque.glb"
+    },
+    {
+      "id": "C41",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Jardines Vallarta Bloque Norte Av. Vallarta y Juan Palomar",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67915,
+      "lon": -103.41885,
+      "catedralOffsetM": [
+        -7417.9,
+        0,
+        -269.0
+      ],
+      "yawDeg": 92.0,
+      "targetTris": {
+        "min": 54000,
+        "max": 114000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 72,
+        "heightY": 19.5,
+        "depthZ": 46
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#EBE3D6",
+        "#D2BC9F",
+        "#B86742",
+        "#F5F2EC",
+        "#3A3735",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Northern Jardines Vallarta mixed-use corner block at Av. Vallarta and Av. Juan Palomar y Arias. Models contemporary 3-to-5-story office/retail volumes, recessed ground-floor arcades, continuous 0.16m raised concrete sidewalks with beveled curbs, wheelchair corner ramps, commercial driveway aprons, off-asphalt tree pits, and white elastomeric rooftops outfitted with skylights, solar PV racks, and louvered HVAC enclosures.",
+      "requiredParts": [
+        "JardinesVallarta_Palomar_Root",
+        "Banquetas_016m_Beveled_Curbs",
+        "Wheelchair_Corner_Ramps",
+        "Commercial_Driveway_Aprons",
+        "OffAsphalt_TreePits",
+        "MultiVolume_OfficeRetail_Corner",
+        "White_Waterproof_Azoteas",
+        "Rooftop_Solar_HVAC_Skylights"
+      ],
+      "deliveryDir": "deliveries/C41_jardines_vallarta_vallarta_juan_palomar_bloque",
+      "glbFile": "C41_jardines_vallarta_vallarta_juan_palomar_bloque.glb"
+    },
+    {
+      "id": "C42",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Jardines Vallarta Bloque Centro Calle Goya y Murillo",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67545,
+      "lon": -103.41795,
+      "catedralOffsetM": [
+        -7324.3,
+        0,
+        140.6
+      ],
+      "yawDeg": 12.0,
+      "targetTris": {
+        "min": 48000,
+        "max": 104000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 64,
+        "heightY": 14.0,
+        "depthZ": 42
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#E7DCC8",
+        "#CFAF8B",
+        "#B3613E",
+        "#F1EEE8",
+        "#44403C",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Classic tree-shaded Jardines Vallarta central urban block at Calle Goya and Calle Murillo. Includes varied 2-to-3-story residential and neighborhood café volumes, continuous 0.16m raised concrete banquetas with beveled curbs, wheelchair corner cuts, sloped residential driveway aprons, off-asphalt ficus tree pits, perimeter masonry planters, and terracotta/white waterproof azoteas with skylights and solar water heaters.",
+      "requiredParts": [
+        "JardinesVallarta_Goya_Root",
+        "Raised_Banquetas_016m_Curbs",
+        "Wheelchair_Corner_Cuts",
+        "Residential_Driveway_Aprons",
+        "OffAsphalt_Ficus_TreePits",
+        "MultiVolume_Goya_Murillo_Block",
+        "Terracotta_White_Azoteas",
+        "Rooftop_Skylights_Solar_HVAC"
+      ],
+      "deliveryDir": "deliveries/C42_jardines_vallarta_goya_murillo_bloque",
+      "glbFile": "C42_jardines_vallarta_goya_murillo_bloque.glb"
+    },
+    {
+      "id": "C43",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Jardines Vallarta Bloque Sur Calle Rubens y Botticelli",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67255,
+      "lon": -103.41865,
+      "catedralOffsetM": [
+        -7397.1,
+        0,
+        461.7
+      ],
+      "yawDeg": 12.0,
+      "targetTris": {
+        "min": 48000,
+        "max": 102000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 64,
+        "heightY": 13.5,
+        "depthZ": 40
+      },
+      "uiAccentHex": "#FFB74D",
+      "paletteHexes": [
+        "#E9DFCE",
+        "#D1B593",
+        "#B56440",
+        "#F3F0EA",
+        "#45423E",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Southern Jardines Vallarta multi-volume corner block at Calle Rubens and Calle Botticelli. Features continuous 0.16m raised concrete sidewalks (banquetas) with beveled curbs, flared wheelchair corner ramps, stone-bordered driveway aprons, off-asphalt tabachin tree pits, varied modernist Zapopan homes and duplexes, and satellite-proportioned terracotta/white waterproof azoteas with solar panels and skylights.",
+      "requiredParts": [
+        "JardinesVallarta_Rubens_Root",
+        "Banquetas_016m_Beveled",
+        "Wheelchair_Corner_Ramps",
+        "Driveway_Aprons_StoneBorder",
+        "OffAsphalt_Tabachin_TreePits",
+        "MultiVolume_Modernist_Block",
+        "Azoteas_Waterproof_Parapets",
+        "Rooftop_Solar_Skylights_HVAC"
+      ],
+      "deliveryDir": "deliveries/C43_jardines_vallarta_rubens_botticelli_bloque",
+      "glbFile": "C43_jardines_vallarta_rubens_botticelli_bloque.glb"
+    },
+    {
+      "id": "C44",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Patria Corredor Norte Av. Vallarta a Naciones Unidas",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.68125,
+      "lon": -103.42015,
+      "catedralOffsetM": [
+        -7553.1,
+        0,
+        -501.5
+      ],
+      "yawDeg": 16.0,
+      "targetTris": {
+        "min": 58000,
+        "max": 118000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 50,
+        "heightY": 21.0,
+        "depthZ": 122
+      },
+      "uiAccentHex": "#2D6A4F",
+      "paletteHexes": [
+        "#EAE2D6",
+        "#CEB79C",
+        "#B4633F",
+        "#F4F1EB",
+        "#393634",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Grand northern Av. Patria boulevard stretch between Av. Vallarta and Av. Naciones Unidas. Sculpted with its iconic green central camellon median and shaded walkway, 0.16m raised concrete sidewalks with beveled curbs, wheelchair corner ramps, recessed commercial driveway aprons, off-asphalt tree pits, multi-volume 3-to-6-story office/retail blocks, and white elastomeric rooftops with skylights, solar panels, and HVAC chillers.",
+      "requiredParts": [
+        "Patria_Norte_Corridor_Root",
+        "Lush_Central_Camellon_Median",
+        "Raised_Banquetas_016m_Curbs",
+        "Wheelchair_Ramps_Aprons",
+        "OffAsphalt_Boulevard_TreePits",
+        "MultiVolume_OfficeRetail_Towers",
+        "White_Elastomeric_Azoteas",
+        "Rooftop_Solar_Skylights_HVAC"
+      ],
+      "deliveryDir": "deliveries/C44_av_patria_corredor_norte_vallarta_naciones_unidas",
+      "glbFile": "C44_av_patria_corredor_norte_vallarta_naciones_unidas.glb"
+    },
+    {
+      "id": "C45",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Patria Corredor Centro Av. Vallarta a Sebastian Bach",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67565,
+      "lon": -103.42065,
+      "catedralOffsetM": [
+        -7605.0,
+        0,
+        118.5
+      ],
+      "yawDeg": 16.0,
+      "targetTris": {
+        "min": 58000,
+        "max": 118000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 50,
+        "heightY": 18.5,
+        "depthZ": 120
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#E7DDD0",
+        "#CEB290",
+        "#B76642",
+        "#F2EFE9",
+        "#3B3836",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Central Av. Patria corridor dividing Real Vallarta and Jardines Vallarta from Av. Vallarta to Av. Sebastian Bach. Features a wide curbed landscaped camellon median, continuous 0.16m raised concrete banquetas with beveled curbs, tactile wheelchair corner ramps, commercial driveway aprons, off-asphalt ficus/jacaranda tree pits, flanking multi-volume commercial/residential blocks, and satellite-proportioned waterproof azoteas with solar panels and HVAC units.",
+      "requiredParts": [
+        "Patria_Centro_Corridor_Root",
+        "Wide_Camellon_Median_Curbed",
+        "Raised_Banquetas_016m_BothSides",
+        "Tactile_Wheelchair_Ramps_Aprons",
+        "OffAsphalt_Ficus_TreePits",
+        "MultiVolume_Boundary_Blocks",
+        "Waterproof_Azoteas_TerracottaWhite",
+        "Rooftop_Solar_Skylights_HVAC"
+      ],
+      "deliveryDir": "deliveries/C45_av_patria_corredor_centro_vallarta_sebastian_bach",
+      "glbFile": "C45_av_patria_corredor_centro_vallarta_sebastian_bach.glb"
+    },
+    {
+      "id": "C46",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Patria Corredor Sur Sebastian Bach a Av. Guadalupe",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67085,
+      "lon": -103.42115,
+      "catedralOffsetM": [
+        -7657.0,
+        0,
+        649.9
+      ],
+      "yawDeg": 16.0,
+      "targetTris": {
+        "min": 56000,
+        "max": 116000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 48,
+        "heightY": 17.5,
+        "depthZ": 118
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#E6DACA",
+        "#C9A883",
+        "#B05E3B",
+        "#EFECE6",
+        "#3E3B38",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Southern Av. Patria commercial and apartment avenue between Av. Sebastian Bach and Av. Guadalupe. Combines a green central camellon median with beveled curbs, continuous 0.16m raised concrete sidewalks, wheelchair corner cuts, recessed driveway aprons, off-asphalt tree pits, multi-volume retail and apartment facades, and terracotta/white waterproof rooftops equipped with HVAC chillers, skylights, and solar panels.",
+      "requiredParts": [
+        "Patria_Sur_Corridor_Root",
+        "Central_Camellon_Median_Trees",
+        "Raised_Banquetas_016m_Beveled",
+        "Wheelchair_Ramps_Driveway_Aprons",
+        "OffAsphalt_Sidewalk_TreePits",
+        "MultiVolume_Retail_Apartment_Blocks",
+        "Azoteas_Waterproof_Parapets",
+        "Rooftop_HVAC_Solar_Skylights"
+      ],
+      "deliveryDir": "deliveries/C46_av_patria_corredor_sur_bach_guadalupe",
+      "glbFile": "C46_av_patria_corredor_sur_bach_guadalupe.glb"
+    },
+    {
+      "id": "C47",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Vallarta Tramo Av. Patria a Av. Universidad Bloque Oriente",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67765,
+      "lon": -103.41655,
+      "catedralOffsetM": [
+        -7178.8,
+        0,
+        -103.0
+      ],
+      "yawDeg": 92.0,
+      "targetTris": {
+        "min": 56000,
+        "max": 116000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 122,
+        "heightY": 18.5,
+        "depthZ": 46
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#EAE1D4",
+        "#D0B89D",
+        "#B66540",
+        "#F4F1EB",
+        "#3A3734",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Eastern Av. Vallarta commercial stretch from Av. Patria toward Av. Universidad. Features an arterial central camellon median, wide 0.16m raised concrete sidewalks (banquetas) with beveled curbs, tactile wheelchair corner ramps, commercial driveway aprons, off-asphalt tree pits, multi-volume corner commercial plazas, and reflective white waterproof azoteas with skylights, solar arrays, and rooftop HVAC screens.",
+      "requiredParts": [
+        "Vallarta_Oriente_Root",
+        "Arterial_Camellon_Median",
+        "Raised_Banquetas_016m_Curbs",
+        "Wheelchair_Ramps_Driveway_Aprons",
+        "OffAsphalt_TreePits",
+        "MultiVolume_Commercial_Plazas",
+        "White_Waterproof_Azoteas",
+        "Rooftop_Skylights_Solar_HVAC"
+      ],
+      "deliveryDir": "deliveries/C47_av_vallarta_patria_universidad_bloque_oriente",
+      "glbFile": "C47_av_vallarta_patria_universidad_bloque_oriente.glb"
+    },
+    {
+      "id": "C48",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Manuel J. Clouthier Corredor Poniente Galerias Sur",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67165,
+      "lon": -103.43425,
+      "catedralOffsetM": [
+        -9019.0,
+        0,
+        561.3
+      ],
+      "yawDeg": 18.0,
+      "targetTris": {
+        "min": 56000,
+        "max": 116000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 48,
+        "heightY": 17.0,
+        "depthZ": 118
+      },
+      "uiAccentHex": "#FFB74D",
+      "paletteHexes": [
+        "#E7DBC9",
+        "#CCAD8A",
+        "#B2613E",
+        "#F2EFE9",
+        "#3D3A37",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Active commercial corridor along Av. Manuel J. Clouthier immediately south-west of Plaza Galerias. Models a tree-lined central camellon median, continuous 0.16m raised concrete sidewalks with beveled curbs, flared wheelchair corner ramps, retail driveway aprons, off-asphalt tree pits, multi-volume storefronts and corner plazas, and satellite-proportioned terracotta/white waterproof rooftops with HVAC and solar units.",
+      "requiredParts": [
+        "Clouthier_GaleriasSur_Root",
+        "Central_Camellon_Median",
+        "Raised_Banquetas_016m_Beveled",
+        "Wheelchair_Corner_Ramps_Aprons",
+        "OffAsphalt_Sidewalk_TreePits",
+        "MultiVolume_Storefront_Blocks",
+        "Waterproof_Azoteas_Parapets",
+        "Rooftop_HVAC_Solar_Skylights"
+      ],
+      "deliveryDir": "deliveries/C48_av_clouthier_corredor_poniente_galerias_sur",
+      "glbFile": "C48_av_clouthier_corredor_poniente_galerias_sur.glb"
+    },
+    {
+      "id": "C49",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Guadalupe Tramo Rafael Sanzio a Av. Patria",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.66945,
+      "lon": -103.42585,
+      "catedralOffsetM": [
+        -8145.7,
+        0,
+        804.9
+      ],
+      "yawDeg": 100.0,
+      "targetTris": {
+        "min": 56000,
+        "max": 116000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 124,
+        "heightY": 16.5,
+        "depthZ": 46
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#E6D9C7",
+        "#C9A984",
+        "#B56440",
+        "#F1EEE8",
+        "#3E3B38",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Bustling dining and retail stretch along Av. Guadalupe between Av. Rafael Sanzio and Av. Patria. Combines a landscaped central camellon median, 0.16m raised concrete banquetas with beveled curbs, wheelchair corner ramps, restaurant and shop driveway aprons, off-asphalt tree pits, multi-volume 2-to-4-story commercial blocks with cantilevered canopies, and terracotta/white waterproof rooftops with skylights and HVAC packs.",
+      "requiredParts": [
+        "Guadalupe_SanzioPatria_Root",
+        "Central_Camellon_Median",
+        "Raised_Banquetas_016m_Curbs",
+        "Wheelchair_Ramps_Driveway_Aprons",
+        "OffAsphalt_TreePits_Canopies",
+        "MultiVolume_DiningRetail_Blocks",
+        "Terracotta_White_Azoteas",
+        "Rooftop_Skylights_HVAC_Solar"
+      ],
+      "deliveryDir": "deliveries/C49_av_guadalupe_rafael_sanzio_patria",
+      "glbFile": "C49_av_guadalupe_rafael_sanzio_patria.glb"
+    },
+    {
+      "id": "C50",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Calle Leonardo da Vinci y Tintoretto Bloque Real Vallarta",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67615,
+      "lon": -103.42665,
+      "catedralOffsetM": [
+        -8228.8,
+        0,
+        63.1
+      ],
+      "yawDeg": 14.5,
+      "targetTris": {
+        "min": 48000,
+        "max": 102000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 64,
+        "heightY": 14.5,
+        "depthZ": 40
+      },
+      "uiAccentHex": "#2D6A4F",
+      "paletteHexes": [
+        "#E8DDCA",
+        "#CFAF89",
+        "#B46340",
+        "#F2EFE9",
+        "#44403C",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Multi-volume Real Vallarta corner block at Calle Leonardo da Vinci and Calle Tintoretto. Crafted with stepped townhouses and low-rise design studios, continuous 0.16m raised concrete sidewalks (banquetas) with beveled curbs, wheelchair corner ramps, sloped garage driveway aprons, off-asphalt tree pits, and satellite-proportioned terraced azoteas with terracotta/white waterproof coats, skylights, solar panels, and HVAC units.",
+      "requiredParts": [
+        "DaVinci_Tintoretto_Root",
+        "Banquetas_016m_Beveled_Curbs",
+        "Wheelchair_Corner_Ramps",
+        "Garage_Driveway_Aprons",
+        "OffAsphalt_TreePits",
+        "MultiVolume_Studio_Residences",
+        "Terraced_Waterproof_Azoteas",
+        "Rooftop_Solar_Skylights_HVAC"
+      ],
+      "deliveryDir": "deliveries/C50_leonardo_da_vinci_tintoretto_real_vallarta",
+      "glbFile": "C50_leonardo_da_vinci_tintoretto_real_vallarta.glb"
+    },
+    {
+      "id": "C51",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Calle Ingres y Rembrandt Bloque Sur Real Vallarta",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67145,
+      "lon": -103.42785,
+      "catedralOffsetM": [
+        -8353.6,
+        0,
+        583.5
+      ],
+      "yawDeg": 14.5,
+      "targetTris": {
+        "min": 48000,
+        "max": 102000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 64,
+        "heightY": 13.5,
+        "depthZ": 40
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#E9DFCE",
+        "#D1B592",
+        "#B2613F",
+        "#F1EEE8",
+        "#45423E",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Southern Real Vallarta residential urban block at Calle Ingres and Calle Rembrandt near the Parque Metropolitano approach. Features continuous 0.16m raised concrete banquetas with beveled curbs, tactile wheelchair corner cuts, recessed driveway aprons, off-asphalt jacaranda/ficus tree pits, varied 2-to-3-story masonry facades, and terracotta/white waterproof azoteas with skylights and solar heaters.",
+      "requiredParts": [
+        "Ingres_Rembrandt_Root",
+        "Raised_Banquetas_016m_Curbs",
+        "Tactile_Wheelchair_Ramps",
+        "Sloped_Driveway_Aprons",
+        "OffAsphalt_TreePits",
+        "MultiVolume_Neighborhood_Block",
+        "Terracotta_White_Azoteas",
+        "Rooftop_Skylights_Solar_HVAC"
+      ],
+      "deliveryDir": "deliveries/C51_ingres_rembrandt_bloque_sur_real_vallarta",
+      "glbFile": "C51_ingres_rembrandt_bloque_sur_real_vallarta.glb"
+    },
+    {
+      "id": "C52",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Naciones Unidas y Juan Palomar Bloque Comercial",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.68285,
+      "lon": -103.41845,
+      "catedralOffsetM": [
+        -7376.3,
+        0,
+        -678.7
+      ],
+      "yawDeg": 95.0,
+      "targetTris": {
+        "min": 52000,
+        "max": 110000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 70,
+        "heightY": 18.0,
+        "depthZ": 44
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#EBE3D6",
+        "#D2B99C",
+        "#B66541",
+        "#F5F2EC",
+        "#3B3835",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Northern Jardines Vallarta commercial corner block at Av. Naciones Unidas and Av. Juan Palomar y Arias. Models multi-volume glazed corner storefronts and offices, 0.16m raised concrete sidewalks with beveled curbs, wheelchair corner ramps, commercial driveway aprons, off-asphalt tree pits, and white elastomeric waterproof azoteas packed with skylights, solar panels, and screened HVAC equipment.",
+      "requiredParts": [
+        "NacionesUnidas_Palomar_Root",
+        "Banquetas_016m_Beveled_Curbs",
+        "Wheelchair_Corner_Ramps",
+        "Commercial_Driveway_Aprons",
+        "OffAsphalt_TreePits",
+        "MultiVolume_Glazed_Corner_Block",
+        "White_Waterproof_Azoteas",
+        "Rooftop_Solar_HVAC_Skylights"
+      ],
+      "deliveryDir": "deliveries/C52_naciones_unidas_juan_palomar_bloque_comercial",
+      "glbFile": "C52_naciones_unidas_juan_palomar_bloque_comercial.glb"
+    },
+    {
+      "id": "C53",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Calle George Bizet y Av. Miguel Angel Esquina Comercial",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67115,
+      "lon": -103.42585,
+      "catedralOffsetM": [
+        -8145.7,
+        0,
+        616.7
+      ],
+      "yawDeg": 14.5,
+      "targetTris": {
+        "min": 48000,
+        "max": 104000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 64,
+        "heightY": 14.5,
+        "depthZ": 42
+      },
+      "uiAccentHex": "#FFB74D",
+      "paletteHexes": [
+        "#E7DBC9",
+        "#CCAD8B",
+        "#B3623E",
+        "#F2EFE9",
+        "#403D3A",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Multi-volume commercial and residential corner block at Calle George Bizet and Av. Miguel Angel. Incorporates chamfered corner pharmacy/cafe bays, continuous 0.16m raised concrete banquetas with beveled curbs, flared wheelchair corner ramps, recessed driveway aprons, off-asphalt tree pits, and satellite-proportioned terracotta/white waterproof azoteas with skylights, solar panels, and rooftop HVAC boxes.",
+      "requiredParts": [
+        "GeorgeBizet_MiguelAngel_Root",
+        "Banquetas_016m_Beveled_Curbs",
+        "Chamfered_Wheelchair_Ramps",
+        "Recessed_Driveway_Aprons",
+        "OffAsphalt_TreePits",
+        "MultiVolume_Corner_Retail",
+        "Terracotta_White_Azoteas",
+        "Rooftop_Skylights_Solar_HVAC"
+      ],
+      "deliveryDir": "deliveries/C53_george_bizet_miguel_angel_esquina_comercial",
+      "glbFile": "C53_george_bizet_miguel_angel_esquina_comercial.glb"
+    },
+    {
+      "id": "C54",
+      "wave": 4,
+      "category": "corridor",
+      "title": "Av. Vallarta Poniente Acceso Parque Metropolitano y Galerias",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67835,
+      "lon": -103.43525,
+      "catedralOffsetM": [
+        -9122.9,
+        0,
+        -180.5
+      ],
+      "yawDeg": 92.0,
+      "targetTris": {
+        "min": 58000,
+        "max": 118000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 128,
+        "heightY": 18.0,
+        "depthZ": 48
+      },
+      "uiAccentHex": "#2D6A4F",
+      "paletteHexes": [
+        "#EAE2D5",
+        "#D0B89C",
+        "#B5643F",
+        "#F4F1EB",
+        "#393634",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Western gateway corridor along Av. Vallarta connecting Plaza Galerias to the Parque Metropolitano approach. Combines a wide palm-and-ficus central camellon median, 0.16m raised concrete sidewalks (banquetas) with beveled curbs, wheelchair corner ramps, broad commercial driveway aprons, off-asphalt tree pits, multi-volume commercial plazas, and satellite-proportioned white/terracotta waterproof rooftops with solar panels and HVAC chillers.",
+      "requiredParts": [
+        "Vallarta_Poniente_Gateway_Root",
+        "PalmFicus_Camellon_Median",
+        "Raised_Banquetas_016m_Curbs",
+        "Wheelchair_Ramps_Driveway_Aprons",
+        "OffAsphalt_Sidewalk_TreePits",
+        "MultiVolume_Gateway_Plazas",
+        "Waterproof_Azoteas_Parapets",
+        "Rooftop_Solar_HVAC_Skylights"
+      ],
+      "deliveryDir": "deliveries/C54_av_vallarta_poniente_parque_metropolitano_galerias",
+      "glbFile": "C54_av_vallarta_poniente_parque_metropolitano_galerias.glb"
+    },
+    {
+      "id": "L53",
+      "wave": 4,
+      "category": "landmark",
+      "title": "Plaza Galerias Fachada Principal Av. Rafael Sanzio",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67685,
+      "lon": -103.43165,
+      "catedralOffsetM": [
+        -8748.7,
+        0,
+        -14.4
+      ],
+      "yawDeg": 90.0,
+      "targetTris": {
+        "min": 55000,
+        "max": 110000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 116,
+        "heightY": 22.0,
+        "depthZ": 42
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#EFE8DC",
+        "#D8C1A2",
+        "#B8663D",
+        "#F6F3ED",
+        "#363331",
+        "#FF6B00"
+      ],
+      "architecturalBrief": "Monumental primary exterior elevation of Plaza Galerias Guadalajara facing Av. Rafael Sanzio. Features stepped multi-volume travertine-and-stucco anchor bays, a sweeping glazed double-height entrance portal with cantilevered steel canopy, 0.16m raised concrete pedestrian esplanade with beveled curbs, tactile wheelchair ramps, passenger drop-off apron, off-asphalt palm planters, and satellite-proportioned white waterproof rooftop decks with skylights and louvered HVAC screens.",
+      "requiredParts": [
+        "PlazaGalerias_Sanzio_Root",
+        "Pedestrian_Esplanade_016m_Curbs",
+        "Wheelchair_Ramps_And_DropOff",
+        "OffAsphalt_Palm_Planters",
+        "Monumental_Glazed_Entrance_Portal",
+        "MultiVolume_Anchor_Facade_Wings",
+        "Cantilevered_Steel_Canopy_Pylon",
+        "White_Waterproof_Roof_Skylights_HVAC"
+      ],
+      "deliveryDir": "deliveries/L53_plaza_galerias_fachada_principal_rafael_sanzio",
+      "glbFile": "L53_plaza_galerias_fachada_principal_rafael_sanzio.glb"
+    },
+    {
+      "id": "L54",
+      "wave": 4,
+      "category": "landmark",
+      "title": "Plaza Galerias Fachada Norte Av. Vallarta y Acceso Vehicular",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67835,
+      "lon": -103.43245,
+      "catedralOffsetM": [
+        -8831.8,
+        0,
+        -180.5
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 52000,
+        "max": 108000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 112,
+        "heightY": 21.0,
+        "depthZ": 44
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#EEE7DB",
+        "#D4BCA0",
+        "#B5643E",
+        "#F5F2EC",
+        "#383533",
+        "#D8914E"
+      ],
+      "architecturalBrief": "North exterior elevation and primary vehicular gateway of Plaza Galerias along Av. Vallarta. Sculpted with multi-volume limestone/concrete retail massing, a tall sculptural mall totem pylon, recessed multi-lane vehicular entry apron with curb islands, continuous 0.16m raised concrete sidewalks with beveled curbs and wheelchair ramps, off-asphalt shade trees, and satellite-proportioned white elastomeric roofs with skylight monitors and HVAC enclosures.",
+      "requiredParts": [
+        "PlazaGalerias_Norte_Root",
+        "Vallarta_Sidewalk_016m_Curbs",
+        "Vehicular_Entry_Apron_Islands",
+        "Wheelchair_Ramps_And_Bollards",
+        "Sculptural_Mall_Totem_Pylon",
+        "MultiVolume_North_Facade_Massing",
+        "OffAsphalt_Shade_TreePits",
+        "Rooftop_Skylights_HVAC_Penthouses"
+      ],
+      "deliveryDir": "deliveries/L54_plaza_galerias_fachada_norte_vallarta_acceso",
+      "glbFile": "L54_plaza_galerias_fachada_norte_vallarta_acceso.glb"
+    },
+    {
+      "id": "L55",
+      "wave": 4,
+      "category": "landmark",
+      "title": "Plaza Galerias Puente Peatonal y Pasarela Elevada Rafael Sanzio",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67745,
+      "lon": -103.43095,
+      "catedralOffsetM": [
+        -8675.9,
+        0,
+        -80.8
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 44000,
+        "max": 96000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 54,
+        "heightY": 13.5,
+        "depthZ": 16
+      },
+      "uiAccentHex": "#FFB74D",
+      "paletteHexes": [
+        "#E8E2D8",
+        "#C8B39A",
+        "#464340",
+        "#FF6B00",
+        "#D8914E",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Architectural steel-and-glass pedestrian skybridge spanning Av. Rafael Sanzio at Plaza Galerias. Grounded cleanly at Y=0.0 via twin sculpted concrete piers, glazed elevator towers, and accessible switchback wheelchair ramps meeting 0.16m raised concrete sidewalk landings with beveled curbs and tactile tiles. Features an arched truss span, sun-shading roof ribs, tempered glass balustrades, and warm amber LED handrail accents.",
+      "requiredParts": [
+        "Galerias_Skybridge_Root",
+        "Sidewalk_Landings_016m_BeveledCurbs",
+        "Grounded_Concrete_Bridge_Piers",
+        "Glazed_Elevator_Cores_Twin",
+        "Accessible_Switchback_Wheelchair_Ramps",
+        "Arched_Steel_Truss_Bridge_Span",
+        "Glass_Balustrades_And_ShadeRibs",
+        "Warm_Amber_LED_Handrails"
+      ],
+      "deliveryDir": "deliveries/L55_plaza_galerias_puente_peatonal_rafael_sanzio",
+      "glbFile": "L55_plaza_galerias_puente_peatonal_rafael_sanzio.glb"
+    },
+    {
+      "id": "L56",
+      "wave": 4,
+      "category": "landmark",
+      "title": "Plaza Galerias Estacionamiento Multinivel y Rampa Helicoidal Poniente",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67715,
+      "lon": -103.43395,
+      "catedralOffsetM": [
+        -8987.8,
+        0,
+        -47.6
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 56000,
+        "max": 112000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 84,
+        "heightY": 18.5,
+        "depthZ": 68
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#E2DCD2",
+        "#C4B9AA",
+        "#5A5652",
+        "#FF6B00",
+        "#D8914E",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Multi-level reinforced concrete parking structure and signature helical twin-lane vehicle ramp on the west flank of Plaza Galerias. Includes four stacked open-air concrete decks with architectural sun-screen louvers, ground-level toll entry kiosks and driveway aprons, continuous 0.16m perimeter sidewalks with beveled curbs and wheelchair ramps, corner stair/elevator towers, and a top parking deck crowned with steel solar shade canopies and warm light masts.",
+      "requiredParts": [
+        "Galerias_ParkingWest_Root",
+        "Perimeter_Sidewalks_016m_Aprons",
+        "Ground_Entry_Booths_Barriers",
+        "MultiLevel_Concrete_Decks_Louvers",
+        "Helical_TwinLane_Access_Ramp",
+        "Corner_Stair_Elevator_Towers",
+        "Rooftop_Solar_Shade_Canopies",
+        "Parking_LightMasts_Wayfinding"
+      ],
+      "deliveryDir": "deliveries/L56_plaza_galerias_estacionamiento_rampa_helicoidal",
+      "glbFile": "L56_plaza_galerias_estacionamiento_rampa_helicoidal.glb"
+    },
+    {
+      "id": "L57",
+      "wave": 4,
+      "category": "landmark",
+      "title": "Plaza Galerias Estacionamiento Sur y Rampas de Acceso Clouthier",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67545,
+      "lon": -103.43285,
+      "catedralOffsetM": [
+        -8873.4,
+        0,
+        140.6
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 50000,
+        "max": 104000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 86,
+        "heightY": 15.0,
+        "depthZ": 62
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#E4DDD3",
+        "#C7BAAC",
+        "#524E4A",
+        "#FFB74D",
+        "#B8663E",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Southern structured parking wing and split vehicular access ramps serving Plaza Galerias from the Clouthier / Rafael Sanzio side. Models twin concrete up/down ramps with jersey barriers, ticket-gate splitter islands, smooth driveway aprons cutting through 0.16m raised sidewalks, wheelchair curb cuts, off-asphalt tree planters, and a reflective white waterproof top deck with mechanical enclosures and light standards.",
+      "requiredParts": [
+        "Galerias_ParkingSouth_Root",
+        "Sidewalks_016m_Wheelchair_Ramps",
+        "Split_Vehicular_Access_Ramps",
+        "Toll_Islands_And_Driveway_Aprons",
+        "Concrete_Parking_Deck_Bays",
+        "OffAsphalt_Perimeter_TreePlanters",
+        "Stair_Cores_And_Signage",
+        "Reflective_TopDeck_LightMasts"
+      ],
+      "deliveryDir": "deliveries/L57_plaza_galerias_estacionamiento_sur_rampas_clouthier",
+      "glbFile": "L57_plaza_galerias_estacionamiento_sur_rampas_clouthier.glb"
+    },
+    {
+      "id": "L58",
+      "wave": 4,
+      "category": "landmark",
+      "title": "Plaza Galerias Gran Domo de Azotea y Cubierta de Tragaluces",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67695,
+      "lon": -103.43265,
+      "catedralOffsetM": [
+        -8852.6,
+        0,
+        -25.5
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 52000,
+        "max": 108000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 96,
+        "heightY": 20.5,
+        "depthZ": 82
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#F2EFE9",
+        "#DDD5C8",
+        "#C89D72",
+        "#B5643E",
+        "#4A4744",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Satellite-proportioned central retail block and signature rooftop skylight complex of Plaza Galerias. Grounded with full perimeter retail walls and 0.16m base plinth sidewalks, crowned by the mall's multi-bay barrel-vaulted glass atrium skylights, expansive white elastomeric waterproof roof decks, terracotta accent parapets, extensive commercial HVAC chiller yards inside louvered screens, photovoltaic solar panel rows, and steel maintenance catwalks.",
+      "requiredParts": [
+        "Galerias_RoofDome_Root",
+        "Base_Perimeter_Walls_016m_Plinth",
+        "MultiVolume_Mall_Core_Shell",
+        "BarrelVault_Atrium_Skylights",
+        "White_Elastomeric_Waterproof_Decks",
+        "Commercial_HVAC_Chiller_Yards",
+        "Rooftop_Solar_Photovoltaic_Banks",
+        "Parapet_Walls_And_Catwalks"
+      ],
+      "deliveryDir": "deliveries/L58_plaza_galerias_gran_domo_azotea_tragaluces",
+      "glbFile": "L58_plaza_galerias_gran_domo_azotea_tragaluces.glb"
+    },
+    {
+      "id": "L59",
+      "wave": 4,
+      "category": "landmark",
+      "title": "Plaza Galerias Explanada Sur y Pabellon Gastronomico Exterior",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67565,
+      "lon": -103.43145,
+      "catedralOffsetM": [
+        -8727.9,
+        0,
+        118.5
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 48000,
+        "max": 102000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 78,
+        "heightY": 16.5,
+        "depthZ": 52
+      },
+      "uiAccentHex": "#FFB74D",
+      "paletteHexes": [
+        "#EDE4D6",
+        "#D2B38E",
+        "#B66540",
+        "#F4F1EB",
+        "#3E3A37",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Open-air dining esplanade and south entrance pavilion of Plaza Galerias. Features stepped multi-volume restaurant facades, warm timber-and-steel shade pergolas, raised 0.16m concrete esplanade slabs with beveled curbs, flared wheelchair ramps, architectural stone benches, off-asphalt sculptural tree pits with warm uplights, and terracotta/white waterproof pavilion rooftops with skylights and screened kitchen exhaust HVAC units.",
+      "requiredParts": [
+        "Galerias_ExplanadaSur_Root",
+        "Raised_Esplanade_016m_BeveledCurbs",
+        "Wheelchair_Ramps_Tactile",
+        "OffAsphalt_TreePits_Uplights",
+        "Timber_Steel_Dining_Pergolas",
+        "MultiVolume_Restaurant_Facades",
+        "Terracotta_White_Waterproof_Roofs",
+        "Rooftop_Skylights_Exhaust_HVAC"
+      ],
+      "deliveryDir": "deliveries/L59_plaza_galerias_explanada_sur_pabellon_gastronomico",
+      "glbFile": "L59_plaza_galerias_explanada_sur_pabellon_gastronomico.glb"
+    },
+    {
+      "id": "L60",
+      "wave": 4,
+      "category": "landmark",
+      "title": "Interseccion y Paso a Desnivel Av. Vallarta y Rafael Sanzio",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67875,
+      "lon": -103.43015,
+      "catedralOffsetM": [
+        -8592.7,
+        0,
+        -224.8
+      ],
+      "yawDeg": 92.0,
+      "targetTris": {
+        "min": 54000,
+        "max": 112000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 118,
+        "heightY": 11.5,
+        "depthZ": 52
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#E2DCD2",
+        "#C4B8A8",
+        "#44413E",
+        "#FF6B00",
+        "#D8914E",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Major Guadalajara/Zapopan urban interchange and grade-separated bridge deck at Av. Vallarta and Av. Rafael Sanzio. Grounded cleanly via reinforced concrete abutment walls, central fluted bridge piers, curved concrete jersey barriers, four corner quadrants with 0.16m raised sidewalks, beveled curbs and wheelchair ramps, landscaped camellon splitter islands, overhead directional sign gantries, and warm LED highway luminaires.",
+      "requiredParts": [
+        "Vallarta_Sanzio_Interchange_Root",
+        "Corner_Sidewalks_016m_WheelchairRamps",
+        "Grounded_Abutment_Walls_Piers",
+        "Elevated_Bridge_Deck_Barriers",
+        "Camellon_Splitter_Islands",
+        "Overhead_Sign_Gantries_Signals",
+        "Warm_LED_Arterial_Luminaires"
+      ],
+      "deliveryDir": "deliveries/L60_interseccion_paso_desnivel_vallarta_rafael_sanzio",
+      "glbFile": "L60_interseccion_paso_desnivel_vallarta_rafael_sanzio.glb"
+    },
+    {
+      "id": "L61",
+      "wave": 4,
+      "category": "landmark",
+      "title": "Parque Metropolitano Acceso Oriente y Pabellon Real Vallarta",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67235,
+      "lon": -103.43685,
+      "catedralOffsetM": [
+        -9289.3,
+        0,
+        483.8
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 44000,
+        "max": 94000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 74,
+        "heightY": 11.5,
+        "depthZ": 56
+      },
+      "uiAccentHex": "#2D6A4F",
+      "paletteHexes": [
+        "#E4D7C3",
+        "#C6A47E",
+        "#B2623E",
+        "#EFECE6",
+        "#423E3B",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Eastern gateway plaza and shaded architectural pavilion for Parque Metropolitano serving Real Vallarta and Plaza Galerias visitors. Includes a sculpted stone-and-steel entry portal, circular jogger/cyclist orientation court, 0.16m raised concrete perimeter sidewalks with beveled curbs and wheelchair ramps, bike-rack bays, lush off-asphalt groves of tabachin and jacaranda trees, and a terracotta-and-timber pavilion roof with solar lighting.",
+      "requiredParts": [
+        "ParqueMetropolitano_Oriente_Root",
+        "Perimeter_Sidewalks_016m_Curbs",
+        "Wheelchair_Ramps_Tactile_Paths",
+        "Sculpted_StoneSteel_EntryPortal",
+        "Orientation_Court_And_Benches",
+        "OffAsphalt_TreeGroves_Canopy",
+        "Timber_Terracotta_Pavilion_Roof",
+        "Solar_Park_Lanterns_BikeRacks"
+      ],
+      "deliveryDir": "deliveries/L61_parque_metropolitano_acceso_oriente_real_vallarta",
+      "glbFile": "L61_parque_metropolitano_acceso_oriente_real_vallarta.glb"
+    },
+    {
+      "id": "L62",
+      "wave": 4,
+      "category": "landmark",
+      "title": "Parque Eca de Queiros y Esquina Jardines Vallarta",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67625,
+      "lon": -103.42325,
+      "catedralOffsetM": [
+        -7875.3,
+        0,
+        52.0
+      ],
+      "yawDeg": 14.5,
+      "targetTris": {
+        "min": 42000,
+        "max": 92000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 68,
+        "heightY": 12.0,
+        "depthZ": 58
+      },
+      "uiAccentHex": "#2D6A4F",
+      "paletteHexes": [
+        "#E5D9C6",
+        "#C8A884",
+        "#B56540",
+        "#F0EDE6",
+        "#413E3B",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Beloved neighborhood park plaza at Parque Eca de Queiros between Real Vallarta and Jardines Vallarta. Sculpted with continuous 0.16m raised concrete perimeter sidewalks, crisp beveled curbs, four tactile wheelchair corner ramps, radiating paver walkways, a central circular stone seating kiosk and water feature, lush off-asphalt ficus and jacaranda tree canopies, wrought-iron benches, and warm evening colonial park lanterns.",
+      "requiredParts": [
+        "ParqueEcaQueiros_Root",
+        "Perimeter_Banquetas_016m_Curbs",
+        "Four_Wheelchair_Corner_Ramps",
+        "Radiating_Paver_Walkways",
+        "Central_Stone_Kiosk_Fountain",
+        "OffAsphalt_Ficus_Jacaranda_Canopy",
+        "WroughtIron_Benches_And_Lanterns"
+      ],
+      "deliveryDir": "deliveries/L62_parque_eca_de_queiros_jardines_vallarta",
+      "glbFile": "L62_parque_eca_de_queiros_jardines_vallarta.glb"
+    },
+    {
+      "id": "L63",
+      "wave": 4,
+      "category": "landmark",
+      "title": "Plaza Comercial Esquina Av. Patria y Av. Vallarta",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67745,
+      "lon": -103.42025,
+      "catedralOffsetM": [
+        -7563.5,
+        0,
+        -80.8
+      ],
+      "yawDeg": 16.0,
+      "targetTris": {
+        "min": 50000,
+        "max": 106000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 74,
+        "heightY": 17.5,
+        "depthZ": 58
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#EAE0D2",
+        "#D0B28F",
+        "#B8663E",
+        "#F4F1EB",
+        "#3A3734",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Landmark multi-volume two-to-three-level corner commercial plaza anchoring the southeast quadrant of Av. Patria and Av. Vallarta. Features a chamfered glazed corner atrium, cantilevered warm timber/steel eaves, recessed parking bay with smooth driveway aprons, continuous 0.16m raised concrete sidewalks with beveled curbs and wheelchair corner ramps, off-asphalt ornamental tree pits, and white elastomeric roofs loaded with skylights, solar panels, and screened HVAC packs.",
+      "requiredParts": [
+        "PlazaPatriaVallarta_Root",
+        "Corner_Banquetas_016m_BeveledCurbs",
+        "Wheelchair_Ramps_Driveway_Aprons",
+        "OffAsphalt_Ornamental_TreePits",
+        "Chamfered_Glazed_Corner_Atrium",
+        "MultiVolume_Retail_Wings_Eaves",
+        "White_Waterproof_Azotea_Parapets",
+        "Rooftop_Solar_Skylights_HVAC"
+      ],
+      "deliveryDir": "deliveries/L63_plaza_comercial_esquina_patria_vallarta",
+      "glbFile": "L63_plaza_comercial_esquina_patria_vallarta.glb"
+    },
+    {
+      "id": "L64",
+      "wave": 4,
+      "category": "landmark",
+      "title": "Torre Corporativa y Basamento Comercial Av. Patria Norte",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.68035,
+      "lon": -103.41975,
+      "catedralOffsetM": [
+        -7511.5,
+        0,
+        -401.9
+      ],
+      "yawDeg": 16.0,
+      "targetTris": {
+        "min": 54000,
+        "max": 110000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 62,
+        "heightY": 42.0,
+        "depthZ": 52
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#ECE6DC",
+        "#CBB398",
+        "#4A4744",
+        "#F5F2EC",
+        "#D8914E",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Contemporary Zapopan 10-story corporate tower rising over a multi-volume 2-story retail podium along northern Av. Patria. Incorporates recessed travertine-and-glass curtain wall bays, architectural bronze sunshades, a wide 0.16m raised concrete pedestrian plaza with beveled curbs, wheelchair ramps, basement-parking driveway ramp apron, off-asphalt tree pits, and a detailed rooftop mechanical penthouse with HVAC chillers, solar canopy, and safety parapet.",
+      "requiredParts": [
+        "TorrePatriaNorte_Root",
+        "Pedestrian_Plaza_016m_Curbs",
+        "Wheelchair_Ramps_Parking_Apron",
+        "OffAsphalt_Plaza_TreePits",
+        "TwoStory_Retail_Podium_Colonnade",
+        "TenStory_Glass_Travertine_Tower",
+        "Bronze_Sunshades_And_Terraces",
+        "Rooftop_Penthouse_HVAC_Solar"
+      ],
+      "deliveryDir": "deliveries/L64_torre_corporativa_basamento_av_patria_norte",
+      "glbFile": "L64_torre_corporativa_basamento_av_patria_norte.glb"
+    },
+    {
+      "id": "L65",
+      "wave": 4,
+      "category": "landmark",
+      "title": "Centro Comercial Real Vallarta Esquina Av. Guadalupe y Clouthier",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.66915,
+      "lon": -103.43365,
+      "catedralOffsetM": [
+        -8956.6,
+        0,
+        838.1
+      ],
+      "yawDeg": 18.0,
+      "targetTris": {
+        "min": 48000,
+        "max": 102000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 78,
+        "heightY": 14.5,
+        "depthZ": 56
+      },
+      "uiAccentHex": "#FFB74D",
+      "paletteHexes": [
+        "#E8DCC8",
+        "#CFAF89",
+        "#B7643E",
+        "#F3F0EA",
+        "#413E3B",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Multi-volume neighborhood shopping plaza at the Av. Guadalupe and Av. Manuel J. Clouthier corner. Combines colonnaded stucco retail wings, pitched terracotta entrance canopies, recessed surface parking bays with curbed planter islands and driveway aprons, continuous 0.16m raised concrete perimeter banquetas with beveled curbs and wheelchair corner cuts, off-asphalt ficus trees, and terracotta/white waterproof rooftops with skylights and HVAC chillers.",
+      "requiredParts": [
+        "CentroRealVallarta_Root",
+        "Perimeter_Banquetas_016m_Curbs",
+        "Wheelchair_Corner_Ramps_Aprons",
+        "Curbed_Parking_Planter_Islands",
+        "Colonnaded_Retail_Wings",
+        "Pitched_Terracotta_Canopies",
+        "Waterproof_Azoteas_Parapets",
+        "Rooftop_Skylights_HVAC_Units"
+      ],
+      "deliveryDir": "deliveries/L65_centro_comercial_real_vallarta_guadalupe_clouthier",
+      "glbFile": "L65_centro_comercial_real_vallarta_guadalupe_clouthier.glb"
+    },
+    {
+      "id": "L66",
+      "wave": 4,
+      "category": "landmark",
+      "title": "Glorieta y Distribuidor Av. Patria y Av. Guadalupe",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.66935,
+      "lon": -103.42135,
+      "catedralOffsetM": [
+        -7677.8,
+        0,
+        816.0
+      ],
+      "yawDeg": 16.0,
+      "targetTris": {
+        "min": 46000,
+        "max": 98000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 84,
+        "heightY": 13.0,
+        "depthZ": 84
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#E4DACB",
+        "#C8AE8F",
+        "#474441",
+        "#FF6B00",
+        "#D8914E",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Iconic Zapopan junction and landscaped urban roundabout at Av. Patria and Av. Guadalupe. Grounded cleanly at Y=0.0 with a stepped circular stone-and-concrete central garden island, radiating camellon medians, four quadrant corner sidewalks raised 0.16m with beveled curbs and tactile wheelchair ramps, off-asphalt shade trees, warm architectural monument uplights, and overhead signal portals.",
+      "requiredParts": [
+        "GlorietaPatriaGuadalupe_Root",
+        "Circular_Garden_Island_Curbs",
+        "Radiating_Camellon_Medians",
+        "Quadrant_Banquetas_016m_Ramps",
+        "OffAsphalt_Roundabout_Trees",
+        "Central_Sculptural_Plinth_Uplights",
+        "Signal_Portals_And_Luminaires"
+      ],
+      "deliveryDir": "deliveries/L66_glorieta_distribuidor_av_patria_guadalupe",
+      "glbFile": "L66_glorieta_distribuidor_av_patria_guadalupe.glb"
+    },
+    {
+      "id": "P21",
+      "wave": 4,
+      "category": "props",
+      "title": "Kit Banquetas Elevadas 0.16m con Guarnicion Biselada Real Vallarta",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67435,
+      "lon": -103.42415,
+      "catedralOffsetM": [
+        -7968.9,
+        0,
+        262.4
+      ],
+      "yawDeg": 14.5,
+      "targetTris": {
+        "min": 32000,
+        "max": 74000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 28,
+        "heightY": 1.8,
+        "depthZ": 14
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#DCD6CC",
+        "#C6BFB4",
+        "#A8A095",
+        "#FFB74D",
+        "#6E675F",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Modular realistic raised concrete sidewalk (banqueta) kit calibrated to Guadalajara/Zapopan 0.16m curb height. Includes straight, curved, and T-junction concrete slab modules with crisp 45-degree beveled curbs, scored expansion joints, yellow tactile blind-guidance paver strips, recessed cast-iron storm gutter inlets, concrete wheel bollards, and recessed off-asphalt tree pit cutouts.",
+      "requiredParts": [
+        "Banquetas016m_Root",
+        "Straight_Banqueta_Slabs_016m",
+        "Beveled_Concrete_Curb_Segments",
+        "Yellow_Tactile_Guidance_Strips",
+        "Recessed_TreePit_Cutout_Frames",
+        "Storm_Drain_Gutter_Inlets",
+        "Concrete_Safety_Bollards"
+      ],
+      "deliveryDir": "deliveries/P21_kit_banquetas_elevadas_016m_guarnicion_biselada",
+      "glbFile": "P21_kit_banquetas_elevadas_016m_guarnicion_biselada.glb"
+    },
+    {
+      "id": "P22",
+      "wave": 4,
+      "category": "props",
+      "title": "Kit Esquinas Urbanas con Rampas para Silla de Ruedas y Bolardos",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67395,
+      "lon": -103.42395,
+      "catedralOffsetM": [
+        -7948.1,
+        0,
+        306.7
+      ],
+      "yawDeg": 14.5,
+      "targetTris": {
+        "min": 34000,
+        "max": 76000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 24,
+        "heightY": 3.6,
+        "depthZ": 24
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#DDD7CE",
+        "#C5BEB2",
+        "#FFB74D",
+        "#FF6B00",
+        "#3B3835",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Complete four-quadrant Zapopan street-corner accessibility kit built on 0.16m raised concrete sidewalks. Models curved corner radii with smooth beveled curbs, normative dual-direction flared wheelchair ramps with embossed yellow tactile warning domes, protective powder-coated steel corner bollards, zebra crosswalk striping slabs, corner street-name totems, and off-asphalt corner planter boxes.",
+      "requiredParts": [
+        "EsquinasAccesibles_Root",
+        "Four_Corner_Banquetas_016m",
+        "Flared_Wheelchair_Corner_Ramps",
+        "Tactile_Warning_Dome_Pads",
+        "Protective_Corner_Bollards",
+        "Crosswalk_Zebra_Slabs",
+        "Corner_StreetName_Totems"
+      ],
+      "deliveryDir": "deliveries/P22_kit_esquinas_rampas_silla_ruedas_bolardos",
+      "glbFile": "P22_kit_esquinas_rampas_silla_ruedas_bolardos.glb"
+    },
+    {
+      "id": "P23",
+      "wave": 4,
+      "category": "props",
+      "title": "Kit Rampas Vehiculares Accesos de Cochera y Guarniciones Biseladas",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67475,
+      "lon": -103.42435,
+      "catedralOffsetM": [
+        -7989.7,
+        0,
+        218.1
+      ],
+      "yawDeg": 14.5,
+      "targetTris": {
+        "min": 30000,
+        "max": 70000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 26,
+        "heightY": 2.2,
+        "depthZ": 12
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#DAD4CA",
+        "#BEB6AA",
+        "#9C9489",
+        "#C89D72",
+        "#47433F",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Modular residential and commercial driveway apron kit smoothly transitioning vehicles from road asphalt up onto 0.16m raised concrete banquetas. Features flared beveled curb wings, brushed anti-slip grooved concrete ramps, galvanized trench-drain grates across garage thresholds, decorative stone-paver aprons, utility/CFE meter pedestals, and protective corner wheel guards.",
+      "requiredParts": [
+        "DrivewayAprons_Root",
+        "Banqueta_016m_Threshold_Modules",
+        "Sloped_Driveway_Apron_Ramps",
+        "Flared_Beveled_Curb_Wings",
+        "Galvanized_Trench_Drain_Grates",
+        "Stone_Paver_Commercial_Aprons",
+        "Utility_Meter_Pedestals"
+      ],
+      "deliveryDir": "deliveries/P23_kit_rampas_vehiculares_cochera_guarniciones",
+      "glbFile": "P23_kit_rampas_vehiculares_cochera_guarniciones.glb"
+    },
+    {
+      "id": "P24",
+      "wave": 4,
+      "category": "props",
+      "title": "Kit Alcorques y Cajetes de Arboles Fuera del Asfalto Zapopan",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67455,
+      "lon": -103.42375,
+      "catedralOffsetM": [
+        -7927.3,
+        0,
+        240.3
+      ],
+      "yawDeg": 14.5,
+      "targetTris": {
+        "min": 36000,
+        "max": 80000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 26,
+        "heightY": 9.5,
+        "depthZ": 14
+      },
+      "uiAccentHex": "#2D6A4F",
+      "paletteHexes": [
+        "#D8D1C6",
+        "#9E6B47",
+        "#5B4331",
+        "#3D7A56",
+        "#8A5E9E",
+        "#D97B2B"
+      ],
+      "architecturalBrief": "Dedicated off-asphalt urban forestry and tree-pit (alcorque) pack recessed strictly inside 0.16m raised concrete sidewalks so trunks and pits never intrude on asphalt lanes. Includes square and rectangular brick/concrete coping rims, ornate cast-iron drainage grates, organic mulch beds, root-guard curbs, and six sculpted Zapopan street trees (jacaranda, primavera, tabachin, and ficus) with layered foliage canopies.",
+      "requiredParts": [
+        "AlcorquesOffAsphalt_Root",
+        "Sidewalk_016m_Hosting_Slabs",
+        "Brick_Concrete_TreePit_Rims",
+        "CastIron_Tree_Grates",
+        "Mulch_And_RootGuard_Beds",
+        "Sculpted_Jacaranda_Trees",
+        "Sculpted_Ficus_Tabachin_Trees"
+      ],
+      "deliveryDir": "deliveries/P24_kit_alcorques_cajetes_arboles_fuera_asfalto",
+      "glbFile": "P24_kit_alcorques_cajetes_arboles_fuera_asfalto.glb"
+    },
+    {
+      "id": "P25",
+      "wave": 4,
+      "category": "props",
+      "title": "Camellon Arbolado Av. Miguel Angel Tramo Modular Completo",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67525,
+      "lon": -103.42495,
+      "catedralOffsetM": [
+        -8052.1,
+        0,
+        162.8
+      ],
+      "yawDeg": 14.5,
+      "targetTris": {
+        "min": 38000,
+        "max": 82000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 8.5,
+        "heightY": 9.5,
+        "depthZ": 56
+      },
+      "uiAccentHex": "#2D6A4F",
+      "paletteHexes": [
+        "#DAD3C7",
+        "#B8663E",
+        "#4D7C56",
+        "#6D533C",
+        "#FF6B00",
+        "#FFB74D"
+      ],
+      "architecturalBrief": "Signature landscaped central median (camellon) module modeled after Av. Miguel Angel in Real Vallarta. Built with 0.16m beveled concrete perimeter curbs, rounded median nose ends with reflective amber bollards, crowned soil and grass beds, a flush brick-paved pedestrian mid-block cutout with wheelchair ramps, mature jacaranda and ficus trees, ornamental agave clusters, and twin-arm warm LED streetlamps.",
+      "requiredParts": [
+        "CamellonMiguelAngel_Root",
+        "Beveled_Curb_Median_Perimeter",
+        "Rounded_Median_Noses_Bollards",
+        "Crowned_Turf_And_Planter_Beds",
+        "Pedestrian_Cutout_Wheelchair_Pass",
+        "Mature_Jacaranda_Ficus_Trees",
+        "TwinArm_Warm_LED_Streetlamps"
+      ],
+      "deliveryDir": "deliveries/P25_camellon_arbolado_av_miguel_angel_modular",
+      "glbFile": "P25_camellon_arbolado_av_miguel_angel_modular.glb"
+    },
+    {
+      "id": "P26",
+      "wave": 4,
+      "category": "props",
+      "title": "Camellon Arterial Av. Vallarta con Refugio Peatonal y Palmeras",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67825,
+      "lon": -103.42585,
+      "catedralOffsetM": [
+        -8145.7,
+        0,
+        -169.4
+      ],
+      "yawDeg": 92.0,
+      "targetTris": {
+        "min": 38000,
+        "max": 82000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 60,
+        "heightY": 12.5,
+        "depthZ": 9.5
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#DCD5C9",
+        "#C5B49C",
+        "#3D6E4B",
+        "#B8663E",
+        "#FFB74D",
+        "#3B3835"
+      ],
+      "architecturalBrief": "Wide arterial central median (camellon) module tailored for Av. Vallarta near Plaza Galerias and Av. Patria. Features 0.16m stepped beveled concrete curbs, a protected textured-paver pedestrian refuge bay with steel guardrails and tactile warning tiles, tall Washingtonia palms and bougainvillea planter tiers, warm amber uplight bollards, and arterial dual-arm highway light masts.",
+      "requiredParts": [
+        "CamellonVallarta_Root",
+        "Stepped_Beveled_Median_Curbs",
+        "Pedestrian_Refuge_Bay_Guardrails",
+        "Washingtonia_Palm_Row",
+        "Bougainvillea_Planter_Tiers",
+        "Warm_Amber_Uplight_Bollards",
+        "DualArm_Arterial_LightMasts"
+      ],
+      "deliveryDir": "deliveries/P26_camellon_arterial_av_vallarta_refugio_palmeras",
+      "glbFile": "P26_camellon_arterial_av_vallarta_refugio_palmeras.glb"
+    },
+    {
+      "id": "P27",
+      "wave": 4,
+      "category": "props",
+      "title": "Camellon Verde Av. Patria y Ciclovia Protegida",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67665,
+      "lon": -103.42045,
+      "catedralOffsetM": [
+        -7584.2,
+        0,
+        7.8
+      ],
+      "yawDeg": 16.0,
+      "targetTris": {
+        "min": 36000,
+        "max": 80000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 11.5,
+        "heightY": 10.0,
+        "depthZ": 58
+      },
+      "uiAccentHex": "#2D6A4F",
+      "paletteHexes": [
+        "#DCD5CA",
+        "#C9A57C",
+        "#2D6A4F",
+        "#4E8258",
+        "#FF6B00",
+        "#3D3A37"
+      ],
+      "architecturalBrief": "Linear green parkway median (camellon) and protected bike-lane separator kit inspired by Av. Patria. Combines 0.16m beveled concrete perimeter curbs, a winding brushed-concrete jogging and cycling path, stormwater bioswale rock channels with grates, curved timber-and-concrete benches, dense ficus/tabachin shade canopy, and warm low-glare pathway bollards.",
+      "requiredParts": [
+        "CamellonPatria_Root",
+        "Beveled_Parkway_Median_Curbs",
+        "Jogging_And_Ciclovia_Path",
+        "Stormwater_Bioswale_Grates",
+        "Timber_Concrete_Park_Benches",
+        "Ficus_Tabachin_Shade_Canopy",
+        "Warm_Pathway_Light_Bollards"
+      ],
+      "deliveryDir": "deliveries/P27_camellon_verde_av_patria_ciclovia_protegida",
+      "glbFile": "P27_camellon_verde_av_patria_ciclovia_protegida.glb"
+    },
+    {
+      "id": "P28",
+      "wave": 4,
+      "category": "props",
+      "title": "Camellon Comercial Av. Rafael Sanzio con Retorno y Senaletica",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67585,
+      "lon": -103.43055,
+      "catedralOffsetM": [
+        -8634.3,
+        0,
+        96.3
+      ],
+      "yawDeg": 14.0,
+      "targetTris": {
+        "min": 34000,
+        "max": 76000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 9.0,
+        "heightY": 9.0,
+        "depthZ": 52
+      },
+      "uiAccentHex": "#FFB74D",
+      "paletteHexes": [
+        "#DDD6CB",
+        "#C4B5A0",
+        "#FF6B00",
+        "#FFB74D",
+        "#3B3835",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Commercial approach median (camellon) for Av. Rafael Sanzio leading to Plaza Galerias. Sculpted with a tapered U-turn bay nose protected by yellow-and-black chevron bollards, 0.16m beveled concrete curbs, terraced stone ornamental planters with agave and palms, a sleek glass-and-steel transit waiting island, directional signage totems, and twin-head warm LED luminaires.",
+      "requiredParts": [
+        "CamellonSanzio_Root",
+        "Tapered_UTurn_Curbed_Median",
+        "Chevron_Safety_Bollards",
+        "Terraced_Stone_Palm_Planters",
+        "Transit_Waiting_Island_Shelter",
+        "Directional_Signage_Totems",
+        "TwinHead_LED_Luminaires"
+      ],
+      "deliveryDir": "deliveries/P28_camellon_comercial_rafael_sanzio_retorno",
+      "glbFile": "P28_camellon_comercial_rafael_sanzio_retorno.glb"
+    },
+    {
+      "id": "P29",
+      "wave": 4,
+      "category": "props",
+      "title": "Pack Azoteas Terracota Impermeabilizadas con Domos y Pretiles",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67365,
+      "lon": -103.42645,
+      "catedralOffsetM": [
+        -8208.0,
+        0,
+        339.9
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 34000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 28,
+        "heightY": 3.8,
+        "depthZ": 22
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#B65436",
+        "#C86A48",
+        "#E6DBC9",
+        "#D4C6B2",
+        "#ECE8E1",
+        "#4A4642"
+      ],
+      "architecturalBrief": "Satellite-proportioned Mexican residential and mixed-use rooftop (azotea) kit modeled on real Zapopan aerial imagery. Features rich terracotta red-oxide elastomeric waterproof membrane roof slabs, 0.85m stucco parapet walls capped with beveled stone copings, pyramid and barrel acrylic skylights on raised curbs, steel roof-access hatches, terracotta edge-tile accents, and rainwater scupper drains.",
+      "requiredParts": [
+        "AzoteasTerracota_Root",
+        "Terracotta_Waterproof_Roof_Slabs",
+        "Stucco_Parapet_Walls_Copings",
+        "Pyramid_And_Barrel_Skylights",
+        "Steel_Roof_Access_Hatches",
+        "Terracotta_Edge_Tile_Trim",
+        "Rainwater_Scupper_Drains"
+      ],
+      "deliveryDir": "deliveries/P29_pack_azoteas_terracota_impermeabilizadas_domos",
+      "glbFile": "P29_pack_azoteas_terracota_impermeabilizadas_domos.glb"
+    },
+    {
+      "id": "P30",
+      "wave": 4,
+      "category": "props",
+      "title": "Pack Azoteas Blancas Reflectivas con Paneles Solares Fotovoltaicos",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67415,
+      "lon": -103.42295,
+      "catedralOffsetM": [
+        -7844.2,
+        0,
+        284.5
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 36000,
+        "max": 80000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 30,
+        "heightY": 3.6,
+        "depthZ": 22
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#F2EFE9",
+        "#E0DBD2",
+        "#35373A",
+        "#52555A",
+        "#C4BCB0",
+        "#D8914E"
+      ],
+      "architecturalBrief": "Satellite-proportioned white reflective elastomeric waterproof rooftop (azotea) pack engineered for Zapopan commercial plazas and modern homes. Includes crisp white insulated roof decks with subtle drainage pitch, anodized aluminum-framed photovoltaic solar panel banks on tilted ballast racks, conduit cable trays, inverter cabinets, perimeter safety parapets, and glazed skylight curbs.",
+      "requiredParts": [
+        "AzoteasSolares_Root",
+        "White_Reflective_Waterproof_Decks",
+        "Perimeter_Parapet_Walls_Railings",
+        "Photovoltaic_Solar_Panel_Banks",
+        "Aluminum_Ballast_Tilt_Racks",
+        "Inverter_Boxes_Cable_Trays",
+        "Glazed_Skylight_Curbs"
+      ],
+      "deliveryDir": "deliveries/P30_pack_azoteas_blancas_paneles_solares_fotovoltaicos",
+      "glbFile": "P30_pack_azoteas_blancas_paneles_solares_fotovoltaicos.glb"
+    },
+    {
+      "id": "P31",
+      "wave": 4,
+      "category": "props",
+      "title": "Pack Unidades HVAC Chillers y Ductos de Azotea Comercial",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67705,
+      "lon": -103.43215,
+      "catedralOffsetM": [
+        -8800.6,
+        0,
+        -36.5
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 38000,
+        "max": 82000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 28,
+        "heightY": 4.2,
+        "depthZ": 20
+      },
+      "uiAccentHex": "#FFB74D",
+      "paletteHexes": [
+        "#D6D1C8",
+        "#B4AEA4",
+        "#6E6A65",
+        "#43403D",
+        "#E8E3DA",
+        "#D8914E"
+      ],
+      "architecturalBrief": "High-detail commercial rooftop mechanical kit tailored for Plaza Galerias, Av. Vallarta plazas, and Av. Patria offices. Models multi-fan rooftop HVAC package units with finned condenser coils and fan shrouds, industrial chillers, insulated galvanized supply/return ductwork on vibration-isolated steel pipe supports, louvered architectural privacy screens, exhaust stacks, and maintenance catwalk gratings.",
+      "requiredParts": [
+        "AzoteaHVAC_Root",
+        "Roof_Equipment_Pads_Curbs",
+        "MultiFan_HVAC_Package_Units",
+        "Industrial_Chiller_Modules",
+        "Galvanized_Supply_Return_Ducts",
+        "Louvered_Acoustic_Privacy_Screens",
+        "Exhaust_Stacks_And_Catwalks"
+      ],
+      "deliveryDir": "deliveries/P31_pack_unidades_hvac_chillers_ductos_azotea",
+      "glbFile": "P31_pack_unidades_hvac_chillers_ductos_azotea.glb"
+    },
+    {
+      "id": "P32",
+      "wave": 4,
+      "category": "props",
+      "title": "Pack Tinacos Calentadores Solares y Cuartos de Maquinas Azotea",
+      "status": "available",
+      "priority": 1,
+      "lat": 20.67275,
+      "lon": -103.42625,
+      "catedralOffsetM": [
+        -8187.2,
+        0,
+        439.5
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 34000,
+        "max": 76000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 24,
+        "heightY": 4.8,
+        "depthZ": 18
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#B7593B",
+        "#E6DCCB",
+        "#2C2A28",
+        "#D2C5B2",
+        "#C9A57C",
+        "#5E5A56"
+      ],
+      "architecturalBrief": "Authentic Guadalajara and Zapopan residential rooftop (azotea) silhouette pack. Combines waterproofed roof slab bays, elevated concrete and steel water-tank platforms supporting ribbed black and beige tinacos with supply piping, evacuated-tube solar water heaters with horizontal cylindrical tanks, stucco stairwell access penthouses, timber laundry shade pergolas, and roof parapet walls.",
+      "requiredParts": [
+        "AzoteaTinacos_Root",
+        "Waterproof_Azotea_Base_Slabs",
+        "Elevated_Tinaco_Platforms",
+        "Ribbed_Black_Beige_Tinacos_Pipes",
+        "EvacuatedTube_Solar_WaterHeaters",
+        "Stairwell_Machine_Penthouses",
+        "Laundry_Pergolas_And_Parapets"
+      ],
+      "deliveryDir": "deliveries/P32_pack_tinacos_calentadores_solares_cuartos_azotea",
+      "glbFile": "P32_pack_tinacos_calentadores_solares_cuartos_azotea.glb"
+    },
+    {
+      "id": "P33",
+      "wave": 4,
+      "category": "props",
+      "title": "Pack Puentes Senaletica Vial y Semaforos Av. Vallarta",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67845,
+      "lon": -103.42815,
+      "catedralOffsetM": [
+        -8384.8,
+        0,
+        -191.5
+      ],
+      "yawDeg": 92.0,
+      "targetTris": {
+        "min": 32000,
+        "max": 74000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 26,
+        "heightY": 8.2,
+        "depthZ": 16
+      },
+      "uiAccentHex": "#FF6B00",
+      "paletteHexes": [
+        "#42403D",
+        "#CFC9BF",
+        "#2D6A4F",
+        "#FF6B00",
+        "#FFB74D",
+        "#E8E3DA"
+      ],
+      "architecturalBrief": "Modular arterial traffic-infrastructure pack for Av. Vallarta, Av. Patria, and Av. Rafael Sanzio. Features overhead tubular steel sign gantries with emerald Zapopan highway direction panels, cantilevered traffic-signal masts with hooded red/amber/green lenses and pedestrian countdown heads, galvanized pedestrian guardrails, and grounded 0.16m concrete mounting islands.",
+      "requiredParts": [
+        "SenaleticaVallarta_Root",
+        "Grounded_Concrete_Islands_016m",
+        "Overhead_Steel_Sign_Gantries",
+        "Emerald_Direction_Sign_Panels",
+        "Cantilevered_Traffic_Signal_Masts",
+        "Pedestrian_Countdown_Signals",
+        "Galvanized_Sidewalk_Guardrails"
+      ],
+      "deliveryDir": "deliveries/P33_pack_senaletica_vial_semaforos_av_vallarta",
+      "glbFile": "P33_pack_senaletica_vial_semaforos_av_vallarta.glb"
+    },
+    {
+      "id": "P34",
+      "wave": 4,
+      "category": "props",
+      "title": "Pack Accesos de Estacionamiento Plumas y Casetas Plaza Comercial",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67625,
+      "lon": -103.43325,
+      "catedralOffsetM": [
+        -8915.0,
+        0,
+        52.0
+      ],
+      "yawDeg": 0.0,
+      "targetTris": {
+        "min": 32000,
+        "max": 72000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 24,
+        "heightY": 5.2,
+        "depthZ": 18
+      },
+      "uiAccentHex": "#FFB74D",
+      "paletteHexes": [
+        "#E6DFD4",
+        "#474440",
+        "#FF6B00",
+        "#FFB74D",
+        "#C8B8A2",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Complete commercial mall parking-access pack modeled for Plaza Galerias and Av. Vallarta shopping plazas. Includes cantilevered glass-and-steel ticket booths, striped automatic barrier arms (plumas), 0.16m beveled concrete splitter islands with yellow-black protective bollards, illuminated parking wayfinding totems, rubber speed humps, concrete wheel stops, and overhead clearance bars.",
+      "requiredParts": [
+        "AccesoEstacionamiento_Root",
+        "Concrete_Splitter_Islands_016m",
+        "Cantilevered_Ticket_Booths",
+        "Automatic_Barrier_Arms_Plumas",
+        "Illuminated_Parking_Totems",
+        "Overhead_Clearance_Gantry_Bars",
+        "SpeedHumps_Bollards_WheelStops"
+      ],
+      "deliveryDir": "deliveries/P34_pack_accesos_estacionamiento_plumas_casetas",
+      "glbFile": "P34_pack_accesos_estacionamiento_plumas_casetas.glb"
+    },
+    {
+      "id": "P35",
+      "wave": 4,
+      "category": "props",
+      "title": "Pack Esquinas Comerciales con Toldos Terrazas y Macetones Zapopan",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67315,
+      "lon": -103.42195,
+      "catedralOffsetM": [
+        -7740.2,
+        0,
+        395.3
+      ],
+      "yawDeg": 16.0,
+      "targetTris": {
+        "min": 32000,
+        "max": 74000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 24,
+        "heightY": 4.6,
+        "depthZ": 16
+      },
+      "uiAccentHex": "#D8914E",
+      "paletteHexes": [
+        "#E5D8C5",
+        "#B5623D",
+        "#3F3B37",
+        "#D8914E",
+        "#2D6A4F",
+        "#FFB74D"
+      ],
+      "architecturalBrief": "Street-level retail activation kit for Real Vallarta and Jardines Vallarta street corners. Built on 0.16m raised concrete sidewalk terrace decks with beveled curbs and wheelchair access ramps, outfitted with striped fabric storefront awnings, architectural concrete planter boxes filled with ornamental agaves and grasses, timber café seating sets, menu boards, and warm string-light poles.",
+      "requiredParts": [
+        "EsquinasComerciales_Root",
+        "Raised_Terrace_Banquetas_016m",
+        "Wheelchair_Access_Curb_Ramps",
+        "Fabric_Storefront_Awnings",
+        "Concrete_Planter_Boxes_Agaves",
+        "Outdoor_Cafe_Tables_Chairs",
+        "Warm_StringLight_Poles_Menus"
+      ],
+      "deliveryDir": "deliveries/P35_pack_esquinas_comerciales_toldos_terrazas_macetones",
+      "glbFile": "P35_pack_esquinas_comerciales_toldos_terrazas_macetones.glb"
+    },
+    {
+      "id": "P36",
+      "wave": 4,
+      "category": "props",
+      "title": "Pack Mobiliario y Drenaje Pluvial Urbano Rejillas Registros y Paradas",
+      "status": "available",
+      "priority": 2,
+      "lat": 20.67495,
+      "lon": -103.42215,
+      "catedralOffsetM": [
+        -7761.0,
+        0,
+        196.0
+      ],
+      "yawDeg": 16.0,
+      "targetTris": {
+        "min": 30000,
+        "max": 70000
+      },
+      "maxFileKb": 6144,
+      "dimensionsM": {
+        "widthX": 24,
+        "heightY": 3.8,
+        "depthZ": 14
+      },
+      "uiAccentHex": "#2D6A4F",
+      "paletteHexes": [
+        "#DAD3C8",
+        "#5A5652",
+        "#3C3936",
+        "#FF6B00",
+        "#FFB74D",
+        "#2D6A4F"
+      ],
+      "architecturalBrief": "Micro-detail Zapopan sidewalk and street-edge realism pack anchored on 0.16m raised concrete banqueta segments with beveled curbs. Models recessed cast-iron storm-drain curb inlets along the gutter line, embossed concrete utility inspection lids, a modern glass-and-steel transit bus shelter with warm canopy lighting, dual-stream recycling bins, tactile crosswalk ramps, and cast-iron sidewalk bollards.",
+      "requiredParts": [
+        "DrenajeMobiliario_Root",
+        "Banqueta_016m_Gutter_Segments",
+        "CastIron_StormDrain_CurbInlets",
+        "Utility_Sidewalk_Inspection_Lids",
+        "Modern_Glass_Transit_Shelter",
+        "DualStream_Recycling_Bins",
+        "Tactile_Ramps_And_Bollards"
+      ],
+      "deliveryDir": "deliveries/P36_pack_mobiliario_drenaje_pluvial_rejillas_paradas",
+      "glbFile": "P36_pack_mobiliario_drenaje_pluvial_rejillas_paradas.glb"
     }
   ],
   "waves": {

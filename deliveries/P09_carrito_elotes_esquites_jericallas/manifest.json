@@ -1,0 +1,51 @@
+{
+  "id": "P09",
+  "title": "Puesto de Elotes, Esquites y Jericallas",
+  "category": "prop_pbr",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "P09_carrito_elotes_esquites_jericallas.glb",
+  "builderScript": "build_P09.mjs",
+  "lat": 20.6744,
+  "lon": -103.3682,
+  "catedralOffsetM": [
+    -2152.1,
+    0,
+    256.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 3.2,
+    "heightY": 2.55,
+    "depthZ": 1.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "ElotesCart_Root",
+    "Steel_Wheeled_Cart_Body",
+    "Awning_Umbrella_Canopy",
+    "Charcoal_Brazier_And_Elotes",
+    "Condiment_Jars_And_Jericallas",
+    "Serving_Stools_And_Lantern"
+  ],
+  "stats": {
+    "bytes": 220152,
+    "kb": 214.99,
+    "vertices": 4908,
+    "triangles": 5026,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 5,
+    "bboxMin": [
+      -1.4855,
+      0,
+      -1.3255
+    ],
+    "bboxMax": [
+      1.45,
+      2.615,
+      1.2455
+    ]
+  }
+}

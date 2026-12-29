@@ -1,0 +1,76 @@
+{
+  "id": "C179",
+  "title": "Megablock Av. Patria & Rafael Sanzio Corners",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C179_megablock_real_vallarta_e.glb",
+  "builderScript": "build_C179.mjs",
+  "lat": 20.6742,
+  "lon": -103.4216,
+  "catedralOffsetM": [
+    -7703.8,
+    0,
+    279
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 23.18,
+    "depthZ": 47.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C179_Root",
+    "street_asphalt_markings",
+    "banqueta_016m_ramps",
+    "entrance_main",
+    "entrance_secondary",
+    "hollow_foyer_ground",
+    "buildings_4_facades",
+    "azotea_waterproof_parapets"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Patria",
+      "side": "+Z",
+      "localX": -6,
+      "localZ": 12,
+      "widthM": 2.4,
+      "heightM": 3.2,
+      "hollowDepthM": 5.5
+    },
+    {
+      "id": "entrance_secondary",
+      "streetName": "Av. Patria",
+      "side": "+Z",
+      "localX": 8,
+      "localZ": 12,
+      "widthM": 2.2,
+      "heightM": 3,
+      "hollowDepthM": 4.5
+    }
+  ],
+  "stats": {
+    "bytes": 4711988,
+    "kb": 4601.55,
+    "vertices": 108970,
+    "triangles": 127948,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -35,
+      0,
+      -21
+    ],
+    "bboxMax": [
+      33,
+      23.179,
+      26.4
+    ]
+  }
+}

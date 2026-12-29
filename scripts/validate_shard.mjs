@@ -20,6 +20,8 @@ const GLB_MAGIC = 0x46546c67;
 const CHUNK_JSON = 0x4e4f534a;
 const CHUNK_BIN = 0x004e4942;
 
+export const SHARD_ID_RE = /^[LVPCIA][0-9]{2,3}$/;
+
 const FORBIDDEN_EXTENSIONS = new Set([
   ".html", ".htm", ".exe", ".dll", ".bat", ".cmd", ".ps1", ".sh", ".vbs", ".scr", ".com", ".msi",
 ]);
@@ -33,7 +35,7 @@ const SCRIPT_PATTERNS = [
   /\bnew\s+Function\s*\(/i,
 ];
 
-function isCoolBlueHex(hex) {
+export function isCoolBlueHex(hex) {
   const clean = String(hex || "").replace(/^#/, "").trim();
   if (!/^[0-9a-fA-F]{6}$/.test(clean)) return false;
   const r = parseInt(clean.slice(0, 2), 16);
@@ -385,7 +387,7 @@ export function validateGlbFile(glbPath, queueEntry = null) {
 
   const tris = Math.round(totalTris);
   const minTris = Math.max(500, queueEntry?.targetTris?.min ?? 500);
-  const maxTris = Math.min(180000, Math.round((queueEntry?.targetTris?.max ?? 120000) * 1.25));
+  const maxTris = Math.min(240000, Math.round((queueEntry?.targetTris?.max ?? 160000) * 1.25));
   if (tris < minTris) {
     errors.push(`Triangle count ${tris} below shard minimum ${minTris} (anti-placeholder gate)`);
   }
@@ -497,6 +499,9 @@ export function validateDeliveryDir(dirPath, queueMap) {
   }
   validateZeroBlueUiMetadata(manifest, `${relDir}/manifest.json`, errors);
 
+  if (!SHARD_ID_RE.test(String(manifest.id || ""))) {
+    errors.push(`${relDir}/manifest.json invalid shard id "${manifest.id}" (expected ^[LVPCIA][0-9]{2,3}$)`);
+  }
   const queueEntry = queueMap.get(manifest.id) ?? null;
   if (!queueEntry) {
     errors.push(`${relDir}/manifest.json id "${manifest.id}" not found in WORK_QUEUE.json`);
@@ -542,8 +547,14 @@ function loadQueueAndFrame(errors) {
       errors.push(`WORK_QUEUE.json expected >= 24 shards, got ${shards.length}`);
     }
     for (const s of shards) {
+      if (!SHARD_ID_RE.test(String(s.id || ""))) {
+        errors.push(`Invalid shard id in WORK_QUEUE.json: ${s.id} (expected ^[LVPCIA][0-9]{2,3}$)`);
+      }
       if (queueMap.has(s.id)) {
         errors.push(`Duplicate shard id in WORK_QUEUE.json: ${s.id}`);
+      }
+      if (typeof s.maxFileKb === "number" && s.maxFileKb > 6400) {
+        errors.push(`WORK_QUEUE.json[${s.id}] maxFileKb ${s.maxFileKb} exceeds 6400 KB HTTPS drop-box ceiling`);
       }
       queueMap.set(s.id, s);
       validateZeroBlueUiMetadata(s, `WORK_QUEUE.json[${s.id}]`, errors);

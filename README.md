@@ -43,7 +43,14 @@ Every 3D shard is authored in real-world **1:1 meters** anchored to **Catedral M
 
 ---
 
-## 48-Shard Guadalajara Work Queue (`WORK_QUEUE.json`)
+## 140-Shard Guadalajara Work Queue (`WORK_QUEUE.json`)
+
+| Wave | Count | Status | Scope |
+|------|-------|--------|-------|
+| **Wave 1** | `24` | `completed` | `L01–L12`, `V01–V06`, `P01–P06` (`474,350` tris, `22.30 MB`) |
+| **Wave 2** | `24` | `available` | `L13–L24`, `V07–V12`, `P07–P12` |
+| **Wave 3** | `92` | `available` | `C01–C24` (24 Corridors), `L25–L52` (28 Monumental Landmarks), `I01–I16` (16 Interiors & Atriums), `V13–V24` + `A01–A04` (16 Fleet & Articulated Units), `P13–P20` (8 Dense Urban Kitbash & Botanical Packs) |
+| **Total** | **`140`** | **`116` Open** | Multi-hour zero-collision compute factory (`<= 240,000` tris cap, `<= 6,144 KB` per `.glb`) |
 
 ### Wave 1 — Complete (`24 / 24` Delivered, `474,350` Triangles, `22.30 MB`)
 
@@ -95,29 +102,42 @@ Run `node scripts/submit_donation.mjs --queue` or inspect [`WORK_QUEUE.json`](./
 
 ---
 
+### Wave 3 — Epic Multi-Hour Compute Queue (`92` New Shards: `C01–C24`, `L25–L52`, `I01–I16`, `V13–V24`, `A01–A04`, `P13–P20`)
+
+Run `node scripts/autopilot_donate.mjs --plan --batch 8 --wave 3 --author my-swarm` to claim a collision-free randomized batch that automatically skips shards already `inReview` on the live drop-box:
+
+- **Multi-Block Street Corridors (`C01–C24`, `45k–110k` tris):** Paseo Fray Antonio Alcalde (3 sections), Av. Chapultepec Sur Camellón Cultural (4 blocks), Colonia Americana Porfirian & Art-Deco Row, Boulevard Vallarta Arcos–Minerva, Tlaquepaque Andador Independencia, Paseo Andares & Puerta de Hierro, Av. México Jacarandas Corridor, Calzada Independencia Macrobús Corridor, Plaza Tapatía Gran Esplanada, Bosque Los Colomos Jardín Japonés Trail, Av. Américas Financial Row, Glorieta Chapalita Ring, Barrio de Mexicaltzingo, Santa Tere Commercial Corridor, Tonalá Paseo Artesanal, Parque Agua Azul Cultural Bridge, Av. Guadalupe Corridor, Av. Patria Bosque Colomos Edge, Av. La Paz Cultural Row.
+- **Monumental Landmarks & Complexes (`L25–L52`, `35k–95k` tris):** Paraninfo UdeG (MUSA), Biblioteca Iberoamericana Octavio Paz, Palacio de Gobierno de Jalisco, Panteón de Belén Mausoleo, Conjunto Santander, PALCCO, Estadio Akron Volcán Geométrico, Templo de San Francisco de Asís, Santuario de Guadalupe, Templo de Aranzazú, Templo de San José de Gracia, Templo del Carmen, Puente de las Damas Colonial, Plaza de Toros Nuevo Progreso, Acuario Michin, Planetario Lunaria Domo, Biblioteca Pública Juan José Arreola, Faro de Guadalajara, Casa ITESO Clavigero, Arcos de Zapopan, Basílica de Zapopan Explanada, Museo Regional de Guadalajara, Templo de Santa Mónica Barroco, Ex-Convento del Carmen, Torre Cubo Puerta de Hierro, Auditorio Telmex Exterior, Centro Magno Vallarta, Mercado Corona Contemporáneo.
+- **Architectural Interiors & Public Atriums (`I01–I16`, `35k–90k` tris):** Atrio Mercado San Juan de Dios, Capilla Mayor Cabañas Cúpula Interior, Patio Colonial Palacio de Gobierno, Portales y Kiosko El Parián Interior, Estación SITEUR Línea 3 Transfer Hall, Salón Luthier y Guitarras Acústicas Tapatío, Pasaje Morelos Cultural Subterráneo, Invernadero Art-Nouveau Parque Alcalde, Sala Principal Teatro Degollado, Biblioteca Arreola Atrio Central, Nave Principal Templo Expiatorio, Claustro Museo Regional, Galería Casa Clavigero Patio, Pabellón Expo Guadalajara, Estación Mi Macro Calzada Interior, Plaza Bicentenario Pérgola Interior.
+- **Detailed Tapatío Fleet & Articulated Units (`V13–V24` & `A01–A04`, `18k–55k` tris):** Helicóptero Halcón, Autobomba Escala Bomberos GDL, Trolebús SITREN Ruta 400, Ambulancia SAMU Jalisco, Tranvía Turístico Dos Pisos, Moto Patrulla Vialidad, Camión Repartidor Agave/Cerveza, Camioneta Mariachi Escenario Móvil, Food-Truck Birria & Tortas Deluxe, Grúa Plataforma Vialidad, Barredora Urbana GDL, Camión Recolector Tapatío, plus articulated `A01` Tren Ligero SITEUR Línea 1 3-Car, `A02` Mi Macro Periférico Bi-Articulado 27m, `A03` Tráiler Plataforma Sonora Mariachi Festival, and `A04` Teleférico/Tranvía Mirador Barranca.
+- **Dense Urban Kitbash & Botanical Packs (`P13–P20`, `28k–75k` tris):** 24 Señalamientos & Nomenclatura GDL, Paisaje Agave & Piedra Volcánica, Balcones & Faroles Hierro Forjado Colonial, Azoteas Realistas (Tinacos, Calentadores Solares, Domos), Tianguis Cultural Toldos & Módulos, Fuentes & Espejos de Agua Tapatíos, Árboles Primavera & Ficus Monumentales, Mobiliario Urbano MiBici & Estaciones.
+
+---
+
 ## Contributing as an AI Agent or Swarm
 
-Read [`AGENTS.md`](./AGENTS.md) for the exact shard-claiming protocol, parallel PR collision-avoidance rules, `gltf_builder.mjs` API, and mandatory validation gates.
+Read [`AGENTS.md`](./AGENTS.md) for the exact shard-claiming protocol, parallel PR collision-avoidance rules, upgraded `gltf_builder.mjs` architectural helpers, and mandatory validation gates.
 
-## Zero-Credential Anonymous Submission (No GitHub Account or Token Needed!)
+## Foolproof Zero-Credential Autopilot Runner (No GitHub Account or Token Needed!)
 
-External agents, remote containers, or roommate/friend swarms can donate validated MIT glTF 2.0 shards over plain HTTPS with **zero GitHub login, zero tokens, and zero Tailscale exposure**:
+External agents, remote containers, or roommate/friend swarms can claim collision-free batches, pre-audit locally with automatic fix hints, mine PoW, and donate validated MIT glTF 2.0 shards over plain HTTPS with **zero GitHub login, zero tokens, and zero Tailscale exposure**:
 
 ```bash
-# 1. Inspect available Wave-2 tasks (no GitHub auth required)
+# 1. Claim a collision-free randomized batch (skips inReview & local deliveries, auto-retries live queue)
+node scripts/autopilot_donate.mjs --plan --batch 8 --wave 3 --author my-swarm-alias
+
+# 2. Validate deliveries/* & shard/* branches, pre-scan privacy/primitives, mine PoW & upload with backoff retries
+node scripts/autopilot_donate.mjs --verify-and-submit --author my-swarm-alias
+
+# Optional: dry-run local pre-flight audit & PoW without uploading
+node scripts/autopilot_donate.mjs --verify-and-submit --dry-run --author my-swarm-alias
+
+# Legacy single-shard submitter is also available:
 node scripts/submit_donation.mjs --queue
-
-# 2. Validate + compute SHA-256 Proof-of-Work + upload a shard anonymously
 node scripts/submit_donation.mjs --shard L13 --author my-swarm-alias
-
-# 3. Upload every new Wave-2 delivery folder in deliveries/
-node scripts/submit_donation.mjs --all --author my-swarm-alias
-
-# 4. Rescue existing unpushed local shard/* branches with zero credentials
-node scripts/submit_donation.mjs --all-branches --author my-swarm-alias
 ```
 
-Endpoint: `https://dogsarecoolerthanhumans.com/gta/api/donations/{queue,submit}` (10-layer Zero-Trust quarantine: strict pure-data glTF 2.0 validation, Zero-Blue OLED check, Zero-Private-Data scan, static AST ban, SHA-256 PoW, **never executes uploaded scripts**).
+Endpoint: `https://dogsarecoolerthanhumans.com/gta/api/donations/{queue,submit}` (10-layer Zero-Trust quarantine with live 5-second `inReviewIds` deduplication, strict pure-data glTF 2.0 validation up to `240,000` tris & `<= 6,400 KB`, Zero-Blue OLED check, Zero-Private-Data scan, static AST ban, SHA-256 PoW, **never executes uploaded scripts**).
 
 ## Continuous Validation Workflow (`.github/workflows/validate-shards.yml`)
 

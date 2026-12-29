@@ -500,6 +500,630 @@ export class MeshBuilder {
       }
     }
   }
+
+  /**
+   * Sculpted semicircular or pointed architectural arch spanning along local X,
+   * centered at (cx, y0, cz) with total outer width, total height, depth along Z,
+   * radial band/pier thickness, and curve segments.
+   * Opts: { yaw, pointed, spandrel, keystone, groundY, aoStrength, extraAO, uvScale }.
+   */
+  addArch(cx, y0, cz, width, height, depth, thickness = 0.45, segs = 16, rgba = [1, 1, 1, 1], opts = {}) {
+    const w = Math.max(0.4, Number(width));
+    const h = Math.max(0.4, Number(height));
+    const d = Math.max(0.1, Number(depth));
+    const t = clamp(Number(thickness ?? 0.45), 0.05, Math.min(w * 0.45, h * 0.45));
+    const nSeg = Math.max(6, Math.round(segs ?? 16));
+    const yaw = opts.yaw ?? 0.0;
+    const cy = Math.cos(yaw);
+    const sy = Math.sin(yaw);
+    const hz = d * 0.5;
+    const pointed = Boolean(opts.pointed);
+    const addSpandrel = opts.spandrel !== false;
+
+    const xform = (lx, ly, lz) => [
+      cx + lx * cy + lz * sy,
+      y0 + ly,
+      cz - lx * sy + lz * cy,
+    ];
+
+    const rxOut = w * 0.5;
+    const rxIn = Math.max(0.08, rxOut - t);
+    const ryOut = h >= rxOut ? rxOut : h;
+    const springY = Math.max(0.0, h - ryOut);
+    const ryIn = Math.max(0.06, ryOut - t);
+
+    // Side piers up to the arch springline
+    if (springY > 1e-4) {
+      const pierCx = rxIn + t * 0.5;
+      const rc = xform(pierCx, springY * 0.5, 0);
+      const lc = xform(-pierCx, springY * 0.5, 0);
+      this.addBox(rc[0], rc[1], rc[2], t, springY, d, rgba, opts);
+      this.addBox(lc[0], lc[1], lc[2], t, springY, d, rgba, opts);
+    }
+
+    const innerPts = [];
+    const outerPts = [];
+    let maxArchY = springY + ryOut;
+    for (let k = 0; k <= nSeg; k++) {
+      const a = (Math.PI * k) / nSeg;
+      const ca = Math.cos(a);
+      const sa = Math.sin(a);
+      const pScale = pointed ? 1.0 + 0.16 * Math.pow(sa, 2.2) : 1.0;
+      const iy = springY + ryIn * sa * pScale;
+      const oy = springY + ryOut * sa * pScale;
+      if (oy > maxArchY) maxArchY = oy;
+      innerPts.push([rxIn * ca, iy]);
+      outerPts.push([rxOut * ca, oy]);
+    }
+
+    // Voussoir arch ring segments (front, back, inner soffit, outer extrados)
+    for (let k = 0; k < nSeg; k++) {
+      const [ix0, iy0] = innerPts[k];
+      const [ix1, iy1] = innerPts[k + 1];
+      const [ox0, oy0] = outerPts[k];
+      const [ox1, oy1] = outerPts[k + 1];
+
+      const i0F = xform(ix0, iy0, hz);
+      const i1F = xform(ix1, iy1, hz);
+      const o0F = xform(ox0, oy0, hz);
+      const o1F = xform(ox1, oy1, hz);
+
+      const i0B = xform(ix0, iy0, -hz);
+      const i1B = xform(ix1, iy1, -hz);
+      const o0B = xform(ox0, oy0, -hz);
+      const o1B = xform(ox1, oy1, -hz);
+
+      this.addFlatQuad(i0F, o0F, o1F, i1F, rgba, opts); // +Z front
+      this.addFlatQuad(o0B, i0B, i1B, o1B, rgba, opts); // -Z back
+      this.addFlatQuad(i0F, i1F, i1B, i0B, shadeColor(rgba, 0.86), opts); // inner soffit
+      if (!addSpandrel) {
+        this.addFlatQuad(o0B, o1B, o1F, o0F, rgba, opts); // outer extrados
+      }
+    }
+
+    // Cap feet when there are no vertical piers
+    if (springY <= 1e-4) {
+      const [ix0, iy0] = innerPts[0];
+      const [ox0, oy0] = outerPts[0];
+      this.addFlatQuad(
+        xform(ix0, iy0, -hz),
+        xform(ox0, oy0, -hz),
+        xform(ox0, oy0, hz),
+        xform(ix0, iy0, hz),
+        rgba,
+        opts
+      );
+      const [ixN, iyN] = innerPts[nSeg];
+      const [oxN, oyN] = outerPts[nSeg];
+      this.addFlatQuad(
+        xform(oxN, oyN, -hz),
+        xform(ixN, iyN, -hz),
+        xform(ixN, iyN, hz),
+        xform(oxN, oyN, hz),
+        rgba,
+        opts
+      );
+    }
+
+    // Optional solid spandrel wall above arch up to a clean horizontal lintel line
+    if (addSpandrel) {
+      const spandrelTop = maxArchY + Math.max(0.08, t * 0.28);
+      const spRgba = shadeColor(rgba, 0.96);
+      for (let k = 0; k < nSeg; k++) {
+        const [ox0, oy0] = outerPts[k];
+        const [ox1, oy1] = outerPts[k + 1];
+        if (Math.abs(ox1 - ox0) < 1e-5) continue;
+
+        const o0F = xform(ox0, oy0, hz);
+        const o1F = xform(ox1, oy1, hz);
+        const t0F = xform(ox0, spandrelTop, hz);
+        const t1F = xform(ox1, spandrelTop, hz);
+
+        const o0B = xform(ox0, oy0, -hz);
+        const o1B = xform(ox1, oy1, -hz);
+        const t0B = xform(ox0, spandrelTop, -hz);
+        const t1B = xform(ox1, spandrelTop, -hz);
+
+        this.addFlatQuad(o0F, t0F, t1F, o1F, spRgba, opts); // +Z front spandrel
+        this.addFlatQuad(t0B, o0B, o1B, t1B, spRgba, opts); // -Z back spandrel
+        this.addFlatQuad(t0B, t1B, t1F, t0F, spRgba, opts); // +Y top face
+      }
+      // Left and right outer spandrel side faces (+X and -X)
+      const sideH = spandrelTop - springY;
+      if (sideH > 1e-4) {
+        this.addFlatQuad(
+          xform(rxOut, springY, hz),
+          xform(rxOut, springY, -hz),
+          xform(rxOut, spandrelTop, -hz),
+          xform(rxOut, spandrelTop, hz),
+          spRgba,
+          opts
+        );
+        this.addFlatQuad(
+          xform(-rxOut, springY, -hz),
+          xform(-rxOut, springY, hz),
+          xform(-rxOut, spandrelTop, hz),
+          xform(-rxOut, spandrelTop, -hz),
+          spRgba,
+          opts
+        );
+      }
+    }
+
+    // Optional proud crown keystone block
+    if (opts.keystone) {
+      const kPos = xform(0, maxArchY - t * 0.42, 0);
+      this.addBox(kPos[0], kPos[1], kPos[2], t * 0.72, t * 1.18, d + 0.12, shadeColor(rgba, 1.04), opts);
+    }
+  }
+
+  /**
+   * Continuous colonial/neoclassical Guadalajara arcade (portales) row of `count` bays.
+   * Centered around (x0, y0, z0) by default (opts.centered = true), aligned along local X rotated by opts.yaw.
+   */
+  addArcadeRow(x0, y0, z0, count, bayWidth, height, depth, pierWidth = 0.55, rgba = [1, 1, 1, 1], opts = {}) {
+    const n = Math.max(1, Math.round(count));
+    const bw = Math.max(0.8, Number(bayWidth));
+    const h = Math.max(1.2, Number(height));
+    const d = Math.max(0.2, Number(depth));
+    const pw = clamp(Number(pierWidth ?? 0.55), 0.16, bw * 0.45);
+    const yaw = opts.yaw ?? 0.0;
+    const cy = Math.cos(yaw);
+    const sy = Math.sin(yaw);
+    const totalLen = n * bw;
+    const startOffset = (opts.centered ?? true) ? -totalLen * 0.5 : 0.0;
+
+    const plinthH = opts.plinth === false ? 0.0 : clamp(opts.plinthHeight ?? Math.min(0.45, h * 0.09), 0.0, h * 0.25);
+    const corniceH = opts.cornice === false ? 0.0 : clamp(opts.corniceHeight ?? Math.min(0.55, h * 0.12), 0.0, h * 0.28);
+    const archH = Math.max(0.6, h - plinthH - corniceH);
+    const bandT = pw * 0.5;
+    const spandrelMargin = Math.max(0.08, bandT * 0.28);
+    const archBodyH = Math.max(0.5, archH - spandrelMargin);
+
+    const xform = (lx, ly, lz) => [
+      x0 + lx * cy + lz * sy,
+      y0 + ly,
+      z0 - lx * sy + lz * cy,
+    ];
+
+    // Arch bays
+    for (let i = 0; i < n; i++) {
+      const lx = startOffset + (i + 0.5) * bw;
+      const p = xform(lx, plinthH, 0);
+      this.addArch(p[0], p[1], p[2], bw, archBodyH, d, bandT, opts.segs ?? 14, rgba, {
+        ...opts,
+        spandrel: opts.spandrel !== false,
+        keystone: opts.keystone ?? true,
+      });
+    }
+
+    // Pier plinth bases and impost moldings at every pier axis
+    const ryOut = archBodyH >= bw * 0.5 ? bw * 0.5 : archBodyH;
+    const impostY = plinthH + Math.max(0.0, archBodyH - ryOut);
+    const trimRgba = shadeColor(rgba, 1.05);
+    for (let j = 0; j <= n; j++) {
+      const lx = startOffset + j * bw;
+      const edgeScale = (j === 0 || j === n) ? 0.65 : 1.0;
+      const baseW = pw * edgeScale + 0.18;
+      if (plinthH > 1e-4) {
+        const bp = xform(lx, plinthH * 0.5, 0);
+        this.addBox(bp[0], bp[1], bp[2], baseW, plinthH, d + 0.18, shadeColor(rgba, 0.90), opts);
+      }
+      if (impostY > plinthH + 0.15) {
+        const ip = xform(lx, impostY, 0);
+        this.addBox(ip[0], ip[1], ip[2], baseW + 0.06, Math.min(0.22, bw * 0.07), d + 0.22, trimRgba, opts);
+      }
+    }
+
+    // Continuous classical cornice entablature running across the full arcade
+    if (corniceH > 1e-4) {
+      const cCenter = xform(startOffset + totalLen * 0.5, plinthH + archH, 0);
+      this.addBox(cCenter[0], cCenter[1] + corniceH * 0.35, cCenter[2], totalLen + 0.16, corniceH * 0.7, d + 0.12, rgba, opts);
+      this.addCorniceProfile(cCenter[0], cCenter[1], cCenter[2], totalLen + 0.26, Math.max(0.25, d * 0.42), null, trimRgba, {
+        ...opts,
+        height: corniceH,
+        zOffset: d * 0.5,
+      });
+    }
+  }
+
+  /**
+   * Extrude a 2D molding profile [[zOff, yOff], ...] along local X for `length` meters
+   * (centered at x0, y0, z0), or wrap it around a rectangular perimeter with opts.wrapRect: [wX, dZ].
+   */
+  addCorniceProfile(x0, y0, z0, length, depth = 0.45, profile2D = null, rgba = [1, 1, 1, 1], opts = {}) {
+    const d = Math.max(0.1, Number(depth ?? 0.45));
+    const h = Math.max(0.1, Number(opts.height ?? d * 0.85));
+    const prof = (Array.isArray(profile2D) && profile2D.length >= 2) ? profile2D : [
+      [0.0, 0.0],
+      [d * 0.35, 0.0],
+      [d * 0.35, h * 0.25],
+      [d * 0.65, h * 0.46],
+      [d * 0.65, h * 0.62],
+      [d * 1.0, h * 0.72],
+      [d * 1.0, h * 0.92],
+      [d * 0.86, h],
+      [0.0, h],
+    ];
+    const yaw = opts.yaw ?? 0.0;
+    const cy = Math.cos(yaw);
+    const sy = Math.sin(yaw);
+    const zBase = opts.zOffset ?? 0.0;
+
+    const xform = (lx, ly, lz) => [
+      x0 + lx * cy + lz * sy,
+      y0 + ly,
+      z0 - lx * sy + lz * cy,
+    ];
+
+    // Mitered 4-sided perimeter wrap mode for building rooflines & entablatures
+    if (Array.isArray(opts.wrapRect) && opts.wrapRect.length === 2) {
+      const hx = Math.max(0.2, Number(opts.wrapRect[0]) * 0.5);
+      const hz = Math.max(0.2, Number(opts.wrapRect[1]) * 0.5);
+      const cornersAt = (zOff) => [
+        [-hx - zOff, hz + zOff],
+        [hx + zOff, hz + zOff],
+        [hx + zOff, -hz - zOff],
+        [-hx - zOff, -hz - zOff],
+      ];
+      for (let s = 0; s < prof.length - 1; s++) {
+        const [zo0, yo0] = prof[s];
+        const [zo1, yo1] = prof[s + 1];
+        if (Math.hypot(zo1 - zo0, yo1 - yo0) < 1e-6) continue;
+        const c0 = cornersAt(zo0);
+        const c1 = cornersAt(zo1);
+        for (let side = 0; side < 4; side++) {
+          const next = (side + 1) % 4;
+          const p0 = xform(c0[side][0], yo0, c0[side][1]);
+          const p1 = xform(c0[next][0], yo0, c0[next][1]);
+          const p2 = xform(c1[next][0], yo1, c1[next][1]);
+          const p3 = xform(c1[side][0], yo1, c1[side][1]);
+          this.addFlatQuad(p0, p1, p2, p3, rgba, opts);
+        }
+      }
+      return;
+    }
+
+    // Linear extrusion along local X in [-length/2, +length/2]
+    const hl = Math.max(0.1, Number(length)) * 0.5;
+    for (let s = 0; s < prof.length - 1; s++) {
+      const [zo0, yo0] = prof[s];
+      const [zo1, yo1] = prof[s + 1];
+      if (Math.hypot(zo1 - zo0, yo1 - yo0) < 1e-6) continue;
+      const pA0 = xform(-hl, yo0, zBase + zo0);
+      const pB0 = xform(hl, yo0, zBase + zo0);
+      const pB1 = xform(hl, yo1, zBase + zo1);
+      const pA1 = xform(-hl, yo1, zBase + zo1);
+      this.addFlatQuad(pA0, pB0, pB1, pA1, rgba, opts);
+    }
+
+    // Close the back spine & cap left/right ends
+    const [zFirst, yFirst] = prof[0];
+    const [zLast, yLast] = prof[prof.length - 1];
+    if (Math.hypot(zLast - zFirst, yLast - yFirst) > 1e-5) {
+      this.addFlatQuad(
+        xform(-hl, yLast, zBase + zLast),
+        xform(hl, yLast, zBase + zLast),
+        xform(hl, yFirst, zBase + zFirst),
+        xform(-hl, yFirst, zBase + zFirst),
+        rgba,
+        opts
+      );
+    }
+    // End caps via centroid triangle fan (valid for convex/staircase cornice profiles)
+    let czAvg = 0;
+    let cyAvg = 0;
+    for (const [pz, py] of prof) {
+      czAvg += pz;
+      cyAvg += py;
+    }
+    czAvg /= prof.length;
+    cyAvg /= prof.length;
+    const cRight = xform(hl, cyAvg, zBase + czAvg);
+    const cLeft = xform(-hl, cyAvg, zBase + czAvg);
+    for (let s = 0; s < prof.length - 1; s++) {
+      const [zo0, yo0] = prof[s];
+      const [zo1, yo1] = prof[s + 1];
+      if (Math.hypot(zo1 - zo0, yo1 - yo0) < 1e-6) continue;
+      const r0 = xform(hl, yo0, zBase + zo0);
+      const r1 = xform(hl, yo1, zBase + zo1);
+      const l0 = xform(-hl, yo0, zBase + zo0);
+      const l1 = xform(-hl, yo1, zBase + zo1);
+      // Verify non-collinear before adding cap triangle
+      const areaR = Math.abs((zo0 - czAvg) * (yo1 - cyAvg) - (yo0 - cyAvg) * (zo1 - czAvg));
+      if (areaR > 1e-5) {
+        this.addFlatQuad(cRight, r1, r0, r0, rgba, opts);
+        this.addFlatQuad(cLeft, l0, l1, l1, rgba, opts);
+      }
+    }
+  }
+
+  /**
+   * Two-slope pitched gabled roof resting at y0 with ridge rising to y0 + ridgeHeight.
+   * Opts: { yaw, overhang, thickness, ridgeAlong ("z"|"x"), gableWalls, ridgeCap, groundY, aoStrength }.
+   */
+  addGabledRoof(cx, y0, cz, widthX, ridgeHeight, depthZ, rgba = [1, 1, 1, 1], opts = {}) {
+    const alongX = String(opts.ridgeAlong || "z").toLowerCase() === "x";
+    const spanW = Math.max(0.4, Number(alongX ? depthZ : widthX));
+    const spanD = Math.max(0.4, Number(alongX ? widthX : depthZ));
+    const rh = Math.max(0.2, Number(ridgeHeight));
+    const yaw = (opts.yaw ?? 0.0) + (alongX ? Math.PI * 0.5 : 0.0);
+    const cy = Math.cos(yaw);
+    const sy = Math.sin(yaw);
+    const ov = Math.max(0.0, opts.overhang ?? 0.35);
+    const th = Math.max(0.08, opts.thickness ?? 0.22);
+
+    const xform = (lx, ly, lz) => [
+      cx + lx * cy + lz * sy,
+      y0 + ly,
+      cz - lx * sy + lz * cy,
+    ];
+
+    const hx = spanW * 0.5 + ov;
+    const hz = spanD * 0.5 + ov;
+    const soffitRgba = shadeColor(rgba, 0.78);
+    const trimRgba = shadeColor(rgba, 0.90);
+
+    // Right (+X) roof slab
+    const rtF = xform(0, rh + th, hz);
+    const rtB = xform(0, rh + th, -hz);
+    const reF = xform(hx, th, hz);
+    const reB = xform(hx, th, -hz);
+    const rbF = xform(0, rh, hz);
+    const rbB = xform(0, rh, -hz);
+    const rsF = xform(hx, 0, hz);
+    const rsB = xform(hx, 0, -hz);
+
+    this.addFlatQuad(rtF, reF, reB, rtB, rgba, opts); // +X top slope
+    this.addFlatQuad(rbB, rsB, rsF, rbF, soffitRgba, opts); // +X soffit
+    this.addFlatQuad(rsF, rsB, reB, reF, trimRgba, opts); // +X eave fascia
+    this.addFlatQuad(rbF, rsF, reF, rtF, trimRgba, opts); // +Z front bargeboard right
+    this.addFlatQuad(rsB, rbB, rtB, reB, trimRgba, opts); // -Z back bargeboard right
+
+    // Left (-X) roof slab
+    const leF = xform(-hx, th, hz);
+    const leB = xform(-hx, th, -hz);
+    const lsF = xform(-hx, 0, hz);
+    const lsB = xform(-hx, 0, -hz);
+
+    this.addFlatQuad(leF, rtF, rtB, leB, rgba, opts); // -X top slope
+    this.addFlatQuad(lsB, rbB, rbF, lsF, soffitRgba, opts); // -X soffit
+    this.addFlatQuad(lsB, lsF, leF, leB, trimRgba, opts); // -X eave fascia
+    this.addFlatQuad(lsF, rbF, rtF, leF, trimRgba, opts); // +Z front bargeboard left
+    this.addFlatQuad(rbB, lsB, leB, rtB, trimRgba, opts); // -Z back bargeboard left
+
+    // Optional triangular gable end walls inset flush with building footprint
+    if (opts.gableWalls !== false) {
+      const gx = spanW * 0.5;
+      const gz = spanD * 0.5;
+      const wallRgba = opts.gableRgba ?? shadeColor(rgba, 0.92);
+      const peakY = rh + 0.01;
+      // +Z front gable triangle
+      this.addFlatQuad(
+        xform(-gx, 0, gz),
+        xform(gx, 0, gz),
+        xform(0, peakY, gz),
+        xform(0, peakY, gz),
+        wallRgba,
+        opts
+      );
+      // -Z back gable triangle
+      this.addFlatQuad(
+        xform(gx, 0, -gz),
+        xform(-gx, 0, -gz),
+        xform(0, peakY, -gz),
+        xform(0, peakY, -gz),
+        wallRgba,
+        opts
+      );
+    }
+
+    // Optional sculpted ridge cap beam
+    if (opts.ridgeCap !== false) {
+      const rc = xform(0, rh + th + 0.08, 0);
+      this.addBox(rc[0], rc[1], rc[2], th * 1.35, 0.18, spanD + ov * 2 + 0.06, shadeColor(rgba, 1.06), {
+        ...opts,
+        yaw,
+      });
+    }
+  }
+
+  /**
+   * High-density Guadalajara/Tlaquepaque terracotta barrel-tile (teja de barro) roof.
+   * Builds structural deck + pitched barrel tile courses + sculpted half-round ridge tiles.
+   * Opts: { yaw, overhang, tilePitch, maxCourses, ridgeAlong, singleSlope, gableWalls, groundY }.
+   */
+  addPitchedTileRoof(cx, y0, cz, widthX, ridgeHeight, depthZ, rgba = [0.72, 0.28, 0.14, 1], opts = {}) {
+    const alongX = String(opts.ridgeAlong || "z").toLowerCase() === "x";
+    const spanW = Math.max(0.6, Number(alongX ? depthZ : widthX));
+    const spanD = Math.max(0.6, Number(alongX ? widthX : depthZ));
+    const rh = Math.max(0.2, Number(ridgeHeight));
+    const yaw = (opts.yaw ?? 0.0) + (alongX ? Math.PI * 0.5 : 0.0);
+    const cy = Math.cos(yaw);
+    const sy = Math.sin(yaw);
+    const ov = Math.max(0.0, opts.overhang ?? 0.40);
+    const th = Math.max(0.08, opts.thickness ?? 0.18);
+    const singleSlope = Boolean(opts.singleSlope);
+
+    const xform = (lx, ly, lz) => [
+      cx + lx * cy + lz * sy,
+      y0 + ly,
+      cz - lx * sy + lz * cy,
+    ];
+
+    const hx = spanW * 0.5 + ov;
+    const hz = spanD * 0.5 + ov;
+
+    // Base structural roof slab
+    if (singleSlope) {
+      const pBL = xform(-hx, rh + th, -hz);
+      const pFL = xform(-hx, rh + th, hz);
+      const pFR = xform(hx, th, hz);
+      const pBR = xform(hx, th, -hz);
+      const sBL = xform(-hx, rh, -hz);
+      const sFL = xform(-hx, rh, hz);
+      const sFR = xform(hx, 0, hz);
+      const sBR = xform(hx, 0, -hz);
+      const baseC = shadeColor(rgba, 0.80);
+      this.addFlatQuad(pFL, pFR, pBR, pBL, baseC, opts);
+      this.addFlatQuad(sBL, sBR, sFR, sFL, shadeColor(rgba, 0.68), opts);
+      this.addFlatQuad(sFR, sBR, pBR, pFR, baseC, opts);
+      this.addFlatQuad(sBL, sFL, pFL, pBL, baseC, opts);
+      this.addFlatQuad(sFL, sFR, pFR, pFL, baseC, opts);
+      this.addFlatQuad(sBR, sBL, pBL, pBR, baseC, opts);
+    } else {
+      this.addGabledRoof(cx, y0, cz, widthX, ridgeHeight, depthZ, shadeColor(rgba, 0.82), {
+        ...opts,
+        thickness: th,
+        overhang: ov,
+        ridgeCap: false,
+      });
+    }
+
+    // Sculpted pitched barrel-tile ribs running down each slope
+    const totalLengthZ = spanD + ov * 2;
+    const targetPitch = Math.max(0.24, opts.tilePitch ?? 0.45);
+    const maxCourses = Math.max(4, Math.round(opts.maxCourses ?? 32));
+    const nCourses = clamp(Math.round(totalLengthZ / targetPitch), 3, maxCourses);
+    const stepZ = totalLengthZ / nCourses;
+    const ribHalfW = Math.min(stepZ * 0.34, 0.14);
+    const ribH = Math.min(0.14, ribHalfW * 1.15);
+
+    const addSlopeRib = (xTop, yTop, xBot, yBot, zCenter, ribRgba) => {
+      const z0 = zCenter - ribHalfW;
+      const z1 = zCenter + ribHalfW;
+      const zMid = zCenter;
+      // Triangular/barrel-arched extruded terracotta tile rib (3 visible faces + eave cap)
+      const tL = xform(xTop, yTop, z0);
+      const tC = xform(xTop, yTop + ribH, zMid);
+      const tR = xform(xTop, yTop, z1);
+      const bL = xform(xBot, yBot, z0);
+      const bC = xform(xBot, yBot + ribH, zMid);
+      const bR = xform(xBot, yBot, z1);
+
+      if (xBot >= xTop) {
+        this.addFlatQuad(tL, tC, bC, bL, ribRgba, opts);
+        this.addFlatQuad(tC, tR, bR, bC, shadeColor(ribRgba, 0.92), opts);
+        this.addFlatQuad(bL, bC, bR, bR, shadeColor(ribRgba, 0.76), opts);
+      } else {
+        this.addFlatQuad(tC, tL, bL, bC, ribRgba, opts);
+        this.addFlatQuad(tR, tC, bC, bR, shadeColor(ribRgba, 0.92), opts);
+        this.addFlatQuad(bR, bC, bL, bL, shadeColor(ribRgba, 0.76), opts);
+      }
+    };
+
+    for (let i = 0; i < nCourses; i++) {
+      const zc = -hz + (i + 0.5) * stepZ;
+      // Deterministic subtle terracotta tone variation per course
+      const hash = Math.sin(i * 12.9898 + 4.1414) * 43758.5453;
+      const frac = hash - Math.floor(hash);
+      const tileC = shadeColor(rgba, 0.90 + frac * 0.18);
+      if (singleSlope) {
+        addSlopeRib(-hx + 0.04, rh + th, hx + 0.06, th, zc, tileC);
+      } else {
+        addSlopeRib(0.02, rh + th, hx + 0.06, th, zc, tileC);
+        addSlopeRib(-0.02, rh + th, -hx - 0.06, th, zc, shadeColor(tileC, 0.97));
+      }
+    }
+
+    // Half-round terracotta ridge cap tiles along spine
+    if (!singleSlope) {
+      const ridgeTiles = clamp(Math.round(totalLengthZ / 0.65), 4, 28);
+      const rStep = totalLengthZ / ridgeTiles;
+      for (let i = 0; i < ridgeTiles; i++) {
+        const zc = -hz + (i + 0.5) * rStep;
+        const p = xform(0, rh + th + ribH * 0.85, zc);
+        this.addBox(p[0], p[1], p[2], 0.34, 0.16, rStep * 0.88, shadeColor(rgba, 1.06), { ...opts, yaw });
+      }
+    }
+  }
+
+  /**
+   * Deterministic high-density Guadalajara botanical tree cluster (Jacaranda, Tabachín,
+   * Primavera, Ficus, Laurel, Pine) with flared trunks, branching boughs, and multi-lobe canopies.
+   * Opts: { seed, planter, trunkSegs, canopyLatSegs, canopyLonSegs, groundY, aoStrength }.
+   */
+  addTreeCluster(cx, y0, cz, count = 3, radius = 4.0, height = 8.5, trunkRgba = [0.22, 0.14, 0.09, 1], foliageRgba = [0.16, 0.36, 0.14, 1], opts = {}) {
+    const n = Math.max(1, Math.round(count));
+    const spreadR = Math.max(0.0, Number(radius));
+    const baseH = Math.max(1.8, Number(height));
+    const trunkSegs = clamp(Math.round(opts.trunkSegs ?? 7), 5, 14);
+    const latSegs = clamp(Math.round(opts.canopyLatSegs ?? 6), 4, 12);
+    const lonSegs = clamp(Math.round(opts.canopyLonSegs ?? 8), 6, 16);
+
+    // Deterministic mulberry32 PRNG (100% reproducible builds)
+    let state = (Math.floor(opts.seed ?? 1337) >>> 0) || 1;
+    const rand = () => {
+      state = (state + 0x6d2b79f5) >>> 0;
+      let t = Math.imul(state ^ (state >>> 15), 1 | state);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+
+    const goldenAngle = 2.399963229728653;
+    const phase0 = rand() * Math.PI * 2;
+    const planterRgba = opts.planterRgba ?? [0.58, 0.46, 0.34, 1];
+
+    for (let i = 0; i < n; i++) {
+      let tx = cx;
+      let tz = cz;
+      if (n > 1) {
+        const dist = spreadR * Math.sqrt((i + 0.45) / n);
+        const ang = phase0 + i * goldenAngle;
+        tx = cx + Math.cos(ang) * dist;
+        tz = cz + Math.sin(ang) * dist;
+      }
+
+      const h = baseH * (0.82 + 0.34 * rand());
+      const trunkH = h * (0.44 + 0.10 * rand());
+      const rBot = clamp(h * 0.048, 0.12, 0.65);
+      const rTop = rBot * 0.52;
+
+      if (opts.planter) {
+        this.addRing(tx, y0, tz, rBot * 1.6, rBot * 2.3, 0.32, 8, planterRgba, opts);
+      }
+
+      // Flared trunk anchored cleanly at y0
+      this.addCylinder(tx, y0, tz, rBot, rTop, trunkH, trunkSegs, shadeColor(trunkRgba, 0.90 + 0.18 * rand()), {
+        ...opts,
+        rings: 2,
+      });
+
+      // Primary spreading boughs + layered canopy blossom/foliage clusters
+      const boughCount = 4 + (i % 2);
+      const canopyR = h * (0.28 + 0.08 * rand());
+      for (let b = 0; b < boughCount; b++) {
+        const ba = (Math.PI * 2 * b) / boughCount + rand() * 0.45;
+        const reach = canopyR * (0.62 + 0.34 * rand());
+        const bStartY = y0 + trunkH * (0.72 + 0.18 * rand());
+        const bMidY = y0 + trunkH + h * 0.15;
+        const bEndY = y0 + trunkH + h * (0.24 + 0.14 * rand());
+        const ex = tx + Math.cos(ba) * reach;
+        const ez = tz + Math.sin(ba) * reach;
+        const mx = tx + Math.cos(ba) * reach * 0.52;
+        const mz = tz + Math.sin(ba) * reach * 0.52;
+
+        this.addTube(
+          [[tx, bStartY, tz], [mx, bMidY, mz], [ex, bEndY, ez]],
+          rTop * 0.52,
+          5,
+          shadeColor(trunkRgba, 0.95),
+          opts
+        );
+
+        const lobeRx = canopyR * (0.58 + 0.24 * rand());
+        const lobeRy = lobeRx * (0.62 + 0.20 * rand());
+        const lobeRz = canopyR * (0.58 + 0.24 * rand());
+        const shadeF = 0.84 + 0.26 * rand();
+        this.addSphere(ex, bEndY + lobeRy * 0.25, ez, lobeRx, lobeRy, lobeRz, latSegs, lonSegs, shadeColor(foliageRgba, shadeF), opts);
+      }
+
+      // Upper crown dome cluster
+      const crownR = canopyR * (0.76 + 0.16 * rand());
+      const crownY = y0 + h - crownR * 0.72;
+      this.addSphere(tx, crownY, tz, crownR * 1.12, crownR * 0.74, crownR * 1.08, latSegs, lonSegs, shadeColor(foliageRgba, 1.05), opts);
+    }
+  }
 }
 
 export class GltfSceneBuilder {

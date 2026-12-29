@@ -1,0 +1,52 @@
+{
+  "id": "L14",
+  "title": "Paseo Andares VIP & Torres Corporativas",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L14_paseo_andares_vip_torres.glb",
+  "builderScript": "build_L14.mjs",
+  "lat": 20.7105,
+  "lon": -103.4125,
+  "catedralOffsetM": [
+    -6757.7,
+    0,
+    -3740
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 150,
+    "heightY": 112,
+    "depthZ": 120
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Andares_Root",
+    "Stepped_Promenade_Base",
+    "Tower_North_Cantilevered",
+    "Tower_South_Curtain_Fins",
+    "Luxury_Retail_Arcades",
+    "Timber_Pergola_Canopies",
+    "Reflecting_Pool_Plaza"
+  ],
+  "stats": {
+    "bytes": 1140420,
+    "kb": 1113.69,
+    "vertices": 26803,
+    "triangles": 25836,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -74,
+      0,
+      -59
+    ],
+    "bboxMax": [
+      74,
+      111.325,
+      59
+    ]
+  }
+}

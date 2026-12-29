@@ -1,0 +1,53 @@
+{
+  "id": "C50",
+  "title": "Calle Leonardo da Vinci y Tintoretto Bloque Real Vallarta",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C50_leonardo_da_vinci_tintoretto_real_vallarta.glb",
+  "builderScript": "build_C50.mjs",
+  "lat": 20.67615,
+  "lon": -103.42665,
+  "catedralOffsetM": [
+    -8228.8,
+    0,
+    63.1
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 14.5,
+    "depthZ": 40
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "DaVinci_Tintoretto_Root",
+    "Banquetas_016m_Beveled_Curbs",
+    "Wheelchair_Corner_Ramps",
+    "Garage_Driveway_Aprons",
+    "OffAsphalt_TreePits",
+    "MultiVolume_Studio_Residences",
+    "Terraced_Waterproof_Azoteas",
+    "Rooftop_Solar_Skylights_HVAC"
+  ],
+  "stats": {
+    "bytes": 2084904,
+    "kb": 2036.04,
+    "vertices": 48200,
+    "triangles": 55856,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -34.1863,
+      -0.0005,
+      -23.7027
+    ],
+    "bboxMax": [
+      34.5896,
+      14.92,
+      23.1733
+    ]
+  }
+}

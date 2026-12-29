@@ -1,0 +1,54 @@
+{
+  "id": "A01",
+  "title": "Tren Ligero SITEUR Línea 1 Articulado 3-Car HD",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "A01_tren_ligero_siteur_l1_3car.glb",
+  "builderScript": "build_A01.mjs",
+  "lat": 20.6758,
+  "lon": -103.3551,
+  "catedralOffsetM": [
+    -790.1,
+    0,
+    101.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.75,
+    "heightY": 3.9,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "SiteurL1_3Car_Root",
+    "Ballasted_Rail_Track_Plinth",
+    "Lead_Driving_Cab_Car",
+    "Center_Articulated_Coach",
+    "Tail_Driving_Cab_Car",
+    "Twin_Accordion_Gangways",
+    "Dual_Rooftop_Pantographs",
+    "Four_Bogie_Wheel_Trucks",
+    "Glazed_Doors_And_Amber_Headsigns"
+  ],
+  "stats": {
+    "bytes": 1851204,
+    "kb": 1807.82,
+    "vertices": 44413,
+    "triangles": 37736,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -1.39,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      1.39,
+      3.9073,
+      22
+    ]
+  }
+}

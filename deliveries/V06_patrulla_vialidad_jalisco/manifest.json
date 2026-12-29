@@ -1,0 +1,52 @@
+{
+  "id": "V06",
+  "title": "Patrulla Vialidad Jalisco",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "V06_patrulla_vialidad_jalisco.glb",
+  "builderScript": "build_V06.mjs",
+  "lat": 20.6754,
+  "lon": -103.3492,
+  "catedralOffsetM": [
+    -176.7,
+    0,
+    146.1
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 1.95,
+    "depthZ": 5.15
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "PatrullaVial_Root",
+    "Chassis_And_Four_Wheels",
+    "Pickup_Cab_Hood_And_Bed",
+    "Front_Push_Bumper_And_Grille",
+    "Windshield_Cabin_Glass_And_Mirrors",
+    "Rooftop_Lightbar_And_Rollbar",
+    "Headlights_Taillights_And_Antennas"
+  ],
+  "stats": {
+    "bytes": 320688,
+    "kb": 313.17,
+    "vertices": 7335,
+    "triangles": 7018,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -1.12,
+      0.0051,
+      -2.61
+    ],
+    "bboxMax": [
+      1.12,
+      1.96,
+      2.61
+    ]
+  }
+}

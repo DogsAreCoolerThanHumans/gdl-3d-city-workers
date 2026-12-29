@@ -3,7 +3,7 @@
   "project": "gdl-3d-city-workers",
   "cityFrameRef": "CITY_FRAME.json",
   "license": "MIT",
-  "totalShards": 500,
+  "totalShards": 560,
   "shards": [
     {
       "id": "L01",
@@ -24153,42 +24153,2795 @@
       ],
       "deliveryDir": "deliveries/P50_kit_escenario_callejero_amplis_guitarras_y_luc",
       "glbFile": "P50_kit_escenario_callejero_amplis_guitarras_y_luc.glb"
+    },
+    {
+      "id": "C165",
+      "slug": "cedros_1180_privada_block",
+      "title": "Calzada de los Cedros 1180 & Privada Cedros Block",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja Â· Cedros 1180",
+      "lat": 20.68568,
+      "lon": -103.45409,
+      "catedralOffsetM": [
+        -11081.6,
+        0.0,
+        -992.0
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C165_cedros_1180_privada_block.glb",
+      "deliveryDir": "deliveries/C165_cedros_1180_privada_block",
+      "targetTris": {
+        "min": 95000,
+        "max": 175000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "road_cobble_asphalt",
+        "banqueta_016m_curbs",
+        "entrance_main",
+        "facade_buildings_row",
+        "azotea_rooftops",
+        "tree_wells_jacaranda"
+      ],
+      "designBrief": "Tier-S multi-building Guadalajara corridor along Calzada de los Cedros (Ciudad Granja / Zapopan). MUST model raised 0.16m concrete banquetas with corner wheelchair ramps, recessed vehicular cocheras, multi-volume warm cantera/concrete facades with balconies & warm-lit windows, azoteas with parapets, and an open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned cleanly to the street!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Calzada de los Cedros",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 10.0,
+          "widthM": 2.6,
+          "heightM": 3.2,
+          "hollowDepthM": 5.0
+        }
+      ]
+    },
+    {
+      "id": "C166",
+      "slug": "calzada_paraisos_cobblestone_n",
+      "title": "Calzada de los ParaÃ­sos Cobblestone Blvd North",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja Â· Cedros 1180",
+      "lat": 20.68695,
+      "lon": -103.4558,
+      "catedralOffsetM": [
+        -11259.4,
+        0.0,
+        -1132.6
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C166_calzada_paraisos_cobblestone_n.glb",
+      "deliveryDir": "deliveries/C166_calzada_paraisos_cobblestone_n",
+      "targetTris": {
+        "min": 95000,
+        "max": 175000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "road_cobble_asphalt",
+        "banqueta_016m_curbs",
+        "entrance_main",
+        "facade_buildings_row",
+        "azotea_rooftops",
+        "tree_wells_jacaranda"
+      ],
+      "designBrief": "Tier-S multi-building Guadalajara corridor along Calzada de los ParaÃ­sos (Ciudad Granja / Zapopan). MUST model raised 0.16m concrete banquetas with corner wheelchair ramps, recessed vehicular cocheras, multi-volume warm cantera/concrete facades with balconies & warm-lit windows, azoteas with parapets, and an open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned cleanly to the street!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Calzada de los ParaÃ­sos",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 10.0,
+          "widthM": 2.6,
+          "heightM": 3.2,
+          "hollowDepthM": 5.0
+        }
+      ]
+    },
+    {
+      "id": "C167",
+      "slug": "calzada_paraisos_cobblestone_s",
+      "title": "Calzada de los ParaÃ­sos Cobblestone Blvd South",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja Â· Cedros 1180",
+      "lat": 20.6838,
+      "lon": -103.4552,
+      "catedralOffsetM": [
+        -11197.0,
+        0.0,
+        -783.9
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C167_calzada_paraisos_cobblestone_s.glb",
+      "deliveryDir": "deliveries/C167_calzada_paraisos_cobblestone_s",
+      "targetTris": {
+        "min": 95000,
+        "max": 175000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "road_cobble_asphalt",
+        "banqueta_016m_curbs",
+        "entrance_main",
+        "facade_buildings_row",
+        "azotea_rooftops",
+        "tree_wells_jacaranda"
+      ],
+      "designBrief": "Tier-S multi-building Guadalajara corridor along Calzada de los ParaÃ­sos (Ciudad Granja / Zapopan). MUST model raised 0.16m concrete banquetas with corner wheelchair ramps, recessed vehicular cocheras, multi-volume warm cantera/concrete facades with balconies & warm-lit windows, azoteas with parapets, and an open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned cleanly to the street!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Calzada de los ParaÃ­sos",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 10.0,
+          "widthM": 2.6,
+          "heightM": 3.2,
+          "hollowDepthM": 5.0
+        }
+      ]
+    },
+    {
+      "id": "C168",
+      "slug": "calzada_laureles_ferrara_block",
+      "title": "Calzada de los Laureles & Ferrara Ciudad Granja",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja Â· Cedros 1180",
+      "lat": 20.6851,
+      "lon": -103.4524,
+      "catedralOffsetM": [
+        -10905.9,
+        0.0,
+        -927.8
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C168_calzada_laureles_ferrara_block.glb",
+      "deliveryDir": "deliveries/C168_calzada_laureles_ferrara_block",
+      "targetTris": {
+        "min": 95000,
+        "max": 175000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "road_cobble_asphalt",
+        "banqueta_016m_curbs",
+        "entrance_main",
+        "facade_buildings_row",
+        "azotea_rooftops",
+        "tree_wells_jacaranda"
+      ],
+      "designBrief": "Tier-S multi-building Guadalajara corridor along Calzada de los Laureles (Ciudad Granja / Zapopan). MUST model raised 0.16m concrete banquetas with corner wheelchair ramps, recessed vehicular cocheras, multi-volume warm cantera/concrete facades with balconies & warm-lit windows, azoteas with parapets, and an open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned cleanly to the street!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Calzada de los Laureles",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 10.0,
+          "widthM": 2.6,
+          "heightM": 3.2,
+          "hollowDepthM": 5.0
+        }
+      ]
+    },
+    {
+      "id": "C169",
+      "slug": "cedros_1050_1061_residences",
+      "title": "Los Cedros 1050â€“1061 Contemporary Towers Corridor",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja Â· Cedros 1180",
+      "lat": 20.6844,
+      "lon": -103.4539,
+      "catedralOffsetM": [
+        -11061.9,
+        0.0,
+        -850.3
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C169_cedros_1050_1061_residences.glb",
+      "deliveryDir": "deliveries/C169_cedros_1050_1061_residences",
+      "targetTris": {
+        "min": 95000,
+        "max": 175000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "road_cobble_asphalt",
+        "banqueta_016m_curbs",
+        "entrance_main",
+        "facade_buildings_row",
+        "azotea_rooftops",
+        "tree_wells_jacaranda"
+      ],
+      "designBrief": "Tier-S multi-building Guadalajara corridor along Calzada de los Cedros (Ciudad Granja / Zapopan). MUST model raised 0.16m concrete banquetas with corner wheelchair ramps, recessed vehicular cocheras, multi-volume warm cantera/concrete facades with balconies & warm-lit windows, azoteas with parapets, and an open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned cleanly to the street!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Calzada de los Cedros",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 10.0,
+          "widthM": 2.6,
+          "heightM": 3.2,
+          "hollowDepthM": 5.0
+        }
+      ]
+    },
+    {
+      "id": "C170",
+      "slug": "lateral_periferico_ciudad_granja",
+      "title": "Lateral PerifÃ©rico Poniente & CiclovÃ­a Ciudad Granja",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja Â· Cedros 1180",
+      "lat": 20.6859,
+      "lon": -103.4508,
+      "catedralOffsetM": [
+        -10739.6,
+        0.0,
+        -1016.4
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C170_lateral_periferico_ciudad_granja.glb",
+      "deliveryDir": "deliveries/C170_lateral_periferico_ciudad_granja",
+      "targetTris": {
+        "min": 95000,
+        "max": 175000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "road_cobble_asphalt",
+        "banqueta_016m_curbs",
+        "entrance_main",
+        "facade_buildings_row",
+        "azotea_rooftops",
+        "tree_wells_jacaranda"
+      ],
+      "designBrief": "Tier-S multi-building Guadalajara corridor along Lateral PerifÃ©rico Poniente (Ciudad Granja / Zapopan). MUST model raised 0.16m concrete banquetas with corner wheelchair ramps, recessed vehicular cocheras, multi-volume warm cantera/concrete facades with balconies & warm-lit windows, azoteas with parapets, and an open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned cleanly to the street!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Lateral PerifÃ©rico Poniente",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 10.0,
+          "widthM": 2.6,
+          "heightM": 3.2,
+          "hollowDepthM": 5.0
+        }
+      ]
+    },
+    {
+      "id": "C171",
+      "slug": "av_vallarta_ciudad_granja_gate",
+      "title": "Av. Vallarta Poniente & Ciudad Granja Gateway",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja Â· Cedros 1180",
+      "lat": 20.6789,
+      "lon": -103.4495,
+      "catedralOffsetM": [
+        -10604.4,
+        0.0,
+        -241.4
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C171_av_vallarta_ciudad_granja_gate.glb",
+      "deliveryDir": "deliveries/C171_av_vallarta_ciudad_granja_gate",
+      "targetTris": {
+        "min": 95000,
+        "max": 175000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "road_cobble_asphalt",
+        "banqueta_016m_curbs",
+        "entrance_main",
+        "facade_buildings_row",
+        "azotea_rooftops",
+        "tree_wells_jacaranda"
+      ],
+      "designBrief": "Tier-S multi-building Guadalajara corridor along Av. Ignacio L. Vallarta (Ciudad Granja / Zapopan). MUST model raised 0.16m concrete banquetas with corner wheelchair ramps, recessed vehicular cocheras, multi-volume warm cantera/concrete facades with balconies & warm-lit windows, azoteas with parapets, and an open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned cleanly to the street!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Av. Ignacio L. Vallarta",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 10.0,
+          "widthM": 2.6,
+          "heightM": 3.2,
+          "hollowDepthM": 5.0
+        }
+      ]
+    },
+    {
+      "id": "C172",
+      "slug": "av_central_ciudad_granja",
+      "title": "Av. Central Guillermo GonzÃ¡lez Camarena Corridor",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja Â· Cedros 1180",
+      "lat": 20.6884,
+      "lon": -103.4519,
+      "catedralOffsetM": [
+        -10853.9,
+        0.0,
+        -1293.2
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C172_av_central_ciudad_granja.glb",
+      "deliveryDir": "deliveries/C172_av_central_ciudad_granja",
+      "targetTris": {
+        "min": 95000,
+        "max": 175000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "road_cobble_asphalt",
+        "banqueta_016m_curbs",
+        "entrance_main",
+        "facade_buildings_row",
+        "azotea_rooftops",
+        "tree_wells_jacaranda"
+      ],
+      "designBrief": "Tier-S multi-building Guadalajara corridor along Av. Central (Ciudad Granja / Zapopan). MUST model raised 0.16m concrete banquetas with corner wheelchair ramps, recessed vehicular cocheras, multi-volume warm cantera/concrete facades with balconies & warm-lit windows, azoteas with parapets, and an open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned cleanly to the street!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Av. Central",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 10.0,
+          "widthM": 2.6,
+          "heightM": 3.2,
+          "hollowDepthM": 5.0
+        }
+      ]
+    },
+    {
+      "id": "C173",
+      "slug": "circuito_jvc_akron_approach",
+      "title": "Circuito JVC & Estadio Akron Approach Promenade",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja Â· Cedros 1180",
+      "lat": 20.6826,
+      "lon": -103.4598,
+      "catedralOffsetM": [
+        -11675.3,
+        0.0,
+        -651.0
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C173_circuito_jvc_akron_approach.glb",
+      "deliveryDir": "deliveries/C173_circuito_jvc_akron_approach",
+      "targetTris": {
+        "min": 95000,
+        "max": 175000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "road_cobble_asphalt",
+        "banqueta_016m_curbs",
+        "entrance_main",
+        "facade_buildings_row",
+        "azotea_rooftops",
+        "tree_wells_jacaranda"
+      ],
+      "designBrief": "Tier-S multi-building Guadalajara corridor along Circuito JVC (Ciudad Granja / Zapopan). MUST model raised 0.16m concrete banquetas with corner wheelchair ramps, recessed vehicular cocheras, multi-volume warm cantera/concrete facades with balconies & warm-lit windows, azoteas with parapets, and an open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned cleanly to the street!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Circuito JVC",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 10.0,
+          "widthM": 2.6,
+          "heightM": 3.2,
+          "hollowDepthM": 5.0
+        }
+      ]
+    },
+    {
+      "id": "C174",
+      "slug": "calzada_las_palmas_granja",
+      "title": "Calzada de las Palmas & Jacaranda Mansions Block",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja Â· Cedros 1180",
+      "lat": 20.6878,
+      "lon": -103.4572,
+      "catedralOffsetM": [
+        -11405.0,
+        0.0,
+        -1226.7
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C174_calzada_las_palmas_granja.glb",
+      "deliveryDir": "deliveries/C174_calzada_las_palmas_granja",
+      "targetTris": {
+        "min": 95000,
+        "max": 175000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "road_cobble_asphalt",
+        "banqueta_016m_curbs",
+        "entrance_main",
+        "facade_buildings_row",
+        "azotea_rooftops",
+        "tree_wells_jacaranda"
+      ],
+      "designBrief": "Tier-S multi-building Guadalajara corridor along Calzada de las Palmas (Ciudad Granja / Zapopan). MUST model raised 0.16m concrete banquetas with corner wheelchair ramps, recessed vehicular cocheras, multi-volume warm cantera/concrete facades with balconies & warm-lit windows, azoteas with parapets, and an open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned cleanly to the street!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Calzada de las Palmas",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 10.0,
+          "widthM": 2.6,
+          "heightM": 3.2,
+          "hollowDepthM": 5.0
+        }
+      ]
+    },
+    {
+      "id": "C175",
+      "slug": "san_juan_ocotan_plaza_corridor",
+      "title": "San Juan de OcotÃ¡n Traditional Portals Corridor",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja Â· Cedros 1180",
+      "lat": 20.6902,
+      "lon": -103.4551,
+      "catedralOffsetM": [
+        -11186.6,
+        0.0,
+        -1492.4
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C175_san_juan_ocotan_plaza_corridor.glb",
+      "deliveryDir": "deliveries/C175_san_juan_ocotan_plaza_corridor",
+      "targetTris": {
+        "min": 95000,
+        "max": 175000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "road_cobble_asphalt",
+        "banqueta_016m_curbs",
+        "entrance_main",
+        "facade_buildings_row",
+        "azotea_rooftops",
+        "tree_wells_jacaranda"
+      ],
+      "designBrief": "Tier-S multi-building Guadalajara corridor along Av. AviaciÃ³n (Ciudad Granja / Zapopan). MUST model raised 0.16m concrete banquetas with corner wheelchair ramps, recessed vehicular cocheras, multi-volume warm cantera/concrete facades with balconies & warm-lit windows, azoteas with parapets, and an open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned cleanly to the street!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Av. AviaciÃ³n",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 10.0,
+          "widthM": 2.6,
+          "heightM": 3.2,
+          "hollowDepthM": 5.0
+        }
+      ]
+    },
+    {
+      "id": "C176",
+      "slug": "av_guadalupe_ciudad_granja_w",
+      "title": "Av. Guadalupe Poniente & Parque Metropolitano Edge",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja Â· Cedros 1180",
+      "lat": 20.6762,
+      "lon": -103.4472,
+      "catedralOffsetM": [
+        -10365.3,
+        0.0,
+        57.6
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C176_av_guadalupe_ciudad_granja_w.glb",
+      "deliveryDir": "deliveries/C176_av_guadalupe_ciudad_granja_w",
+      "targetTris": {
+        "min": 95000,
+        "max": 175000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "road_cobble_asphalt",
+        "banqueta_016m_curbs",
+        "entrance_main",
+        "facade_buildings_row",
+        "azotea_rooftops",
+        "tree_wells_jacaranda"
+      ],
+      "designBrief": "Tier-S multi-building Guadalajara corridor along Av. Guadalupe (Ciudad Granja / Zapopan). MUST model raised 0.16m concrete banquetas with corner wheelchair ramps, recessed vehicular cocheras, multi-volume warm cantera/concrete facades with balconies & warm-lit windows, azoteas with parapets, and an open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned cleanly to the street!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Av. Guadalupe",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 10.0,
+          "widthM": 2.6,
+          "heightM": 3.2,
+          "hollowDepthM": 5.0
+        }
+      ]
+    },
+    {
+      "id": "C177",
+      "slug": "megablock_real_vallarta_n",
+      "title": "Megablock Real Vallarta Norte â€” Av. Miguel Ãngel & Patria",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Guadalajara Tier-S Megablocks",
+      "lat": 20.6754,
+      "lon": -103.4258,
+      "catedralOffsetM": [
+        -8140.5,
+        0.0,
+        146.1
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C177_megablock_real_vallarta_n.glb",
+      "deliveryDir": "deliveries/C177_megablock_real_vallarta_n",
+      "targetTris": {
+        "min": 115000,
+        "max": 185000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "street_asphalt_markings",
+        "banqueta_016m_ramps",
+        "entrance_main",
+        "entrance_secondary",
+        "hollow_foyer_ground",
+        "buildings_4_facades",
+        "azotea_waterproof_parapets"
+      ],
+      "designBrief": "Ultra-detailed 4-facade Tier-S architectural megablock on Av. Miguel Ãngel. Must include continuous 0.16m sidewalks, wheelchair corner ramps, recessed driveways/cocheras, TWO open street-facing walkable entrances (`entrance_main`, `entrance_secondary`, >= 2.2m wide) leading into furnished 5m-deep hollow ground-floor foyers, detailed upper balconies, and satellite-accurate azoteas!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Av. Miguel Ãngel",
+          "side": "+Z",
+          "localX": -6.0,
+          "localZ": 12.0,
+          "widthM": 2.4,
+          "heightM": 3.2,
+          "hollowDepthM": 5.5
+        },
+        {
+          "id": "entrance_secondary",
+          "streetName": "Av. Miguel Ãngel",
+          "side": "+Z",
+          "localX": 8.0,
+          "localZ": 12.0,
+          "widthM": 2.2,
+          "heightM": 3.0,
+          "hollowDepthM": 4.5
+        }
+      ]
+    },
+    {
+      "id": "C178",
+      "slug": "megablock_real_vallarta_s",
+      "title": "Megablock Real Vallarta Sur â€” Parque & Boutiques",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Guadalajara Tier-S Megablocks",
+      "lat": 20.6718,
+      "lon": -103.4249,
+      "catedralOffsetM": [
+        -8046.9,
+        0.0,
+        544.7
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C178_megablock_real_vallarta_s.glb",
+      "deliveryDir": "deliveries/C178_megablock_real_vallarta_s",
+      "targetTris": {
+        "min": 115000,
+        "max": 185000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "street_asphalt_markings",
+        "banqueta_016m_ramps",
+        "entrance_main",
+        "entrance_secondary",
+        "hollow_foyer_ground",
+        "buildings_4_facades",
+        "azotea_waterproof_parapets"
+      ],
+      "designBrief": "Ultra-detailed 4-facade Tier-S architectural megablock on Av. Miguel Ãngel. Must include continuous 0.16m sidewalks, wheelchair corner ramps, recessed driveways/cocheras, TWO open street-facing walkable entrances (`entrance_main`, `entrance_secondary`, >= 2.2m wide) leading into furnished 5m-deep hollow ground-floor foyers, detailed upper balconies, and satellite-accurate azoteas!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Av. Miguel Ãngel",
+          "side": "+Z",
+          "localX": -6.0,
+          "localZ": 12.0,
+          "widthM": 2.4,
+          "heightM": 3.2,
+          "hollowDepthM": 5.5
+        },
+        {
+          "id": "entrance_secondary",
+          "streetName": "Av. Miguel Ãngel",
+          "side": "+Z",
+          "localX": 8.0,
+          "localZ": 12.0,
+          "widthM": 2.2,
+          "heightM": 3.0,
+          "hollowDepthM": 4.5
+        }
+      ]
+    },
+    {
+      "id": "C179",
+      "slug": "megablock_real_vallarta_e",
+      "title": "Megablock Av. Patria & Rafael Sanzio Corners",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Guadalajara Tier-S Megablocks",
+      "lat": 20.6742,
+      "lon": -103.4216,
+      "catedralOffsetM": [
+        -7703.8,
+        0.0,
+        279.0
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C179_megablock_real_vallarta_e.glb",
+      "deliveryDir": "deliveries/C179_megablock_real_vallarta_e",
+      "targetTris": {
+        "min": 115000,
+        "max": 185000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "street_asphalt_markings",
+        "banqueta_016m_ramps",
+        "entrance_main",
+        "entrance_secondary",
+        "hollow_foyer_ground",
+        "buildings_4_facades",
+        "azotea_waterproof_parapets"
+      ],
+      "designBrief": "Ultra-detailed 4-facade Tier-S architectural megablock on Av. Patria. Must include continuous 0.16m sidewalks, wheelchair corner ramps, recessed driveways/cocheras, TWO open street-facing walkable entrances (`entrance_main`, `entrance_secondary`, >= 2.2m wide) leading into furnished 5m-deep hollow ground-floor foyers, detailed upper balconies, and satellite-accurate azoteas!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Av. Patria",
+          "side": "+Z",
+          "localX": -6.0,
+          "localZ": 12.0,
+          "widthM": 2.4,
+          "heightM": 3.2,
+          "hollowDepthM": 5.5
+        },
+        {
+          "id": "entrance_secondary",
+          "streetName": "Av. Patria",
+          "side": "+Z",
+          "localX": 8.0,
+          "localZ": 12.0,
+          "widthM": 2.2,
+          "heightM": 3.0,
+          "hollowDepthM": 4.5
+        }
+      ]
+    },
+    {
+      "id": "C180",
+      "slug": "megablock_galerias_clouthier",
+      "title": "Megablock Av. Clouthier & GalerÃ­as Approach",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Guadalajara Tier-S Megablocks",
+      "lat": 20.6788,
+      "lon": -103.4315,
+      "catedralOffsetM": [
+        -8733.1,
+        0.0,
+        -230.3
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C180_megablock_galerias_clouthier.glb",
+      "deliveryDir": "deliveries/C180_megablock_galerias_clouthier",
+      "targetTris": {
+        "min": 115000,
+        "max": 185000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "street_asphalt_markings",
+        "banqueta_016m_ramps",
+        "entrance_main",
+        "entrance_secondary",
+        "hollow_foyer_ground",
+        "buildings_4_facades",
+        "azotea_waterproof_parapets"
+      ],
+      "designBrief": "Ultra-detailed 4-facade Tier-S architectural megablock on Av. Manuel J. Clouthier. Must include continuous 0.16m sidewalks, wheelchair corner ramps, recessed driveways/cocheras, TWO open street-facing walkable entrances (`entrance_main`, `entrance_secondary`, >= 2.2m wide) leading into furnished 5m-deep hollow ground-floor foyers, detailed upper balconies, and satellite-accurate azoteas!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Av. Manuel J. Clouthier",
+          "side": "+Z",
+          "localX": -6.0,
+          "localZ": 12.0,
+          "widthM": 2.4,
+          "heightM": 3.2,
+          "hollowDepthM": 5.5
+        },
+        {
+          "id": "entrance_secondary",
+          "streetName": "Av. Manuel J. Clouthier",
+          "side": "+Z",
+          "localX": 8.0,
+          "localZ": 12.0,
+          "widthM": 2.2,
+          "heightM": 3.0,
+          "hollowDepthM": 4.5
+        }
+      ]
+    },
+    {
+      "id": "C181",
+      "slug": "megablock_americana_libertad",
+      "title": "Megablock Col. Americana â€” Calle Libertad & Mansions",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Guadalajara Tier-S Megablocks",
+      "lat": 20.6739,
+      "lon": -103.3665,
+      "catedralOffsetM": [
+        -1975.3,
+        0.0,
+        312.2
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C181_megablock_americana_libertad.glb",
+      "deliveryDir": "deliveries/C181_megablock_americana_libertad",
+      "targetTris": {
+        "min": 115000,
+        "max": 185000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "street_asphalt_markings",
+        "banqueta_016m_ramps",
+        "entrance_main",
+        "entrance_secondary",
+        "hollow_foyer_ground",
+        "buildings_4_facades",
+        "azotea_waterproof_parapets"
+      ],
+      "designBrief": "Ultra-detailed 4-facade Tier-S architectural megablock on Calle Libertad. Must include continuous 0.16m sidewalks, wheelchair corner ramps, recessed driveways/cocheras, TWO open street-facing walkable entrances (`entrance_main`, `entrance_secondary`, >= 2.2m wide) leading into furnished 5m-deep hollow ground-floor foyers, detailed upper balconies, and satellite-accurate azoteas!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Calle Libertad",
+          "side": "+Z",
+          "localX": -6.0,
+          "localZ": 12.0,
+          "widthM": 2.4,
+          "heightM": 3.2,
+          "hollowDepthM": 5.5
+        },
+        {
+          "id": "entrance_secondary",
+          "streetName": "Calle Libertad",
+          "side": "+Z",
+          "localX": 8.0,
+          "localZ": 12.0,
+          "widthM": 2.2,
+          "heightM": 3.0,
+          "hollowDepthM": 4.5
+        }
+      ]
+    },
+    {
+      "id": "C182",
+      "slug": "megablock_americana_lopez_cotilla",
+      "title": "Megablock Col. Americana â€” LÃ³pez Cotilla CafÃ©s & Galleries",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Guadalajara Tier-S Megablocks",
+      "lat": 20.6751,
+      "lon": -103.3688,
+      "catedralOffsetM": [
+        -2214.5,
+        0.0,
+        179.4
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C182_megablock_americana_lopez_cotilla.glb",
+      "deliveryDir": "deliveries/C182_megablock_americana_lopez_cotilla",
+      "targetTris": {
+        "min": 115000,
+        "max": 185000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "street_asphalt_markings",
+        "banqueta_016m_ramps",
+        "entrance_main",
+        "entrance_secondary",
+        "hollow_foyer_ground",
+        "buildings_4_facades",
+        "azotea_waterproof_parapets"
+      ],
+      "designBrief": "Ultra-detailed 4-facade Tier-S architectural megablock on Av. LÃ³pez Cotilla. Must include continuous 0.16m sidewalks, wheelchair corner ramps, recessed driveways/cocheras, TWO open street-facing walkable entrances (`entrance_main`, `entrance_secondary`, >= 2.2m wide) leading into furnished 5m-deep hollow ground-floor foyers, detailed upper balconies, and satellite-accurate azoteas!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Av. LÃ³pez Cotilla",
+          "side": "+Z",
+          "localX": -6.0,
+          "localZ": 12.0,
+          "widthM": 2.4,
+          "heightM": 3.2,
+          "hollowDepthM": 5.5
+        },
+        {
+          "id": "entrance_secondary",
+          "streetName": "Av. LÃ³pez Cotilla",
+          "side": "+Z",
+          "localX": 8.0,
+          "localZ": 12.0,
+          "widthM": 2.2,
+          "heightM": 3.0,
+          "hollowDepthM": 4.5
+        }
+      ]
+    },
+    {
+      "id": "C183",
+      "slug": "megablock_chapultepec_norte",
+      "title": "Megablock Av. Chapultepec Norte â€” Cultural CamellÃ³n",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Guadalajara Tier-S Megablocks",
+      "lat": 20.6768,
+      "lon": -103.3692,
+      "catedralOffsetM": [
+        -2256.0,
+        0.0,
+        -8.9
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C183_megablock_chapultepec_norte.glb",
+      "deliveryDir": "deliveries/C183_megablock_chapultepec_norte",
+      "targetTris": {
+        "min": 115000,
+        "max": 185000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "street_asphalt_markings",
+        "banqueta_016m_ramps",
+        "entrance_main",
+        "entrance_secondary",
+        "hollow_foyer_ground",
+        "buildings_4_facades",
+        "azotea_waterproof_parapets"
+      ],
+      "designBrief": "Ultra-detailed 4-facade Tier-S architectural megablock on Av. Chapultepec. Must include continuous 0.16m sidewalks, wheelchair corner ramps, recessed driveways/cocheras, TWO open street-facing walkable entrances (`entrance_main`, `entrance_secondary`, >= 2.2m wide) leading into furnished 5m-deep hollow ground-floor foyers, detailed upper balconies, and satellite-accurate azoteas!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Av. Chapultepec",
+          "side": "+Z",
+          "localX": -6.0,
+          "localZ": 12.0,
+          "widthM": 2.4,
+          "heightM": 3.2,
+          "hollowDepthM": 5.5
+        },
+        {
+          "id": "entrance_secondary",
+          "streetName": "Av. Chapultepec",
+          "side": "+Z",
+          "localX": 8.0,
+          "localZ": 12.0,
+          "widthM": 2.2,
+          "heightM": 3.0,
+          "hollowDepthM": 4.5
+        }
+      ]
+    },
+    {
+      "id": "C184",
+      "slug": "megablock_providencia_terranova",
+      "title": "Megablock Providencia â€” Av. Terranova GastronÃ³mica",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Guadalajara Tier-S Megablocks",
+      "lat": 20.6989,
+      "lon": -103.3852,
+      "catedralOffsetM": [
+        -3919.5,
+        0.0,
+        -2455.7
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C184_megablock_providencia_terranova.glb",
+      "deliveryDir": "deliveries/C184_megablock_providencia_terranova",
+      "targetTris": {
+        "min": 115000,
+        "max": 185000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "street_asphalt_markings",
+        "banqueta_016m_ramps",
+        "entrance_main",
+        "entrance_secondary",
+        "hollow_foyer_ground",
+        "buildings_4_facades",
+        "azotea_waterproof_parapets"
+      ],
+      "designBrief": "Ultra-detailed 4-facade Tier-S architectural megablock on Av. Terranova. Must include continuous 0.16m sidewalks, wheelchair corner ramps, recessed driveways/cocheras, TWO open street-facing walkable entrances (`entrance_main`, `entrance_secondary`, >= 2.2m wide) leading into furnished 5m-deep hollow ground-floor foyers, detailed upper balconies, and satellite-accurate azoteas!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Av. Terranova",
+          "side": "+Z",
+          "localX": -6.0,
+          "localZ": 12.0,
+          "widthM": 2.4,
+          "heightM": 3.2,
+          "hollowDepthM": 5.5
+        },
+        {
+          "id": "entrance_secondary",
+          "streetName": "Av. Terranova",
+          "side": "+Z",
+          "localX": 8.0,
+          "localZ": 12.0,
+          "widthM": 2.2,
+          "heightM": 3.0,
+          "hollowDepthM": 4.5
+        }
+      ]
+    },
+    {
+      "id": "C185",
+      "slug": "megablock_providencia_ruben_dario",
+      "title": "Megablock Providencia â€” Av. RubÃ©n DarÃ­o Towers",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Guadalajara Tier-S Megablocks",
+      "lat": 20.6962,
+      "lon": -103.3886,
+      "catedralOffsetM": [
+        -4273.0,
+        0.0,
+        -2156.7
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C185_megablock_providencia_ruben_dario.glb",
+      "deliveryDir": "deliveries/C185_megablock_providencia_ruben_dario",
+      "targetTris": {
+        "min": 115000,
+        "max": 185000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "street_asphalt_markings",
+        "banqueta_016m_ramps",
+        "entrance_main",
+        "entrance_secondary",
+        "hollow_foyer_ground",
+        "buildings_4_facades",
+        "azotea_waterproof_parapets"
+      ],
+      "designBrief": "Ultra-detailed 4-facade Tier-S architectural megablock on Av. RubÃ©n DarÃ­o. Must include continuous 0.16m sidewalks, wheelchair corner ramps, recessed driveways/cocheras, TWO open street-facing walkable entrances (`entrance_main`, `entrance_secondary`, >= 2.2m wide) leading into furnished 5m-deep hollow ground-floor foyers, detailed upper balconies, and satellite-accurate azoteas!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Av. RubÃ©n DarÃ­o",
+          "side": "+Z",
+          "localX": -6.0,
+          "localZ": 12.0,
+          "widthM": 2.4,
+          "heightM": 3.2,
+          "hollowDepthM": 5.5
+        },
+        {
+          "id": "entrance_secondary",
+          "streetName": "Av. RubÃ©n DarÃ­o",
+          "side": "+Z",
+          "localX": 8.0,
+          "localZ": 12.0,
+          "widthM": 2.2,
+          "heightM": 3.0,
+          "hollowDepthM": 4.5
+        }
+      ]
+    },
+    {
+      "id": "C186",
+      "slug": "megablock_chapalita_guadalupe",
+      "title": "Megablock Chapalita â€” Av. Guadalupe & Glorieta",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Guadalajara Tier-S Megablocks",
+      "lat": 20.6656,
+      "lon": -103.4011,
+      "catedralOffsetM": [
+        -5572.5,
+        0.0,
+        1231.2
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C186_megablock_chapalita_guadalupe.glb",
+      "deliveryDir": "deliveries/C186_megablock_chapalita_guadalupe",
+      "targetTris": {
+        "min": 115000,
+        "max": 185000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "street_asphalt_markings",
+        "banqueta_016m_ramps",
+        "entrance_main",
+        "entrance_secondary",
+        "hollow_foyer_ground",
+        "buildings_4_facades",
+        "azotea_waterproof_parapets"
+      ],
+      "designBrief": "Ultra-detailed 4-facade Tier-S architectural megablock on Av. Guadalupe. Must include continuous 0.16m sidewalks, wheelchair corner ramps, recessed driveways/cocheras, TWO open street-facing walkable entrances (`entrance_main`, `entrance_secondary`, >= 2.2m wide) leading into furnished 5m-deep hollow ground-floor foyers, detailed upper balconies, and satellite-accurate azoteas!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Av. Guadalupe",
+          "side": "+Z",
+          "localX": -6.0,
+          "localZ": 12.0,
+          "widthM": 2.4,
+          "heightM": 3.2,
+          "hollowDepthM": 5.5
+        },
+        {
+          "id": "entrance_secondary",
+          "streetName": "Av. Guadalupe",
+          "side": "+Z",
+          "localX": 8.0,
+          "localZ": 12.0,
+          "widthM": 2.2,
+          "heightM": 3.0,
+          "hollowDepthM": 4.5
+        }
+      ]
+    },
+    {
+      "id": "C187",
+      "slug": "megablock_centro_juarez_portales",
+      "title": "Megablock Centro HistÃ³rico â€” Av. JuÃ¡rez Portales",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Guadalajara Tier-S Megablocks",
+      "lat": 20.6752,
+      "lon": -103.3471,
+      "catedralOffsetM": [
+        41.6,
+        0.0,
+        168.3
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C187_megablock_centro_juarez_portales.glb",
+      "deliveryDir": "deliveries/C187_megablock_centro_juarez_portales",
+      "targetTris": {
+        "min": 115000,
+        "max": 185000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "street_asphalt_markings",
+        "banqueta_016m_ramps",
+        "entrance_main",
+        "entrance_secondary",
+        "hollow_foyer_ground",
+        "buildings_4_facades",
+        "azotea_waterproof_parapets"
+      ],
+      "designBrief": "Ultra-detailed 4-facade Tier-S architectural megablock on Av. JuÃ¡rez. Must include continuous 0.16m sidewalks, wheelchair corner ramps, recessed driveways/cocheras, TWO open street-facing walkable entrances (`entrance_main`, `entrance_secondary`, >= 2.2m wide) leading into furnished 5m-deep hollow ground-floor foyers, detailed upper balconies, and satellite-accurate azoteas!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Av. JuÃ¡rez",
+          "side": "+Z",
+          "localX": -6.0,
+          "localZ": 12.0,
+          "widthM": 2.4,
+          "heightM": 3.2,
+          "hollowDepthM": 5.5
+        },
+        {
+          "id": "entrance_secondary",
+          "streetName": "Av. JuÃ¡rez",
+          "side": "+Z",
+          "localX": 8.0,
+          "localZ": 12.0,
+          "widthM": 2.2,
+          "heightM": 3.0,
+          "hollowDepthM": 4.5
+        }
+      ]
+    },
+    {
+      "id": "C188",
+      "slug": "megablock_tlaquepaque_independencia",
+      "title": "Megablock Tlaquepaque â€” Andador Independencia & ArtesanÃ­as",
+      "category": "corridor",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Guadalajara Tier-S Megablocks",
+      "lat": 20.6396,
+      "lon": -103.3118,
+      "catedralOffsetM": [
+        3711.6,
+        0.0,
+        4109.7
+      ],
+      "streetFrontAzimuthDeg": 14.5,
+      "glbFile": "C188_megablock_tlaquepaque_independencia.glb",
+      "deliveryDir": "deliveries/C188_megablock_tlaquepaque_independencia",
+      "targetTris": {
+        "min": 115000,
+        "max": 185000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "street_asphalt_markings",
+        "banqueta_016m_ramps",
+        "entrance_main",
+        "entrance_secondary",
+        "hollow_foyer_ground",
+        "buildings_4_facades",
+        "azotea_waterproof_parapets"
+      ],
+      "designBrief": "Ultra-detailed 4-facade Tier-S architectural megablock on Andador Independencia. Must include continuous 0.16m sidewalks, wheelchair corner ramps, recessed driveways/cocheras, TWO open street-facing walkable entrances (`entrance_main`, `entrance_secondary`, >= 2.2m wide) leading into furnished 5m-deep hollow ground-floor foyers, detailed upper balconies, and satellite-accurate azoteas!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Andador Independencia",
+          "side": "+Z",
+          "localX": -6.0,
+          "localZ": 12.0,
+          "widthM": 2.4,
+          "heightM": 3.2,
+          "hollowDepthM": 5.5
+        },
+        {
+          "id": "entrance_secondary",
+          "streetName": "Andador Independencia",
+          "side": "+Z",
+          "localX": 8.0,
+          "localZ": 12.0,
+          "widthM": 2.2,
+          "heightM": 3.0,
+          "hollowDepthM": 4.5
+        }
+      ]
+    },
+    {
+      "id": "L147",
+      "slug": "mimacro_estacion_estadio_chivas",
+      "title": "EstaciÃ³n Mi Macro PerifÃ©rico â€” Estadio Chivas",
+      "category": "landmark",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja & GDL Tier-S",
+      "lat": 20.6849,
+      "lon": -103.4501,
+      "catedralOffsetM": [
+        -10666.8,
+        0.0,
+        -905.6
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "L147_mimacro_estacion_estadio_chivas.glb",
+      "deliveryDir": "deliveries/L147_mimacro_estacion_estadio_chivas",
+      "targetTris": {
+        "min": 85000,
+        "max": 170000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "primary_structure",
+        "entrance_main",
+        "walkable_floor_slab",
+        "architectural_canopy",
+        "interior_furniture_or_facade",
+        "warm_oled_lighting"
+      ],
+      "designBrief": "Tier-S complex architectural landmark for EstaciÃ³n Mi Macro PerifÃ©rico â€” Estadio Chivas. Must have realistic scale, layered PBR vertex-color AO, and a cleanly open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned to street level!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Acceso Principal",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 8.0,
+          "widthM": 2.8,
+          "heightM": 3.4,
+          "hollowDepthM": 6.0
+        }
+      ]
+    },
+    {
+      "id": "L148",
+      "slug": "estadio_akron_volcano_berm",
+      "title": "Estadio Akron â€” Sculpted Grass Berm & Cloud Roof Torus",
+      "category": "landmark",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja & GDL Tier-S",
+      "lat": 20.6817,
+      "lon": -103.4626,
+      "catedralOffsetM": [
+        -11966.4,
+        0.0,
+        -551.4
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "L148_estadio_akron_volcano_berm.glb",
+      "deliveryDir": "deliveries/L148_estadio_akron_volcano_berm",
+      "targetTris": {
+        "min": 85000,
+        "max": 170000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "primary_structure",
+        "entrance_main",
+        "walkable_floor_slab",
+        "architectural_canopy",
+        "interior_furniture_or_facade",
+        "warm_oled_lighting"
+      ],
+      "designBrief": "Tier-S complex architectural landmark for Estadio Akron â€” Sculpted Grass Berm & Cloud Roof Torus. Must have realistic scale, layered PBR vertex-color AO, and a cleanly open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned to street level!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Acceso Principal",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 8.0,
+          "widthM": 2.8,
+          "heightM": 3.4,
+          "hollowDepthM": 6.0
+        }
+      ]
+    },
+    {
+      "id": "L149",
+      "slug": "up_guadalajara_campus_porticos",
+      "title": "Universidad Panamericana GDL â€” Monumental Porticoes",
+      "category": "landmark",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja & GDL Tier-S",
+      "lat": 20.6808,
+      "lon": -103.4438,
+      "catedralOffsetM": [
+        -10011.8,
+        0.0,
+        -451.7
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "L149_up_guadalajara_campus_porticos.glb",
+      "deliveryDir": "deliveries/L149_up_guadalajara_campus_porticos",
+      "targetTris": {
+        "min": 85000,
+        "max": 170000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "primary_structure",
+        "entrance_main",
+        "walkable_floor_slab",
+        "architectural_canopy",
+        "interior_furniture_or_facade",
+        "warm_oled_lighting"
+      ],
+      "designBrief": "Tier-S complex architectural landmark for Universidad Panamericana GDL â€” Monumental Porticoes. Must have realistic scale, layered PBR vertex-color AO, and a cleanly open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned to street level!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Acceso Principal",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 8.0,
+          "widthM": 2.8,
+          "heightM": 3.4,
+          "hollowDepthM": 6.0
+        }
+      ]
+    },
+    {
+      "id": "L150",
+      "slug": "ciudad_judicial_zapopan_plaza",
+      "title": "Ciudad Judicial Federal & Estatal Zapopan Plaza",
+      "category": "landmark",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja & GDL Tier-S",
+      "lat": 20.6894,
+      "lon": -103.4465,
+      "catedralOffsetM": [
+        -10292.5,
+        0.0,
+        -1403.9
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "L150_ciudad_judicial_zapopan_plaza.glb",
+      "deliveryDir": "deliveries/L150_ciudad_judicial_zapopan_plaza",
+      "targetTris": {
+        "min": 85000,
+        "max": 170000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "primary_structure",
+        "entrance_main",
+        "walkable_floor_slab",
+        "architectural_canopy",
+        "interior_furniture_or_facade",
+        "warm_oled_lighting"
+      ],
+      "designBrief": "Tier-S complex architectural landmark for Ciudad Judicial Federal & Estatal Zapopan Plaza. Must have realistic scale, layered PBR vertex-color AO, and a cleanly open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned to street level!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Acceso Principal",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 8.0,
+          "widthM": 2.8,
+          "heightM": 3.4,
+          "hollowDepthM": 6.0
+        }
+      ]
+    },
+    {
+      "id": "L151",
+      "slug": "parque_metropolitano_torres_rojas",
+      "title": "Parque Metropolitano â€” Torres Rojas & Bike Plaza",
+      "category": "landmark",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja & GDL Tier-S",
+      "lat": 20.6716,
+      "lon": -103.4404,
+      "catedralOffsetM": [
+        -9658.3,
+        0.0,
+        566.9
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "L151_parque_metropolitano_torres_rojas.glb",
+      "deliveryDir": "deliveries/L151_parque_metropolitano_torres_rojas",
+      "targetTris": {
+        "min": 85000,
+        "max": 170000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "primary_structure",
+        "entrance_main",
+        "walkable_floor_slab",
+        "architectural_canopy",
+        "interior_furniture_or_facade",
+        "warm_oled_lighting"
+      ],
+      "designBrief": "Tier-S complex architectural landmark for Parque Metropolitano â€” Torres Rojas & Bike Plaza. Must have realistic scale, layered PBR vertex-color AO, and a cleanly open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned to street level!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Acceso Principal",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 8.0,
+          "widthM": 2.8,
+          "heightM": 3.4,
+          "hollowDepthM": 6.0
+        }
+      ]
+    },
+    {
+      "id": "L152",
+      "slug": "oxxo_inception_double_store",
+      "title": "Oxxo Inception Guadalajara â€” Iconic Corner Double-Store Meme",
+      "category": "landmark",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja & GDL Tier-S",
+      "lat": 20.6749,
+      "lon": -103.4282,
+      "catedralOffsetM": [
+        -8390.0,
+        0.0,
+        201.5
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "L152_oxxo_inception_double_store.glb",
+      "deliveryDir": "deliveries/L152_oxxo_inception_double_store",
+      "targetTris": {
+        "min": 85000,
+        "max": 170000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "primary_structure",
+        "entrance_main",
+        "walkable_floor_slab",
+        "architectural_canopy",
+        "interior_furniture_or_facade",
+        "warm_oled_lighting"
+      ],
+      "designBrief": "Tier-S complex architectural landmark for Oxxo Inception Guadalajara â€” Iconic Corner Double-Store Meme. Must have realistic scale, layered PBR vertex-color AO, and a cleanly open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned to street level!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Acceso Principal",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 8.0,
+          "widthM": 2.8,
+          "heightM": 3.4,
+          "hollowDepthM": 6.0
+        }
+      ]
+    },
+    {
+      "id": "L153",
+      "slug": "the_landmark_puerta_hierro",
+      "title": "The Landmark Guadalajara â€” Open-Air Luxury Promenade",
+      "category": "landmark",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja & GDL Tier-S",
+      "lat": 20.7116,
+      "lon": -103.4126,
+      "catedralOffsetM": [
+        -6768.1,
+        0.0,
+        -3861.7
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "L153_the_landmark_puerta_hierro.glb",
+      "deliveryDir": "deliveries/L153_the_landmark_puerta_hierro",
+      "targetTris": {
+        "min": 85000,
+        "max": 170000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "primary_structure",
+        "entrance_main",
+        "walkable_floor_slab",
+        "architectural_canopy",
+        "interior_furniture_or_facade",
+        "warm_oled_lighting"
+      ],
+      "designBrief": "Tier-S complex architectural landmark for The Landmark Guadalajara â€” Open-Air Luxury Promenade. Must have realistic scale, layered PBR vertex-color AO, and a cleanly open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned to street level!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Acceso Principal",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 8.0,
+          "widthM": 2.8,
+          "heightM": 3.4,
+          "hollowDepthM": 6.0
+        }
+      ]
+    },
+    {
+      "id": "L154",
+      "slug": "midtown_jalisco_tower_plaza",
+      "title": "Midtown Jalisco â€” LÃ³pez Mateos Norte Mixed-Use Complex",
+      "category": "landmark",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja & GDL Tier-S",
+      "lat": 20.6957,
+      "lon": -103.3746,
+      "catedralOffsetM": [
+        -2817.5,
+        0.0,
+        -2101.4
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "L154_midtown_jalisco_tower_plaza.glb",
+      "deliveryDir": "deliveries/L154_midtown_jalisco_tower_plaza",
+      "targetTris": {
+        "min": 85000,
+        "max": 170000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "primary_structure",
+        "entrance_main",
+        "walkable_floor_slab",
+        "architectural_canopy",
+        "interior_furniture_or_facade",
+        "warm_oled_lighting"
+      ],
+      "designBrief": "Tier-S complex architectural landmark for Midtown Jalisco â€” LÃ³pez Mateos Norte Mixed-Use Complex. Must have realistic scale, layered PBR vertex-color AO, and a cleanly open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned to street level!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Acceso Principal",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 8.0,
+          "widthM": 2.8,
+          "heightM": 3.4,
+          "hollowDepthM": 6.0
+        }
+      ]
+    },
+    {
+      "id": "I61",
+      "slug": "interior_cedros_1180_sky_lobby",
+      "title": "Walkable Sky-Lobby & Rooftop Lounge â€” Ciudad Granja Tower",
+      "category": "interior",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja & GDL Tier-S",
+      "lat": 20.68568,
+      "lon": -103.45409,
+      "catedralOffsetM": [
+        -11081.6,
+        0.0,
+        -992.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "I61_interior_cedros_1180_sky_lobby.glb",
+      "deliveryDir": "deliveries/I61_interior_cedros_1180_sky_lobby",
+      "targetTris": {
+        "min": 85000,
+        "max": 170000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "primary_structure",
+        "entrance_main",
+        "walkable_floor_slab",
+        "architectural_canopy",
+        "interior_furniture_or_facade",
+        "warm_oled_lighting"
+      ],
+      "designBrief": "Tier-S complex architectural interior for Walkable Sky-Lobby & Rooftop Lounge â€” Ciudad Granja Tower. Must have realistic scale, layered PBR vertex-color AO, and a cleanly open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned to street level!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Acceso Principal",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 8.0,
+          "widthM": 2.8,
+          "heightM": 3.4,
+          "hollowDepthM": 6.0
+        }
+      ]
+    },
+    {
+      "id": "I62",
+      "slug": "interior_oxxo_caja2_cerrada",
+      "title": "Walkable Oxxo Interior â€” Hot-Dog Roller & Caja 2 Cerrada",
+      "category": "interior",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja & GDL Tier-S",
+      "lat": 20.6752,
+      "lon": -103.4275,
+      "catedralOffsetM": [
+        -8317.2,
+        0.0,
+        168.3
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "I62_interior_oxxo_caja2_cerrada.glb",
+      "deliveryDir": "deliveries/I62_interior_oxxo_caja2_cerrada",
+      "targetTris": {
+        "min": 85000,
+        "max": 170000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "primary_structure",
+        "entrance_main",
+        "walkable_floor_slab",
+        "architectural_canopy",
+        "interior_furniture_or_facade",
+        "warm_oled_lighting"
+      ],
+      "designBrief": "Tier-S complex architectural interior for Walkable Oxxo Interior â€” Hot-Dog Roller & Caja 2 Cerrada. Must have realistic scale, layered PBR vertex-color AO, and a cleanly open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned to street level!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Acceso Principal",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 8.0,
+          "widthM": 2.8,
+          "heightM": 3.4,
+          "hollowDepthM": 6.0
+        }
+      ]
+    },
+    {
+      "id": "I63",
+      "slug": "interior_torta_ahogada_fonda",
+      "title": "Walkable Torta Ahogada Traditional Corner Fonda",
+      "category": "interior",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja & GDL Tier-S",
+      "lat": 20.6746,
+      "lon": -103.3672,
+      "catedralOffsetM": [
+        -2048.1,
+        0.0,
+        234.7
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "I63_interior_torta_ahogada_fonda.glb",
+      "deliveryDir": "deliveries/I63_interior_torta_ahogada_fonda",
+      "targetTris": {
+        "min": 85000,
+        "max": 170000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "primary_structure",
+        "entrance_main",
+        "walkable_floor_slab",
+        "architectural_canopy",
+        "interior_furniture_or_facade",
+        "warm_oled_lighting"
+      ],
+      "designBrief": "Tier-S complex architectural interior for Walkable Torta Ahogada Traditional Corner Fonda. Must have realistic scale, layered PBR vertex-color AO, and a cleanly open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned to street level!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Acceso Principal",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 8.0,
+          "widthM": 2.8,
+          "heightM": 3.4,
+          "hollowDepthM": 6.0
+        }
+      ]
+    },
+    {
+      "id": "I64",
+      "slug": "interior_luthier_workshop_gdl",
+      "title": "Walkable Custom Guitar Luthier & Tube Amp Workshop",
+      "category": "interior",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja & GDL Tier-S",
+      "lat": 20.6731,
+      "lon": -103.4242,
+      "catedralOffsetM": [
+        -7974.1,
+        0.0,
+        400.8
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "I64_interior_luthier_workshop_gdl.glb",
+      "deliveryDir": "deliveries/I64_interior_luthier_workshop_gdl",
+      "targetTris": {
+        "min": 85000,
+        "max": 170000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "primary_structure",
+        "entrance_main",
+        "walkable_floor_slab",
+        "architectural_canopy",
+        "interior_furniture_or_facade",
+        "warm_oled_lighting"
+      ],
+      "designBrief": "Tier-S complex architectural interior for Walkable Custom Guitar Luthier & Tube Amp Workshop. Must have realistic scale, layered PBR vertex-color AO, and a cleanly open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned to street level!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Acceso Principal",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 8.0,
+          "widthM": 2.8,
+          "heightM": 3.4,
+          "hollowDepthM": 6.0
+        }
+      ]
+    },
+    {
+      "id": "I65",
+      "slug": "interior_estadio_chivas_concourse",
+      "title": "Walkable Mi Macro Elevated Glass Concourse & Turnstiles",
+      "category": "interior",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja & GDL Tier-S",
+      "lat": 20.6849,
+      "lon": -103.4501,
+      "catedralOffsetM": [
+        -10666.8,
+        0.0,
+        -905.6
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "I65_interior_estadio_chivas_concourse.glb",
+      "deliveryDir": "deliveries/I65_interior_estadio_chivas_concourse",
+      "targetTris": {
+        "min": 85000,
+        "max": 170000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "primary_structure",
+        "entrance_main",
+        "walkable_floor_slab",
+        "architectural_canopy",
+        "interior_furniture_or_facade",
+        "warm_oled_lighting"
+      ],
+      "designBrief": "Tier-S complex architectural interior for Walkable Mi Macro Elevated Glass Concourse & Turnstiles. Must have realistic scale, layered PBR vertex-color AO, and a cleanly open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned to street level!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Acceso Principal",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 8.0,
+          "widthM": 2.8,
+          "heightM": 3.4,
+          "hollowDepthM": 6.0
+        }
+      ]
+    },
+    {
+      "id": "I66",
+      "slug": "interior_mercado_corona_atrium",
+      "title": "Walkable Mercado Corona Multi-Level Atrium & Stalls",
+      "category": "interior",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Ciudad Granja & GDL Tier-S",
+      "lat": 20.6766,
+      "lon": -103.3496,
+      "catedralOffsetM": [
+        -218.3,
+        0.0,
+        13.3
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "I66_interior_mercado_corona_atrium.glb",
+      "deliveryDir": "deliveries/I66_interior_mercado_corona_atrium",
+      "targetTris": {
+        "min": 85000,
+        "max": 170000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "primary_structure",
+        "entrance_main",
+        "walkable_floor_slab",
+        "architectural_canopy",
+        "interior_furniture_or_facade",
+        "warm_oled_lighting"
+      ],
+      "designBrief": "Tier-S complex architectural interior for Walkable Mercado Corona Multi-Level Atrium & Stalls. Must have realistic scale, layered PBR vertex-color AO, and a cleanly open walkable `entrance_main` portal (>= 2.4m wide, 3.2m tall) aligned to street level!",
+      "entrances": [
+        {
+          "id": "entrance_main",
+          "streetName": "Acceso Principal",
+          "side": "+Z",
+          "localX": 0.0,
+          "localZ": 8.0,
+          "widthM": 2.8,
+          "heightM": 3.4,
+          "hollowDepthM": 6.0
+        }
+      ]
+    },
+    {
+      "id": "V61",
+      "slug": "sedan_2015_sleek_fastback_redesign",
+      "title": "2015 Sleek Fastback Sedan High-Poly Aerodynamic Body & Flushed Spoiler",
+      "category": "vehicle",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "V61_sedan_2015_sleek_fastback_redesign.glb",
+      "deliveryDir": "deliveries/V61_sedan_2015_sleek_fastback_redesign",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly 2015 Sleek Fastback Sedan High-Poly Aerodynamic Body & Flushed Spoiler. NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "V62",
+      "slug": "tsuru_gsr2000_tapatio_street",
+      "title": "Tuned TapatÃ­o Tsuru GSR2000 Street/Taxi Spec (Detailed Interior)",
+      "category": "vehicle",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "V62_tsuru_gsr2000_tapatio_street.glb",
+      "deliveryDir": "deliveries/V62_tsuru_gsr2000_tapatio_street",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly Tuned TapatÃ­o Tsuru GSR2000 Street/Taxi Spec (Detailed Interior). NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "V63",
+      "slug": "vocho_clasico_chapu_restomod",
+      "title": "Vocho ClÃ¡sico Guadalajara Restomod (Curved Fenders & Chromed Bumpers)",
+      "category": "vehicle",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "V63_vocho_clasico_chapu_restomod.glb",
+      "deliveryDir": "deliveries/V63_vocho_clasico_chapu_restomod",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly Vocho ClÃ¡sico Guadalajara Restomod (Curved Fenders & Chromed Bumpers). NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "V64",
+      "slug": "patrol_pickup_jalisco_interceptor",
+      "title": "Jalisco Police Dual-Cab Patrol Pickup with Rollbar & Lightbar",
+      "category": "vehicle",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "V64_patrol_pickup_jalisco_interceptor.glb",
+      "deliveryDir": "deliveries/V64_patrol_pickup_jalisco_interceptor",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly Jalisco Police Dual-Cab Patrol Pickup with Rollbar & Lightbar. NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "V65",
+      "slug": "supermoto_chapultepec_custom",
+      "title": "Chapultepec Custom Supermoto & Cafe Racer Sculpted Frame",
+      "category": "vehicle",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "V65_supermoto_chapultepec_custom.glb",
+      "deliveryDir": "deliveries/V65_supermoto_chapultepec_custom",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly Chapultepec Custom Supermoto & Cafe Racer Sculpted Frame. NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "V66",
+      "slug": "drift_coupe_minerva_widebody",
+      "title": "La Minerva Widebody Drift Coupe with Vented Hood & Wing",
+      "category": "vehicle",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "V66_drift_coupe_minerva_widebody.glb",
+      "deliveryDir": "deliveries/V66_drift_coupe_minerva_widebody",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly La Minerva Widebody Drift Coupe with Vented Hood & Wing. NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "V67",
+      "slug": "luxury_suv_andares_armored",
+      "title": "Puerta de Hierro Luxury Armored SUV with Split Grille",
+      "category": "vehicle",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "V67_luxury_suv_andares_armored.glb",
+      "deliveryDir": "deliveries/V67_luxury_suv_andares_armored",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly Puerta de Hierro Luxury Armored SUV with Split Grille. NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "V68",
+      "slug": "torta_ahogada_street_cart_pro",
+      "title": "Guadalajara Torta Ahogada Stainless Cart + Umbrella & Salsa Pots",
+      "category": "vehicle",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "V68_torta_ahogada_street_cart_pro.glb",
+      "deliveryDir": "deliveries/V68_torta_ahogada_street_cart_pro",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly Guadalajara Torta Ahogada Stainless Cart + Umbrella & Salsa Pots. NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "V69",
+      "slug": "tejuino_trike_vendor_gdl",
+      "title": "Traditional Tejuino & Nieve de LimÃ³n Cargo Tricycle",
+      "category": "vehicle",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "V69_tejuino_trike_vendor_gdl.glb",
+      "deliveryDir": "deliveries/V69_tejuino_trike_vendor_gdl",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly Traditional Tejuino & Nieve de LimÃ³n Cargo Tricycle. NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "V70",
+      "slug": "chevy_compact_urban_gdl",
+      "title": "Classic Urban Mexican Compact Hatchback (Full Cabin & Hatch)",
+      "category": "vehicle",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "V70_chevy_compact_urban_gdl.glb",
+      "deliveryDir": "deliveries/V70_chevy_compact_urban_gdl",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly Classic Urban Mexican Compact Hatchback (Full Cabin & Hatch). NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "V71",
+      "slug": "delivery_moto_box_tapatio",
+      "title": "Guadalajara Rapid Delivery Scooter with Thermal Box",
+      "category": "vehicle",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "V71_delivery_moto_box_tapatio.glb",
+      "deliveryDir": "deliveries/V71_delivery_moto_box_tapatio",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly Guadalajara Rapid Delivery Scooter with Thermal Box. NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "V72",
+      "slug": "classic_muscle_lowrider_tlaquepaque",
+      "title": "Tlaquepaque Classic Lowrider Cruiser with Wire Spokes",
+      "category": "vehicle",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "V72_classic_muscle_lowrider_tlaquepaque.glb",
+      "deliveryDir": "deliveries/V72_classic_muscle_lowrider_tlaquepaque",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly Tlaquepaque Classic Lowrider Cruiser with Wire Spokes. NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "A21",
+      "slug": "ruta380_bus_walkable_interior",
+      "title": "Ruta 380 Urban Bus with Walkable Interior, Seats & Folding Doors",
+      "category": "articulated",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "A21_ruta380_bus_walkable_interior.glb",
+      "deliveryDir": "deliveries/A21_ruta380_bus_walkable_interior",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly Ruta 380 Urban Bus with Walkable Interior, Seats & Folding Doors. NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "A22",
+      "slug": "mimacro_periferico_biarticulated",
+      "title": "Mi Macro PerifÃ©rico 28m Bi-Articulated BRT with Accordion Bellows",
+      "category": "articulated",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "A22_mimacro_periferico_biarticulated.glb",
+      "deliveryDir": "deliveries/A22_mimacro_periferico_biarticulated",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly Mi Macro PerifÃ©rico 28m Bi-Articulated BRT with Accordion Bellows. NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "A23",
+      "slug": "linea3_tren_ligero_articulated",
+      "title": "SITEUR LÃ­nea 3 Elevated Light-Rail Articulated Trainset",
+      "category": "articulated",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "A23_linea3_tren_ligero_articulated.glb",
+      "deliveryDir": "deliveries/A23_linea3_tren_ligero_articulated",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly SITEUR LÃ­nea 3 Elevated Light-Rail Articulated Trainset. NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "A24",
+      "slug": "news_helicopter_al_chile_gdl",
+      "title": "Noticiero Al Chile GDL Twin-Turbine Broadcast Helicopter (Rotor Pivots)",
+      "category": "articulated",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "A24_news_helicopter_al_chile_gdl.glb",
+      "deliveryDir": "deliveries/A24_news_helicopter_al_chile_gdl",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly Noticiero Al Chile GDL Twin-Turbine Broadcast Helicopter (Rotor Pivots). NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "A25",
+      "slug": "jalisco_rescue_fire_ladder_truck",
+      "title": "Bomberos Guadalajara Articulated Aerial Ladder Fire Truck",
+      "category": "articulated",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "A25_jalisco_rescue_fire_ladder_truck.glb",
+      "deliveryDir": "deliveries/A25_jalisco_rescue_fire_ladder_truck",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly Bomberos Guadalajara Articulated Aerial Ladder Fire Truck. NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "A26",
+      "slug": "tinaco_rotoplas_jet_raft_meme",
+      "title": "Rotoplas Tinaco Turbo Flood-Surfing Hydro-Raft (LÃ³pez Mateos Edition)",
+      "category": "articulated",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Flota Tier-S Guadalajara",
+      "lat": 20.67672,
+      "lon": -103.3475,
+      "catedralOffsetM": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "A26_tinaco_rotoplas_jet_raft_meme.glb",
+      "deliveryDir": "deliveries/A26_tinaco_rotoplas_jet_raft_meme",
+      "targetTris": {
+        "min": 38000,
+        "max": 78000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "chassis_body_curved",
+        "cabin_interior_seats",
+        "glass_windshield_tinted",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "lights_head_tail"
+      ],
+      "designBrief": "Tier-S smooth-curved high-poly Rotoplas Tinaco Turbo Flood-Surfing Hydro-Raft (LÃ³pez Mateos Edition). NO blocky boxes! Use multi-station lofted curved panels, beveled wheel arches, recessed headlights/taillights, transparent tinted glass revealing seats/dashboard/steering wheel, and individually named rotating wheels (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`) resting cleanly at Y = 0.0!"
+    },
+    {
+      "id": "P51",
+      "slug": "ciudad_granja_cobblestone_kitbash",
+      "title": "Ciudad Granja Cobblestone, Stone Planters & Bronze Streetlamps Pack",
+      "category": "props",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Kitbash Urbano GDL Tier-S",
+      "lat": 20.68568,
+      "lon": -103.45409,
+      "catedralOffsetM": [
+        -11081.6,
+        0.0,
+        -992.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "P51_ciudad_granja_cobblestone_kitbash.glb",
+      "deliveryDir": "deliveries/P51_ciudad_granja_cobblestone_kitbash",
+      "targetTris": {
+        "min": 45000,
+        "max": 95000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "banqueta_curb_modules",
+        "street_furniture_group",
+        "vegetation_planters",
+        "architectural_accents"
+      ],
+      "designBrief": "Tier-S modular streetscape pack: Ciudad Granja Cobblestone, Stone Planters & Bronze Streetlamps Pack. Clean 1:1 metric scale, baked vertex-color AO, zero floating parts."
+    },
+    {
+      "id": "P52",
+      "slug": "real_vallarta_banquetas_driveways",
+      "title": "Real Vallarta 0.16m Banquetas, Wheelchair Ramps, Portones & Agaves Pack",
+      "category": "props",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Kitbash Urbano GDL Tier-S",
+      "lat": 20.68568,
+      "lon": -103.45409,
+      "catedralOffsetM": [
+        -11081.6,
+        0.0,
+        -992.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "P52_real_vallarta_banquetas_driveways.glb",
+      "deliveryDir": "deliveries/P52_real_vallarta_banquetas_driveways",
+      "targetTris": {
+        "min": 45000,
+        "max": 95000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "banqueta_curb_modules",
+        "street_furniture_group",
+        "vegetation_planters",
+        "architectural_accents"
+      ],
+      "designBrief": "Tier-S modular streetscape pack: Real Vallarta 0.16m Banquetas, Wheelchair Ramps, Portones & Agaves Pack. Clean 1:1 metric scale, baked vertex-color AO, zero floating parts."
+    },
+    {
+      "id": "P53",
+      "slug": "gdl_meme_billboards_street_signs",
+      "title": "Guadalajara Street Signs, Oxxo/Torta Kiosks & Parody Billboards Pack",
+      "category": "props",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Kitbash Urbano GDL Tier-S",
+      "lat": 20.68568,
+      "lon": -103.45409,
+      "catedralOffsetM": [
+        -11081.6,
+        0.0,
+        -992.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "P53_gdl_meme_billboards_street_signs.glb",
+      "deliveryDir": "deliveries/P53_gdl_meme_billboards_street_signs",
+      "targetTris": {
+        "min": 45000,
+        "max": 95000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "banqueta_curb_modules",
+        "street_furniture_group",
+        "vegetation_planters",
+        "architectural_accents"
+      ],
+      "designBrief": "Tier-S modular streetscape pack: Guadalajara Street Signs, Oxxo/Torta Kiosks & Parody Billboards Pack. Clean 1:1 metric scale, baked vertex-color AO, zero floating parts."
+    },
+    {
+      "id": "P54",
+      "slug": "guadalajara_canopy_trees_jacaranda",
+      "title": "High-Detail Jacaranda, TabachÃ­n, Primavera & Ficus Street Canopy Pack",
+      "category": "props",
+      "wave": 9,
+      "tier": "S-complex",
+      "priority": 1,
+      "status": "available",
+      "district": "Kitbash Urbano GDL Tier-S",
+      "lat": 20.68568,
+      "lon": -103.45409,
+      "catedralOffsetM": [
+        -11081.6,
+        0.0,
+        -992.0
+      ],
+      "streetFrontAzimuthDeg": 0.0,
+      "glbFile": "P54_guadalajara_canopy_trees_jacaranda.glb",
+      "deliveryDir": "deliveries/P54_guadalajara_canopy_trees_jacaranda",
+      "targetTris": {
+        "min": 45000,
+        "max": 95000
+      },
+      "maxFileKb": 6144,
+      "uiAccentHex": "#FF6B00",
+      "requiredParts": [
+        "banqueta_curb_modules",
+        "street_furniture_group",
+        "vegetation_planters",
+        "architectural_accents"
+      ],
+      "designBrief": "Tier-S modular streetscape pack: High-Detail Jacaranda, TabachÃ­n, Primavera & Ficus Street Canopy Pack. Clean 1:1 metric scale, baked vertex-color AO, zero floating parts."
     }
   ],
-  "waves": {
-    "wave1": {
-      "count": 24,
-      "status": "completed"
-    },
-    "wave2": {
-      "count": 24,
-      "status": "completed"
-    },
-    "wave3": {
-      "count": 92,
-      "status": "available"
-    },
-    "wave4": {
-      "count": 60,
-      "status": "available"
-    },
-    "wave5": {
-      "count": 80,
-      "status": "available"
-    },
-    "wave6": {
-      "count": 80,
-      "status": "available"
-    },
-    "wave7": {
-      "count": 70,
-      "status": "available"
-    },
-    "wave8": {
-      "count": 70,
-      "status": "available"
-    }
-  },
+  "waves": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
   "anonymousDropBox": {
     "queueUrl": "https://dogsarecoolerthanhumans.com/gta/api/donations/queue",
     "submitUrl": "https://dogsarecoolerthanhumans.com/gta/api/donations/submit",
@@ -24196,5 +26949,6 @@
     "autopilotScript": "scripts/autopilot_donate.mjs",
     "powPrefix": "0000",
     "authRequired": false
-  }
+  },
+  "updatedUtc": "2026-12-29T15:00:10.495103+00:00"
 }

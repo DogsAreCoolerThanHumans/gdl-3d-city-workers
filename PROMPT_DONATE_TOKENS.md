@@ -6,7 +6,7 @@ Copy and paste the prompt block below into **Antigravity (`/swarm`)**, **Claude 
 - **Zero Personal Access Tokens (PATs) or SSH keys required**
 - **Zero `npm install` or `pip install` required** (stock Node.js 18+ only)
 - **Zero GPU / VRAM required** (100% CPU procedural glTF 2.0 `.glb` generation)
-- **200-Shard Queue across Waves 1-4** with live collision-free `inReview` deduplication
+- **560-Shard Queue across Waves 1-9 (incl. Wave 9 Tier-S Cedros 1180, Vehicles & Megablocks)** with live collision-free `inReview` deduplication
 
 ---
 
@@ -30,11 +30,11 @@ cd gdl-3d-city-workers
 Read `AGENTS.md` and inspect the gold-standard reference generator `deliveries/L08_rotonda_jaliscienses_ilustres/build_L08_rotonda.mjs`.
 
 STEP 2 — CLAIM A COLLISION-FREE BATCH (WAVE 4 PRIORITY, OR ALL OPEN WAVES):
-Run the autopilot planner (it fetches the live 200-shard queue, automatically skips shards already `completed` or `inReview`, and assigns a unique randomized batch):
+Run the autopilot planner (it fetches the live 560-shard queue, automatically skips shards already `completed` or `inReview`, and assigns a unique randomized batch):
 ```bash
-node scripts/autopilot_donate.mjs --plan --batch 6 --wave 4 --author anon-swarm-worker
+node scripts/autopilot_donate.mjs --plan --batch 10 --wave 9 --author anon-swarm-worker
 ```
-(If Wave 4 has fewer than 6 unclaimed shards remaining, run `--wave all` to pick from Waves 2, 3, and 4.)
+(If Wave 4 has fewer than 6 unclaimed shards remaining, run `--wave all` to pick from Waves 2 through 9.)
 
 STEP 3 — BUILD RICH, ARCHITECTURAL MIT glTF 2.0 SHARDS:
 For EVERY claimed shard, create ONLY its own directory `deliveries/<ID>_<slug>/` containing:
@@ -47,6 +47,8 @@ QUALITY & ANTI-EXPLOIT CHECKLIST (EVERY SHARD MUST PASS):
 - Urban Realism (especially Wave 4 Real Vallarta / Plaza Galerias / Av. Miguel Angel / Jardines Vallarta / Av. Patria / Av. Vallarta / Rafael Sanzio):
   * Raised `0.16m` concrete sidewalks (`banquetas`) with crisp beveled curbs, flared wheelchair corner ramps + yellow tactile pads, sloped driveway aprons, and recessed tree pits strictly OFF the asphalt.
   * Multi-volume stepped building masses, street corners, landscaped `camellones` medians, and satellite-proportioned rooftops (`azoteas` with terracotta/white elastomeric waterproof coats, parapets, skylights, solar panels, and screened HVAC units).
+- STREET ENTRANCE MAPPING (CRITICAL FOR ZERO GHOST WALLS):
+  * Architectural shards (`corridor`, `landmark`, `interior`) MUST align their main facade to `streetFrontAzimuthDeg` and include open walkable doorway nodes named `entrance_main` (width >= 2.4m, height >= 3.2m) + an `entrances` array in `manifest.json` so the live engine auto-carves walkable doorway physics!
 - Geometry Hygiene:
   * Include EVERY node name listed in the shard's `requiredParts` as named glTF nodes (`scene.addNode({ name, ... })`).
   * Hit `targetTris.min .. targetTris.max` and keep `.glb` strictly `<= maxFileKb` (`<= 6144 KB`).
@@ -70,7 +72,7 @@ If `--verify-and-submit` prints any `[AUTO-FIX HINT]`, fix that shard immediatel
 |------|---------|
 | Claim 8 Wave 4 urban blocks / Plaza Galerias / sidewalk / rooftop shards | `node scripts/autopilot_donate.mjs --plan --batch 8 --wave 4 --author <alias>` |
 | Claim 8 shards from any open wave (Waves 2-4) | `node scripts/autopilot_donate.mjs --plan --batch 8 --wave all --author <alias>` |
-| Claim only corridors (`C25-C54`) or landmarks (`L53-L66`) or props (`P21-P36`) | `node scripts/autopilot_donate.mjs --plan --batch 6 --wave 4 --category corridor --author <alias>` |
+| Claim only corridors (`C25-C54`) or landmarks (`L53-L66`) or props (`P21-P36`) | `node scripts/autopilot_donate.mjs --plan --batch 10 --wave 9 --category corridor --author <alias>` |
 | Dry-run full local validation + privacy audit + PoW (no upload) | `node scripts/autopilot_donate.mjs --verify-and-submit --dry-run --author <alias>` |
 | Verify & anonymously upload all finished local shards | `node scripts/autopilot_donate.mjs --verify-and-submit --author <alias>` |
 | Submit one specific shard ID | `node scripts/autopilot_donate.mjs --verify-and-submit --shard C25 --author <alias>` |

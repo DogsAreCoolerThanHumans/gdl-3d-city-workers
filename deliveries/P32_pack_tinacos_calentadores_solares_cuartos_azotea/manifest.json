@@ -1,0 +1,52 @@
+{
+  "id": "P32",
+  "title": "Pack Tinacos Calentadores Solares y Cuartos de Maquinas Azotea",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P32_pack_tinacos_calentadores_solares_cuartos_azotea.glb",
+  "builderScript": "build_P32.mjs",
+  "lat": 20.67275,
+  "lon": -103.42625,
+  "catedralOffsetM": [
+    -8187.2,
+    0,
+    439.5
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 24,
+    "heightY": 4.8,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "AzoteaTinacos_Root",
+    "Waterproof_Azotea_Base_Slabs",
+    "Elevated_Tinaco_Platforms",
+    "Ribbed_Black_Beige_Tinacos_Pipes",
+    "EvacuatedTube_Solar_WaterHeaters",
+    "Stairwell_Machine_Penthouses",
+    "Laundry_Pergolas_And_Parapets"
+  ],
+  "stats": {
+    "bytes": 1527508,
+    "kb": 1491.71,
+    "vertices": 36208,
+    "triangles": 35208,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 6,
+    "bboxMin": [
+      -11.95,
+      0,
+      -8.92
+    ],
+    "bboxMax": [
+      11.95,
+      4.76,
+      8.92
+    ]
+  }
+}

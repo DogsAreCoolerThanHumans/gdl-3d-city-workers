@@ -1,0 +1,52 @@
+{
+  "id": "P30",
+  "title": "Pack Azoteas Blancas Reflectivas con Paneles Solares Fotovoltaicos",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P30_pack_azoteas_blancas_paneles_solares_fotovoltaicos.glb",
+  "builderScript": "build_P30.mjs",
+  "lat": 20.67415,
+  "lon": -103.42295,
+  "catedralOffsetM": [
+    -7844.2,
+    0,
+    284.5
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 30,
+    "heightY": 3.6,
+    "depthZ": 22
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "AzoteasSolares_Root",
+    "White_Reflective_Waterproof_Decks",
+    "Perimeter_Parapet_Walls_Railings",
+    "Photovoltaic_Solar_Panel_Banks",
+    "Aluminum_Ballast_Tilt_Racks",
+    "Inverter_Boxes_Cable_Trays",
+    "Glazed_Skylight_Curbs"
+  ],
+  "stats": {
+    "bytes": 1814676,
+    "kb": 1772.14,
+    "vertices": 43966,
+    "triangles": 36512,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 6,
+    "bboxMin": [
+      -14.96,
+      0,
+      -10.96
+    ],
+    "bboxMax": [
+      14.96,
+      3.42,
+      10.96
+    ]
+  }
+}

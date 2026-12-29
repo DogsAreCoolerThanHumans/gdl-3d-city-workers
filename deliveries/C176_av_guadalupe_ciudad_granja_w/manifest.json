@@ -1,0 +1,65 @@
+{
+  "id": "C176",
+  "title": "Av. Guadalupe Poniente & Parque Metropolitano Edge",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C176_av_guadalupe_ciudad_granja_w.glb",
+  "builderScript": "build_C176.mjs",
+  "lat": 20.6762,
+  "lon": -103.4472,
+  "catedralOffsetM": [
+    -10365.3,
+    0,
+    57.6
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 72,
+    "heightY": 19.2,
+    "depthZ": 47.33
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C176_Root",
+    "road_cobble_asphalt",
+    "banqueta_016m_curbs",
+    "entrance_main",
+    "facade_buildings_row",
+    "azotea_rooftops",
+    "tree_wells_jacaranda"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Guadalupe",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 5
+    }
+  ],
+  "stats": {
+    "bytes": 4044236,
+    "kb": 3949.45,
+    "vertices": 92781,
+    "triangles": 113028,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 8,
+    "bboxMin": [
+      -36,
+      0,
+      -15.5837
+    ],
+    "bboxMax": [
+      36,
+      19.2,
+      31.7475
+    ]
+  }
+}

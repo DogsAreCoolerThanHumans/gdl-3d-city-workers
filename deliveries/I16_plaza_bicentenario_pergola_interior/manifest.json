@@ -1,0 +1,54 @@
+{
+  "id": "I16",
+  "title": "Plaza Bicentenario Pérgola y Pabellón Interior",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I16_plaza_bicentenario_pergola_interior.glb",
+  "builderScript": "build_I16.mjs",
+  "lat": 20.7351,
+  "lon": -103.38085,
+  "catedralOffsetM": [
+    -3467.2,
+    0,
+    -6463.5
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 12,
+    "depthZ": 52
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "BicentenarioPergola_Root",
+    "Travertine_Terrace_Floor",
+    "Cantilevered_Timber_Pergola",
+    "Steel_Support_Colonnade",
+    "Recessed_Performance_Stage",
+    "Stepped_Bench_Amphitheater",
+    "Flanking_Reflecting_Pools",
+    "Planter_Islands_And_Trees",
+    "Warm_Column_Uplights"
+  ],
+  "stats": {
+    "bytes": 1923312,
+    "kb": 1878.23,
+    "vertices": 45339,
+    "triangles": 45040,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -24,
+      0,
+      -26.0998
+    ],
+    "bboxMax": [
+      24,
+      12.0515,
+      26
+    ]
+  }
+}

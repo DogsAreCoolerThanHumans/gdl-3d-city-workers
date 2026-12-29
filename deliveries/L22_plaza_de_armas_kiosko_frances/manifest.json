@@ -1,0 +1,51 @@
+{
+  "id": "L22",
+  "title": "Plaza de Armas & Kiosko Francés Art Nouveau",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L22_plaza_de_armas_kiosko_frances.glb",
+  "builderScript": "build_L22.mjs",
+  "lat": 20.6761,
+  "lon": -103.3474,
+  "catedralOffsetM": [
+    10.4,
+    0,
+    68.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 72,
+    "heightY": 16,
+    "depthZ": 72
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "PlazaArmas_Root",
+    "Square_Cantera_And_Gardens",
+    "Kiosko_Marble_Stepped_Base",
+    "Kiosko_ArtNouveau_Iron_Arcade",
+    "Kiosko_Cupola_And_Finial",
+    "Garden_Benches_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 715232,
+    "kb": 698.47,
+    "vertices": 16588,
+    "triangles": 17552,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 6,
+    "bboxMin": [
+      -36,
+      0,
+      -36
+    ],
+    "bboxMax": [
+      36,
+      15.85,
+      36
+    ]
+  }
+}

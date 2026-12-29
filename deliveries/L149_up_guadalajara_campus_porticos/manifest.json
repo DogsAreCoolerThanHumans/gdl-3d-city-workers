@@ -1,0 +1,65 @@
+{
+  "id": "L149",
+  "title": "Universidad Panamericana GDL â€” Monumental Porticoes",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L149_up_guadalajara_campus_porticos.glb",
+  "builderScript": "build_L149.mjs",
+  "lat": 20.6808,
+  "lon": -103.4438,
+  "catedralOffsetM": [
+    -10011.8,
+    0,
+    -451.7
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 60,
+    "heightY": 20.92,
+    "depthZ": 39.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L149_Root",
+    "primary_structure",
+    "entrance_main",
+    "walkable_floor_slab",
+    "architectural_canopy",
+    "interior_furniture_or_facade",
+    "warm_oled_lighting"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Acceso Principal",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8,
+      "widthM": 2.8,
+      "heightM": 3.4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3424040,
+    "kb": 3343.79,
+    "vertices": 78610,
+    "triangles": 97017,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 6,
+    "bboxMin": [
+      -30,
+      0,
+      -17.8
+    ],
+    "bboxMax": [
+      30,
+      20.92,
+      21.6
+    ]
+  }
+}

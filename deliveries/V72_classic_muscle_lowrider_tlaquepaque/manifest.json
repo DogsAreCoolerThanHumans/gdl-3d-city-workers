@@ -1,0 +1,55 @@
+{
+  "id": "V72",
+  "title": "Tlaquepaque Classic Lowrider Cruiser with Wire Spokes",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V72_classic_muscle_lowrider_tlaquepaque.glb",
+  "builderScript": "build_V72.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.08,
+    "heightY": 1.44,
+    "depthZ": 5.51
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V72_Root",
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1636236,
+    "kb": 1597.89,
+    "vertices": 36333,
+    "triangles": 51932,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.038,
+      0,
+      -2.755
+    ],
+    "bboxMax": [
+      1.038,
+      1.4417,
+      2.755
+    ]
+  }
+}

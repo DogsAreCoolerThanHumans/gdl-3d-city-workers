@@ -1,0 +1,55 @@
+{
+  "id": "A22",
+  "title": "Mi Macro PerifÃ©rico 28m Bi-Articulated BRT with Accordion Bellows",
+  "category": "articulated",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "A22_mimacro_periferico_biarticulated.glb",
+  "builderScript": "build_A22.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.98,
+    "heightY": 3.52,
+    "depthZ": 28.01
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "A22_Root",
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1784240,
+    "kb": 1742.42,
+    "vertices": 39678,
+    "triangles": 56418,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -1.49,
+      0,
+      -14.0143
+    ],
+    "bboxMax": [
+      1.49,
+      3.52,
+      14
+    ]
+  }
+}

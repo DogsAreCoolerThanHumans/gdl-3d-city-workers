@@ -1,0 +1,53 @@
+{
+  "id": "I49",
+  "title": "Galeria de Arte Contemporaneo Chapultepec",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "I49_galeria_de_arte_contemporaneo_chapultepec.glb",
+  "builderScript": "build_I49.mjs",
+  "lat": 20.6728,
+  "lon": -103.3688,
+  "catedralOffsetM": [
+    -2214.5,
+    0,
+    434
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "I49_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves"
+  ],
+  "stats": {
+    "bytes": 2039660,
+    "kb": 1991.86,
+    "vertices": 46030,
+    "triangles": 61484,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.55,
+      19
+    ]
+  }
+}

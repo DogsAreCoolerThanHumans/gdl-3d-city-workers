@@ -1,0 +1,53 @@
+{
+  "id": "I60",
+  "title": "Gimnasio y Dojo Urbano Real Vallarta Interior",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "I60_gimnasio_y_dojo_urbano_real_vallarta_interior.glb",
+  "builderScript": "build_I60.mjs",
+  "lat": 20.6762,
+  "lon": -103.4258,
+  "catedralOffsetM": [
+    -8140.5,
+    0,
+    57.6
+  ],
+  "yawDeg": 14,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "I60_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves"
+  ],
+  "stats": {
+    "bytes": 2120720,
+    "kb": 2071.02,
+    "vertices": 49515,
+    "triangles": 54528,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.7,
+      19
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "L109",
+  "title": "Estadio Jalisco Fachada Monumental Calzada",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L109_estadio_jalisco_fachada_monumental_calzada.glb",
+  "builderScript": "build_L109.mjs",
+  "lat": 20.7058,
+  "lon": -103.3282,
+  "catedralOffsetM": [
+    2006.5,
+    0,
+    -3219.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 94,
+    "heightY": 32,
+    "depthZ": 82
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L109_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2523604,
+    "kb": 2464.46,
+    "vertices": 56036,
+    "triangles": 82654,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -50.8991,
+      0,
+      -43.2031
+    ],
+    "bboxMax": [
+      51.0113,
+      32,
+      44.4282
+    ]
+  }
+}

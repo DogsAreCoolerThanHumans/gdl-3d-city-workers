@@ -1,0 +1,51 @@
+{
+  "id": "L11",
+  "title": "Glorieta Chapalita",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L11_glorieta_chapalita.glb",
+  "builderScript": "build_L11.mjs",
+  "lat": 20.6656,
+  "lon": -103.40025,
+  "catedralOffsetM": [
+    -5484.2,
+    0,
+    1231.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 62,
+    "heightY": 14.5,
+    "depthZ": 62
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Chapalita_Root",
+    "Circular_Lawn_And_Stone_Curb",
+    "Radial_Walkways_And_Central_Plaza",
+    "Tiered_Stone_Fountain",
+    "Garden_Trees_And_Flower_Beds",
+    "Park_Benches_And_Warm_Lamps"
+  ],
+  "stats": {
+    "bytes": 954744,
+    "kb": 932.37,
+    "vertices": 22082,
+    "triangles": 24508,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 6,
+    "bboxMin": [
+      -30.8,
+      0,
+      -30.8
+    ],
+    "bboxMax": [
+      30.8,
+      10.612,
+      30.8
+    ]
+  }
+}

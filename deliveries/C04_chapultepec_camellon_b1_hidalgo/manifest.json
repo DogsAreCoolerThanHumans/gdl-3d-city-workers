@@ -1,0 +1,54 @@
+{
+  "id": "C04",
+  "title": "Av. Chapultepec Sur Camellón Cultural Bloque 1 (Hidalgo–Vallarta)",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C04_chapultepec_camellon_b1_hidalgo.glb",
+  "builderScript": "build_C04.mjs",
+  "lat": 20.6761,
+  "lon": -103.3685,
+  "catedralOffsetM": [
+    -2183.3,
+    0,
+    68.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 34,
+    "heightY": 14.5,
+    "depthZ": 150
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "ChapuB1_Root",
+    "Twin_Roadway_And_Curbs",
+    "Checkered_Cultural_Median",
+    "Jacaranda_Median_Canopy",
+    "West_Cafe_Terrace_Block",
+    "East_Modernist_Midrise_Row",
+    "Ciclovia_Separators",
+    "String_Light_Standards",
+    "Median_Sculpture_Plinths"
+  ],
+  "stats": {
+    "bytes": 2627884,
+    "kb": 2566.29,
+    "vertices": 62951,
+    "triangles": 57100,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -17,
+      0,
+      -75
+    ],
+    "bboxMax": [
+      17,
+      14.45,
+      75
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "L03",
+  "title": "Hospicio Cabañas UNESCO",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L03_hospicio_cabanas_unesco.glb",
+  "builderScript": "build_L03.mjs",
+  "lat": 20.67706,
+  "lon": -103.33768,
+  "catedralOffsetM": [
+    1020.9,
+    0,
+    -37.6
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 146,
+    "heightY": 33,
+    "depthZ": 106
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Cabanas_Root",
+    "Esplanade_Base_Plinth",
+    "West_Doric_Portico_Pediment",
+    "Outer_Perimeter_Wings_And_Windows",
+    "Inner_Arcaded_Courtyards",
+    "Chapel_Drum_And_Double_Colonnade",
+    "Chapel_Hemispherical_Dome_And_Lantern",
+    "Roof_Parapets_And_Finials"
+  ],
+  "stats": {
+    "bytes": 1065056,
+    "kb": 1040.09,
+    "vertices": 25451,
+    "triangles": 22398,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -72,
+      0,
+      -52
+    ],
+    "bboxMax": [
+      72,
+      35.15,
+      52
+    ]
+  }
+}

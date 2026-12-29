@@ -1,0 +1,53 @@
+{
+  "id": "V24",
+  "title": "Camión Recolector Residuos Tapatío",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "V24_camion_recolector_tapatio.glb",
+  "builderScript": "build_V24.mjs",
+  "lat": 20.6822,
+  "lon": -103.3564,
+  "catedralOffsetM": [
+    -925.3,
+    0,
+    -606.7
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.6,
+    "heightY": 3.45,
+    "depthZ": 9.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "CamionRecolector_Root",
+    "Triple_Axle_Chassis_And_Tires",
+    "Sloped_Cab_And_Exhaust_Stacks",
+    "Ribbed_Steel_Compactor_Body",
+    "Rear_Hydraulic_Hopper_Tailgate",
+    "Mechanical_Bin_Lifter_Arms",
+    "Crew_Riding_Steps_And_Rails",
+    "Amber_Strobe_Beacons_And_Lights"
+  ],
+  "stats": {
+    "bytes": 870736,
+    "kb": 850.33,
+    "vertices": 19832,
+    "triangles": 22982,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 8,
+    "bboxMin": [
+      -1.485,
+      0.0016,
+      -4.9551
+    ],
+    "bboxMax": [
+      1.485,
+      3.4676,
+      4.72
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "L35",
+  "title": "Templo de San José de Gracia y Cúpula Talavera",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L35_templo_san_jose_de_gracia.glb",
+  "builderScript": "build_L35.mjs",
+  "lat": 20.67892,
+  "lon": -103.34832,
+  "catedralOffsetM": [
+    -85.3,
+    0,
+    -243.6
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 40,
+    "depthZ": 58
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "SanJoseGracia_Root",
+    "Atrium_Plinth_And_Steps",
+    "Corinthian_Portico_Pediment",
+    "Glazed_Talavera_Ribbed_Dome",
+    "Tall_Arched_Bell_Tower",
+    "Nave_Clerestory_Walls",
+    "Stone_Roof_Balustrade",
+    "Wrought_Iron_Atrium_Fence",
+    "Warm_Facade_Uplights"
+  ],
+  "stats": {
+    "bytes": 1959076,
+    "kb": 1913.16,
+    "vertices": 44824,
+    "triangles": 55436,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 5,
+    "bboxMin": [
+      -22,
+      0,
+      -29
+    ],
+    "bboxMax": [
+      22.377,
+      39.2338,
+      30.2768
+    ]
+  }
+}

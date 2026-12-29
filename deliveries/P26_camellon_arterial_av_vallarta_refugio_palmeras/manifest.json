@@ -1,0 +1,52 @@
+{
+  "id": "P26",
+  "title": "Camellon Arterial Av. Vallarta con Refugio Peatonal y Palmeras",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P26_camellon_arterial_av_vallarta_refugio_palmeras.glb",
+  "builderScript": "build_P26.mjs",
+  "lat": 20.67825,
+  "lon": -103.42585,
+  "catedralOffsetM": [
+    -8145.7,
+    0,
+    -169.4
+  ],
+  "yawDeg": 92,
+  "dimensionsM": {
+    "widthX": 60,
+    "heightY": 12.5,
+    "depthZ": 9.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "CamellonVallarta_Root",
+    "Stepped_Beveled_Median_Curbs",
+    "Pedestrian_Refuge_Bay_Guardrails",
+    "Washingtonia_Palm_Row",
+    "Bougainvillea_Planter_Tiers",
+    "Warm_Amber_Uplight_Bollards",
+    "DualArm_Arterial_LightMasts"
+  ],
+  "stats": {
+    "bytes": 1802632,
+    "kb": 1760.38,
+    "vertices": 41138,
+    "triangles": 51636,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 5,
+    "bboxMin": [
+      -30.9,
+      0,
+      -3.1
+    ],
+    "bboxMax": [
+      30.9,
+      12.8915,
+      3.1
+    ]
+  }
+}

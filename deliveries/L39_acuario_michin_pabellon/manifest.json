@@ -1,0 +1,54 @@
+{
+  "id": "L39",
+  "title": "Acuario Michin Pabellón Parque Alcalde",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L39_acuario_michin_pabellon.glb",
+  "builderScript": "build_L39.mjs",
+  "lat": 20.69295,
+  "lon": -103.35022,
+  "catedralOffsetM": [
+    -282.8,
+    0,
+    -1796.9
+  ],
+  "yawDeg": 15,
+  "dimensionsM": {
+    "widthX": 82,
+    "heightY": 18,
+    "depthZ": 64
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "AcuarioMichin_Root",
+    "Entry_Amphitheater_Plaza",
+    "Undulating_Wave_Roof_Canopy",
+    "Perforated_Scale_Facade_Screens",
+    "Main_Exhibition_Pavilion",
+    "Timber_Shade_Pergolas",
+    "Rainwater_Bioswale_Gardens",
+    "Sculptural_Entry_Totems",
+    "Park_Edge_Trees_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 1613108,
+    "kb": 1575.3,
+    "vertices": 36886,
+    "triangles": 45514,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -43.0518,
+      0,
+      -34.844
+    ],
+    "bboxMax": [
+      41.6585,
+      17.6033,
+      33.2252
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "C45",
+  "title": "Av. Patria Corredor Centro Av. Vallarta a Sebastian Bach",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C45_av_patria_corredor_centro_vallarta_sebastian_bach.glb",
+  "builderScript": "build_C45.mjs",
+  "lat": 20.67565,
+  "lon": -103.42065,
+  "catedralOffsetM": [
+    -7605,
+    0,
+    118.5
+  ],
+  "yawDeg": 16,
+  "dimensionsM": {
+    "widthX": 50,
+    "heightY": 18.5,
+    "depthZ": 120
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Patria_Centro_Corridor_Root",
+    "Wide_Camellon_Median_Curbed",
+    "Raised_Banquetas_016m_BothSides",
+    "Tactile_Wheelchair_Ramps_Aprons",
+    "OffAsphalt_Ficus_TreePits",
+    "MultiVolume_Boundary_Blocks",
+    "Waterproof_Azoteas_TerracottaWhite",
+    "Rooftop_Solar_Skylights_HVAC"
+  ],
+  "stats": {
+    "bytes": 2383492,
+    "kb": 2327.63,
+    "vertices": 54050,
+    "triangles": 70336,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -25.35,
+      -0.0005,
+      -60
+    ],
+    "bboxMax": [
+      25.35,
+      18.06,
+      60
+    ]
+  }
+}

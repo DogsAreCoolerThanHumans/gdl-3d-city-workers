@@ -1,0 +1,54 @@
+{
+  "id": "C14",
+  "title": "Plaza Tapatía Gran Esplanada Escultórica (Degollado–Cabañas)",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C14_plaza_tapatia_gran_esplanada.glb",
+  "builderScript": "build_C14.mjs",
+  "lat": 20.67705,
+  "lon": -103.34115,
+  "catedralOffsetM": [
+    660.2,
+    0,
+    -36.5
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 54,
+    "heightY": 17,
+    "depthZ": 195
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "PlazaTapatiaAxis_Root",
+    "Multi_Level_Cantera_Terraces",
+    "Quetzalcoatl_Fountain_Court",
+    "Stepped_Water_Cascades",
+    "North_Gallery_Arcade_Wing",
+    "South_Gallery_Arcade_Wing",
+    "Raised_Stone_Tree_Planters",
+    "Pedestrian_Overpass_Bridge",
+    "Lantern_Alley_Standards"
+  ],
+  "stats": {
+    "bytes": 2519344,
+    "kb": 2460.3,
+    "vertices": 59755,
+    "triangles": 58904,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -27,
+      0,
+      -97
+    ],
+    "bboxMax": [
+      27,
+      16.4248,
+      97
+    ]
+  }
+}

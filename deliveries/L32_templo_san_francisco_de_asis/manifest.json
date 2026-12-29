@@ -1,0 +1,54 @@
+{
+  "id": "L32",
+  "title": "Templo de San Francisco de Asís y Plaza",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L32_templo_san_francisco_de_asis.glb",
+  "builderScript": "build_L32.mjs",
+  "lat": 20.67162,
+  "lon": -103.34712,
+  "catedralOffsetM": [
+    39.5,
+    0,
+    564.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 52,
+    "heightY": 42,
+    "depthZ": 68
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "SanFrancisco_Root",
+    "Jardin_Atrium_And_Fountain",
+    "Three_Level_Baroque_Retablo",
+    "Twisted_Columns_And_Niches",
+    "Tall_Northern_Belfry_Tower",
+    "Tiled_Cupola_And_Cross",
+    "Buttressed_Stone_Nave",
+    "Side_Portal_And_Atrium_Wall",
+    "Colonial_Atrium_Lanterns"
+  ],
+  "stats": {
+    "bytes": 1821480,
+    "kb": 1778.79,
+    "vertices": 41350,
+    "triangles": 53316,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -26.0248,
+      0,
+      -34
+    ],
+    "bboxMax": [
+      26.489,
+      41.85,
+      34.1414
+    ]
+  }
+}

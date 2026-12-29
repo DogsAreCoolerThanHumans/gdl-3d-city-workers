@@ -1,0 +1,54 @@
+{
+  "id": "L37",
+  "title": "Puente de las Damas Colonial Subterráneo",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L37_puente_de_las_damas_colonial.glb",
+  "builderScript": "build_L37.mjs",
+  "lat": 20.66955,
+  "lon": -103.35145,
+  "catedralOffsetM": [
+    -410.7,
+    0,
+    793.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 24,
+    "heightY": 12,
+    "depthZ": 68
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "PuenteDamas_Root",
+    "Excavated_Museum_Trench_Base",
+    "Five_Semicircular_Stone_Arches",
+    "Triangular_Cutwater_Piers",
+    "Historic_Cobble_Bridge_Deck",
+    "Stone_Parapet_Walls",
+    "Viewing_Walkway_And_Rails",
+    "Glass_Canopy_Entry_Kiosk",
+    "Archaeological_Uplight_Array"
+  ],
+  "stats": {
+    "bytes": 1726220,
+    "kb": 1685.76,
+    "vertices": 41369,
+    "triangles": 37628,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 5,
+    "bboxMin": [
+      -12,
+      0,
+      -34
+    ],
+    "bboxMax": [
+      12,
+      11.8,
+      34
+    ]
+  }
+}

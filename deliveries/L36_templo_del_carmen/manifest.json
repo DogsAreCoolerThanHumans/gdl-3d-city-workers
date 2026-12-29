@@ -1,0 +1,54 @@
+{
+  "id": "L36",
+  "title": "Templo de Nuestra Señora del Carmen",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L36_templo_del_carmen.glb",
+  "builderScript": "build_L36.mjs",
+  "lat": 20.67545,
+  "lon": -103.35342,
+  "catedralOffsetM": [
+    -615.5,
+    0,
+    140.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 42,
+    "heightY": 34,
+    "depthZ": 54
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "TemploCarmen_Root",
+    "Plaza_Del_Carmen_Plinth",
+    "Triple_Bay_Stone_Facade",
+    "Semicircular_Arched_Portal",
+    "Single_Slender_Bell_Tower",
+    "Octagonal_Drum_And_Cupola",
+    "Buttressed_Nave_Roof",
+    "Atrium_Steps_And_Planters",
+    "Colonial_Lantern_Posts"
+  ],
+  "stats": {
+    "bytes": 1689696,
+    "kb": 1650.09,
+    "vertices": 38195,
+    "triangles": 49884,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -21,
+      0,
+      -27
+    ],
+    "bboxMax": [
+      21.3962,
+      34.17,
+      27.8229
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "P34",
+  "title": "Pack Accesos de Estacionamiento Plumas y Casetas Plaza Comercial",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P34_pack_accesos_estacionamiento_plumas_casetas.glb",
+  "builderScript": "build_P34.mjs",
+  "lat": 20.67625,
+  "lon": -103.43325,
+  "catedralOffsetM": [
+    -8915,
+    0,
+    52
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 24,
+    "heightY": 5.2,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "AccesoEstacionamiento_Root",
+    "Concrete_Splitter_Islands_016m",
+    "Cantilevered_Ticket_Booths",
+    "Automatic_Barrier_Arms_Plumas",
+    "Illuminated_Parking_Totems",
+    "Overhead_Clearance_Gantry_Bars",
+    "SpeedHumps_Bollards_WheelStops"
+  ],
+  "stats": {
+    "bytes": 1537100,
+    "kb": 1501.07,
+    "vertices": 35848,
+    "triangles": 38728,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 5,
+    "bboxMin": [
+      -12,
+      0,
+      -9
+    ],
+    "bboxMax": [
+      12,
+      5.11,
+      9
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "L147",
+  "title": "EstaciÃ³n Mi Macro PerifÃ©rico â€” Estadio Chivas",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L147_mimacro_estacion_estadio_chivas.glb",
+  "builderScript": "build_L147.mjs",
+  "lat": 20.6849,
+  "lon": -103.4501,
+  "catedralOffsetM": [
+    -10666.8,
+    0,
+    -905.6
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 36.83,
+    "heightY": 10.2,
+    "depthZ": 47.85
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L147_Root",
+    "primary_structure",
+    "entrance_main",
+    "walkable_floor_slab",
+    "architectural_canopy",
+    "interior_furniture_or_facade",
+    "warm_oled_lighting"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Acceso Principal",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8,
+      "widthM": 2.8,
+      "heightM": 3.4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 2944840,
+    "kb": 2875.82,
+    "vertices": 64135,
+    "triangles": 103702,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -18.5792,
+      0,
+      -30.35
+    ],
+    "bboxMax": [
+      18.2458,
+      10.2,
+      17.5
+    ]
+  }
+}

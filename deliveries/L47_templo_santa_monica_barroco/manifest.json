@@ -1,0 +1,54 @@
+{
+  "id": "L47",
+  "title": "Templo de Santa Mónica Barroco Salómonico",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L47_templo_santa_monica_barroco.glb",
+  "builderScript": "build_L47.mjs",
+  "lat": 20.68085,
+  "lon": -103.35045,
+  "catedralOffsetM": [
+    -306.7,
+    0,
+    -457.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 46,
+    "heightY": 32,
+    "depthZ": 64
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "SantaMonica_Root",
+    "Stone_Atrium_And_Iron_Fence",
+    "Twin_Solomonic_Baroque_Portals",
+    "Corner_SanCristobal_Niche",
+    "Carved_Grapevine_Columns",
+    "Trefoil_Arches_And_Crests",
+    "Ribbed_Masonry_Cupola",
+    "Stepped_Belfry_Espadana",
+    "Carved_Stone_Gargoyles"
+  ],
+  "stats": {
+    "bytes": 1499156,
+    "kb": 1464.02,
+    "vertices": 34130,
+    "triangles": 42502,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 5,
+    "bboxMin": [
+      -23,
+      0,
+      -32
+    ],
+    "bboxMax": [
+      23.0963,
+      33.35,
+      32
+    ]
+  }
+}

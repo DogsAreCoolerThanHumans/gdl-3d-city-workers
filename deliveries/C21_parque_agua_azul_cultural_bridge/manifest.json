@@ -1,0 +1,54 @@
+{
+  "id": "C21",
+  "title": "Parque Agua Azul Puente Cultural y Concha Acústica",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C21_parque_agua_azul_cultural_bridge.glb",
+  "builderScript": "build_C21.mjs",
+  "lat": 20.6606,
+  "lon": -103.3489,
+  "catedralOffsetM": [
+    -145.6,
+    0,
+    1784.7
+  ],
+  "yawDeg": 25,
+  "dimensionsM": {
+    "widthX": 46,
+    "heightY": 18,
+    "depthZ": 165
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "AguaAzulBridge_Root",
+    "Garden_Terraces_And_Paths",
+    "Modernist_Pedestrian_Bridge",
+    "Concha_Acustica_Shell",
+    "Aviary_Geodesic_Pergola",
+    "Lily_Pond_Stone_Basin",
+    "Monumental_Ficus_Groves",
+    "Amphitheater_Step_Seating",
+    "Park_Lantern_Standards"
+  ],
+  "stats": {
+    "bytes": 2047324,
+    "kb": 1999.34,
+    "vertices": 46926,
+    "triangles": 57210,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -30.4917,
+      -0.15,
+      -84.9977
+    ],
+    "bboxMax": [
+      28.6431,
+      19.4095,
+      82
+    ]
+  }
+}

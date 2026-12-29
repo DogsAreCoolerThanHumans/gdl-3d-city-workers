@@ -1,0 +1,63 @@
+{
+  "id": "I62",
+  "title": "Walkable Oxxo Interior — Hot-Dog Roller & Caja 2 Cerrada",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "I62_interior_oxxo_caja2_cerrada.glb",
+  "builderScript": "build_I62.mjs",
+  "lat": 20.6752,
+  "lon": -103.4275,
+  "catedralOffsetM": [
+    -8317.2,
+    0,
+    168.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 18,
+    "heightY": 5.7,
+    "depthZ": 20
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "primary_structure",
+    "entrance_main",
+    "walkable_floor_slab",
+    "architectural_canopy",
+    "interior_furniture_or_facade",
+    "warm_oled_lighting"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Acceso Principal",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8,
+      "widthM": 2.8,
+      "heightM": 3.4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 4325568,
+    "kb": 4224.19,
+    "vertices": 84850,
+    "triangles": 107552,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -9,
+      0,
+      -8
+    ],
+    "bboxMax": [
+      9,
+      5.7,
+      12
+    ]
+  }
+}

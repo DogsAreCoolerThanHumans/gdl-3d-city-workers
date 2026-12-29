@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "gdl-3d-city-workers",
+  "license": "MIT",
+  "city": "Guadalajara, Jalisco, Mexico",
+  "anchor": {
+    "name": "Catedral Metropolitana de Guadalajara",
+    "lat": 20.67672,
+    "lon": -103.34750,
+    "elevationM": 1566.0,
+    "crs": "WGS84"
+  },
+  "units": {
+    "linear": "meters",
+    "gltfUnitToMeters": 1.0,
+    "angular": "degrees_in_json_radians_in_gltf"
+  },
+  "axes": {
+    "x": "+X = East",
+    "y": "+Y = Up",
+    "z": "+Z = South",
+    "handedness": "right-handed",
+    "groundPlaneY": 0.0,
+    "yawConvention": "0 deg faces +Z (South); positive yaw rotates counter-clockwise around +Y (right-hand rule)"
+  },
+  "tangentPlaneProjection": {
+    "metersPerDegLat": 110715.0,
+    "metersPerDegLon": 103965.0,
+    "eastM": "(lon - anchor.lon) * metersPerDegLon",
+    "southM": "-(lat - anchor.lat) * metersPerDegLat",
+    "upM": "localY"
+  },
+  "assetStandards": {
+    "format": "glTF 2.0 Binary (.glb)",
+    "selfContainedOnly": true,
+    "externalUrisForbidden": true,
+    "groundAlignmentToleranceM": 0.15,
+    "centroidRule": "Center footprint horizontally around local (0, 0) in XZ; ground base rests cleanly at Y = 0.0 (except elevated bridge decks where allowElevatedGroundY = true)",
+    "requiredAttributes": ["POSITION", "NORMAL"],
+    "recommendedAttributes": ["TEXCOORD_0", "COLOR_0"],
+    "materialModel": "PBR metallicRoughness",
+    "vertexColorAo": "Encode authentic architectural tint multiplied by baked 3D ground, soffit, and cavity ambient occlusion in COLOR_0 (RGBA8 normalized)",
+    "minTrianglesPerShard": 500,
+    "minNamedNodes": 2
+  },
+  "uiAccentPaletteZeroBlueOled": {
+    "policy": "Zero cool-blue or cyan tones in UI/HUD accent metadata; OLED pure-black + Curry Orange + Warm Gold standard",
+    "background": "#000000",
+    "surface": "#0C0A08",
+    "curryOrange": "#FF6B00",
+    "warmGold": "#D8914E",
+    "amber": "#FFB74D",
+    "ivoryText": "#F6EFE7",
+    "jade": "#2D6A4F"
+  }
+}

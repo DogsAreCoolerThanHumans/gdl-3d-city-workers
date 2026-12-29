@@ -1,0 +1,54 @@
+{
+  "id": "L08",
+  "title": "Rotonda de los Jaliscienses Ilustres",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L08_rotonda_jaliscienses_ilustres.glb",
+  "builderScript": "build_L08_rotonda.mjs",
+  "lat": 20.67735,
+  "lon": -103.34725,
+  "catedralOffsetM": [
+    26,
+    0,
+    -69.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 34,
+    "heightY": 13.5,
+    "depthZ": 34
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Rotonda_Root",
+    "Plaza_Base",
+    "Stepped_Plinth",
+    "Colonnade_17_Doric",
+    "Entablature_Ring",
+    "Central_Brazier_Pedestal",
+    "Perimeter_Statue_Plinths",
+    "Wrought_Iron_Railings",
+    "Warm_Evening_Lanterns"
+  ],
+  "stats": {
+    "bytes": 1444536,
+    "kb": 1410.68,
+    "vertices": 34094,
+    "triangles": 34056,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 5,
+    "bboxMin": [
+      -16.5,
+      0,
+      -16.5
+    ],
+    "bboxMax": [
+      16.5,
+      12.66,
+      16.5
+    ]
+  }
+}

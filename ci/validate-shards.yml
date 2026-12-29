@@ -1,0 +1,35 @@
+name: Validate Guadalajara 3D Shards & Zero-Private-Data Audit
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository with full history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js (Zero-Install ESM)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Setup Python 3.12 (Stdlib Only)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate glTF 2.0 shards and manifests
+        run: node scripts/validate_shard.mjs --all
+
+      - name: Run Zero-Private-Data & security audit
+        run: python3 scripts/audit_zero_private_data.py

@@ -1,0 +1,737 @@
+#!/usr/bin/env node
+/**
+ * Zero-Dependency Pure Node ESM glTF 2.0 Binary (.glb) Builder
+ * Project: DogsAreCoolerThanHumans/gdl-3d-city-workers (MIT License)
+ *
+ * Outputs spec-compliant glTF 2.0 .glb files with:
+ *   - PBR metallicRoughness materials (+ optional emissiveFactor & doubleSided)
+ *   - POSITION (VEC3 FLOAT with exact min/max bounds)
+ *   - NORMAL   (VEC3 FLOAT, guaranteed unit-length)
+ *   - TEXCOORD_0 (VEC2 FLOAT, metric UV projection)
+ *   - COLOR_0  (VEC4 UNSIGNED_BYTE normalized, linear PBR tint x baked 3D AO)
+ *   - Indexed triangles (UNSIGNED_SHORT / UNSIGNED_INT)
+ *   - Named hierarchical nodes and reusable architectural primitives
+ */
+
+import fs from "node:fs";
+import path from "node:path";
+
+const COMPONENT_UNSIGNED_BYTE = 5121;
+const COMPONENT_UNSIGNED_SHORT = 5123;
+const COMPONENT_UNSIGNED_INT = 5125;
+const COMPONENT_FLOAT = 5126;
+
+const TARGET_ARRAY_BUFFER = 34962;
+const TARGET_ELEMENT_ARRAY_BUFFER = 34963;
+
+const GLB_MAGIC = 0x46546c67; // 'glTF'
+const CHUNK_JSON = 0x4e4f534a; // 'JSON'
+const CHUNK_BIN = 0x004e4942;  // 'BIN\0'
+
+export function clamp(v, lo, hi) {
+  return v < lo ? lo : v > hi ? hi : v;
+}
+
+export function srgbToLinear(c) {
+  const x = clamp(c, 0, 1);
+  return x <= 0.04045 ? x / 12.92 : Math.pow((x + 0.055) / 1.055, 2.4);
+}
+
+export function hexToLinear(hex, alpha = 1.0) {
+  const clean = String(hex).replace(/^#/, "").trim();
+  if (!/^[0-9a-fA-F]{6}$/.test(clean)) {
+    throw new Error(`Invalid hex color: ${hex}`);
+  }
+  const r = srgbToLinear(parseInt(clean.slice(0, 2), 16) / 255);
+  const g = srgbToLinear(parseInt(clean.slice(2, 4), 16) / 255);
+  const b = srgbToLinear(parseInt(clean.slice(4, 6), 16) / 255);
+  return [r, g, b, clamp(alpha, 0, 1)];
+}
+
+export function shadeColor(rgba, factor) {
+  return [
+    clamp(rgba[0] * factor, 0, 1),
+    clamp(rgba[1] * factor, 0, 1),
+    clamp(rgba[2] * factor, 0, 1),
+    rgba.length > 3 ? clamp(rgba[3], 0, 1) : 1.0,
+  ];
+}
+
+function normalize3(x, y, z) {
+  const len = Math.hypot(x, y, z);
+  if (!Number.isFinite(len) || len < 1e-10) {
+    return [0, 1, 0];
+  }
+  return [x / len, y / len, z / len];
+}
+
+function cross3(ax, ay, az, bx, by, bz) {
+  return [
+    ay * bz - az * by,
+    az * bx - ax * bz,
+    ax * by - ay * bx,
+  ];
+}
+
+function boxUv(x, y, z, nx, ny, nz, tileScale = 1.0) {
+  const ax = Math.abs(nx);
+  const ay = Math.abs(ny);
+  const az = Math.abs(nz);
+  if (ay >= ax && ay >= az) {
+    return [x * tileScale, z * tileScale];
+  }
+  if (ax >= az) {
+    return [z * tileScale, y * tileScale];
+  }
+  return [x * tileScale, y * tileScale];
+}
+
+function aoFactor(y, ny, groundY = 0.0, aoStrength = 0.42, extraAO = 1.0) {
+  const h = Math.max(0, y - groundY);
+  const groundFade = (1.0 - aoStrength) + aoStrength * (1.0 - Math.exp(-h / 3.4));
+  const dirShade = ny < -0.25 ? 0.66 : ny > 0.55 ? 1.04 : 0.95;
+  return clamp(groundFade * dirShade * extraAO, 0.24, 1.06);
+}
+
+export class MeshBuilder {
+  constructor(name, materialIndex = 0) {
+    this.name = name;
+    this.materialIndex = materialIndex;
+    this.positions = [];
+    this.normals = [];
+    this.uvs = [];
+    this.colors = []; // uint8 [r,g,b,a]
+    this.indices = [];
+  }
+
+  get vertexCount() {
+    return this.positions.length / 3;
+  }
+
+  get triangleCount() {
+    return this.indices.length / 3;
+  }
+
+  addVertex(x, y, z, nx, ny, nz, u, v, rgba = [1, 1, 1, 1]) {
+    if (
+      !Number.isFinite(x) || !Number.isFinite(y) || !Number.isFinite(z) ||
+      !Number.isFinite(u) || !Number.isFinite(v)
+    ) {
+      throw new Error(`Non-finite vertex coordinate in mesh "${this.name}"`);
+    }
+    const [unx, uny, unz] = normalize3(nx, ny, nz);
+    const idx = this.vertexCount;
+    this.positions.push(x, y, z);
+    this.normals.push(unx, uny, unz);
+    this.uvs.push(u, v);
+    this.colors.push(
+      Math.round(clamp(rgba[0], 0, 1) * 255),
+      Math.round(clamp(rgba[1], 0, 1) * 255),
+      Math.round(clamp(rgba[2], 0, 1) * 255),
+      Math.round(clamp(rgba.length > 3 ? rgba[3] : 1.0, 0, 1) * 255)
+    );
+    return idx;
+  }
+
+  addTriangle(i0, i1, i2) {
+    this.indices.push(i0, i1, i2);
+  }
+
+  addQuad(i0, i1, i2, i3) {
+    this.indices.push(i0, i1, i2, i0, i2, i3);
+  }
+
+  /**
+   * Add a flat-shaded quad with automatic outward normal, metric UVs, and ground/soffit AO.
+   */
+  addFlatQuad(p0, p1, p2, p3, rgba, opts = {}) {
+    const ux = p1[0] - p0[0], uy = p1[1] - p0[1], uz = p1[2] - p0[2];
+    const vx = p2[0] - p0[0], vy = p2[1] - p0[1], vz = p2[2] - p0[2];
+    const [nx, ny, nz] = normalize3(...cross3(ux, uy, uz, vx, vy, vz));
+    const tile = opts.uvScale ?? 0.5;
+    const groundY = opts.groundY ?? 0.0;
+    const aoStr = opts.aoStrength ?? 0.38;
+    const extra = opts.extraAO ?? 1.0;
+
+    const pts = [p0, p1, p2, p3];
+    const ids = pts.map((p) => {
+      const [u, v] = boxUv(p[0], p[1], p[2], nx, ny, nz, tile);
+      const f = aoFactor(p[1], ny, groundY, aoStr, extra);
+      return this.addVertex(p[0], p[1], p[2], nx, ny, nz, u, v, shadeColor(rgba, f));
+    });
+    this.addQuad(ids[0], ids[1], ids[2], ids[3]);
+  }
+
+  /**
+   * Axis-aligned or Y-rotated box centered at (cx, cy, cz) with dimensions (sx, sy, sz).
+   */
+  addBox(cx, cy, cz, sx, sy, sz, rgba, opts = {}) {
+    const yaw = opts.yaw ?? 0.0;
+    const c = Math.cos(yaw);
+    const s = Math.sin(yaw);
+    const hx = sx * 0.5;
+    const hy = sy * 0.5;
+    const hz = sz * 0.5;
+
+    const xform = (lx, ly, lz) => [
+      cx + lx * c + lz * s,
+      cy + ly,
+      cz - lx * s + lz * c,
+    ];
+
+    const v000 = xform(-hx, -hy, -hz);
+    const v100 = xform(hx, -hy, -hz);
+    const v110 = xform(hx, hy, -hz);
+    const v010 = xform(-hx, hy, -hz);
+    const v001 = xform(-hx, -hy, hz);
+    const v101 = xform(hx, -hy, hz);
+    const v111 = xform(hx, hy, hz);
+    const v011 = xform(-hx, hy, hz);
+
+    // Outward CCW faces
+    this.addFlatQuad(v001, v101, v111, v011, rgba, opts); // +Z
+    this.addFlatQuad(v100, v000, v010, v110, rgba, opts); // -Z
+    this.addFlatQuad(v101, v100, v110, v111, rgba, opts); // +X
+    this.addFlatQuad(v000, v001, v011, v010, rgba, opts); // -X
+    this.addFlatQuad(v011, v111, v110, v010, rgba, opts); // +Y
+    if (!opts.skipBottom) {
+      this.addFlatQuad(v000, v100, v101, v001, rgba, opts); // -Y
+    }
+  }
+
+  /**
+   * Cylinder or fluted column anchored at base center (cx, y0, cz).
+   * Set opts.flutes > 0 (e.g. 16) for authentic fluted neoclassical columns!
+   */
+  addCylinder(cx, y0, cz, rBottom, rTop, height, segs, rgba, opts = {}) {
+    const flutes = opts.flutes ?? 0;
+    const fluteDepth = opts.fluteDepth ?? 0.085;
+    const groundY = opts.groundY ?? 0.0;
+    const aoStr = opts.aoStrength ?? 0.36;
+    const extra = opts.extraAO ?? 1.0;
+    const rings = Math.max(1, opts.rings ?? 1);
+    const capTop = opts.capTop ?? true;
+    const capBottom = opts.capBottom ?? true;
+    const nSeg = Math.max(3, flutes > 0 ? flutes * 2 : segs);
+    const phase = opts.phase ?? 0.0;
+    const entasis = opts.entasis ?? 0.0;
+
+    const ringRadius = (t, i) => {
+      const baseR = rBottom + (rTop - rBottom) * t + entasis * Math.sin(Math.PI * t);
+      if (flutes > 0) {
+        // Odd vertices sit inside the recessed flute channel; even vertices form crisp arrises
+        const isValley = i % 2 === 1;
+        return baseR * (isValley ? 1.0 - fluteDepth : 1.0);
+      }
+      return baseR;
+    };
+
+    const ringStarts = [];
+    for (let r = 0; r <= rings; r++) {
+      const t = r / rings;
+      const y = y0 + height * t;
+      const start = this.vertexCount;
+      ringStarts.push(start);
+      for (let i = 0; i <= nSeg; i++) {
+        const a = phase + (Math.PI * 2 * i) / nSeg;
+        const rad = ringRadius(t, i);
+        const ca = Math.cos(a);
+        const sa = Math.sin(a);
+        const x = cx + rad * ca;
+        const z = cz + rad * sa;
+
+        const dr = rTop - rBottom;
+        const slopeLen = Math.hypot(height, dr) || 1;
+        const ny = -dr / slopeLen;
+        const nr = height / slopeLen;
+        let nx = ca * nr;
+        let nz = sa * nr;
+
+        // Subtle cavity darkening inside column flutes for crisp sculptural relief
+        const fluteAO = flutes > 0 && i % 2 === 1 ? 0.78 : 1.0;
+        const f = aoFactor(y, ny, groundY, aoStr, extra * fluteAO);
+        const u = (i / nSeg) * (Math.PI * 2 * Math.max(rBottom, rTop)) * 0.5;
+        const v = t * height * 0.5;
+        this.addVertex(x, y, z, nx, ny, nz, u, v, shadeColor(rgba, f));
+      }
+    }
+
+    const stride = nSeg + 1;
+    for (let r = 0; r < rings; r++) {
+      const a0 = ringStarts[r];
+      const b0 = ringStarts[r + 1];
+      for (let i = 0; i < nSeg; i++) {
+        // Outward CCW winding for right-handed Y-up cylinder
+        this.addQuad(a0 + i, b0 + i, b0 + i + 1, a0 + i + 1);
+      }
+    }
+
+    if (capTop && rTop > 1e-5) {
+      const yTop = y0 + height;
+      const f = aoFactor(yTop, 1, groundY, aoStr, extra);
+      const center = this.addVertex(cx, yTop, cz, 0, 1, 0, 0, 0, shadeColor(rgba, f));
+      const rimStart = this.vertexCount;
+      for (let i = 0; i <= nSeg; i++) {
+        const a = phase + (Math.PI * 2 * i) / nSeg;
+        const rad = ringRadius(1, i);
+        const x = cx + rad * Math.cos(a);
+        const z = cz + rad * Math.sin(a);
+        this.addVertex(x, yTop, z, 0, 1, 0, rad * Math.cos(a) * 0.5, rad * Math.sin(a) * 0.5, shadeColor(rgba, f));
+      }
+      for (let i = 0; i < nSeg; i++) {
+        this.addTriangle(center, rimStart + i + 1, rimStart + i);
+      }
+    }
+
+    if (capBottom && rBottom > 1e-5) {
+      const f = aoFactor(y0, -1, groundY, aoStr, extra);
+      const center = this.addVertex(cx, y0, cz, 0, -1, 0, 0, 0, shadeColor(rgba, f));
+      const rimStart = this.vertexCount;
+      for (let i = 0; i <= nSeg; i++) {
+        const a = phase + (Math.PI * 2 * i) / nSeg;
+        const rad = ringRadius(0, i);
+        const x = cx + rad * Math.cos(a);
+        const z = cz + rad * Math.sin(a);
+        this.addVertex(x, y0, z, 0, -1, 0, rad * Math.cos(a) * 0.5, rad * Math.sin(a) * 0.5, shadeColor(rgba, f));
+      }
+      for (let i = 0; i < nSeg; i++) {
+        this.addTriangle(center, rimStart + i, rimStart + i + 1);
+      }
+    }
+  }
+
+  /**
+   * Lathe a 2D [radius, y] profile around the vertical axis through (cx, yOffset, cz).
+   * Crisp crease normals are automatically generated per segment for sharp moldings,
+   * stepped plinths, cornices, entablatures, pedestals, urns, and domes.
+   */
+  addLathe(cx, yOffset, cz, profile, segs, rgba, opts = {}) {
+    if (!Array.isArray(profile) || profile.length < 2) {
+      throw new Error("addLathe requires at least 2 [r, y] profile points");
+    }
+    const nSeg = Math.max(3, segs);
+    const phase = opts.phase ?? 0.0;
+    const groundY = opts.groundY ?? 0.0;
+    const aoStr = opts.aoStrength ?? 0.38;
+    const extra = opts.extraAO ?? 1.0;
+    const flip = Boolean(opts.flipNormals);
+
+    let accumLen = 0.0;
+    for (let s = 0; s < profile.length - 1; s++) {
+      const [r0, py0] = profile[s];
+      const [r1, py1] = profile[s + 1];
+      const dr = r1 - r0;
+      const dy = py1 - py0;
+      const segLen = Math.hypot(dr, dy);
+      if (segLen < 1e-7) continue;
+
+      // Outward radial/vertical normal for upward-running exterior profile
+      let nr = dy / segLen;
+      let ny = -dr / segLen;
+      if (flip) {
+        nr = -nr;
+        ny = -ny;
+      }
+
+      const vStart0 = this.vertexCount;
+      const yA = yOffset + py0;
+      const yB = yOffset + py1;
+      const fA = aoFactor(yA, ny, groundY, aoStr, extra);
+      const fB = aoFactor(yB, ny, groundY, aoStr, extra);
+
+      for (let i = 0; i <= nSeg; i++) {
+        const a = phase + (Math.PI * 2 * i) / nSeg;
+        const ca = Math.cos(a);
+        const sa = Math.sin(a);
+        const u = (i / nSeg) * Math.PI * 2 * Math.max(0.25, (r0 + r1) * 0.5) * 0.4;
+        const nx = nr * ca;
+        const nz = nr * sa;
+        this.addVertex(cx + r0 * ca, yA, cz + r0 * sa, nx, ny, nz, u, accumLen * 0.4, shadeColor(rgba, fA));
+      }
+      const vStart1 = this.vertexCount;
+      for (let i = 0; i <= nSeg; i++) {
+        const a = phase + (Math.PI * 2 * i) / nSeg;
+        const ca = Math.cos(a);
+        const sa = Math.sin(a);
+        const u = (i / nSeg) * Math.PI * 2 * Math.max(0.25, (r0 + r1) * 0.5) * 0.4;
+        const nx = nr * ca;
+        const nz = nr * sa;
+        this.addVertex(cx + r1 * ca, yB, cz + r1 * sa, nx, ny, nz, u, (accumLen + segLen) * 0.4, shadeColor(rgba, fB));
+      }
+
+      for (let i = 0; i < nSeg; i++) {
+        if (!flip) {
+          this.addQuad(vStart0 + i, vStart1 + i, vStart1 + i + 1, vStart0 + i + 1);
+        } else {
+          this.addQuad(vStart0 + i, vStart0 + i + 1, vStart1 + i + 1, vStart1 + i);
+        }
+      }
+      accumLen += segLen;
+    }
+  }
+
+  /**
+   * Closed hollow ring (rectangular cross-section) from rInner to rOuter between y0 and y0 + height.
+   */
+  addRing(cx, y0, cz, rInner, rOuter, height, segs, rgba, opts = {}) {
+    const profile = [
+      [rInner, 0],
+      [rOuter, 0],
+      [rOuter, height],
+      [rInner, height],
+      [rInner, 0],
+    ];
+    this.addLathe(cx, y0, cz, profile, segs, rgba, opts);
+  }
+
+  /**
+   * Smooth ellipsoid / sphere (lantern globes, finials, domes).
+   */
+  addSphere(cx, cy, cz, rx, ry, rz, latSegs, lonSegs, rgba, opts = {}) {
+    const nLat = Math.max(4, latSegs);
+    const nLon = Math.max(6, lonSegs);
+    const groundY = opts.groundY ?? 0.0;
+    const aoStr = opts.aoStrength ?? 0.25;
+    const extra = opts.extraAO ?? 1.0;
+
+    const start = this.vertexCount;
+    for (let j = 0; j <= nLat; j++) {
+      const v = j / nLat;
+      const phi = v * Math.PI;
+      const sp = Math.sin(phi);
+      const cp = Math.cos(phi);
+      for (let i = 0; i <= nLon; i++) {
+        const u = i / nLon;
+        const theta = u * Math.PI * 2;
+        const ct = Math.cos(theta);
+        const st = Math.sin(theta);
+        const nx = sp * ct;
+        const ny = cp;
+        const nz = sp * st;
+        const x = cx + rx * nx;
+        const y = cy + ry * ny;
+        const z = cz + rz * nz;
+        const f = aoFactor(y, ny, groundY, aoStr, extra);
+        this.addVertex(x, y, z, nx, ny, nz, u, v, shadeColor(rgba, f));
+      }
+    }
+
+    const stride = nLon + 1;
+    for (let j = 0; j < nLat; j++) {
+      for (let i = 0; i < nLon; i++) {
+        const a = start + j * stride + i;
+        const b = a + 1;
+        const c = a + stride;
+        const d = c + 1;
+        this.addQuad(a, b, d, c);
+      }
+    }
+  }
+
+  /**
+   * Swept circular tube along a 3D polyline (wrought-iron rails, cables, scrolls, lamp brackets).
+   */
+  addTube(points3D, radius, segs, rgba, opts = {}) {
+    if (!Array.isArray(points3D) || points3D.length < 2) return;
+    const nSeg = Math.max(3, segs);
+    const groundY = opts.groundY ?? 0.0;
+    const aoStr = opts.aoStrength ?? 0.30;
+    const extra = opts.extraAO ?? 1.0;
+    const rings = [];
+
+    for (let k = 0; k < points3D.length; k++) {
+      const p = points3D[k];
+      const prev = points3D[Math.max(0, k - 1)];
+      const next = points3D[Math.min(points3D.length - 1, k + 1)];
+      const t = normalize3(next[0] - prev[0], next[1] - prev[1], next[2] - prev[2]);
+      const upRef = Math.abs(t[1]) > 0.92 ? [1, 0, 0] : [0, 1, 0];
+      const side = normalize3(...cross3(t[0], t[1], t[2], upRef[0], upRef[1], upRef[2]));
+      const binorm = normalize3(...cross3(side[0], side[1], side[2], t[0], t[1], t[2]));
+
+      const start = this.vertexCount;
+      rings.push(start);
+      for (let i = 0; i <= nSeg; i++) {
+        const a = (Math.PI * 2 * i) / nSeg;
+        const ca = Math.cos(a);
+        const sa = Math.sin(a);
+        const nx = side[0] * ca + binorm[0] * sa;
+        const ny = side[1] * ca + binorm[1] * sa;
+        const nz = side[2] * ca + binorm[2] * sa;
+        const x = p[0] + nx * radius;
+        const y = p[1] + ny * radius;
+        const z = p[2] + nz * radius;
+        const f = aoFactor(y, ny, groundY, aoStr, extra);
+        this.addVertex(x, y, z, nx, ny, nz, i / nSeg, k * 0.25, shadeColor(rgba, f));
+      }
+    }
+
+    for (let k = 0; k < rings.length - 1; k++) {
+      const a0 = rings[k];
+      const b0 = rings[k + 1];
+      for (let i = 0; i < nSeg; i++) {
+        this.addQuad(a0 + i, b0 + i, b0 + i + 1, a0 + i + 1);
+      }
+    }
+  }
+}
+
+export class GltfSceneBuilder {
+  constructor(sceneName = "GDL_Shard_Scene") {
+    this.sceneName = sceneName;
+    this.materials = [];
+    this.meshGroups = []; // { name, primitives: MeshBuilder[] }
+    this.nodes = [];
+    this.rootNodes = [];
+  }
+
+  addMaterial(name, opts = {}) {
+    const mat = {
+      name,
+      pbrMetallicRoughness: {
+        baseColorFactor: opts.baseColorFactor ?? [1, 1, 1, 1],
+        metallicFactor: opts.metallicFactor ?? 0.0,
+        roughnessFactor: opts.roughnessFactor ?? 0.85,
+      },
+    };
+    if (opts.emissiveFactor) {
+      mat.emissiveFactor = opts.emissiveFactor;
+    }
+    if (opts.doubleSided) {
+      mat.doubleSided = true;
+    }
+    if (opts.alphaMode && opts.alphaMode !== "OPAQUE") {
+      mat.alphaMode = opts.alphaMode;
+    }
+    const idx = this.materials.length;
+    this.materials.push(mat);
+    return idx;
+  }
+
+  createMeshGroup(name) {
+    const group = { name, primitives: [] };
+    const idx = this.meshGroups.length;
+    this.meshGroups.push(group);
+    return {
+      index: idx,
+      addPrimitive: (materialIndex, primName = `${name}_p${group.primitives.length}`) => {
+        const mb = new MeshBuilder(primName, materialIndex);
+        group.primitives.push(mb);
+        return mb;
+      },
+    };
+  }
+
+  addNode({ name, mesh, translation, rotation, scale, children, extras, isRoot = false }) {
+    const node = { name };
+    if (mesh !== undefined) node.mesh = mesh;
+    if (translation) node.translation = translation;
+    if (rotation) node.rotation = rotation;
+    if (scale) node.scale = scale;
+    if (children && children.length) node.children = children;
+    if (extras) node.extras = extras;
+    const idx = this.nodes.length;
+    this.nodes.push(node);
+    if (isRoot) {
+      this.rootNodes.push(idx);
+    }
+    return idx;
+  }
+
+  buildGlb() {
+    if (this.materials.length === 0) {
+      this.addMaterial("Default_Cantera", { roughnessFactor: 0.88, metallicFactor: 0.02 });
+    }
+
+    const chunks = [];
+    const bufferViews = [];
+    const accessors = [];
+    const gltfMeshes = [];
+
+    let byteOffset = 0;
+    let totalVerts = 0;
+    let totalTris = 0;
+    const globalMin = [Infinity, Infinity, Infinity];
+    const globalMax = [-Infinity, -Infinity, -Infinity];
+
+    const pushBuffer = (buf, target) => {
+      const pad = (4 - (byteOffset % 4)) % 4;
+      if (pad > 0) {
+        chunks.push(Buffer.alloc(pad));
+        byteOffset += pad;
+      }
+      const viewIdx = bufferViews.length;
+      const bv = {
+        buffer: 0,
+        byteOffset,
+        byteLength: buf.byteLength,
+      };
+      if (target) bv.target = target;
+      bufferViews.push(bv);
+      chunks.push(buf);
+      byteOffset += buf.byteLength;
+      return viewIdx;
+    };
+
+    for (const grp of this.meshGroups) {
+      const primDefs = [];
+      for (const mb of grp.primitives) {
+        if (mb.vertexCount === 0 || mb.indices.length === 0) continue;
+
+        const vCount = mb.vertexCount;
+        const posArr = new Float32Array(mb.positions);
+        const normArr = new Float32Array(mb.normals);
+        const uvArr = new Float32Array(mb.uvs);
+        const colArr = new Uint8Array(mb.colors);
+
+        const min = [Infinity, Infinity, Infinity];
+        const max = [-Infinity, -Infinity, -Infinity];
+        for (let i = 0; i < posArr.length; i += 3) {
+          const x = posArr[i], y = posArr[i + 1], z = posArr[i + 2];
+          if (x < min[0]) min[0] = x;
+          if (y < min[1]) min[1] = y;
+          if (z < min[2]) min[2] = z;
+          if (x > max[0]) max[0] = x;
+          if (y > max[1]) max[1] = y;
+          if (z > max[2]) max[2] = z;
+          if (x < globalMin[0]) globalMin[0] = x;
+          if (y < globalMin[1]) globalMin[1] = y;
+          if (z < globalMin[2]) globalMin[2] = z;
+          if (x > globalMax[0]) globalMax[0] = x;
+          if (y > globalMax[1]) globalMax[1] = y;
+          if (z > globalMax[2]) globalMax[2] = z;
+        }
+
+        const useUint32 = vCount > 65535;
+        const idxArr = useUint32 ? new Uint32Array(mb.indices) : new Uint16Array(mb.indices);
+
+        const posBv = pushBuffer(Buffer.from(posArr.buffer, posArr.byteOffset, posArr.byteLength), TARGET_ARRAY_BUFFER);
+        const posAcc = accessors.length;
+        accessors.push({
+          bufferView: posBv,
+          componentType: COMPONENT_FLOAT,
+          count: vCount,
+          type: "VEC3",
+          min: min.map((n) => Number(n.toFixed(6))),
+          max: max.map((n) => Number(n.toFixed(6))),
+        });
+
+        const normBv = pushBuffer(Buffer.from(normArr.buffer, normArr.byteOffset, normArr.byteLength), TARGET_ARRAY_BUFFER);
+        const normAcc = accessors.length;
+        accessors.push({
+          bufferView: normBv,
+          componentType: COMPONENT_FLOAT,
+          count: vCount,
+          type: "VEC3",
+        });
+
+        const uvBv = pushBuffer(Buffer.from(uvArr.buffer, uvArr.byteOffset, uvArr.byteLength), TARGET_ARRAY_BUFFER);
+        const uvAcc = accessors.length;
+        accessors.push({
+          bufferView: uvBv,
+          componentType: COMPONENT_FLOAT,
+          count: vCount,
+          type: "VEC2",
+        });
+
+        const colBv = pushBuffer(Buffer.from(colArr.buffer, colArr.byteOffset, colArr.byteLength), TARGET_ARRAY_BUFFER);
+        const colAcc = accessors.length;
+        accessors.push({
+          bufferView: colBv,
+          componentType: COMPONENT_UNSIGNED_BYTE,
+          normalized: true,
+          count: vCount,
+          type: "VEC4",
+        });
+
+        const idxBv = pushBuffer(Buffer.from(idxArr.buffer, idxArr.byteOffset, idxArr.byteLength), TARGET_ELEMENT_ARRAY_BUFFER);
+        const idxAcc = accessors.length;
+        accessors.push({
+          bufferView: idxBv,
+          componentType: useUint32 ? COMPONENT_UNSIGNED_INT : COMPONENT_UNSIGNED_SHORT,
+          count: idxArr.length,
+          type: "SCALAR",
+        });
+
+        primDefs.push({
+          attributes: {
+            POSITION: posAcc,
+            NORMAL: normAcc,
+            TEXCOORD_0: uvAcc,
+            COLOR_0: colAcc,
+          },
+          indices: idxAcc,
+          material: mb.materialIndex,
+          mode: 4,
+        });
+
+        totalVerts += vCount;
+        totalTris += idxArr.length / 3;
+      }
+      gltfMeshes.push({ name: grp.name, primitives: primDefs });
+    }
+
+    const binPad = (4 - (byteOffset % 4)) % 4;
+    if (binPad > 0) {
+      chunks.push(Buffer.alloc(binPad));
+      byteOffset += binPad;
+    }
+    const binBuffer = Buffer.concat(chunks);
+
+    const rootList = this.rootNodes.length > 0 ? this.rootNodes : this.nodes.map((_, i) => i);
+    const gltf = {
+      asset: {
+        version: "2.0",
+        generator: "gdl-3d-city-workers/scripts/gltf_builder.mjs",
+      },
+      scene: 0,
+      scenes: [{ name: this.sceneName, nodes: rootList }],
+      nodes: this.nodes,
+      materials: this.materials,
+      meshes: gltfMeshes,
+      accessors,
+      bufferViews,
+      buffers: [{ byteLength: binBuffer.byteLength }],
+    };
+
+    const jsonRaw = Buffer.from(JSON.stringify(gltf), "utf8");
+    const jsonPadLen = (4 - (jsonRaw.byteLength % 4)) % 4;
+    const jsonChunk = jsonPadLen > 0 ? Buffer.concat([jsonRaw, Buffer.alloc(jsonPadLen, 0x20)]) : jsonRaw;
+
+    const totalLength = 12 + 8 + jsonChunk.byteLength + 8 + binBuffer.byteLength;
+    const header = Buffer.alloc(12);
+    header.writeUInt32LE(GLB_MAGIC, 0);
+    header.writeUInt32LE(2, 4);
+    header.writeUInt32LE(totalLength, 8);
+
+    const jsonHdr = Buffer.alloc(8);
+    jsonHdr.writeUInt32LE(jsonChunk.byteLength, 0);
+    jsonHdr.writeUInt32LE(CHUNK_JSON, 4);
+
+    const binHdr = Buffer.alloc(8);
+    binHdr.writeUInt32LE(binBuffer.byteLength, 0);
+    binHdr.writeUInt32LE(CHUNK_BIN, 4);
+
+    const glb = Buffer.concat([header, jsonHdr, jsonChunk, binHdr, binBuffer]);
+    return {
+      glb,
+      stats: {
+        bytes: glb.byteLength,
+        kb: Number((glb.byteLength / 1024).toFixed(2)),
+        vertices: totalVerts,
+        triangles: Math.round(totalTris),
+        nodes: this.nodes.length,
+        meshes: gltfMeshes.length,
+        materials: this.materials.length,
+        bboxMin: globalMin.map((n) => Number(n.toFixed(4))),
+        bboxMax: globalMax.map((n) => Number(n.toFixed(4))),
+      },
+    };
+  }
+
+  writeGlb(filePath) {
+    const out = this.buildGlb();
+    fs.mkdirSync(path.dirname(filePath), { recursive: true });
+    fs.writeFileSync(filePath, out.glb);
+    return out.stats;
+  }
+}

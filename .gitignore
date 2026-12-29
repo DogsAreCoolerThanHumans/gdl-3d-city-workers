@@ -1,0 +1,17 @@
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python / Node temporary files
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+*.tmp
+*.tmp.glb
+*.log

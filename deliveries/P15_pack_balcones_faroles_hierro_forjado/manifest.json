@@ -1,0 +1,54 @@
+{
+  "id": "P15",
+  "title": "Pack Balcones y Faroles Hierro Forjado Colonial",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P15_pack_balcones_faroles_hierro_forjado.glb",
+  "builderScript": "build_P15.mjs",
+  "lat": 20.6772,
+  "lon": -103.3491,
+  "catedralOffsetM": [
+    -166.3,
+    0,
+    -53.1
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 16,
+    "heightY": 5.5,
+    "depthZ": 10
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "BalconesFaroles_Root",
+    "Showcase_Cantera_Plinth",
+    "Projecting_Scroll_Balconies",
+    "Juliet_Wrought_Iron_Balconies",
+    "Carved_Stone_Corbel_Brackets",
+    "Ornate_Window_Herreria_Grilles",
+    "Hexagonal_Wall_And_Post_Faroles",
+    "Carved_Timber_Shutter_Pairs",
+    "Terracotta_Balcony_Pots"
+  ],
+  "stats": {
+    "bytes": 2170728,
+    "kb": 2119.85,
+    "vertices": 50765,
+    "triangles": 54400,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -8,
+      0,
+      -5
+    ],
+    "bboxMax": [
+      8,
+      5.42,
+      5
+    ]
+  }
+}

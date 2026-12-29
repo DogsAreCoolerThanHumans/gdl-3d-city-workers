@@ -1,0 +1,54 @@
+{
+  "id": "C08",
+  "title": "Colonia Americana Porfirian & Art-Deco Row (Calle Libertad)",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C08_colonia_americana_porfirian_artdeco_row.glb",
+  "builderScript": "build_C08.mjs",
+  "lat": 20.6721,
+  "lon": -103.3652,
+  "catedralOffsetM": [
+    -1840.2,
+    0,
+    511.5
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 34,
+    "heightY": 17,
+    "depthZ": 170
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "AmericanaRow_Root",
+    "Terrazzo_Sidewalk_And_Street",
+    "Porfirian_Chateau_Facade",
+    "ArtDeco_Stepped_Corner_Block",
+    "Escuela_Tapatia_Stucco_Houses",
+    "Wrought_Iron_Perimeter_Fences",
+    "Bougainvillea_Trellis_Gates",
+    "Laurel_And_Tabachin_Trees",
+    "Vintage_Cast_Iron_Lamps"
+  ],
+  "stats": {
+    "bytes": 2447416,
+    "kb": 2390.05,
+    "vertices": 59118,
+    "triangles": 50312,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -17.35,
+      0,
+      -84
+    ],
+    "bboxMax": [
+      17.35,
+      16.8,
+      84
+    ]
+  }
+}

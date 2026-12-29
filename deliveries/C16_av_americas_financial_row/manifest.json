@@ -1,0 +1,54 @@
+{
+  "id": "C16",
+  "title": "Av. Américas Corredor Financiero y Torres de Cristal",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C16_av_americas_financial_row.glb",
+  "builderScript": "build_C16.mjs",
+  "lat": 20.6968,
+  "lon": -103.3746,
+  "catedralOffsetM": [
+    -2817.5,
+    0,
+    -2223.2
+  ],
+  "yawDeg": 14,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 46,
+    "depthZ": 185
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "AvAmericas_Root",
+    "Financial_Avenue_Deck",
+    "Leafy_Central_Median",
+    "West_Bronze_Office_Towers",
+    "East_Travertine_Podium_Block",
+    "Cantilevered_Lobby_Canopies",
+    "Granite_Plaza_Seating",
+    "Mature_Ficus_Median_Row",
+    "Architectural_Light_Columns"
+  ],
+  "stats": {
+    "bytes": 2499108,
+    "kb": 2440.54,
+    "vertices": 58960,
+    "triangles": 58708,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -21.8,
+      0,
+      -92.2
+    ],
+    "bboxMax": [
+      21.9,
+      45.79,
+      92.2
+    ]
+  }
+}

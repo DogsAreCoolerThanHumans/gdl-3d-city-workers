@@ -1,0 +1,76 @@
+{
+  "id": "C188",
+  "title": "Megablock Tlaquepaque â€” Andador Independencia & ArtesanÃ­as",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C188_megablock_tlaquepaque_independencia.glb",
+  "builderScript": "build_C188.mjs",
+  "lat": 20.6396,
+  "lon": -103.3118,
+  "catedralOffsetM": [
+    3711.6,
+    0,
+    4109.7
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 60,
+    "heightY": 16.9,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C188_Root",
+    "street_asphalt_markings",
+    "banqueta_016m_ramps",
+    "entrance_main",
+    "entrance_secondary",
+    "hollow_foyer_ground",
+    "buildings_4_facades",
+    "azotea_waterproof_parapets"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Andador Independencia",
+      "side": "+Z",
+      "localX": -6,
+      "localZ": 12,
+      "widthM": 2.4,
+      "heightM": 3.2,
+      "hollowDepthM": 5.5
+    },
+    {
+      "id": "entrance_secondary",
+      "streetName": "Andador Independencia",
+      "side": "+Z",
+      "localX": 8,
+      "localZ": 12,
+      "widthM": 2.2,
+      "heightM": 3,
+      "hollowDepthM": 4.5
+    }
+  ],
+  "stats": {
+    "bytes": 4956776,
+    "kb": 4840.6,
+    "vertices": 114580,
+    "triangles": 133592,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 8,
+    "bboxMin": [
+      -30,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      30,
+      16.901,
+      22
+    ]
+  }
+}

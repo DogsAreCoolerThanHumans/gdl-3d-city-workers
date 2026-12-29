@@ -1,0 +1,54 @@
+{
+  "id": "L40",
+  "title": "Planetario y Centro Interactivo Lunaria Domo",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L40_planetario_lunaria_domo.glb",
+  "builderScript": "build_L40.mjs",
+  "lat": 20.69745,
+  "lon": -103.35135,
+  "catedralOffsetM": [
+    -400.3,
+    0,
+    -2295.1
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 74,
+    "heightY": 24,
+    "depthZ": 68
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "PlanetarioLunaria_Root",
+    "Sundial_Science_Plaza",
+    "Faceted_Geodesic_Dome",
+    "Cantilevered_Exhibition_Hall",
+    "Spiral_Outdoor_Ramp",
+    "BriseSoleil_Glass_Atrium",
+    "Astronomical_Ring_Sculpture",
+    "Landscaped_Berm_Planters",
+    "Warm_Perimeter_Ring_Lights"
+  ],
+  "stats": {
+    "bytes": 2553048,
+    "kb": 2493.21,
+    "vertices": 61174,
+    "triangles": 54360,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 9,
+    "bboxMin": [
+      -37,
+      0,
+      -34
+    ],
+    "bboxMax": [
+      37,
+      23.86,
+      34
+    ]
+  }
+}

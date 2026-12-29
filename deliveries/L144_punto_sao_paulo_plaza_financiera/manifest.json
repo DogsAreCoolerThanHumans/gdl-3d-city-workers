@@ -1,0 +1,53 @@
+{
+  "id": "L144",
+  "title": "Punto Sao Paulo Plaza Financiera",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L144_punto_sao_paulo_plaza_financiera.glb",
+  "builderScript": "build_L144.mjs",
+  "lat": 20.7022,
+  "lon": -103.3758,
+  "catedralOffsetM": [
+    -2942.2,
+    0,
+    -2821
+  ],
+  "yawDeg": 16,
+  "dimensionsM": {
+    "widthX": 58,
+    "heightY": 38,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L144_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2216068,
+    "kb": 2164.13,
+    "vertices": 49952,
+    "triangles": 67508,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -29.4611,
+      0,
+      -25.231
+    ],
+    "bboxMax": [
+      30.4527,
+      37.73,
+      24
+    ]
+  }
+}

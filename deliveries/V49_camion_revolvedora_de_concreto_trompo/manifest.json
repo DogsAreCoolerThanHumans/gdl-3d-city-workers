@@ -1,0 +1,54 @@
+{
+  "id": "V49",
+  "title": "Camion Revolvedora de Concreto Trompo",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V49_camion_revolvedora_de_concreto_trompo.glb",
+  "builderScript": "build_V49.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.52,
+    "heightY": 3.65,
+    "depthZ": 8.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V49_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 913480,
+    "kb": 892.07,
+    "vertices": 20263,
+    "triangles": 27456,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.23,
+      0,
+      -4.4908
+    ],
+    "bboxMax": [
+      1.23,
+      3.66,
+      4.42
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V38",
+  "title": "Camion Recolector Limpia Guadalajara",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V38_camion_recolector_limpia_guadalajara.glb",
+  "builderScript": "build_V38.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.25,
+    "depthZ": 8.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V38_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 897440,
+    "kb": 876.41,
+    "vertices": 19857,
+    "triangles": 27216,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.3964,
+      0,
+      -4.43
+    ],
+    "bboxMax": [
+      1.3964,
+      3.34,
+      4.44
+    ]
+  }
+}

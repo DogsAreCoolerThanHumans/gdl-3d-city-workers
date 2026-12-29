@@ -1,0 +1,54 @@
+{
+  "id": "V26",
+  "title": "Camion Ruta 380 Express Periferico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V26_camion_ruta_380_express_periferico.glb",
+  "builderScript": "build_V26.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.2,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V26_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 978092,
+    "kb": 955.17,
+    "vertices": 21713,
+    "triangles": 29516,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.4552,
+      0,
+      -5.74
+    ],
+    "bboxMax": [
+      1.4552,
+      3.255,
+      5.77
+    ]
+  }
+}

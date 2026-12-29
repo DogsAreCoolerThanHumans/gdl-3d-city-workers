@@ -1,0 +1,54 @@
+{
+  "id": "V40",
+  "title": "Carrito Motorizado de Tejuino y Nieve de Garrafa",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V40_carrito_motorizado_de_tejuino_y_nieve_de_garra.glb",
+  "builderScript": "build_V40.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.35,
+    "heightY": 1.95,
+    "depthZ": 2.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V40_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 774416,
+    "kb": 756.27,
+    "vertices": 16732,
+    "triangles": 25998,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -0.66,
+      0,
+      -1.325
+    ],
+    "bboxMax": [
+      0.665,
+      1.94,
+      1.212
+    ]
+  }
+}

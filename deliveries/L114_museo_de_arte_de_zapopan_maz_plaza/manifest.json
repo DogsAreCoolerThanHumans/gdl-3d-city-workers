@@ -1,0 +1,53 @@
+{
+  "id": "L114",
+  "title": "Museo de Arte de Zapopan MAZ Plaza",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L114_museo_de_arte_de_zapopan_maz_plaza.glb",
+  "builderScript": "build_L114.mjs",
+  "lat": 20.7218,
+  "lon": -103.3908,
+  "catedralOffsetM": [
+    -4501.7,
+    0,
+    -4991
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 16,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L114_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 1979504,
+    "kb": 1933.11,
+    "vertices": 43883,
+    "triangles": 64664,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -25.0509,
+      0,
+      -21.3022
+    ],
+    "bboxMax": [
+      24.7203,
+      16.475,
+      22.4823
+    ]
+  }
+}

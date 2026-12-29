@@ -1,0 +1,53 @@
+{
+  "id": "L72",
+  "title": "Plaza Concentro Zapopan Pabellon Norte",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L72_plaza_concentro_zapopan_pabellon_norte.glb",
+  "builderScript": "build_L72.mjs",
+  "lat": 20.6812,
+  "lon": -103.4352,
+  "catedralOffsetM": [
+    -9117.7,
+    0,
+    -496
+  ],
+  "yawDeg": 12,
+  "dimensionsM": {
+    "widthX": 56,
+    "heightY": 16,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L72_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 1507304,
+    "kb": 1471.98,
+    "vertices": 33435,
+    "triangles": 48498,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -29.7384,
+      0,
+      -25.4304
+    ],
+    "bboxMax": [
+      30.7403,
+      15.425,
+      24
+    ]
+  }
+}

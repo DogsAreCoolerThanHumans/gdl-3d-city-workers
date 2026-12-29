@@ -1,0 +1,52 @@
+{
+  "id": "L66",
+  "title": "Glorieta y Distribuidor Av. Patria y Av. Guadalupe",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L66_glorieta_distribuidor_av_patria_guadalupe.glb",
+  "builderScript": "build_L66.mjs",
+  "lat": 20.66935,
+  "lon": -103.42135,
+  "catedralOffsetM": [
+    -7677.8,
+    0,
+    816
+  ],
+  "yawDeg": 16,
+  "dimensionsM": {
+    "widthX": 84,
+    "heightY": 13,
+    "depthZ": 84
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "GlorietaPatriaGuadalupe_Root",
+    "Circular_Garden_Island_Curbs",
+    "Radiating_Camellon_Medians",
+    "Quadrant_Banquetas_016m_Ramps",
+    "OffAsphalt_Roundabout_Trees",
+    "Central_Sculptural_Plinth_Uplights",
+    "Signal_Portals_And_Luminaires"
+  ],
+  "stats": {
+    "bytes": 2047984,
+    "kb": 1999.98,
+    "vertices": 46291,
+    "triangles": 61292,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 6,
+    "bboxMin": [
+      -42,
+      0,
+      -42
+    ],
+    "bboxMax": [
+      42.3029,
+      12.62,
+      42.1862
+    ]
+  }
+}

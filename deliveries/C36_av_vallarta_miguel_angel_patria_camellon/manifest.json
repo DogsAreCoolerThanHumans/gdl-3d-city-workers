@@ -1,0 +1,53 @@
+{
+  "id": "C36",
+  "title": "Av. Vallarta Tramo Miguel Angel a Av. Patria Camellon Central",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C36_av_vallarta_miguel_angel_patria_camellon.glb",
+  "builderScript": "build_C36.mjs",
+  "lat": 20.67818,
+  "lon": -103.42265,
+  "catedralOffsetM": [
+    -7813,
+    0,
+    -161.6
+  ],
+  "yawDeg": 92,
+  "dimensionsM": {
+    "widthX": 132,
+    "heightY": 18.5,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Vallarta_Patria_Corridor_Root",
+    "Arterial_Camellon_Median_Refuge",
+    "Raised_Banquetas_016m_BothSides",
+    "Wheelchair_Ramps_Driveway_Aprons",
+    "OffAsphalt_Sidewalk_TreePits",
+    "MultiVolume_Arterial_Buildings",
+    "Waterproof_Azoteas_Parapets",
+    "Rooftop_Solar_Skylights_HVAC"
+  ],
+  "stats": {
+    "bytes": 2808680,
+    "kb": 2742.85,
+    "vertices": 63742,
+    "triangles": 83032,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -66,
+      -0.0005,
+      -24.45
+    ],
+    "bboxMax": [
+      66,
+      17.44,
+      24.45
+    ]
+  }
+}

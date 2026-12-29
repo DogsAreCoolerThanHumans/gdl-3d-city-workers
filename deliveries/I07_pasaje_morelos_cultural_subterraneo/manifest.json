@@ -1,0 +1,54 @@
+{
+  "id": "I07",
+  "title": "Pasaje Morelos Cultural Subterráneo y Galerías",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "I07_pasaje_morelos_cultural_subterraneo.glb",
+  "builderScript": "build_I07.mjs",
+  "lat": 20.67652,
+  "lon": -103.3448,
+  "catedralOffsetM": [
+    280.7,
+    0,
+    22.1
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 24,
+    "heightY": 8.5,
+    "depthZ": 86
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "PasajeMorelos_Root",
+    "Terrazzo_Gallery_Walkway",
+    "Vaulted_Concrete_Ceiling_Ribs",
+    "Recessed_Exhibition_Vitrines",
+    "Bookstore_Gallery_Alcoves",
+    "Skylight_Atrium_Lightwells",
+    "Stepped_Access_Stairways",
+    "Brass_Handrails_And_Benches",
+    "Warm_Wall_Sconce_Array"
+  ],
+  "stats": {
+    "bytes": 2216444,
+    "kb": 2164.5,
+    "vertices": 52700,
+    "triangles": 50748,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -12,
+      0,
+      -43
+    ],
+    "bboxMax": [
+      12,
+      8.45,
+      43
+    ]
+  }
+}

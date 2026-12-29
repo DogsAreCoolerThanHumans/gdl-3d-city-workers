@@ -1,0 +1,53 @@
+{
+  "id": "C35",
+  "title": "Av. Vallarta Tramo Rafael Sanzio a Miguel Angel Calzada Norte",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C35_av_vallarta_rafael_sanzio_miguel_angel_norte.glb",
+  "builderScript": "build_C35.mjs",
+  "lat": 20.67885,
+  "lon": -103.42725,
+  "catedralOffsetM": [
+    -8291.2,
+    0,
+    -235.8
+  ],
+  "yawDeg": 92,
+  "dimensionsM": {
+    "widthX": 120,
+    "heightY": 18,
+    "depthZ": 42
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Vallarta_Sanzio_MiguelAngel_Root",
+    "Banquetas_016m_Beveled_Curbs",
+    "Wheelchair_Corner_Cuts",
+    "Retail_Driveway_Aprons",
+    "OffAsphalt_TreePits_Canopies",
+    "MultiVolume_Commercial_Frontage",
+    "Azoteas_Reflective_Waterproof",
+    "Rooftop_Solar_HVAC_Skylights"
+  ],
+  "stats": {
+    "bytes": 2226328,
+    "kb": 2174.15,
+    "vertices": 50834,
+    "triangles": 63590,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -60.1843,
+      -0.0005,
+      -21.8971
+    ],
+    "bboxMax": [
+      60,
+      17.72,
+      21
+    ]
+  }
+}

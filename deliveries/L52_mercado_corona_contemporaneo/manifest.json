@@ -1,0 +1,54 @@
+{
+  "id": "L52",
+  "title": "Mercado Corona Contemporáneo Centro Histórico",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L52_mercado_corona_contemporaneo.glb",
+  "builderScript": "build_L52.mjs",
+  "lat": 20.67682,
+  "lon": -103.34978,
+  "catedralOffsetM": [
+    -237,
+    0,
+    -11.1
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 28,
+    "depthZ": 68
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "MercadoCorona_Root",
+    "Hidalgo_Cantera_Plinth",
+    "Double_Height_Market_Arcade",
+    "Perforated_Terracotta_Louvers",
+    "Vertical_Garden_Balconies",
+    "Corner_Glass_Stair_Towers",
+    "Sawtooth_Skylight_Roof",
+    "Flower_Stall_Front_Porch",
+    "Warm_Market_Sign_Fascia"
+  ],
+  "stats": {
+    "bytes": 2444012,
+    "kb": 2386.73,
+    "vertices": 58904,
+    "triangles": 50864,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -34,
+      0,
+      -36.8288
+    ],
+    "bboxMax": [
+      34,
+      27.8905,
+      37.0673
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "L46",
+  "title": "Museo Regional de Guadalajara Palacio Virreinal",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L46_museo_regional_guadalajara.glb",
+  "builderScript": "build_L46.mjs",
+  "lat": 20.67768,
+  "lon": -103.34618,
+  "catedralOffsetM": [
+    137.2,
+    0,
+    -106.3
+  ],
+  "yawDeg": 270,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 20,
+    "depthZ": 62
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "MuseoRegional_Root",
+    "Liceo_Cantera_Sidewalk_Base",
+    "Baroque_Carved_Main_Portal",
+    "Two_Story_Cantera_Facades",
+    "Broken_Pediment_Balconies",
+    "Corner_Sculpted_Niches",
+    "Interior_Cloister_Arcade_Ring",
+    "Roof_Parapet_And_Pinnacles",
+    "Colonial_Entry_Lanterns"
+  ],
+  "stats": {
+    "bytes": 3484712,
+    "kb": 3403.04,
+    "vertices": 85318,
+    "triangles": 65816,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -34,
+      0,
+      -31
+    ],
+    "bboxMax": [
+      34,
+      19.65,
+      31
+    ]
+  }
+}

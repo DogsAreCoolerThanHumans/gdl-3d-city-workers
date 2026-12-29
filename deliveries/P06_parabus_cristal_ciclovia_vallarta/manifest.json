@@ -1,0 +1,51 @@
+{
+  "id": "P06",
+  "title": "Parabús Cristal y Ciclovía Vallarta",
+  "category": "prop_pbr",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "P06_parabus_cristal_ciclovia_vallarta.glb",
+  "builderScript": "build_P06.mjs",
+  "lat": 20.67465,
+  "lon": -103.3742,
+  "catedralOffsetM": [
+    -2775.9,
+    0,
+    229.2
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 6.8,
+    "heightY": 2.85,
+    "depthZ": 4.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "ParabusCiclovia_Root",
+    "Sidewalk_And_Tactile_Pad",
+    "Steel_Canopy_And_Glass_Backwall",
+    "Backlit_Route_Totem_And_Bench",
+    "Ciclovia_Curb_And_Bollards",
+    "MiBici_Dock_Posts_And_Sign"
+  ],
+  "stats": {
+    "bytes": 360264,
+    "kb": 351.82,
+    "vertices": 8328,
+    "triangles": 7558,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 6,
+    "bboxMin": [
+      -3.35,
+      0,
+      -2.05
+    ],
+    "bboxMax": [
+      3.35,
+      2.82,
+      2.05
+    ]
+  }
+}

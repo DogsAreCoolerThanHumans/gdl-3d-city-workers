@@ -1,0 +1,54 @@
+{
+  "id": "L50",
+  "title": "Auditorio Telmex Exterior Escultórico",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L50_auditorio_telmex_exterior.glb",
+  "builderScript": "build_L50.mjs",
+  "lat": 20.73378,
+  "lon": -103.38065,
+  "catedralOffsetM": [
+    -3446.4,
+    0,
+    -6317.4
+  ],
+  "yawDeg": 180,
+  "dimensionsM": {
+    "widthX": 132,
+    "heightY": 34,
+    "depthZ": 98
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "AuditorioTelmex_Root",
+    "Concert_Esplanade_Plaza",
+    "Angled_Folding_Shell_Walls",
+    "Cantilevered_Marquee_Canopy",
+    "Grand_Exterior_Stairways",
+    "Acoustic_Roof_Truss_Ribs",
+    "VIP_Glass_Foyer_Ribbon",
+    "Box_Office_Pavilion",
+    "Warm_Plaza_Light_Pylons"
+  ],
+  "stats": {
+    "bytes": 2322984,
+    "kb": 2268.54,
+    "vertices": 54498,
+    "triangles": 55496,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -66,
+      0,
+      -49
+    ],
+    "bboxMax": [
+      66,
+      33.85,
+      49.85
+    ]
+  }
+}

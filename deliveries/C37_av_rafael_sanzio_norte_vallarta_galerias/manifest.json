@@ -1,0 +1,53 @@
+{
+  "id": "C37",
+  "title": "Av. Rafael Sanzio Tramo Norte Av. Vallarta a Plaza Galerias",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C37_av_rafael_sanzio_norte_vallarta_galerias.glb",
+  "builderScript": "build_C37.mjs",
+  "lat": 20.67715,
+  "lon": -103.43045,
+  "catedralOffsetM": [
+    -8623.9,
+    0,
+    -47.6
+  ],
+  "yawDeg": 14,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 20,
+    "depthZ": 116
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "RafaelSanzio_Norte_Root",
+    "Central_Camellon_Palm_Median",
+    "Raised_Banquetas_016m_Curbs",
+    "Wheelchair_Ramps_Mall_Aprons",
+    "OffAsphalt_TreePits",
+    "MultiVolume_Commercial_Blocks",
+    "White_Waterproof_Azoteas",
+    "Rooftop_Skylights_HVAC_Solar"
+  ],
+  "stats": {
+    "bytes": 2152232,
+    "kb": 2101.79,
+    "vertices": 49132,
+    "triangles": 61308,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -24.45,
+      -0.0005,
+      -58
+    ],
+    "bboxMax": [
+      24.45,
+      19.86,
+      58
+    ]
+  }
+}

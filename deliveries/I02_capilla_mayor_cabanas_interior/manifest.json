@@ -1,0 +1,54 @@
+{
+  "id": "I02",
+  "title": "Capilla Mayor Hospicio Cabañas Cúpula Interior",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "I02_capilla_mayor_cabanas_interior.glb",
+  "builderScript": "build_I02.mjs",
+  "lat": 20.67706,
+  "lon": -103.33758,
+  "catedralOffsetM": [
+    1031.3,
+    0,
+    -37.6
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 34,
+    "heightY": 32.5,
+    "depthZ": 42
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "CapillaCabanas_Root",
+    "Inlaid_Cantera_Chapel_Floor",
+    "Paired_Doric_Pier_Arcades",
+    "Coffered_Barrel_Vaults",
+    "Pendentive_Arches_And_Cornice",
+    "Double_Ring_Drum_Colonnade",
+    "Warm_Mural_Hemispherical_Dome",
+    "Skylight_Lantern_Crown",
+    "Museum_Viewing_Benches"
+  ],
+  "stats": {
+    "bytes": 1943940,
+    "kb": 1898.38,
+    "vertices": 45550,
+    "triangles": 48696,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 4,
+    "bboxMin": [
+      -17,
+      0,
+      -21
+    ],
+    "bboxMax": [
+      17,
+      32.5,
+      21
+    ]
+  }
+}

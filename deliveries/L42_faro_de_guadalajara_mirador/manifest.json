@@ -1,0 +1,54 @@
+{
+  "id": "L42",
+  "title": "Faro de Guadalajara Mirador y Pabellón Escultórico",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L42_faro_de_guadalajara_mirador.glb",
+  "builderScript": "build_L42.mjs",
+  "lat": 20.7254,
+  "lon": -103.3145,
+  "catedralOffsetM": [
+    3430.8,
+    0,
+    -5389.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 46,
+    "heightY": 44,
+    "depthZ": 46
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "FaroGDL_Root",
+    "Volcanic_Cliff_Amphitheater",
+    "Tapering_Fluted_Beacon_Shaft",
+    "Spiral_Observation_Deck",
+    "Warm_Amber_Lantern_Crown",
+    "Cultural_Gallery_Base_Pavilion",
+    "Cantilevered_Lookout_Balcony",
+    "Steel_Guardrails_And_Stairs",
+    "Agave_And_Stone_Terraces"
+  ],
+  "stats": {
+    "bytes": 1743120,
+    "kb": 1702.27,
+    "vertices": 40468,
+    "triangles": 44122,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -23,
+      0,
+      -23
+    ],
+    "bboxMax": [
+      23,
+      43.66,
+      23
+    ]
+  }
+}

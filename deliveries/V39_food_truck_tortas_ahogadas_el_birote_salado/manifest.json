@@ -1,0 +1,62 @@
+{
+  "id": "V39",
+  "title": "Food Truck Tortas Ahogadas El Birote Salado",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V39_food_truck_tortas_ahogadas_el_birote_salado.glb",
+  "builderScript": "build_V39.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.35,
+    "heightY": 2.85,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "paletteHexes": [
+    "#E6C79C",
+    "#C8643C",
+    "#9E3B2B",
+    "#4B3E35",
+    "#2D6A4F",
+    "#FFB74D"
+  ],
+  "parts": [
+    "V39_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 1043280,
+    "kb": 1018.83,
+    "vertices": 22695,
+    "triangles": 34322,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.185,
+      0,
+      -3.45
+    ],
+    "bboxMax": [
+      1.3452,
+      2.882,
+      3.36
+    ]
+  }
+}

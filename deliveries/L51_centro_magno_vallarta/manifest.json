@@ -1,0 +1,54 @@
+{
+  "id": "L51",
+  "title": "Centro Magno Vallarta Atrio y Fachada",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L51_centro_magno_vallarta.glb",
+  "builderScript": "build_L51.mjs",
+  "lat": 20.67465,
+  "lon": -103.38215,
+  "catedralOffsetM": [
+    -3602.4,
+    0,
+    229.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 96,
+    "heightY": 26,
+    "depthZ": 68
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "CentroMagno_Root",
+    "Vallarta_Forecourt_Plinth",
+    "Corner_Rotunda_Tower",
+    "Vaulted_Atrium_Skylight_Spine",
+    "Colonnaded_Storefront_Arcade",
+    "Terracotta_Stepped_Cornices",
+    "Exterior_Terrace_Decks",
+    "Corner_Marquee_Sign_Pylon",
+    "Palm_Planters_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 1743580,
+    "kb": 1702.71,
+    "vertices": 41302,
+    "triangles": 39760,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -50.7139,
+      0,
+      -49.6481
+    ],
+    "bboxMax": [
+      52.8621,
+      25.983,
+      35.4
+    ]
+  }
+}

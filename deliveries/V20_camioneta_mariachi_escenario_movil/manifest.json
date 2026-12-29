@@ -1,0 +1,53 @@
+{
+  "id": "V20",
+  "title": "Camioneta Mariachi Escenario Móvil",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V20_camioneta_mariachi_escenario_movil.glb",
+  "builderScript": "build_V20.mjs",
+  "lat": 20.67725,
+  "lon": -103.3432,
+  "catedralOffsetM": [
+    447,
+    0,
+    -58.7
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.45,
+    "heightY": 3.3,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "MariachiMovil_Root",
+    "Pickup_Chassis_And_Whitewalls",
+    "Obsidian_Gold_Charro_Cab",
+    "Raised_Timber_Stage_Deck",
+    "Wrought_Iron_Stage_Railings",
+    "Festive_Marquee_Light_Arch",
+    "Twin_PA_Speaker_Stacks",
+    "Mic_Stands_And_Emblem_Crest"
+  ],
+  "stats": {
+    "bytes": 1134564,
+    "kb": 1107.97,
+    "vertices": 26383,
+    "triangles": 26470,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 9,
+    "bboxMin": [
+      -1.215,
+      0,
+      -3.675
+    ],
+    "bboxMax": [
+      1.215,
+      3.27,
+      3.45
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "L49",
+  "title": "Torre Cubo Puerta de Hierro (Carme Pinós)",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L49_torre_cubo_puerta_de_hierro.glb",
+  "builderScript": "build_L49.mjs",
+  "lat": 20.70825,
+  "lon": -103.41395,
+  "catedralOffsetM": [
+    -6908.5,
+    0,
+    -3490.8
+  ],
+  "yawDeg": 20,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 74,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "TorreCubo_Root",
+    "Travertine_Podium_Plaza",
+    "Central_Bioclimatic_Atrium",
+    "Pinwheel_Tower_Slab_A",
+    "Pinwheel_Tower_Slab_B",
+    "Pinwheel_Tower_Slab_C",
+    "Diagonal_Louvered_BriseSoleil",
+    "Cantilevered_Sky_Terraces",
+    "Warm_Crown_Accent_Bands"
+  ],
+  "stats": {
+    "bytes": 2809928,
+    "kb": 2744.07,
+    "vertices": 69403,
+    "triangles": 47534,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -23.8,
+      0,
+      -23.8
+    ],
+    "bboxMax": [
+      23.8,
+      73.2,
+      23.8
+    ]
+  }
+}

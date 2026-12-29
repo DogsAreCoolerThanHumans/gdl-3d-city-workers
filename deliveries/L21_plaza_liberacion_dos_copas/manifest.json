@@ -1,0 +1,51 @@
+{
+  "id": "L21",
+  "title": "Plaza de la Liberación & Fuentes Dos Copas",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L21_plaza_liberacion_dos_copas.glb",
+  "builderScript": "build_L21.mjs",
+  "lat": 20.6768,
+  "lon": -103.3458,
+  "catedralOffsetM": [
+    176.7,
+    0,
+    -8.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 125,
+    "heightY": 12,
+    "depthZ": 82
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Liberacion_Root",
+    "Cantera_Geometric_Plaza_Deck",
+    "Fountain_West_Copa",
+    "Fountain_East_Copa",
+    "Flagstaff_Monument_Base",
+    "Laurel_Planters_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 803564,
+    "kb": 784.73,
+    "vertices": 18903,
+    "triangles": 18256,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 6,
+    "bboxMin": [
+      -62,
+      0,
+      -40
+    ],
+    "bboxMax": [
+      62,
+      11.95,
+      40
+    ]
+  }
+}

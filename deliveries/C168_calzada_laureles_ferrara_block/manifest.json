@@ -1,0 +1,65 @@
+{
+  "id": "C168",
+  "title": "Calzada de los Laureles & Ferrara Ciudad Granja",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C168_calzada_laureles_ferrara_block.glb",
+  "builderScript": "build_C168.mjs",
+  "lat": 20.6851,
+  "lon": -103.4524,
+  "catedralOffsetM": [
+    -10905.9,
+    0,
+    -927.8
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 70,
+    "heightY": 20.29,
+    "depthZ": 35.19
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C168_Root",
+    "road_cobble_asphalt",
+    "banqueta_016m_curbs",
+    "entrance_main",
+    "facade_buildings_row",
+    "azotea_rooftops",
+    "tree_wells_jacaranda"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calzada de los Laureles",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 5
+    }
+  ],
+  "stats": {
+    "bytes": 3522936,
+    "kb": 3440.37,
+    "vertices": 77978,
+    "triangles": 116120,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 8,
+    "bboxMin": [
+      -34.5,
+      0,
+      -11.688
+    ],
+    "bboxMax": [
+      35.5,
+      20.29,
+      23.5
+    ]
+  }
+}

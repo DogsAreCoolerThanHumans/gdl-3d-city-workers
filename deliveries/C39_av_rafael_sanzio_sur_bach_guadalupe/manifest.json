@@ -1,0 +1,53 @@
+{
+  "id": "C39",
+  "title": "Av. Rafael Sanzio Tramo Sur Sebastian Bach a Av. Guadalupe",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C39_av_rafael_sanzio_sur_bach_guadalupe.glb",
+  "builderScript": "build_C39.mjs",
+  "lat": 20.67125,
+  "lon": -103.43105,
+  "catedralOffsetM": [
+    -8686.3,
+    0,
+    605.6
+  ],
+  "yawDeg": 14,
+  "dimensionsM": {
+    "widthX": 46,
+    "heightY": 15.5,
+    "depthZ": 116
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "RafaelSanzio_Sur_Root",
+    "Green_Camellon_Median",
+    "Raised_Banquetas_016m_Curbs",
+    "Wheelchair_Ramps_And_Aprons",
+    "OffAsphalt_Jacaranda_TreePits",
+    "MultiVolume_Corner_Blocks",
+    "Azoteas_Waterproof_Roofs",
+    "Rooftop_HVAC_And_Skylights"
+  ],
+  "stats": {
+    "bytes": 2965852,
+    "kb": 2896.34,
+    "vertices": 69123,
+    "triangles": 76970,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -23,
+      -0.0005,
+      -58
+    ],
+    "bboxMax": [
+      23,
+      15.04,
+      58
+    ]
+  }
+}

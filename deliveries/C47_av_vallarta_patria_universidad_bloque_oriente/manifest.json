@@ -1,0 +1,53 @@
+{
+  "id": "C47",
+  "title": "Av. Vallarta Tramo Av. Patria a Av. Universidad Bloque Oriente",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C47_av_vallarta_patria_universidad_bloque_oriente.glb",
+  "builderScript": "build_C47.mjs",
+  "lat": 20.67765,
+  "lon": -103.41655,
+  "catedralOffsetM": [
+    -7178.8,
+    0,
+    -103
+  ],
+  "yawDeg": 92,
+  "dimensionsM": {
+    "widthX": 122,
+    "heightY": 18.5,
+    "depthZ": 46
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Vallarta_Oriente_Root",
+    "Arterial_Camellon_Median",
+    "Raised_Banquetas_016m_Curbs",
+    "Wheelchair_Ramps_Driveway_Aprons",
+    "OffAsphalt_TreePits",
+    "MultiVolume_Commercial_Plazas",
+    "White_Waterproof_Azoteas",
+    "Rooftop_Skylights_Solar_HVAC"
+  ],
+  "stats": {
+    "bytes": 2285916,
+    "kb": 2232.34,
+    "vertices": 51888,
+    "triangles": 67052,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -61,
+      -0.0005,
+      -23.45
+    ],
+    "bboxMax": [
+      61,
+      17.64,
+      23.45
+    ]
+  }
+}

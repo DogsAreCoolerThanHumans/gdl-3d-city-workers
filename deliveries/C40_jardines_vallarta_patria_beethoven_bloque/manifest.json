@@ -1,0 +1,53 @@
+{
+  "id": "C40",
+  "title": "Jardines Vallarta Bloque Poniente Av. Patria y Beethoven",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C40_jardines_vallarta_patria_beethoven_bloque.glb",
+  "builderScript": "build_C40.mjs",
+  "lat": 20.67435,
+  "lon": -103.42145,
+  "catedralOffsetM": [
+    -7688.2,
+    0,
+    262.4
+  ],
+  "yawDeg": 102,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 16,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "JardinesVallarta_Beethoven_Root",
+    "Banquetas_016m_Beveled_Curbs",
+    "Tactile_Wheelchair_Ramps",
+    "StoneTrim_Driveway_Aprons",
+    "OffAsphalt_Jacaranda_TreePits",
+    "MultiVolume_Patria_Corner_Block",
+    "Terracotta_White_Azoteas",
+    "Rooftop_Solar_Skylights_HVAC"
+  ],
+  "stats": {
+    "bytes": 2252364,
+    "kb": 2199.57,
+    "vertices": 51640,
+    "triangles": 63120,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -36.5612,
+      -0.0005,
+      -25.4675
+    ],
+    "bboxMax": [
+      36.0446,
+      16.32,
+      25.2075
+    ]
+  }
+}

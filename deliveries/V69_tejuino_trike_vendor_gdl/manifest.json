@@ -1,0 +1,53 @@
+{
+  "id": "V69",
+  "title": "Traditional Tejuino & Nieve de Limon Cargo Tricycle",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V69_tejuino_trike_vendor_gdl.glb",
+  "builderScript": "build_V69.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.65,
+    "heightY": 2.32,
+    "depthZ": 2.85
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1302092,
+    "kb": 1271.57,
+    "vertices": 28131,
+    "triangles": 45810,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -0.78,
+      0,
+      -1.29
+    ],
+    "bboxMax": [
+      0.78,
+      2.28,
+      1.56
+    ]
+  }
+}

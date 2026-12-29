@@ -1,0 +1,53 @@
+{
+  "id": "V71",
+  "title": "Guadalajara Rapid Delivery Scooter with Thermal Box",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V71_delivery_moto_box_tapatio.glb",
+  "builderScript": "build_V71.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.85,
+    "heightY": 1.48,
+    "depthZ": 2.05
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1267780,
+    "kb": 1238.07,
+    "vertices": 27596,
+    "triangles": 43144,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -0.951,
+      -0.0007,
+      -0.98
+    ],
+    "bboxMax": [
+      0.951,
+      1.44,
+      0.864
+    ]
+  }
+}

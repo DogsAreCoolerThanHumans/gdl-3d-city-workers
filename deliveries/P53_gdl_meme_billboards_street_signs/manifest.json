@@ -1,0 +1,49 @@
+{
+  "id": "P53",
+  "title": "Guadalajara Street Signs, Oxxo/Torta Kiosks & Parody Billboards Pack",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "P53_gdl_meme_billboards_street_signs.glb",
+  "builderScript": "build_P53.mjs",
+  "lat": 20.68568,
+  "lon": -103.45409,
+  "catedralOffsetM": [
+    -11081.6,
+    0,
+    -992
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 32,
+    "heightY": 10.6,
+    "depthZ": 20
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb_modules",
+    "street_furniture_group",
+    "vegetation_planters",
+    "architectural_accents"
+  ],
+  "stats": {
+    "bytes": 1898384,
+    "kb": 1853.89,
+    "vertices": 42752,
+    "triangles": 58390,
+    "nodes": 5,
+    "meshes": 4,
+    "materials": 5,
+    "bboxMin": [
+      -17.6991,
+      0,
+      -10.1176
+    ],
+    "bboxMax": [
+      18.769,
+      10.5066,
+      10.0121
+    ]
+  }
+}

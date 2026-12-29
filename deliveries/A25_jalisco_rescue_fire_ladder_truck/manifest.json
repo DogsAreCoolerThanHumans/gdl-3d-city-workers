@@ -1,0 +1,53 @@
+{
+  "id": "A25",
+  "title": "Bomberos Guadalajara Articulated Aerial Ladder Fire Truck",
+  "category": "articulated",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "A25_jalisco_rescue_fire_ladder_truck.glb",
+  "builderScript": "build_A25.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.7,
+    "heightY": 5.4,
+    "depthZ": 10.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1419304,
+    "kb": 1386.04,
+    "vertices": 31594,
+    "triangles": 44424,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.325,
+      0.0004,
+      -4.7
+    ],
+    "bboxMax": [
+      1.325,
+      5.366,
+      5.35
+    ]
+  }
+}

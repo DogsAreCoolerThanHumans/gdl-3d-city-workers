@@ -1,0 +1,53 @@
+{
+  "id": "A24",
+  "title": "Noticiero Al Chile GDL Twin-Turbine Broadcast Helicopter (Rotor Pivots)",
+  "category": "articulated",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "A24_news_helicopter_al_chile_gdl.glb",
+  "builderScript": "build_A24.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 11.4,
+    "heightY": 3.45,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1245076,
+    "kb": 1215.89,
+    "vertices": 26644,
+    "triangles": 45084,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -4.5481,
+      0.0002,
+      -6.88
+    ],
+    "bboxMax": [
+      5.52,
+      3.39,
+      5.5431
+    ]
+  }
+}

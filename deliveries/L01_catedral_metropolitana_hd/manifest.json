@@ -1,0 +1,53 @@
+{
+  "id": "L01",
+  "title": "Catedral Metropolitana HD",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L01_catedral_metropolitana_hd.glb",
+  "builderScript": "build_L01.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 78,
+    "heightY": 66,
+    "depthZ": 54
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Catedral_Root",
+    "Plinth_Atrio_Steps",
+    "Nave_Walls_And_Buttresses",
+    "West_Facade_Three_Portals",
+    "Twin_Bell_Towers_Octagonal",
+    "Twin_Yellow_Azulejo_Spires",
+    "Central_Cupola_And_Lantern",
+    "Bronze_Crosses_And_Finials"
+  ],
+  "stats": {
+    "bytes": 2021728,
+    "kb": 1974.34,
+    "vertices": 48041,
+    "triangles": 45964,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -38,
+      0,
+      -26
+    ],
+    "bboxMax": [
+      38,
+      65.688,
+      26
+    ]
+  }
+}

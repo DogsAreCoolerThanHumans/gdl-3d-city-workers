@@ -1,0 +1,51 @@
+{
+  "id": "P54",
+  "title": "High-Detail Jacaranda, TabachÃ­n, Primavera & Ficus Street Canopy Pack",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P54_guadalajara_canopy_trees_jacaranda.glb",
+  "builderScript": "build_P54.mjs",
+  "lat": 20.68568,
+  "lon": -103.45409,
+  "catedralOffsetM": [
+    -11081.6,
+    0,
+    -992
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 32.16,
+    "heightY": 11.5,
+    "depthZ": 13.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "P54_Root",
+    "banqueta_curb_modules",
+    "street_furniture_group",
+    "vegetation_planters",
+    "architectural_accents"
+  ],
+  "stats": {
+    "bytes": 2154064,
+    "kb": 2103.58,
+    "vertices": 48965,
+    "triangles": 63260,
+    "nodes": 5,
+    "meshes": 4,
+    "materials": 6,
+    "bboxMin": [
+      -16.08,
+      0,
+      -6.6
+    ],
+    "bboxMax": [
+      16.08,
+      11.4976,
+      6.6
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "C12",
+  "title": "Av. México Corredor de Jacarandas y Glorietas",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C12_av_mexico_jacarandas_corridor.glb",
+  "builderScript": "build_C12.mjs",
+  "lat": 20.6805,
+  "lon": -103.3832,
+  "catedralOffsetM": [
+    -3711.6,
+    0,
+    -418.5
+  ],
+  "yawDeg": 82,
+  "dimensionsM": {
+    "widthX": 38,
+    "heightY": 16,
+    "depthZ": 180
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "AvMexico_Root",
+    "Boulevard_Paving_And_Crosswalks",
+    "Wide_Green_Park_Median",
+    "Jacaranda_Tunnel_Canopy",
+    "North_Bakery_And_Villa_Row",
+    "South_MidCentury_Facade_Row",
+    "Limestone_Median_Benches",
+    "Warm_Globe_Park_Lamps",
+    "Sidewalk_Dining_Decks"
+  ],
+  "stats": {
+    "bytes": 3412780,
+    "kb": 3332.79,
+    "vertices": 84101,
+    "triangles": 60378,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -19,
+      0,
+      -90
+    ],
+    "bboxMax": [
+      19,
+      15.92,
+      90
+    ]
+  }
+}

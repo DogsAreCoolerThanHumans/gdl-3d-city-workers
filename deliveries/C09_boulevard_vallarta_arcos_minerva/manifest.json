@@ -1,0 +1,54 @@
+{
+  "id": "C09",
+  "title": "Boulevard Vallarta Arcos–Minerva Monumental Corridor",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C09_boulevard_vallarta_arcos_minerva.glb",
+  "builderScript": "build_C09.mjs",
+  "lat": 20.67445,
+  "lon": -103.38615,
+  "catedralOffsetM": [
+    -4018.2,
+    0,
+    251.3
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 19,
+    "depthZ": 195
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "VallartaCorridor_Root",
+    "Six_Lane_Boulevard_Deck",
+    "Sculpted_Central_Median",
+    "North_Modernist_Hotel_Row",
+    "South_Commercial_Arcade_Row",
+    "Stone_Urns_And_Planters",
+    "Palm_And_Laurel_Avenue",
+    "Arterial_Light_Masts",
+    "Transit_Shelter_Bays"
+  ],
+  "stats": {
+    "bytes": 3547772,
+    "kb": 3464.62,
+    "vertices": 87559,
+    "triangles": 62296,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -21.91,
+      0,
+      -97.2
+    ],
+    "bboxMax": [
+      22.28,
+      18.845,
+      97.2
+    ]
+  }
+}

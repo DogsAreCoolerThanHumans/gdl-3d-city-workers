@@ -1,0 +1,54 @@
+{
+  "id": "L26",
+  "title": "Biblioteca Iberoamericana Octavio Paz",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L26_biblioteca_iberoamericana_octavio_paz.glb",
+  "builderScript": "build_L26.mjs",
+  "lat": 20.67586,
+  "lon": -103.34908,
+  "catedralOffsetM": [
+    -164.3,
+    0,
+    95.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 56,
+    "heightY": 28,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "BiblioOctavioPaz_Root",
+    "Plaza_Universidad_Steps",
+    "Plateresque_Baroque_Portal",
+    "Buttressed_Nave_Walls",
+    "Stepped_Espadana_Bell_Gable",
+    "Central_Ribbed_Vault_Roof",
+    "Side_Cloister_Arcade",
+    "Carved_Cornice_And_Finials",
+    "Wrought_Iron_Grilles_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 2612580,
+    "kb": 2551.35,
+    "vertices": 63662,
+    "triangles": 49248,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -27.8,
+      0,
+      -21.8
+    ],
+    "bboxMax": [
+      27.8,
+      27.65,
+      21.8
+    ]
+  }
+}

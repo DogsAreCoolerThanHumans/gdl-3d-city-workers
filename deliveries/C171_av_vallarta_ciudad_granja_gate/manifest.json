@@ -1,0 +1,63 @@
+{
+  "id": "C171",
+  "title": "Av. Vallarta Poniente & Ciudad Granja Gateway",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C171_av_vallarta_ciudad_granja_gate.glb",
+  "builderScript": "build_C171.mjs",
+  "lat": 20.6789,
+  "lon": -103.4495,
+  "catedralOffsetM": [
+    -10604.4,
+    0,
+    -241.4
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18.4,
+    "depthZ": 32
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "road_cobble_asphalt",
+    "banqueta_016m_curbs",
+    "entrance_main",
+    "facade_buildings_row",
+    "azotea_rooftops",
+    "tree_wells_jacaranda"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Ignacio L. Vallarta",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 5
+    }
+  ],
+  "stats": {
+    "bytes": 3224448,
+    "kb": 3148.88,
+    "vertices": 71695,
+    "triangles": 104416,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -35.9668,
+      0,
+      -20.0248
+    ],
+    "bboxMax": [
+      37.0028,
+      18.26,
+      18.2596
+    ]
+  }
+}

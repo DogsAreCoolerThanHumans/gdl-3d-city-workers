@@ -1,0 +1,65 @@
+{
+  "id": "I63",
+  "title": "Walkable Torta Ahogada Traditional Corner Fonda",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I63_interior_torta_ahogada_fonda.glb",
+  "builderScript": "build_I63.mjs",
+  "lat": 20.6746,
+  "lon": -103.3672,
+  "catedralOffsetM": [
+    -2048.1,
+    0,
+    234.7
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 26,
+    "heightY": 9.71,
+    "depthZ": 25.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Acceso Principal",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8,
+      "widthM": 2.8,
+      "heightM": 3.4,
+      "hollowDepthM": 6
+    }
+  ],
+  "parts": [
+    "I63_Root",
+    "primary_structure",
+    "entrance_main",
+    "walkable_floor_slab",
+    "architectural_canopy",
+    "interior_furniture_or_facade",
+    "warm_oled_lighting"
+  ],
+  "stats": {
+    "bytes": 3109872,
+    "kb": 3036.98,
+    "vertices": 69179,
+    "triangles": 100386,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -12.5,
+      0,
+      -12.5
+    ],
+    "bboxMax": [
+      13.5,
+      9.71,
+      13.4
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "C174",
+  "title": "Calzada de las Palmas & Jacaranda Mansions Block",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C174_calzada_las_palmas_granja.glb",
+  "builderScript": "build_C174.mjs",
+  "lat": 20.6878,
+  "lon": -103.4572,
+  "catedralOffsetM": [
+    -11405,
+    0,
+    -1226.7
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 15.8,
+    "depthZ": 32
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "road_cobble_asphalt",
+    "banqueta_016m_curbs",
+    "entrance_main",
+    "facade_buildings_row",
+    "azotea_rooftops",
+    "tree_wells_jacaranda"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calzada de las Palmas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 5
+    }
+  ],
+  "stats": {
+    "bytes": 3796060,
+    "kb": 3707.09,
+    "vertices": 85683,
+    "triangles": 115740,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -36.216,
+      0,
+      -20.5648
+    ],
+    "bboxMax": [
+      36.5843,
+      15.53,
+      17.3016
+    ]
+  }
+}

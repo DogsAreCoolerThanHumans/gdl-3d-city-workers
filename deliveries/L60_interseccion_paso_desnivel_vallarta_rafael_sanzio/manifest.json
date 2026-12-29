@@ -1,0 +1,52 @@
+{
+  "id": "L60",
+  "title": "Interseccion y Paso a Desnivel Av. Vallarta y Rafael Sanzio",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L60_interseccion_paso_desnivel_vallarta_rafael_sanzio.glb",
+  "builderScript": "build_L60.mjs",
+  "lat": 20.67875,
+  "lon": -103.43015,
+  "catedralOffsetM": [
+    -8592.7,
+    0,
+    -224.8
+  ],
+  "yawDeg": 92,
+  "dimensionsM": {
+    "widthX": 118,
+    "heightY": 11.5,
+    "depthZ": 52
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Vallarta_Sanzio_Interchange_Root",
+    "Corner_Sidewalks_016m_WheelchairRamps",
+    "Grounded_Abutment_Walls_Piers",
+    "Elevated_Bridge_Deck_Barriers",
+    "Camellon_Splitter_Islands",
+    "Overhead_Sign_Gantries_Signals",
+    "Warm_LED_Arterial_Luminaires"
+  ],
+  "stats": {
+    "bytes": 2054668,
+    "kb": 2006.51,
+    "vertices": 45946,
+    "triangles": 64940,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 5,
+    "bboxMin": [
+      -59.2616,
+      0,
+      -26.6013
+    ],
+    "bboxMax": [
+      59,
+      11.575,
+      27.0314
+    ]
+  }
+}

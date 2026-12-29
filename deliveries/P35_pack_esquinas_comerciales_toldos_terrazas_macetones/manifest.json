@@ -1,0 +1,52 @@
+{
+  "id": "P35",
+  "title": "Pack Esquinas Comerciales con Toldos Terrazas y Macetones Zapopan",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P35_pack_esquinas_comerciales_toldos_terrazas_macetones.glb",
+  "builderScript": "build_P35.mjs",
+  "lat": 20.67315,
+  "lon": -103.42195,
+  "catedralOffsetM": [
+    -7740.2,
+    0,
+    395.3
+  ],
+  "yawDeg": 16,
+  "dimensionsM": {
+    "widthX": 24,
+    "heightY": 4.6,
+    "depthZ": 16
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "EsquinasComerciales_Root",
+    "Raised_Terrace_Banquetas_016m",
+    "Wheelchair_Access_Curb_Ramps",
+    "Fabric_Storefront_Awnings",
+    "Concrete_Planter_Boxes_Agaves",
+    "Outdoor_Cafe_Tables_Chairs",
+    "Warm_StringLight_Poles_Menus"
+  ],
+  "stats": {
+    "bytes": 1366552,
+    "kb": 1334.52,
+    "vertices": 31631,
+    "triangles": 36132,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 6,
+    "bboxMin": [
+      -12,
+      0,
+      -8
+    ],
+    "bboxMax": [
+      12,
+      4.35,
+      8
+    ]
+  }
+}

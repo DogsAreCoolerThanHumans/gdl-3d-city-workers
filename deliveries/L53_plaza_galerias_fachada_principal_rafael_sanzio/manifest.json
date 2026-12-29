@@ -1,0 +1,53 @@
+{
+  "id": "L53",
+  "title": "Plaza Galerias Fachada Principal Av. Rafael Sanzio",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L53_plaza_galerias_fachada_principal_rafael_sanzio.glb",
+  "builderScript": "build_L53.mjs",
+  "lat": 20.67685,
+  "lon": -103.43165,
+  "catedralOffsetM": [
+    -8748.7,
+    0,
+    -14.4
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 116,
+    "heightY": 22,
+    "depthZ": 42
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "PlazaGalerias_Sanzio_Root",
+    "Pedestrian_Esplanade_016m_Curbs",
+    "Wheelchair_Ramps_And_DropOff",
+    "OffAsphalt_Palm_Planters",
+    "Monumental_Glazed_Entrance_Portal",
+    "MultiVolume_Anchor_Facade_Wings",
+    "Cantilevered_Steel_Canopy_Pylon",
+    "White_Waterproof_Roof_Skylights_HVAC"
+  ],
+  "stats": {
+    "bytes": 2166940,
+    "kb": 2116.15,
+    "vertices": 48615,
+    "triangles": 67178,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -59.4548,
+      0,
+      -24.5696
+    ],
+    "bboxMax": [
+      59.089,
+      22.29,
+      21
+    ]
+  }
+}

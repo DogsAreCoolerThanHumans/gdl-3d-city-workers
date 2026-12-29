@@ -1,0 +1,53 @@
+{
+  "id": "L55",
+  "title": "Plaza Galerias Puente Peatonal y Pasarela Elevada Rafael Sanzio",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L55_plaza_galerias_puente_peatonal_rafael_sanzio.glb",
+  "builderScript": "build_L55.mjs",
+  "lat": 20.67745,
+  "lon": -103.43095,
+  "catedralOffsetM": [
+    -8675.9,
+    0,
+    -80.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 54,
+    "heightY": 13.5,
+    "depthZ": 16
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "Galerias_Skybridge_Root",
+    "Sidewalk_Landings_016m_BeveledCurbs",
+    "Grounded_Concrete_Bridge_Piers",
+    "Glazed_Elevator_Cores_Twin",
+    "Accessible_Switchback_Wheelchair_Ramps",
+    "Arched_Steel_Truss_Bridge_Span",
+    "Glass_Balustrades_And_ShadeRibs",
+    "Warm_Amber_LED_Handrails"
+  ],
+  "stats": {
+    "bytes": 1884428,
+    "kb": 1840.26,
+    "vertices": 42124,
+    "triangles": 59068,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -29.8876,
+      0,
+      -11.4991
+    ],
+    "bboxMax": [
+      29.4894,
+      13.7303,
+      11.0448
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "L09",
+  "title": "Mercado San Juan de Dios",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L09_mercado_san_juan_de_dios.glb",
+  "builderScript": "build_L09.mjs",
+  "lat": 20.67542,
+  "lon": -103.34052,
+  "catedralOffsetM": [
+    725.7,
+    0,
+    143.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 88,
+    "heightY": 19,
+    "depthZ": 94
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "SanJuanDeDios_Root",
+    "Ground_Plinth_And_Ramps",
+    "Concrete_Arcade_And_Celosias",
+    "Undulating_Shell_Roof_Canopies",
+    "Upper_Terrace_Balustrades",
+    "Entrance_Portals_And_Sign_Fascia",
+    "Perimeter_Market_Awnings"
+  ],
+  "stats": {
+    "bytes": 1219328,
+    "kb": 1190.75,
+    "vertices": 29947,
+    "triangles": 20820,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 6,
+    "bboxMin": [
+      -44.1,
+      0,
+      -47
+    ],
+    "bboxMax": [
+      44,
+      18.895,
+      47
+    ]
+  }
+}

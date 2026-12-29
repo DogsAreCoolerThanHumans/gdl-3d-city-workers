@@ -1,0 +1,51 @@
+{
+  "id": "L16",
+  "title": "Glorieta Niños Héroes / Chapultepec Sur",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L16_glorieta_ninos_heroes_chapu.glb",
+  "builderScript": "build_L16.mjs",
+  "lat": 20.6669,
+  "lon": -103.3686,
+  "catedralOffsetM": [
+    -2193.7,
+    0,
+    1087.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 62,
+    "heightY": 42,
+    "depthZ": 62
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "NinosHeroes_Root",
+    "Roundabout_Curb_And_Lawn",
+    "Stepped_Stone_Podium",
+    "Tall_Fluted_Obelisk_Shaft",
+    "Bronze_Crest_And_Reliefs",
+    "Radial_Walkways_And_Bollards"
+  ],
+  "stats": {
+    "bytes": 667888,
+    "kb": 652.23,
+    "vertices": 15662,
+    "triangles": 15924,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 6,
+    "bboxMin": [
+      -30.8,
+      0,
+      -30.8
+    ],
+    "bboxMax": [
+      30.8,
+      42.27,
+      30.8
+    ]
+  }
+}

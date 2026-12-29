@@ -1,0 +1,54 @@
+{
+  "id": "V13",
+  "title": "Helicóptero Halcón Policía GDL/Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "V13_helicoptero_halcon_policia_gdl.glb",
+  "builderScript": "build_V13.mjs",
+  "lat": 20.6918,
+  "lon": -103.3522,
+  "catedralOffsetM": [
+    -488.6,
+    0,
+    -1669.6
+  ],
+  "yawDeg": 45,
+  "dimensionsM": {
+    "widthX": 11.4,
+    "heightY": 3.4,
+    "depthZ": 12.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "HalconHeli_Root",
+    "Landing_Skids_And_Struts",
+    "Streamlined_Fuselage_Shell",
+    "Panoramic_Cockpit_And_Seats",
+    "Main_Rotor_Mast_And_Blades",
+    "Tail_Boom_And_Fenestron",
+    "Nose_FLIR_Gimbal_Searchlight",
+    "Amber_Crimson_Beacon_Array",
+    "Side_Step_Bars_And_Antennas"
+  ],
+  "stats": {
+    "bytes": 734876,
+    "kb": 717.65,
+    "vertices": 16196,
+    "triangles": 22000,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -3.9616,
+      0.0008,
+      -6.87
+    ],
+    "bboxMax": [
+      3.9616,
+      3.38,
+      4.2116
+    ]
+  }
+}

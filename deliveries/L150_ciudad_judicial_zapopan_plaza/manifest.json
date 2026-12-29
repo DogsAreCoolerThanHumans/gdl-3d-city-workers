@@ -1,0 +1,65 @@
+{
+  "id": "L150",
+  "title": "Ciudad Judicial Federal & Estatal Zapopan Plaza",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L150_ciudad_judicial_zapopan_plaza.glb",
+  "builderScript": "build_L150.mjs",
+  "lat": 20.6894,
+  "lon": -103.4465,
+  "catedralOffsetM": [
+    -10292.5,
+    0,
+    -1403.9
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 86.28,
+    "heightY": 27.65,
+    "depthZ": 65.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L150_Root",
+    "primary_structure",
+    "entrance_main",
+    "walkable_floor_slab",
+    "architectural_canopy",
+    "interior_furniture_or_facade",
+    "warm_oled_lighting"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Acceso Principal",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8,
+      "widthM": 2.8,
+      "heightM": 3.4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 2813940,
+    "kb": 2747.99,
+    "vertices": 61118,
+    "triangles": 99688,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -43.1393,
+      0,
+      -36.1
+    ],
+    "bboxMax": [
+      43.144,
+      27.65,
+      29
+    ]
+  }
+}

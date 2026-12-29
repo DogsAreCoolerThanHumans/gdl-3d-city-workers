@@ -1,0 +1,54 @@
+{
+  "id": "L25",
+  "title": "Paraninfo Enrique Díaz de León UdeG (MUSA)",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L25_paraninfo_udeg_musa.glb",
+  "builderScript": "build_L25.mjs",
+  "lat": 20.67548,
+  "lon": -103.35962,
+  "catedralOffsetM": [
+    -1260.1,
+    0,
+    137.3
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 78,
+    "heightY": 26,
+    "depthZ": 56
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "ParaninfoMusa_Root",
+    "Forecourt_Plinth_And_Steps",
+    "Semicircular_Corner_Rotunda",
+    "Ribbed_Cupola_And_Lantern",
+    "North_Gallery_Arcade_Wing",
+    "South_Gallery_Arcade_Wing",
+    "Paired_Ionic_Pilasters",
+    "Roof_Balustrade_And_Crest",
+    "Bronze_Entry_Doors_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 2254412,
+    "kb": 2201.57,
+    "vertices": 53381,
+    "triangles": 52868,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -39,
+      0,
+      -28.9538
+    ],
+    "bboxMax": [
+      39,
+      26.8,
+      29.8681
+    ]
+  }
+}

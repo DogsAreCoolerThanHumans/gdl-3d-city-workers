@@ -1,0 +1,52 @@
+{
+  "id": "P36",
+  "title": "Pack Mobiliario y Drenaje Pluvial Urbano Rejillas Registros y Paradas",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P36_pack_mobiliario_drenaje_pluvial_rejillas_paradas.glb",
+  "builderScript": "build_P36.mjs",
+  "lat": 20.67495,
+  "lon": -103.42215,
+  "catedralOffsetM": [
+    -7761,
+    0,
+    196
+  ],
+  "yawDeg": 16,
+  "dimensionsM": {
+    "widthX": 24,
+    "heightY": 3.8,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "DrenajeMobiliario_Root",
+    "Banqueta_016m_Gutter_Segments",
+    "CastIron_StormDrain_CurbInlets",
+    "Utility_Sidewalk_Inspection_Lids",
+    "Modern_Glass_Transit_Shelter",
+    "DualStream_Recycling_Bins",
+    "Tactile_Ramps_And_Bollards"
+  ],
+  "stats": {
+    "bytes": 1542560,
+    "kb": 1506.41,
+    "vertices": 37105,
+    "triangles": 32210,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 6,
+    "bboxMin": [
+      -12,
+      0,
+      -7
+    ],
+    "bboxMax": [
+      12,
+      3.6046,
+      7
+    ]
+  }
+}

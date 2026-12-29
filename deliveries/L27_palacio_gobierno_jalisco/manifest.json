@@ -1,0 +1,54 @@
+{
+  "id": "L27",
+  "title": "Palacio de Gobierno de Jalisco Barroco",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L27_palacio_gobierno_jalisco.glb",
+  "builderScript": "build_L27.mjs",
+  "lat": 20.6761,
+  "lon": -103.34632,
+  "catedralOffsetM": [
+    122.7,
+    0,
+    68.6
+  ],
+  "yawDeg": 270,
+  "dimensionsM": {
+    "widthX": 74,
+    "heightY": 24,
+    "depthZ": 62
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "PalacioGobierno_Root",
+    "Cantera_Sidewalk_Plinth",
+    "Rusticated_Ground_Arcade",
+    "Monumental_Baroque_Central_Portal",
+    "Clock_Pediment_And_Crest",
+    "Mixtilinear_Balcony_Gables",
+    "Corner_Garitones_Turrets",
+    "Interior_Courtyard_Parapet",
+    "Carved_Gargoyles_And_Lanterns"
+  ],
+  "stats": {
+    "bytes": 2574504,
+    "kb": 2514.16,
+    "vertices": 63560,
+    "triangles": 44988,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -37,
+      0,
+      -31
+    ],
+    "bboxMax": [
+      37,
+      24,
+      31
+    ]
+  }
+}

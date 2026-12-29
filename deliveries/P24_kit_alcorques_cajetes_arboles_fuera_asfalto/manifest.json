@@ -1,0 +1,52 @@
+{
+  "id": "P24",
+  "title": "Kit Alcorques y Cajetes de Arboles Fuera del Asfalto Zapopan",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P24_kit_alcorques_cajetes_arboles_fuera_asfalto.glb",
+  "builderScript": "build_P24.mjs",
+  "lat": 20.67455,
+  "lon": -103.42375,
+  "catedralOffsetM": [
+    -7927.3,
+    0,
+    240.3
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 26,
+    "heightY": 9.5,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "AlcorquesOffAsphalt_Root",
+    "Sidewalk_016m_Hosting_Slabs",
+    "Brick_Concrete_TreePit_Rims",
+    "CastIron_Tree_Grates",
+    "Mulch_And_RootGuard_Beds",
+    "Sculpted_Jacaranda_Trees",
+    "Sculpted_Ficus_Tabachin_Trees"
+  ],
+  "stats": {
+    "bytes": 1239640,
+    "kb": 1210.59,
+    "vertices": 27768,
+    "triangles": 38904,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 4,
+    "bboxMin": [
+      -14.7232,
+      0,
+      -8.8178
+    ],
+    "bboxMax": [
+      13.8413,
+      11.4473,
+      9.4286
+    ]
+  }
+}

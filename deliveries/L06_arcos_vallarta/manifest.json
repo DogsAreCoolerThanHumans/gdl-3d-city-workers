@@ -1,0 +1,52 @@
+{
+  "id": "L06",
+  "title": "Arcos Vallarta",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L06_arcos_vallarta.glb",
+  "builderScript": "build_L06.mjs",
+  "lat": 20.67448,
+  "lon": -103.3849,
+  "catedralOffsetM": [
+    -3888.3,
+    0,
+    248
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 26,
+    "heightY": 15,
+    "depthZ": 9.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Arcos_Root",
+    "Stone_Base_Piers_And_Bollards",
+    "Twin_Vaulted_Main_Arches",
+    "Upper_Seven_Arch_Gallery_Loggia",
+    "Cornice_And_Tile_Frieze_Band",
+    "Central_Crest_And_Finials",
+    "Pedestrian_Side_Portals_And_Grilles"
+  ],
+  "stats": {
+    "bytes": 900064,
+    "kb": 878.97,
+    "vertices": 22336,
+    "triangles": 14308,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 5,
+    "bboxMin": [
+      -13.21,
+      0,
+      -5.0843
+    ],
+    "bboxMax": [
+      13.21,
+      17.63,
+      5.0843
+    ]
+  }
+}

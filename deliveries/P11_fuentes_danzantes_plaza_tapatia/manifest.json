@@ -1,0 +1,51 @@
+{
+  "id": "P11",
+  "title": "Fuentes Danzantes e Hito Plaza Tapatía",
+  "category": "prop_pbr",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "P11_fuentes_danzantes_plaza_tapatia.glb",
+  "builderScript": "build_P11.mjs",
+  "lat": 20.677,
+  "lon": -103.3422,
+  "catedralOffsetM": [
+    551,
+    0,
+    -31
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 14,
+    "heightY": 5.2,
+    "depthZ": 10
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "PlazaTapatia_Root",
+    "Inlaid_Cantera_Nozzle_Deck",
+    "Bronze_Nozzle_Array",
+    "Sculpted_Jet_Plumes",
+    "Curved_Seating_Wall",
+    "Heritage_Plaque_Pylon"
+  ],
+  "stats": {
+    "bytes": 658932,
+    "kb": 643.49,
+    "vertices": 15670,
+    "triangles": 13976,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 6,
+    "bboxMin": [
+      -6.9,
+      0,
+      -4.9
+    ],
+    "bboxMax": [
+      6.9,
+      5.14,
+      4.9
+    ]
+  }
+}

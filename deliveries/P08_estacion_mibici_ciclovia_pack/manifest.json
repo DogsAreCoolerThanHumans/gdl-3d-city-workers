@@ -1,0 +1,51 @@
+{
+  "id": "P08",
+  "title": "Estación MiBici con 12 Bicicletas Urbanas",
+  "category": "prop_pbr",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "P08_estacion_mibici_ciclovia_pack.glb",
+  "builderScript": "build_P08.mjs",
+  "lat": 20.6752,
+  "lon": -103.3685,
+  "catedralOffsetM": [
+    -2183.3,
+    0,
+    168.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 12.6,
+    "heightY": 2.25,
+    "depthZ": 2.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "MiBici_Root",
+    "Modular_Dock_Base_Rail",
+    "Payment_Kiosk_Totem",
+    "Locking_Dock_Posts_12x",
+    "Urban_Orange_Bikes_Cluster",
+    "Station_Route_Sign"
+  ],
+  "stats": {
+    "bytes": 424864,
+    "kb": 414.91,
+    "vertices": 9634,
+    "triangles": 10536,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 5,
+    "bboxMin": [
+      -6.2,
+      0,
+      -1.01
+    ],
+    "bboxMax": [
+      6.22,
+      2.21,
+      1.2
+    ]
+  }
+}

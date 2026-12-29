@@ -1,0 +1,54 @@
+{
+  "id": "L45",
+  "title": "Basílica de Zapopan Explanada y Andador 20 de Noviembre",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L45_basilica_zapopan_explanada.glb",
+  "builderScript": "build_L45.mjs",
+  "lat": 20.72085,
+  "lon": -103.3902,
+  "catedralOffsetM": [
+    -4439.3,
+    0,
+    -4885.9
+  ],
+  "yawDeg": 135,
+  "dimensionsM": {
+    "widthX": 96,
+    "heightY": 14,
+    "depthZ": 118
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "ZapopanExplanada_Root",
+    "Geometric_Cantera_Esplanade",
+    "Dancing_Jet_Fountain_Court",
+    "Tiered_Stone_Amphitheater",
+    "North_Portales_Arcade_Wing",
+    "South_Portales_Arcade_Wing",
+    "Bronze_Monument_Pedestals",
+    "Laurel_Parterre_Planters",
+    "Colonial_Festive_Lamp_Row"
+  ],
+  "stats": {
+    "bytes": 2179680,
+    "kb": 2128.59,
+    "vertices": 52060,
+    "triangles": 48452,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -48.3,
+      0,
+      -59
+    ],
+    "bboxMax": [
+      48.3,
+      13.249,
+      61.7255
+    ]
+  }
+}

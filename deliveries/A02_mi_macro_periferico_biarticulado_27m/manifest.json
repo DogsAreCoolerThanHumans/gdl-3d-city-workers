@@ -1,0 +1,54 @@
+{
+  "id": "A02",
+  "title": "Mi Macro Periférico Bi-Articulado 27m",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "A02_mi_macro_periferico_biarticulado_27m.glb",
+  "builderScript": "build_A02.mjs",
+  "lat": 20.7285,
+  "lon": -103.3852,
+  "catedralOffsetM": [
+    -3919.5,
+    0,
+    -5732.8
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 2.6,
+    "heightY": 3.45,
+    "depthZ": 27
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "MiMacroBiArtic_Root",
+    "Front_Lead_Coach_And_Nose",
+    "Center_Articulated_Coach",
+    "Rear_Trailing_Coach",
+    "Twin_Pleated_Accordion_Joints",
+    "Four_Axle_Wheel_Assemblies",
+    "Full_Length_Roof_HVAC_Shroud",
+    "Elevated_Sliding_Doors_And_Glass",
+    "Warm_LED_Destination_Board"
+  ],
+  "stats": {
+    "bytes": 1094364,
+    "kb": 1068.71,
+    "vertices": 25292,
+    "triangles": 27218,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -1.555,
+      0,
+      -13.61
+    ],
+    "bboxMax": [
+      1.555,
+      3.44,
+      13.64
+    ]
+  }
+}

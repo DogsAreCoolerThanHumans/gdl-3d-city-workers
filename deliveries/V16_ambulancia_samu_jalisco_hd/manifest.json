@@ -1,0 +1,54 @@
+{
+  "id": "V16",
+  "title": "Ambulancia SAMU Jalisco HD",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "V16_ambulancia_samu_jalisco_hd.glb",
+  "builderScript": "build_V16.mjs",
+  "lat": 20.6876,
+  "lon": -103.3435,
+  "catedralOffsetM": [
+    415.9,
+    0,
+    -1204.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.35,
+    "heightY": 2.85,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "AmbulanciaSAMU_Root",
+    "Chassis_Frame_And_Wheels",
+    "Forward_Van_Cab_And_Hood",
+    "Modular_Patient_Care_Box",
+    "Exterior_Medical_Cabinets",
+    "Rear_Double_Doors_And_Step",
+    "Rooftop_HVAC_And_Antennas",
+    "Amber_Crimson_Strobe_Bar",
+    "Mirrors_Bumpers_And_Headlamps"
+  ],
+  "stats": {
+    "bytes": 900316,
+    "kb": 879.21,
+    "vertices": 20741,
+    "triangles": 21200,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -1.29,
+      0.0023,
+      -3.4
+    ],
+    "bboxMax": [
+      1.29,
+      3.2,
+      3.2
+    ]
+  }
+}

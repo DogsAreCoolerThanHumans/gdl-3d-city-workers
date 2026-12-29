@@ -1,0 +1,54 @@
+{
+  "id": "V28",
+  "title": "Patrulla Policia de Guadalajara Sedan Interceptor",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V28_patrulla_policia_de_guadalajara_sedan_intercep.glb",
+  "builderScript": "build_V28.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.92,
+    "heightY": 1.56,
+    "depthZ": 4.95
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V28_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 832200,
+    "kb": 812.7,
+    "vertices": 18394,
+    "triangles": 25244,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.035,
+      0,
+      -2.46
+    ],
+    "bboxMax": [
+      1.035,
+      1.88,
+      2.524
+    ]
+  }
+}

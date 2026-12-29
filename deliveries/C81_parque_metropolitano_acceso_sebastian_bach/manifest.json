@@ -1,0 +1,54 @@
+{
+  "id": "C81",
+  "title": "Parque Metropolitano Acceso Sebastian Bach",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C81_parque_metropolitano_acceso_sebastian_bach.glb",
+  "builderScript": "build_C81.mjs",
+  "lat": 20.6705,
+  "lon": -103.4378,
+  "catedralOffsetM": [
+    -9388,
+    0,
+    688.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C81_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3215732,
+    "kb": 3140.36,
+    "vertices": 74428,
+    "triangles": 86070,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      15.077,
+      46
+    ]
+  }
+}

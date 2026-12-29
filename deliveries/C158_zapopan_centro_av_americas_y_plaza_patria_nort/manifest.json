@@ -1,0 +1,54 @@
+{
+  "id": "C158",
+  "title": "Zapopan Centro Av Americas y Plaza Patria Norte",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C158_zapopan_centro_av_americas_y_plaza_patria_nort.glb",
+  "builderScript": "build_C158.mjs",
+  "lat": 20.7124,
+  "lon": -103.3792,
+  "catedralOffsetM": [
+    -3295.7,
+    0,
+    -3950.3
+  ],
+  "yawDeg": 18,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C158_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 2492848,
+    "kb": 2434.42,
+    "vertices": 56508,
+    "triangles": 73118,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.51,
+      46
+    ]
+  }
+}

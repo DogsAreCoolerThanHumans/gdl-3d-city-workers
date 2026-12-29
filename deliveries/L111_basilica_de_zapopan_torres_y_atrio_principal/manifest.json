@@ -1,0 +1,53 @@
+{
+  "id": "L111",
+  "title": "Basilica de Zapopan Torres y Atrio Principal",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L111_basilica_de_zapopan_torres_y_atrio_principal.glb",
+  "builderScript": "build_L111.mjs",
+  "lat": 20.7212,
+  "lon": -103.3916,
+  "catedralOffsetM": [
+    -4584.9,
+    0,
+    -4924.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 56,
+    "heightY": 42,
+    "depthZ": 62
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L111_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 1885448,
+    "kb": 1841.26,
+    "vertices": 42598,
+    "triangles": 56812,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -29.0748,
+      0,
+      -33.5952
+    ],
+    "bboxMax": [
+      28.9181,
+      42,
+      31
+    ]
+  }
+}

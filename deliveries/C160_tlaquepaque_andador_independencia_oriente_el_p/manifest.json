@@ -1,0 +1,54 @@
+{
+  "id": "C160",
+  "title": "Tlaquepaque Andador Independencia Oriente El Parian",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C160_tlaquepaque_andador_independencia_oriente_el_p.glb",
+  "builderScript": "build_C160.mjs",
+  "lat": 20.6394,
+  "lon": -103.3112,
+  "catedralOffsetM": [
+    3773.9,
+    0,
+    4131.9
+  ],
+  "yawDeg": 88,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C160_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3698384,
+    "kb": 3611.7,
+    "vertices": 87524,
+    "triangles": 88214,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      13.869,
+      46
+    ]
+  }
+}

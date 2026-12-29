@@ -1,0 +1,53 @@
+{
+  "id": "L125",
+  "title": "El Parian de Tlaquepaque Kiosco y Portales",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L125_el_parian_de_tlaquepaque_kiosco_y_portales.glb",
+  "builderScript": "build_L125.mjs",
+  "lat": 20.6396,
+  "lon": -103.3114,
+  "catedralOffsetM": [
+    3753.1,
+    0,
+    4109.7
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 16,
+    "depthZ": 68
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L125_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2527188,
+    "kb": 2467.96,
+    "vertices": 61332,
+    "triangles": 51472,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -34
+    ],
+    "bboxMax": [
+      34,
+      16,
+      34
+    ]
+  }
+}

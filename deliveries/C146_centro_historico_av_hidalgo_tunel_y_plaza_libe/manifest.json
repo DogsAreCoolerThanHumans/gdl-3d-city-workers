@@ -1,0 +1,54 @@
+{
+  "id": "C146",
+  "title": "Centro Historico Av Hidalgo Tunel y Plaza Liberacion",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C146_centro_historico_av_hidalgo_tunel_y_plaza_libe.glb",
+  "builderScript": "build_C146.mjs",
+  "lat": 20.6768,
+  "lon": -103.3442,
+  "catedralOffsetM": [
+    343.1,
+    0,
+    -8.9
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C146_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3554776,
+    "kb": 3471.46,
+    "vertices": 83606,
+    "triangles": 87788,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      16.077,
+      46
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V46",
+  "title": "Camioneta SUV Blindada Escolta Ejecutiva",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V46_camioneta_suv_blindada_escolta_ejecutiva.glb",
+  "builderScript": "build_V46.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.08,
+    "heightY": 1.94,
+    "depthZ": 5.42
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V46_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 875752,
+    "kb": 855.23,
+    "vertices": 19403,
+    "triangles": 26448,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.16,
+      0,
+      -2.72
+    ],
+    "bboxMax": [
+      1.16,
+      2.4,
+      2.768
+    ]
+  }
+}

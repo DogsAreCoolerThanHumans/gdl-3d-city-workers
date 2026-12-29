@@ -1,0 +1,53 @@
+{
+  "id": "L80",
+  "title": "Puente Atirantado Matute Remus Pilona Oeste",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L80_puente_atirantado_matute_remus_pilona_oeste.glb",
+  "builderScript": "build_L80.mjs",
+  "lat": 20.6649,
+  "lon": -103.3892,
+  "catedralOffsetM": [
+    -4335.3,
+    0,
+    1308.7
+  ],
+  "yawDeg": 88,
+  "dimensionsM": {
+    "widthX": 52,
+    "heightY": 42,
+    "depthZ": 34
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L80_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 1546372,
+    "kb": 1510.13,
+    "vertices": 34724,
+    "triangles": 47104,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -26.0761,
+      0,
+      -18.384
+    ],
+    "bboxMax": [
+      26,
+      42.75,
+      18.7919
+    ]
+  }
+}

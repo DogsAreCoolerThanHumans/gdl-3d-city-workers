@@ -1,0 +1,54 @@
+{
+  "id": "C119",
+  "title": "Colonia Americana Calle Lopez Cotilla Oriente",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C119_colonia_americana_calle_lopez_cotilla_oriente.glb",
+  "builderScript": "build_C119.mjs",
+  "lat": 20.6738,
+  "lon": -103.3642,
+  "catedralOffsetM": [
+    -1736.2,
+    0,
+    323.3
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C119_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3592080,
+    "kb": 3507.89,
+    "vertices": 84702,
+    "triangles": 87432,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      16.619,
+      46
+    ]
+  }
+}

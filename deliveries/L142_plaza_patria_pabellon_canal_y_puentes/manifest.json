@@ -1,0 +1,53 @@
+{
+  "id": "L142",
+  "title": "Plaza Patria Pabellon Canal y Puentes",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L142_plaza_patria_pabellon_canal_y_puentes.glb",
+  "builderScript": "build_L142.mjs",
+  "lat": 20.7118,
+  "lon": -103.3788,
+  "catedralOffsetM": [
+    -3254.1,
+    0,
+    -3883.9
+  ],
+  "yawDeg": 18,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 20,
+    "depthZ": 52
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L142_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2506648,
+    "kb": 2447.9,
+    "vertices": 55599,
+    "triangles": 82316,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -34,
+      0,
+      -27.8963
+    ],
+    "bboxMax": [
+      34,
+      19.76,
+      27.683
+    ]
+  }
+}

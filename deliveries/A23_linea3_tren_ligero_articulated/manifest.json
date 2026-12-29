@@ -1,0 +1,55 @@
+{
+  "id": "A23",
+  "title": "SITEUR LÃ­nea 3 Elevated Light-Rail Articulated Trainset",
+  "category": "articulated",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "A23_linea3_tren_ligero_articulated.glb",
+  "builderScript": "build_A23.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.77,
+    "heightY": 4.76,
+    "depthZ": 31.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "A23_Root",
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1988636,
+    "kb": 1942.03,
+    "vertices": 44099,
+    "triangles": 64132,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.3849,
+      0,
+      -15.7
+    ],
+    "bboxMax": [
+      1.3849,
+      4.7614,
+      15.7
+    ]
+  }
+}

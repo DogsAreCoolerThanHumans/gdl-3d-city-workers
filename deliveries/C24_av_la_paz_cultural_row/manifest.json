@@ -1,0 +1,54 @@
+{
+  "id": "C24",
+  "title": "Av. La Paz Corredor Cultural, Casonas y Cafés",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C24_av_la_paz_cultural_row.glb",
+  "builderScript": "build_C24.mjs",
+  "lat": 20.67285,
+  "lon": -103.3624,
+  "catedralOffsetM": [
+    -1549.1,
+    0,
+    428.5
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 36,
+    "heightY": 16.5,
+    "depthZ": 175
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "AvLaPaz_Root",
+    "Boulevard_And_Ciclovia_Deck",
+    "North_Restored_Casona_Row",
+    "South_Coffee_Terrace_Row",
+    "Shaded_Patio_Pergolas",
+    "Wrought_Iron_Balconies",
+    "Tabachin_And_Ficus_Allee",
+    "MiBici_And_Planter_Islands",
+    "Warm_Brass_Street_Lamps"
+  ],
+  "stats": {
+    "bytes": 2793252,
+    "kb": 2727.79,
+    "vertices": 68384,
+    "triangles": 52506,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -18.62,
+      0,
+      -87
+    ],
+    "bboxMax": [
+      18.58,
+      16.749,
+      88.1286
+    ]
+  }
+}

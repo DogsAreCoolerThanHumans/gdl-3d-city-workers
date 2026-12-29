@@ -1,0 +1,65 @@
+{
+  "id": "C167",
+  "title": "Calzada de los ParaÃ­sos Cobblestone Blvd South",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C167_calzada_paraisos_cobblestone_s.glb",
+  "builderScript": "build_C167.mjs",
+  "lat": 20.6838,
+  "lon": -103.4552,
+  "catedralOffsetM": [
+    -11197,
+    0,
+    -783.9
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 56.65,
+    "heightY": 19,
+    "depthZ": 36.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calzada de los ParaÃ­sos",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 5
+    }
+  ],
+  "parts": [
+    "C167_Root",
+    "road_cobble_asphalt",
+    "banqueta_016m_curbs",
+    "entrance_main",
+    "facade_buildings_row",
+    "azotea_rooftops",
+    "tree_wells_jacaranda"
+  ],
+  "stats": {
+    "bytes": 3442452,
+    "kb": 3361.77,
+    "vertices": 76645,
+    "triangles": 110128,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 8,
+    "bboxMin": [
+      -28.3046,
+      0,
+      -14.2
+    ],
+    "bboxMax": [
+      28.3501,
+      19,
+      22.7
+    ]
+  }
+}

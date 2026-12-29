@@ -1,0 +1,67 @@
+{
+  "id": "I58",
+  "title": "Estacion Mi Macro Calzada San Juan de Dios",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I58_estacion_mi_macro_calzada_san_juan_de_dios.glb",
+  "builderScript": "build_I58.mjs",
+  "lat": 20.6754,
+  "lon": -103.3404,
+  "catedralOffsetM": [
+    738.2,
+    0,
+    146.1
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "I58_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calzada Independencia",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 14,
+      "widthM": 6.4,
+      "heightM": 4.8,
+      "hollowDepthM": 12
+    }
+  ],
+  "stats": {
+    "bytes": 2299380,
+    "kb": 2245.49,
+    "vertices": 53857,
+    "triangles": 54292,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 9,
+    "bboxMin": [
+      -22,
+      0,
+      -20.0016
+    ],
+    "bboxMax": [
+      22,
+      13.93,
+      19.827
+    ]
+  }
+}

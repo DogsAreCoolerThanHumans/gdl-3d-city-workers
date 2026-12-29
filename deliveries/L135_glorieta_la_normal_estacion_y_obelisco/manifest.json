@@ -1,0 +1,67 @@
+{
+  "id": "L135",
+  "title": "Glorieta La Normal Estacion y Obelisco",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L135_glorieta_la_normal_estacion_y_obelisco.glb",
+  "builderScript": "build_L135.mjs",
+  "lat": 20.6952,
+  "lon": -103.3514,
+  "catedralOffsetM": [
+    -405.5,
+    0,
+    -2046
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 22,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L135_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. de los Maestros",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 15,
+      "widthM": 5.4,
+      "heightM": 4.4,
+      "hollowDepthM": 7.4
+    }
+  ],
+  "stats": {
+    "bytes": 2066756,
+    "kb": 2018.32,
+    "vertices": 48119,
+    "triangles": 51280,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -24,
+      0,
+      -24
+    ],
+    "bboxMax": [
+      24,
+      22,
+      24
+    ]
+  }
+}

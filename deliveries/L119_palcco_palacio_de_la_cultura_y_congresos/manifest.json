@@ -1,0 +1,67 @@
+{
+  "id": "L119",
+  "title": "PALCCO Palacio de la Cultura y Congresos",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L119_palcco_palacio_de_la_cultura_y_congresos.glb",
+  "builderScript": "build_L119.mjs",
+  "lat": 20.7332,
+  "lon": -103.4282,
+  "catedralOffsetM": [
+    -8390,
+    0,
+    -6253.2
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 78,
+    "heightY": 24,
+    "depthZ": 54
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L119_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Central Guillermo Gonzalez Camarena",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 12.5,
+      "widthM": 5.7,
+      "heightM": 4.6,
+      "hollowDepthM": 7.5
+    }
+  ],
+  "stats": {
+    "bytes": 3541392,
+    "kb": 3458.39,
+    "vertices": 81760,
+    "triangles": 93876,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -41.0592,
+      0,
+      -28.0583
+    ],
+    "bboxMax": [
+      41.1118,
+      24,
+      27
+    ]
+  }
+}

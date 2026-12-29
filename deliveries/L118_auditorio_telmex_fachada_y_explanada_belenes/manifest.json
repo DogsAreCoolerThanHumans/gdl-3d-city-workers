@@ -1,0 +1,67 @@
+{
+  "id": "L118",
+  "title": "Auditorio Telmex Fachada y Explanada Belenes",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L118_auditorio_telmex_fachada_y_explanada_belenes.glb",
+  "builderScript": "build_L118.mjs",
+  "lat": 20.7364,
+  "lon": -103.3804,
+  "catedralOffsetM": [
+    -3420.4,
+    0,
+    -6607.5
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 74,
+    "heightY": 26,
+    "depthZ": 62
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L118_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Periferico Norte Belenes",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 13,
+      "widthM": 5.9,
+      "heightM": 5,
+      "hollowDepthM": 8.8
+    }
+  ],
+  "stats": {
+    "bytes": 3043168,
+    "kb": 2971.84,
+    "vertices": 70270,
+    "triangles": 80764,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -37,
+      0,
+      -31
+    ],
+    "bboxMax": [
+      37,
+      25.66,
+      31
+    ]
+  }
+}

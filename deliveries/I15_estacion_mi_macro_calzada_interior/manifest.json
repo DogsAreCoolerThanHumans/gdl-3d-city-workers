@@ -1,0 +1,54 @@
+{
+  "id": "I15",
+  "title": "Estación Mi Macro Calzada Interior y Pasarelas",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I15_estacion_mi_macro_calzada_interior.glb",
+  "builderScript": "build_I15.mjs",
+  "lat": 20.67565,
+  "lon": -103.34135,
+  "catedralOffsetM": [
+    639.4,
+    0,
+    118.5
+  ],
+  "yawDeg": 5,
+  "dimensionsM": {
+    "widthX": 14,
+    "heightY": 8,
+    "depthZ": 58
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "MiMacroInterior_Root",
+    "Raised_Tactile_Platform_Deck",
+    "Crimson_Arched_Steel_Ribs",
+    "Perforated_Canopy_Louvres",
+    "Automated_Sliding_Platform_Doors",
+    "Entry_Turnstiles_And_Booth",
+    "Accessible_Pedestrian_Ramp",
+    "Backlit_Route_Map_Totems",
+    "Warm_Canopy_Light_Fixtures"
+  ],
+  "stats": {
+    "bytes": 2025852,
+    "kb": 1978.37,
+    "vertices": 48570,
+    "triangles": 42728,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -7,
+      0,
+      -29
+    ],
+    "bboxMax": [
+      7,
+      7.9679,
+      29
+    ]
+  }
+}

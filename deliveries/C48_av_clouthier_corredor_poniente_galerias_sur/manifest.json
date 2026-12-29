@@ -1,0 +1,53 @@
+{
+  "id": "C48",
+  "title": "Av. Manuel J. Clouthier Corredor Poniente Galerias Sur",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C48_av_clouthier_corredor_poniente_galerias_sur.glb",
+  "builderScript": "build_C48.mjs",
+  "lat": 20.67165,
+  "lon": -103.43425,
+  "catedralOffsetM": [
+    -9019,
+    0,
+    561.3
+  ],
+  "yawDeg": 18,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 17,
+    "depthZ": 118
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "Clouthier_GaleriasSur_Root",
+    "Central_Camellon_Median",
+    "Raised_Banquetas_016m_Beveled",
+    "Wheelchair_Corner_Ramps_Aprons",
+    "OffAsphalt_Sidewalk_TreePits",
+    "MultiVolume_Storefront_Blocks",
+    "Waterproof_Azoteas_Parapets",
+    "Rooftop_HVAC_Solar_Skylights"
+  ],
+  "stats": {
+    "bytes": 2216864,
+    "kb": 2164.91,
+    "vertices": 50160,
+    "triangles": 65916,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -24,
+      -0.0005,
+      -59
+    ],
+    "bboxMax": [
+      24,
+      16.46,
+      59
+    ]
+  }
+}

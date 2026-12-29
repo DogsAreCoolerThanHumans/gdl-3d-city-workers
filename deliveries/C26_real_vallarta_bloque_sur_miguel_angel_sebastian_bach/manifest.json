@@ -1,0 +1,53 @@
+{
+  "id": "C26",
+  "title": "Real Vallarta Bloque Sur Av. Miguel Angel y Sebastian Bach",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C26_real_vallarta_bloque_sur_miguel_angel_sebastian_bach.glb",
+  "builderScript": "build_C26.mjs",
+  "lat": 20.67288,
+  "lon": -103.42542,
+  "catedralOffsetM": [
+    -8101,
+    0,
+    425.1
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 14,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "RealVallarta_Sur_Root",
+    "Sidewalk_Banqueta_016m_Curbs",
+    "Chamfered_Wheelchair_Corner_Ramps",
+    "Driveway_Aprons_And_Drains",
+    "OffAsphalt_Ficus_TreePits",
+    "MultiVolume_Corner_Storefronts",
+    "Azoteas_Terracotta_Waterproof_Roofs",
+    "Rooftop_Skylights_And_HVAC"
+  ],
+  "stats": {
+    "bytes": 2200080,
+    "kb": 2148.52,
+    "vertices": 49962,
+    "triangles": 64310,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -37.6407,
+      -0.0005,
+      -25.1334
+    ],
+    "bboxMax": [
+      36.6966,
+      14.56,
+      26.0583
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "P21",
+  "title": "Kit Banquetas Elevadas 0.16m con Guarnicion Biselada Real Vallarta",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P21_kit_banquetas_elevadas_016m_guarnicion_biselada.glb",
+  "builderScript": "build_P21.mjs",
+  "lat": 20.67435,
+  "lon": -103.42415,
+  "catedralOffsetM": [
+    -7968.9,
+    0,
+    262.4
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 28,
+    "heightY": 1.8,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Banquetas016m_Root",
+    "Straight_Banqueta_Slabs_016m",
+    "Beveled_Concrete_Curb_Segments",
+    "Yellow_Tactile_Guidance_Strips",
+    "Recessed_TreePit_Cutout_Frames",
+    "Storm_Drain_Gutter_Inlets",
+    "Concrete_Safety_Bollards"
+  ],
+  "stats": {
+    "bytes": 1936556,
+    "kb": 1891.17,
+    "vertices": 47456,
+    "triangles": 36648,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 4,
+    "bboxMin": [
+      -14,
+      0,
+      -7
+    ],
+    "bboxMax": [
+      14,
+      1.18,
+      7
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "L29",
+  "title": "Conjunto Santander de Artes Escénicas",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L29_conjunto_santander_artes_escenicas.glb",
+  "builderScript": "build_L29.mjs",
+  "lat": 20.73645,
+  "lon": -103.38125,
+  "catedralOffsetM": [
+    -3508.8,
+    0,
+    -6613
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 115,
+    "heightY": 32,
+    "depthZ": 88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "ConjuntoSantander_Root",
+    "Stepped_Civic_Esplanade",
+    "Main_Concert_Hall_Volume",
+    "Cantilevered_Foyer_Overhang",
+    "Perforated_Bronze_Screens",
+    "Studio_Theater_Wing",
+    "Reflecting_Mirror_Pools",
+    "Exterior_Grand_Staircase",
+    "Warm_Marquee_Light_Fins"
+  ],
+  "stats": {
+    "bytes": 2066128,
+    "kb": 2017.7,
+    "vertices": 46456,
+    "triangles": 63598,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -57.5,
+      0,
+      -45.9358
+    ],
+    "bboxMax": [
+      57.5,
+      31.7,
+      44
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "C38",
+  "title": "Av. Rafael Sanzio Tramo Medio Plaza Galerias a Sebastian Bach",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C38_av_rafael_sanzio_medio_galerias_sebastian_bach.glb",
+  "builderScript": "build_C38.mjs",
+  "lat": 20.67465,
+  "lon": -103.43072,
+  "catedralOffsetM": [
+    -8652,
+    0,
+    229.2
+  ],
+  "yawDeg": 14,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 17.5,
+    "depthZ": 114
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "RafaelSanzio_Medio_Root",
+    "Curbed_Camellon_Median",
+    "Raised_Banquetas_016m_Beveled",
+    "Wheelchair_Corner_Ramps_Aprons",
+    "OffAsphalt_Sidewalk_Trees",
+    "MultiVolume_MixedUse_Blocks",
+    "Terracotta_White_Azoteas",
+    "Rooftop_Solar_Skylights_HVAC"
+  ],
+  "stats": {
+    "bytes": 2214968,
+    "kb": 2163.05,
+    "vertices": 50112,
+    "triangles": 65892,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -24,
+      -0.0005,
+      -57
+    ],
+    "bboxMax": [
+      24,
+      17.06,
+      57
+    ]
+  }
+}

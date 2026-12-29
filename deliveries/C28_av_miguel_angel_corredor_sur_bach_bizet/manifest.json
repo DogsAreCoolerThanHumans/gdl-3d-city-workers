@@ -1,0 +1,53 @@
+{
+  "id": "C28",
+  "title": "Av. Miguel Angel Corredor Sur Sebastian Bach a George Bizet",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C28_av_miguel_angel_corredor_sur_bach_bizet.glb",
+  "builderScript": "build_C28.mjs",
+  "lat": 20.67195,
+  "lon": -103.42565,
+  "catedralOffsetM": [
+    -8124.9,
+    0,
+    528.1
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14.5,
+    "depthZ": 112
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "MiguelAngel_Sur_Root",
+    "Camellon_Median_Landscaped",
+    "Raised_Banquetas_016m_Beveled",
+    "Wheelchair_Corner_Cuts_Aprons",
+    "OffAsphalt_Tabachin_TreePits",
+    "Stepped_Neighborhood_Volumes",
+    "Terracotta_White_Azoteas",
+    "Rooftop_Skylights_HVAC_Pack"
+  ],
+  "stats": {
+    "bytes": 2704168,
+    "kb": 2640.79,
+    "vertices": 62675,
+    "triangles": 72186,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -22,
+      -0.0005,
+      -56
+    ],
+    "bboxMax": [
+      22,
+      14.02,
+      56
+    ]
+  }
+}

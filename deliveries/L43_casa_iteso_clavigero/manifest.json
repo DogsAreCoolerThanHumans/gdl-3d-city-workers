@@ -1,0 +1,54 @@
+{
+  "id": "L43",
+  "title": "Casa ITESO Clavigero (Luis Barragán)",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L43_casa_iteso_clavigero.glb",
+  "builderScript": "build_L43.mjs",
+  "lat": 20.67432,
+  "lon": -103.36278,
+  "catedralOffsetM": [
+    -1588.6,
+    0,
+    265.7
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 32,
+    "heightY": 12.5,
+    "depthZ": 42
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "CasaClavigero_Root",
+    "Garden_Forecourt_And_Wall",
+    "Monolithic_Stucco_Main_House",
+    "Terracotta_Pitched_Tile_Roofs",
+    "Timber_Celosia_Screens",
+    "Arched_Loggia_Veranda",
+    "Stepped_Rooftop_Terrace",
+    "Carved_Wooden_Entry_Gate",
+    "Garden_Fountain_And_Foliage"
+  ],
+  "stats": {
+    "bytes": 1683684,
+    "kb": 1644.22,
+    "vertices": 38426,
+    "triangles": 48050,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -16.223,
+      0,
+      -21.3042
+    ],
+    "bboxMax": [
+      16.4956,
+      13.989,
+      22.06
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "P19",
+  "title": "Pack Árboles Primavera y Ficus Monumentales",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P19_pack_arboles_primavera_ficus_gdl.glb",
+  "builderScript": "build_P19.mjs",
+  "lat": 20.6749,
+  "lon": -103.3688,
+  "catedralOffsetM": [
+    -2214.5,
+    0,
+    201.5
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 26,
+    "heightY": 14.5,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "ArbolesMonumentales_Root",
+    "Cantera_Planters_And_Grates",
+    "Primavera_Hero_Trunk_Boughs",
+    "Primavera_Golden_Blossom_Crown",
+    "Primavera_Secondary_Tree",
+    "Monumental_Ficus_Buttress_Trunk",
+    "Monumental_Ficus_Deep_Canopy",
+    "Tabachin_Accent_Tree",
+    "Fallen_Petal_Ground_Clusters"
+  ],
+  "stats": {
+    "bytes": 1119284,
+    "kb": 1093.05,
+    "vertices": 24838,
+    "triangles": 35932,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 5,
+    "bboxMin": [
+      -13.95,
+      0,
+      -9.62
+    ],
+    "bboxMax": [
+      12.8,
+      14.6,
+      11.7313
+    ]
+  }
+}

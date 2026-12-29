@@ -1,0 +1,51 @@
+{
+  "id": "P05",
+  "title": "Cantera Rosa y Adoquín PBR Tile Pack",
+  "category": "prop_pbr",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "P05_cantera_rosa_adoquin_pbr_pack.glb",
+  "builderScript": "build_P05.mjs",
+  "lat": 20.6769,
+  "lon": -103.3468,
+  "catedralOffsetM": [
+    72.8,
+    0,
+    -19.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 8,
+    "heightY": 2.4,
+    "depthZ": 8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "PbrTilePack_Root",
+    "Calibration_Metric_Plinth",
+    "Tile_Cantera_Rosa_Ashlar",
+    "Tile_Cantera_Dorada_Molding",
+    "Tile_Adoquin_Volcanic_Cobble",
+    "Tile_Colonial_Terracotta_Trim"
+  ],
+  "stats": {
+    "bytes": 719336,
+    "kb": 702.48,
+    "vertices": 18024,
+    "triangles": 10204,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 6,
+    "bboxMin": [
+      -3.96,
+      0,
+      -3.96
+    ],
+    "bboxMax": [
+      3.96,
+      2.16,
+      3.96
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "V67",
+  "title": "Puerta de Hierro Luxury Armored SUV with Split Grille",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V67_luxury_suv_andares_armored.glb",
+  "builderScript": "build_V67.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.36,
+    "heightY": 1.98,
+    "depthZ": 5.41
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V67_Root",
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1466936,
+    "kb": 1432.55,
+    "vertices": 32600,
+    "triangles": 45424,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.18,
+      0,
+      -2.71
+    ],
+    "bboxMax": [
+      1.18,
+      1.983,
+      2.7
+    ]
+  }
+}

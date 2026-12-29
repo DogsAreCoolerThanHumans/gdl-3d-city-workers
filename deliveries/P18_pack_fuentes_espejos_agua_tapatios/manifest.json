@@ -1,0 +1,54 @@
+{
+  "id": "P18",
+  "title": "Pack Fuentes y Espejos de Agua Tapatíos",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P18_pack_fuentes_espejos_agua_tapatios.glb",
+  "builderScript": "build_P18.mjs",
+  "lat": 20.6769,
+  "lon": -103.3452,
+  "catedralOffsetM": [
+    239.1,
+    0,
+    -19.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 20,
+    "heightY": 5.2,
+    "depthZ": 16
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "FuentesPack_Root",
+    "Cantera_Exhibition_Base",
+    "Octagonal_ThreeTier_Fountain",
+    "Contemporary_Flush_Jet_Deck",
+    "Colonial_Wall_Spout_Pilon",
+    "Stepped_Travertine_Cascade",
+    "Sculpted_Water_Plume_Jets",
+    "Bronze_Nozzles_And_Grates",
+    "Warm_Submerged_Uplights"
+  ],
+  "stats": {
+    "bytes": 1841048,
+    "kb": 1797.9,
+    "vertices": 42881,
+    "triangles": 45670,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -10,
+      0,
+      -8
+    ],
+    "bboxMax": [
+      10,
+      5.196,
+      8
+    ]
+  }
+}

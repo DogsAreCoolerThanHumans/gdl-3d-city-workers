@@ -1,0 +1,53 @@
+{
+  "id": "C42",
+  "title": "Jardines Vallarta Bloque Centro Calle Goya y Murillo",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C42_jardines_vallarta_goya_murillo_bloque.glb",
+  "builderScript": "build_C42.mjs",
+  "lat": 20.67545,
+  "lon": -103.41795,
+  "catedralOffsetM": [
+    -7324.3,
+    0,
+    140.6
+  ],
+  "yawDeg": 12,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 14,
+    "depthZ": 42
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "JardinesVallarta_Goya_Root",
+    "Raised_Banquetas_016m_Curbs",
+    "Wheelchair_Corner_Cuts",
+    "Residential_Driveway_Aprons",
+    "OffAsphalt_Ficus_TreePits",
+    "MultiVolume_Goya_Murillo_Block",
+    "Terracotta_White_Azoteas",
+    "Rooftop_Skylights_Solar_HVAC"
+  ],
+  "stats": {
+    "bytes": 2036728,
+    "kb": 1988.99,
+    "vertices": 46984,
+    "triangles": 55120,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -34.7382,
+      -0.0005,
+      -24.5145
+    ],
+    "bboxMax": [
+      34.3821,
+      14.2267,
+      24.6184
+    ]
+  }
+}

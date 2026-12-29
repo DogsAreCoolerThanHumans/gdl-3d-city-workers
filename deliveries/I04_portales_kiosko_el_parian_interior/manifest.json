@@ -1,0 +1,54 @@
+{
+  "id": "I04",
+  "title": "Portales y Kiosko El Parián Interior Festivo",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "I04_portales_kiosko_el_parian_interior.glb",
+  "builderScript": "build_I04.mjs",
+  "lat": 20.63945,
+  "lon": -103.3114,
+  "catedralOffsetM": [
+    3753.1,
+    0,
+    4126.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 56,
+    "heightY": 15,
+    "depthZ": 56
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "ParianInterior_Root",
+    "Radial_Courtyard_Paving",
+    "Octagonal_Mariachi_Kiosko",
+    "Four_Inner_Cantina_Arcades",
+    "Bistro_Tables_And_Chairs",
+    "Garden_Hedges_And_Planters",
+    "Papel_Picado_String_Canopy",
+    "Cantina_Bar_Counters",
+    "Warm_Festive_String_Lights"
+  ],
+  "stats": {
+    "bytes": 2195528,
+    "kb": 2144.07,
+    "vertices": 53205,
+    "triangles": 44392,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 5,
+    "bboxMin": [
+      -28.06,
+      0,
+      -28.06
+    ],
+    "bboxMax": [
+      28.06,
+      13.92,
+      28.06
+    ]
+  }
+}

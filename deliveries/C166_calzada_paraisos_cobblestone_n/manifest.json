@@ -1,0 +1,63 @@
+{
+  "id": "C166",
+  "title": "Calzada de los Paraisos Cobblestone Blvd North",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C166_calzada_paraisos_cobblestone_n.glb",
+  "builderScript": "build_C166.mjs",
+  "lat": 20.68695,
+  "lon": -103.4558,
+  "catedralOffsetM": [
+    -11259.4,
+    0,
+    -1132.6
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 16,
+    "depthZ": 32
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "road_cobble_asphalt",
+    "banqueta_016m_curbs",
+    "entrance_main",
+    "facade_buildings_row",
+    "azotea_rooftops",
+    "tree_wells_jacaranda"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calzada de los Paraisos",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 5
+    }
+  ],
+  "stats": {
+    "bytes": 3231300,
+    "kb": 3155.57,
+    "vertices": 73201,
+    "triangles": 96500,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -36.3636,
+      0,
+      -19.3645
+    ],
+    "bboxMax": [
+      37.0975,
+      15.93,
+      17.05
+    ]
+  }
+}

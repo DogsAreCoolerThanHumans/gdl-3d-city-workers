@@ -1,0 +1,54 @@
+{
+  "id": "A04",
+  "title": "Teleférico y Tranvía Articulado Mirador Barranca",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "A04_teleferico_tranvia_mirador_barranca.glb",
+  "builderScript": "build_A04.mjs",
+  "lat": 20.7294,
+  "lon": -103.3098,
+  "catedralOffsetM": [
+    3919.5,
+    0,
+    -5832.5
+  ],
+  "yawDeg": 30,
+  "dimensionsM": {
+    "widthX": 4.2,
+    "heightY": 8.8,
+    "depthZ": 22
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "MiradorBarranca_Root",
+    "Stone_Station_Track_Plinth",
+    "Steel_Cable_Pylon_Portal",
+    "Twin_Haul_Suspension_Cables",
+    "Panoramic_Aerial_Gondola_Cabin",
+    "Articulated_Canyon_Tram_Front",
+    "Articulated_Canyon_Tram_Rear",
+    "Station_Boarding_Canopy",
+    "Warm_Overlook_Beacon_Lights"
+  ],
+  "stats": {
+    "bytes": 1070880,
+    "kb": 1045.78,
+    "vertices": 24073,
+    "triangles": 30774,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -2.09,
+      0,
+      -10.9
+    ],
+    "bboxMax": [
+      2.09,
+      8.84,
+      10.9
+    ]
+  }
+}

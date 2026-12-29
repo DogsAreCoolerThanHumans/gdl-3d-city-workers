@@ -1,0 +1,53 @@
+{
+  "id": "C32",
+  "title": "Calle Durero Bloque Oriente Real Vallarta a Jardines Vallarta",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C32_calle_durero_bloque_oriente_jardines_vallarta.glb",
+  "builderScript": "build_C32.mjs",
+  "lat": 20.67332,
+  "lon": -103.42355,
+  "catedralOffsetM": [
+    -7906.5,
+    0,
+    376.4
+  ],
+  "yawDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 66,
+    "heightY": 14.5,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Durero_Oriente_Root",
+    "Raised_Banquetas_016m_Curbs",
+    "Tactile_Wheelchair_Corner_Ramps",
+    "Sloped_Driveway_Aprons",
+    "OffAsphalt_Ficus_TreeWells",
+    "MultiVolume_Stucco_Brick_Blocks",
+    "Azoteas_Waterproof_Decks",
+    "Rooftop_Solar_Skylights_HVAC"
+  ],
+  "stats": {
+    "bytes": 2139612,
+    "kb": 2089.46,
+    "vertices": 49544,
+    "triangles": 56888,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -34.8287,
+      -0.0005,
+      -22.4287
+    ],
+    "bboxMax": [
+      36.0394,
+      14.92,
+      23.9022
+    ]
+  }
+}

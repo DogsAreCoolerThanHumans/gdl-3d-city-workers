@@ -1,0 +1,54 @@
+{
+  "id": "C23",
+  "title": "Av. Patria Borde Escénico Bosque Los Colomos",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C23_av_patria_colomos_edge_corridor.glb",
+  "builderScript": "build_C23.mjs",
+  "lat": 20.7034,
+  "lon": -103.4006,
+  "catedralOffsetM": [
+    -5520.5,
+    0,
+    -2953.9
+  ],
+  "yawDeg": 45,
+  "dimensionsM": {
+    "widthX": 40,
+    "heightY": 19,
+    "depthZ": 180
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "AvPatriaEdge_Root",
+    "Parkway_Roadway_And_Curbs",
+    "Linear_Cycle_And_Jog_Track",
+    "Forest_Stone_Perimeter_Wall",
+    "Colomos_Pine_Canopy_Edge",
+    "Opposite_Residential_Row",
+    "Timber_Rest_Decks",
+    "Trailside_Kiosk_Pavilion",
+    "Warm_Trail_Luminaires"
+  ],
+  "stats": {
+    "bytes": 2085956,
+    "kb": 2037.07,
+    "vertices": 48442,
+    "triangles": 54422,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -20.65,
+      0,
+      -89.6442
+    ],
+    "bboxMax": [
+      27.2364,
+      20.8695,
+      90.16
+    ]
+  }
+}

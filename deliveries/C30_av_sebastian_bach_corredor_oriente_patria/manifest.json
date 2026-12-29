@@ -1,0 +1,53 @@
+{
+  "id": "C30",
+  "title": "Av. Sebastian Bach Corredor Oriente hacia Av. Patria",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C30_av_sebastian_bach_corredor_oriente_patria.glb",
+  "builderScript": "build_C30.mjs",
+  "lat": 20.67262,
+  "lon": -103.42325,
+  "catedralOffsetM": [
+    -7875.3,
+    0,
+    453.9
+  ],
+  "yawDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 112,
+    "heightY": 16,
+    "depthZ": 42
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "SebastianBach_Oriente_Root",
+    "Central_Camellon_Green_Strip",
+    "Raised_Banquetas_016m_Beveled",
+    "Wheelchair_Ramps_Driveway_Aprons",
+    "OffAsphalt_TreePits_Canopies",
+    "MultiVolume_Apartment_Corner_Blocks",
+    "Azoteas_Waterproof_Parapets",
+    "Rooftop_Solar_HVAC_Skylights"
+  ],
+  "stats": {
+    "bytes": 2390988,
+    "kb": 2334.95,
+    "vertices": 56575,
+    "triangles": 56582,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -56,
+      -0.0005,
+      -21
+    ],
+    "bboxMax": [
+      56,
+      16.12,
+      21
+    ]
+  }
+}

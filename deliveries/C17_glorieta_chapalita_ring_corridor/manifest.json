@@ -1,0 +1,54 @@
+{
+  "id": "C17",
+  "title": "Glorieta Chapalita Anillo Comercial y Galerías de Arte",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C17_glorieta_chapalita_ring_corridor.glb",
+  "builderScript": "build_C17.mjs",
+  "lat": 20.6656,
+  "lon": -103.3996,
+  "catedralOffsetM": [
+    -5416.6,
+    0,
+    1231.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 82,
+    "heightY": 15,
+    "depthZ": 82
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "ChapalitaRing_Root",
+    "Circular_Apron_And_Roadway",
+    "North_Gallery_Facade_Arc",
+    "South_Cafe_Facade_Arc",
+    "East_Terracotta_Shop_Arc",
+    "West_Art_Easel_Promenade",
+    "Striped_Storefront_Awnings",
+    "Tabachin_Perimeter_Ring",
+    "Warm_Promenade_Lamps"
+  ],
+  "stats": {
+    "bytes": 1851196,
+    "kb": 1807.81,
+    "vertices": 42780,
+    "triangles": 48812,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -40.8,
+      0,
+      -40.8
+    ],
+    "bboxMax": [
+      40.8,
+      15.4704,
+      40.8
+    ]
+  }
+}

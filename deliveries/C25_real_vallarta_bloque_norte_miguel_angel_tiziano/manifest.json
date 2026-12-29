@@ -1,0 +1,53 @@
+{
+  "id": "C25",
+  "title": "Real Vallarta Bloque Norte Av. Miguel Angel y Tiziano",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C25_real_vallarta_bloque_norte_miguel_angel_tiziano.glb",
+  "builderScript": "build_C25.mjs",
+  "lat": 20.67462,
+  "lon": -103.42512,
+  "catedralOffsetM": [
+    -8069.8,
+    0,
+    232.5
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 15.5,
+    "depthZ": 42
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "RealVallarta_Norte_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Corner_Ramps_Tactile",
+    "Driveway_Aprons_Recessed",
+    "OffAsphalt_TreePits_Jacarandas",
+    "MultiVolume_Corner_Buildings",
+    "Terracotta_White_Azoteas_Parapets",
+    "Rooftop_Solar_Skylights_HVAC"
+  ],
+  "stats": {
+    "bytes": 2274084,
+    "kb": 2220.79,
+    "vertices": 52844,
+    "triangles": 59472,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -34.5837,
+      -0.0005,
+      -23.7188
+    ],
+    "bboxMax": [
+      34.4512,
+      15.305,
+      23.97
+    ]
+  }
+}

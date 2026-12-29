@@ -1,0 +1,53 @@
+{
+  "id": "C34",
+  "title": "Av. Vallarta Tramo Galerias a Rafael Sanzio Calzada Sur",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C34_av_vallarta_tramo_galerias_rafael_sanzio_sur.glb",
+  "builderScript": "build_C34.mjs",
+  "lat": 20.67805,
+  "lon": -103.43095,
+  "catedralOffsetM": [
+    -8675.9,
+    0,
+    -147.3
+  ],
+  "yawDeg": 92,
+  "dimensionsM": {
+    "widthX": 124,
+    "heightY": 19,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Vallarta_Galerias_Sur_Root",
+    "Wide_Banquetas_016m_BeveledCurbs",
+    "Wheelchair_Corner_Ramps_Tactile",
+    "Commercial_Driveway_Aprons",
+    "OffAsphalt_Palm_TreePits",
+    "MultiVolume_Showroom_Blocks",
+    "White_Elastomeric_Azoteas",
+    "Rooftop_Skylights_Solar_HVAC"
+  ],
+  "stats": {
+    "bytes": 2300604,
+    "kb": 2246.68,
+    "vertices": 52854,
+    "triangles": 63694,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -63.3192,
+      -0.0005,
+      -22
+    ],
+    "bboxMax": [
+      63.2095,
+      18.66,
+      24.0776
+    ]
+  }
+}

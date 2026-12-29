@@ -1,0 +1,55 @@
+{
+  "id": "V64",
+  "title": "Jalisco Police Dual-Cab Patrol Pickup with Rollbar & Lightbar",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V64_patrol_pickup_jalisco_interceptor.glb",
+  "builderScript": "build_V64.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.3,
+    "heightY": 2.34,
+    "depthZ": 5.74
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V64_Root",
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1326808,
+    "kb": 1295.71,
+    "vertices": 28357,
+    "triangles": 48564,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.15,
+      0,
+      -2.8021
+    ],
+    "bboxMax": [
+      1.15,
+      2.3422,
+      2.94
+    ]
+  }
+}

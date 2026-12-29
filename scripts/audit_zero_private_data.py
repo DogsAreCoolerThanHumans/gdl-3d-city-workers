@@ -40,6 +40,10 @@ ALLOWED_EMAIL_DOMAINS = (
     "example.org",
 )
 
+ALLOWED_EXACT_EMAILS = {
+    "noreply@github.com",
+}
+
 # Built-in public privacy & security rules (regexes contain zero personal literals)
 REGEX_RULES: list[tuple[str, re.Pattern[str]]] = [
     ("windows_user_path", re.compile(r"[A-Za-z]:\\Users\\[^\\\s\"'`]+", re.IGNORECASE)),
@@ -85,7 +89,10 @@ def scan_text(
                 findings.append(f"{label}: matched [{rule_name}] -> {m.group(0)[:80]!r}")
 
         for m in EMAIL_RE.finditer(text):
+            email_full = m.group(0).lower()
             domain = m.group(2).lower()
+            if email_full in ALLOWED_EXACT_EMAILS:
+                continue
             if not any(domain == d or domain.endswith("." + d) for d in ALLOWED_EMAIL_DOMAINS):
                 findings.append(f"{label}: personal/non-noreply email -> {m.group(0)!r}")
 

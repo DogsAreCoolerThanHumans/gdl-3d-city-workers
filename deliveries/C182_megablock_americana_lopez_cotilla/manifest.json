@@ -1,0 +1,76 @@
+{
+  "id": "C182",
+  "title": "Megablock Col. Americana â€” LÃ³pez Cotilla CafÃ©s & Galleries",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C182_megablock_americana_lopez_cotilla.glb",
+  "builderScript": "build_C182.mjs",
+  "lat": 20.6751,
+  "lon": -103.3688,
+  "catedralOffsetM": [
+    -2214.5,
+    0,
+    179.4
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 69.6,
+    "heightY": 21.18,
+    "depthZ": 46.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C182_Root",
+    "street_asphalt_markings",
+    "banqueta_016m_ramps",
+    "entrance_main",
+    "entrance_secondary",
+    "hollow_foyer_ground",
+    "buildings_4_facades",
+    "azotea_waterproof_parapets"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. LÃ³pez Cotilla",
+      "side": "+Z",
+      "localX": -6,
+      "localZ": 12,
+      "widthM": 2.4,
+      "heightM": 3.2,
+      "hollowDepthM": 5.5
+    },
+    {
+      "id": "entrance_secondary",
+      "streetName": "Av. LÃ³pez Cotilla",
+      "side": "+Z",
+      "localX": 8,
+      "localZ": 12,
+      "widthM": 2.2,
+      "heightM": 3,
+      "hollowDepthM": 4.5
+    }
+  ],
+  "stats": {
+    "bytes": 4741640,
+    "kb": 4630.51,
+    "vertices": 109835,
+    "triangles": 127834,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -34.8,
+      0,
+      -21
+    ],
+    "bboxMax": [
+      34.8,
+      21.179,
+      25.8
+    ]
+  }
+}

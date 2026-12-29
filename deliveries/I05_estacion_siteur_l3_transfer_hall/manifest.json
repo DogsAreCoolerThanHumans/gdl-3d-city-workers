@@ -1,0 +1,54 @@
+{
+  "id": "I05",
+  "title": "Estación SITEUR Línea 3 Transfer Hall Guadalajara Centro",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I05_estacion_siteur_l3_transfer_hall.glb",
+  "builderScript": "build_I05.mjs",
+  "lat": 20.67595,
+  "lon": -103.34742,
+  "catedralOffsetM": [
+    8.3,
+    0,
+    85.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 36,
+    "heightY": 12,
+    "depthZ": 72
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "SiteurTransfer_Root",
+    "Terrazzo_Concourse_Floor",
+    "Coffered_Concrete_Ceiling",
+    "Twin_Escalator_Banks",
+    "Turnstile_Entry_Gates",
+    "Platform_Glass_Screen_Doors",
+    "Illuminated_Route_Totems",
+    "Ticket_Kiosk_Booths",
+    "Warm_Linear_Light_Troughs"
+  ],
+  "stats": {
+    "bytes": 2877460,
+    "kb": 2810.02,
+    "vertices": 70656,
+    "triangles": 51422,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -18,
+      0,
+      -36
+    ],
+    "bboxMax": [
+      18,
+      11.96,
+      36
+    ]
+  }
+}

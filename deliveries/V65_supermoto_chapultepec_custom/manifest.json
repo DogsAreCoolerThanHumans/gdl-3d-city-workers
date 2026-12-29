@@ -1,0 +1,53 @@
+{
+  "id": "V65",
+  "title": "Chapultepec Custom Supermoto & Cafe Racer Sculpted Frame",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V65_supermoto_chapultepec_custom.glb",
+  "builderScript": "build_V65.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.15,
+    "heightY": 1.32,
+    "depthZ": 2.35
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1316260,
+    "kb": 1285.41,
+    "vertices": 28972,
+    "triangles": 42392,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -1.046,
+      0.0003,
+      -1.056
+    ],
+    "bboxMax": [
+      1.046,
+      1.204,
+      1.076
+    ]
+  }
+}

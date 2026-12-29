@@ -1,0 +1,54 @@
+{
+  "id": "P14",
+  "title": "Pack Paisaje Agave Azul y Piedra Volcánica",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P14_pack_paisaje_agave_piedra_volcanica.glb",
+  "builderScript": "build_P14.mjs",
+  "lat": 20.6795,
+  "lon": -103.3724,
+  "catedralOffsetM": [
+    -2588.7,
+    0,
+    -307.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 18,
+    "heightY": 3.8,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "AgaveVolcanico_Root",
+    "Furrowed_RedEarth_Terraces",
+    "Mature_Agave_Rosettes_6x",
+    "Juvenile_Agave_Cluster_6x",
+    "Volcanic_Basalt_Outcrops",
+    "Dry_Stacked_Stone_Field_Wall",
+    "Harvested_Pinas_And_Coa_Tools",
+    "Barrel_Cacti_And_Nopal_Pads",
+    "Rustic_Timber_Fence_Posts"
+  ],
+  "stats": {
+    "bytes": 2371200,
+    "kb": 2315.63,
+    "vertices": 59752,
+    "triangles": 34952,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 5,
+    "bboxMin": [
+      -8.9414,
+      0,
+      -7.1084
+    ],
+    "bboxMax": [
+      9.0796,
+      3.57,
+      6.9
+    ]
+  }
+}

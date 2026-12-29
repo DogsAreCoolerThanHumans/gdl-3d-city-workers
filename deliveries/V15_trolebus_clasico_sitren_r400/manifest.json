@@ -1,0 +1,54 @@
+{
+  "id": "V15",
+  "title": "Trolebús Clásico SITREN Ruta 400",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "V15_trolebus_clasico_sitren_r400.glb",
+  "builderScript": "build_V15.mjs",
+  "lat": 20.67452,
+  "lon": -103.3768,
+  "catedralOffsetM": [
+    -3046.2,
+    0,
+    243.6
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 2.6,
+    "heightY": 3.65,
+    "depthZ": 12.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "TrolebusR400_Root",
+    "LowFloor_Chassis_And_Axles",
+    "Sculpted_Coach_Body_Shell",
+    "Twin_Rooftop_Trolley_Poles",
+    "Roof_Inverter_And_HVAC_Pods",
+    "Panoramic_Windows_And_Doors",
+    "Interior_Passenger_Seats",
+    "Wheel_Assemblies_And_Mirrors",
+    "Amber_Route_Display_And_Lights"
+  ],
+  "stats": {
+    "bytes": 973316,
+    "kb": 950.5,
+    "vertices": 22589,
+    "triangles": 23382,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -1.53,
+      0.0026,
+      -6.1176
+    ],
+    "bboxMax": [
+      1.53,
+      3.66,
+      6.1
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "L04",
+  "title": "Templo Expiatorio Neogótico",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L04_templo_expiatorio_neogotico.glb",
+  "builderScript": "build_L04.mjs",
+  "lat": 20.67576,
+  "lon": -103.3592,
+  "catedralOffsetM": [
+    -1216.4,
+    0,
+    106.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 55,
+    "depthZ": 76
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Expiatorio_Root",
+    "Atrium_Steps_And_Plinth",
+    "Three_Pointed_Gothic_Portals",
+    "Rose_Window_Tracery_And_Glow",
+    "Nave_Transept_And_Flying_Buttresses",
+    "Carillon_Tower_And_Spire",
+    "Gothic_Pinnacles_And_Gables",
+    "Stained_Glass_Clerestory_Windows"
+  ],
+  "stats": {
+    "bytes": 1230836,
+    "kb": 1201.99,
+    "vertices": 28788,
+    "triangles": 30138,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -21.7616,
+      0,
+      -37
+    ],
+    "bboxMax": [
+      21.7616,
+      55.05,
+      37
+    ]
+  }
+}

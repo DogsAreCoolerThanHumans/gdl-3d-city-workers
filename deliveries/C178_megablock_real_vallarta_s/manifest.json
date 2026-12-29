@@ -1,0 +1,76 @@
+{
+  "id": "C178",
+  "title": "Megablock Real Vallarta Sur â€” Parque & Boutiques",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C178_megablock_real_vallarta_s.glb",
+  "builderScript": "build_C178.mjs",
+  "lat": 20.6718,
+  "lon": -103.4249,
+  "catedralOffsetM": [
+    -8046.9,
+    0,
+    544.7
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 60,
+    "heightY": 17.11,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C178_Root",
+    "street_asphalt_markings",
+    "banqueta_016m_ramps",
+    "entrance_main",
+    "entrance_secondary",
+    "hollow_foyer_ground",
+    "buildings_4_facades",
+    "azotea_waterproof_parapets"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Miguel Ãngel",
+      "side": "+Z",
+      "localX": -6,
+      "localZ": 12,
+      "widthM": 2.4,
+      "heightM": 3.2,
+      "hollowDepthM": 5.5
+    },
+    {
+      "id": "entrance_secondary",
+      "streetName": "Av. Miguel Ãngel",
+      "side": "+Z",
+      "localX": 8,
+      "localZ": 12,
+      "widthM": 2.2,
+      "heightM": 3,
+      "hollowDepthM": 4.5
+    }
+  ],
+  "stats": {
+    "bytes": 4545124,
+    "kb": 4438.6,
+    "vertices": 104684,
+    "triangles": 123796,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 8,
+    "bboxMin": [
+      -30,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      30,
+      17.11,
+      22
+    ]
+  }
+}

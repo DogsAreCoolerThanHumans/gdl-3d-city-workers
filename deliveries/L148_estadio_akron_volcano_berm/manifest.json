@@ -1,0 +1,65 @@
+{
+  "id": "L148",
+  "title": "Estadio Akron â€” Sculpted Grass Berm & Cloud Roof Torus",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L148_estadio_akron_volcano_berm.glb",
+  "builderScript": "build_L148.mjs",
+  "lat": 20.6817,
+  "lon": -103.4626,
+  "catedralOffsetM": [
+    -11966.4,
+    0,
+    -551.4
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 113,
+    "heightY": 24.36,
+    "depthZ": 103
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L148_Root",
+    "primary_structure",
+    "entrance_main",
+    "walkable_floor_slab",
+    "architectural_canopy",
+    "interior_furniture_or_facade",
+    "warm_oled_lighting"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Acceso Principal",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 44,
+      "widthM": 2.8,
+      "heightM": 3.4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3007436,
+    "kb": 2936.95,
+    "vertices": 65640,
+    "triangles": 105074,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -56.5,
+      0,
+      -51.5
+    ],
+    "bboxMax": [
+      56.5,
+      24.3607,
+      51.5
+    ]
+  }
+}

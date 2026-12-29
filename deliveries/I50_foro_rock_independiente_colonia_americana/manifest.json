@@ -1,0 +1,53 @@
+{
+  "id": "I50",
+  "title": "Foro Rock Independiente Colonia Americana",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "I50_foro_rock_independiente_colonia_americana.glb",
+  "builderScript": "build_I50.mjs",
+  "lat": 20.6716,
+  "lon": -103.3668,
+  "catedralOffsetM": [
+    -2006.5,
+    0,
+    566.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "I50_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves"
+  ],
+  "stats": {
+    "bytes": 2112156,
+    "kb": 2062.65,
+    "vertices": 49066,
+    "triangles": 55240,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.7,
+      19
+    ]
+  }
+}

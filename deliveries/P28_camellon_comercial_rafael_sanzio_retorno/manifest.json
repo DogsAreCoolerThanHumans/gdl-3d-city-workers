@@ -1,0 +1,52 @@
+{
+  "id": "P28",
+  "title": "Camellon Comercial Av. Rafael Sanzio con Retorno y Senaletica",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P28_camellon_comercial_rafael_sanzio_retorno.glb",
+  "builderScript": "build_P28.mjs",
+  "lat": 20.67585,
+  "lon": -103.43055,
+  "catedralOffsetM": [
+    -8634.3,
+    0,
+    96.3
+  ],
+  "yawDeg": 14,
+  "dimensionsM": {
+    "widthX": 9,
+    "heightY": 9,
+    "depthZ": 52
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "CamellonSanzio_Root",
+    "Tapered_UTurn_Curbed_Median",
+    "Chevron_Safety_Bollards",
+    "Terraced_Stone_Palm_Planters",
+    "Transit_Waiting_Island_Shelter",
+    "Directional_Signage_Totems",
+    "TwinHead_LED_Luminaires"
+  ],
+  "stats": {
+    "bytes": 1365820,
+    "kb": 1333.81,
+    "vertices": 31777,
+    "triangles": 35012,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 5,
+    "bboxMin": [
+      -2.8534,
+      0,
+      -26.05
+    ],
+    "bboxMax": [
+      2.8534,
+      9.5008,
+      26.05
+    ]
+  }
+}

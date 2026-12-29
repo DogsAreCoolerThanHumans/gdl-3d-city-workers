@@ -1,0 +1,52 @@
+{
+  "id": "L12",
+  "title": "Estadio Jalisco",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L12_estadio_jalisco.glb",
+  "builderScript": "build_L12.mjs",
+  "lat": 20.70505,
+  "lon": -103.32825,
+  "catedralOffsetM": [
+    2001.3,
+    0,
+    -3136.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 210,
+    "heightY": 44,
+    "depthZ": 245
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "EstadioJalisco_Root",
+    "Exterior_Concrete_Rib_Facade",
+    "Helical_Access_Ramps",
+    "Two_Tier_Seating_Bowl",
+    "Cantilevered_Roof_Canopy",
+    "Football_Pitch_And_Goals",
+    "Four_Floodlight_Towers"
+  ],
+  "stats": {
+    "bytes": 1503920,
+    "kb": 1468.67,
+    "vertices": 37046,
+    "triangles": 25796,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 6,
+    "bboxMin": [
+      -102,
+      0,
+      -120
+    ],
+    "bboxMax": [
+      102,
+      46.6,
+      120
+    ]
+  }
+}

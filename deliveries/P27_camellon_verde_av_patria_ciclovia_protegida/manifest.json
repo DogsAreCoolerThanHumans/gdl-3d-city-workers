@@ -1,0 +1,52 @@
+{
+  "id": "P27",
+  "title": "Camellon Verde Av. Patria y Ciclovia Protegida",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P27_camellon_verde_av_patria_ciclovia_protegida.glb",
+  "builderScript": "build_P27.mjs",
+  "lat": 20.67665,
+  "lon": -103.42045,
+  "catedralOffsetM": [
+    -7584.2,
+    0,
+    7.8
+  ],
+  "yawDeg": 16,
+  "dimensionsM": {
+    "widthX": 11.5,
+    "heightY": 10,
+    "depthZ": 58
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "CamellonPatria_Root",
+    "Beveled_Parkway_Median_Curbs",
+    "Jogging_And_Ciclovia_Path",
+    "Stormwater_Bioswale_Grates",
+    "Timber_Concrete_Park_Benches",
+    "Ficus_Tabachin_Shade_Canopy",
+    "Warm_Pathway_Light_Bollards"
+  ],
+  "stats": {
+    "bytes": 1372892,
+    "kb": 1340.71,
+    "vertices": 31140,
+    "triangles": 40288,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 5,
+    "bboxMin": [
+      -8.94,
+      0,
+      -31.3
+    ],
+    "bboxMax": [
+      8.7668,
+      11.0141,
+      31.3
+    ]
+  }
+}

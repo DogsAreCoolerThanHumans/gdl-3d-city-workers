@@ -1,0 +1,54 @@
+{
+  "id": "C11",
+  "title": "Paseo Andares & Puerta de Hierro Boulevard Corporativo",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C11_paseo_andares_puerta_de_hierro_corridor.glb",
+  "builderScript": "build_C11.mjs",
+  "lat": 20.7092,
+  "lon": -103.4112,
+  "catedralOffsetM": [
+    -6622.6,
+    0,
+    -3596
+  ],
+  "yawDeg": 35,
+  "dimensionsM": {
+    "widthX": 46,
+    "heightY": 34,
+    "depthZ": 190
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "AndaresBoulevard_Root",
+    "Travertine_Boulevard_Deck",
+    "West_Corporate_Podium_Block",
+    "East_Luxury_Promenade_Block",
+    "Cantilevered_Timber_Canopies",
+    "Linear_Reflecting_Basins",
+    "Manicured_Palm_Median",
+    "Warm_Bollard_Lighting",
+    "Valet_Dropoff_Portico"
+  ],
+  "stats": {
+    "bytes": 2544824,
+    "kb": 2485.18,
+    "vertices": 60976,
+    "triangles": 54966,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -23,
+      0,
+      -94
+    ],
+    "bboxMax": [
+      23.85,
+      33.98,
+      94
+    ]
+  }
+}

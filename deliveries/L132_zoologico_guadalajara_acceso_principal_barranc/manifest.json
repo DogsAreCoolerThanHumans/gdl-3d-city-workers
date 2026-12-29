@@ -1,0 +1,53 @@
+{
+  "id": "L132",
+  "title": "Zoologico Guadalajara Acceso Principal Barranca",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L132_zoologico_guadalajara_acceso_principal_barranc.glb",
+  "builderScript": "build_L132.mjs",
+  "lat": 20.7282,
+  "lon": -103.3078,
+  "catedralOffsetM": [
+    4127.4,
+    0,
+    -5699.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 54,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L132_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2320076,
+    "kb": 2265.7,
+    "vertices": 52003,
+    "triangles": 72010,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 8,
+    "bboxMin": [
+      -28.2876,
+      0,
+      -22.4127
+    ],
+    "bboxMax": [
+      29.0731,
+      17.92,
+      22
+    ]
+  }
+}

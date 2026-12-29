@@ -1,0 +1,54 @@
+{
+  "id": "C99",
+  "title": "Prados Vallarta Bloque Av Inglaterra Poniente",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C99_prados_vallarta_bloque_av_inglaterra_poniente.glb",
+  "builderScript": "build_C99.mjs",
+  "lat": 20.6729,
+  "lon": -103.4098,
+  "catedralOffsetM": [
+    -6477,
+    0,
+    422.9
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C99_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3245304,
+    "kb": 3169.24,
+    "vertices": 75744,
+    "triangles": 82964,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.427,
+      46
+    ]
+  }
+}

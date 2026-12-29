@@ -1,0 +1,53 @@
+{
+  "id": "V22",
+  "title": "Grúa Plataforma Vialidad Jalisco",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V22_grua_plataforma_vialidad_jalisco.glb",
+  "builderScript": "build_V22.mjs",
+  "lat": 20.6659,
+  "lon": -103.3895,
+  "catedralOffsetM": [
+    -4366.5,
+    0,
+    1197.9
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 2.85,
+    "depthZ": 8.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "GruaVialidad_Root",
+    "Heavy_Chassis_And_Dual_Rear",
+    "Medium_Duty_Truck_Cab",
+    "Tilting_Steel_Flatbed_Deck",
+    "Hydraulic_Winch_Pylon",
+    "Underbody_Toolboxes_And_Ramps",
+    "Safety_Cone_Rack_And_Chains",
+    "Amber_Roof_Beacon_Lightbar"
+  ],
+  "stats": {
+    "bytes": 1373564,
+    "kb": 1341.37,
+    "vertices": 32983,
+    "triangles": 26282,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 9,
+    "bboxMin": [
+      -1.26,
+      0,
+      -4.13
+    ],
+    "bboxMax": [
+      1.26,
+      2.805,
+      4.2166
+    ]
+  }
+}

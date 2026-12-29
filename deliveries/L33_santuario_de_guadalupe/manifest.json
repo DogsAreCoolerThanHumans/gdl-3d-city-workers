@@ -1,0 +1,54 @@
+{
+  "id": "L33",
+  "title": "Santuario de Nuestra Señora de Guadalupe",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L33_santuario_de_guadalupe.glb",
+  "builderScript": "build_L33.mjs",
+  "lat": 20.68608,
+  "lon": -103.34848,
+  "catedralOffsetM": [
+    -101.9,
+    0,
+    -1036.3
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 38,
+    "depthZ": 64
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "SantuarioGpe_Root",
+    "Santuario_Plaza_Steps",
+    "Sculpted_Central_Portal",
+    "Oval_Medallion_And_Crest",
+    "Twin_Symmetrical_Bell_Towers",
+    "Yellow_Tiled_Tower_Cupolas",
+    "Crossing_Drum_And_Dome",
+    "Nave_Buttresses_And_Windows",
+    "Atrium_Benches_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 2530920,
+    "kb": 2471.6,
+    "vertices": 60043,
+    "triangles": 56892,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 9,
+    "bboxMin": [
+      -24,
+      0,
+      -32
+    ],
+    "bboxMax": [
+      24,
+      37.85,
+      32
+    ]
+  }
+}

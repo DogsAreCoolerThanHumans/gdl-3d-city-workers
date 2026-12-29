@@ -1,0 +1,54 @@
+{
+  "id": "L34",
+  "title": "Templo de Nuestra Señora de Aranzazú Barroco",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L34_templo_de_aranzazu_barroco.glb",
+  "builderScript": "build_L34.mjs",
+  "lat": 20.67152,
+  "lon": -103.34788,
+  "catedralOffsetM": [
+    -39.5,
+    0,
+    575.7
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 36,
+    "heightY": 26,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Aranzazu_Root",
+    "Dos_Templos_Atrium_Base",
+    "Churrigueresque_Cantera_Portal",
+    "Estipite_Pilasters_And_Crest",
+    "Corner_Belfry_And_Cupola",
+    "Vaulted_Stone_Nave_Body",
+    "Carved_Stone_Rain_Spouts",
+    "Side_Arched_Windows",
+    "Atrium_Parapet_And_Lanterns"
+  ],
+  "stats": {
+    "bytes": 2535300,
+    "kb": 2475.88,
+    "vertices": 60649,
+    "triangles": 54446,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -17.8,
+      0,
+      -23.8
+    ],
+    "bboxMax": [
+      17.8,
+      25.65,
+      23.8
+    ]
+  }
+}

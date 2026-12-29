@@ -1,0 +1,51 @@
+{
+  "id": "V05",
+  "title": "Carrito de Tejuino y Tortas Ahogadas",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "V05_carrito_tejuino_tortas_ahogadas.glb",
+  "builderScript": "build_V05.mjs",
+  "lat": 20.67686,
+  "lon": -103.34592,
+  "catedralOffsetM": [
+    164.3,
+    0,
+    -15.5
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.4,
+    "heightY": 2.35,
+    "depthZ": 2.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "CarritoTejuino_Root",
+    "Tubular_Frame_And_Spoked_Wheels",
+    "Stainless_Counter_And_Glass_Case",
+    "Tejuino_Barrel_And_Salsa_Cazuelas",
+    "Birote_Bread_And_Lime_Props",
+    "Striped_Canopy_Roof_And_Poles"
+  ],
+  "stats": {
+    "bytes": 269708,
+    "kb": 263.39,
+    "vertices": 6018,
+    "triangles": 6594,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 6,
+    "bboxMin": [
+      -0.71,
+      0.0006,
+      -1.188
+    ],
+    "bboxMax": [
+      0.81,
+      2.3371,
+      1.1035
+    ]
+  }
+}

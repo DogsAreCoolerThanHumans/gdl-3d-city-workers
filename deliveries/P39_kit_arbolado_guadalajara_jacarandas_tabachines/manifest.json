@@ -1,0 +1,53 @@
+{
+  "id": "P39",
+  "title": "Kit Arbolado Guadalajara Jacarandas Tabachines y Primaveras",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "P39_kit_arbolado_guadalajara_jacarandas_tabachines.glb",
+  "builderScript": "build_P39.mjs",
+  "lat": 20.6745,
+  "lon": -103.425,
+  "catedralOffsetM": [
+    -8057.3,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 26,
+    "heightY": 11.5,
+    "depthZ": 26
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "P39_Root",
+    "Module_A_Primary_Asset",
+    "Module_B_Corner_Or_Variant",
+    "Module_C_Secondary_Fixture",
+    "Module_D_Canopy_Or_Cover",
+    "Module_E_Signage_Or_Details",
+    "Module_F_Curb_Or_Base_Plinth",
+    "Module_G_Accent_Hardware"
+  ],
+  "stats": {
+    "bytes": 1031652,
+    "kb": 1007.47,
+    "vertices": 23088,
+    "triangles": 31844,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -13.29,
+      0,
+      -12.9304
+    ],
+    "bboxMax": [
+      12.8,
+      13.5018,
+      12.8382
+    ]
+  }
+}

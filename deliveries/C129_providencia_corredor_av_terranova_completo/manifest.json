@@ -1,0 +1,54 @@
+{
+  "id": "C129",
+  "title": "Providencia Corredor Av Terranova Completo",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C129_providencia_corredor_av_terranova_completo.glb",
+  "builderScript": "build_C129.mjs",
+  "lat": 20.6916,
+  "lon": -103.3908,
+  "catedralOffsetM": [
+    -4501.7,
+    0,
+    -1647.4
+  ],
+  "yawDeg": 2,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "C129_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3663652,
+    "kb": 3577.79,
+    "vertices": 85084,
+    "triangles": 96778,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.427,
+      46
+    ]
+  }
+}

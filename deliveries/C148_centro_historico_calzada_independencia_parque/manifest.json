@@ -1,0 +1,54 @@
+{
+  "id": "C148",
+  "title": "Centro Historico Calzada Independencia Parque Morelos",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C148_centro_historico_calzada_independencia_parque.glb",
+  "builderScript": "build_C148.mjs",
+  "lat": 20.6806,
+  "lon": -103.3406,
+  "catedralOffsetM": [
+    717.4,
+    0,
+    -429.6
+  ],
+  "yawDeg": 4,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C148_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3717264,
+    "kb": 3630.14,
+    "vertices": 87898,
+    "triangles": 89112,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.927,
+      46
+    ]
+  }
+}

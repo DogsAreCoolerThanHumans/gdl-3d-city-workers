@@ -1,0 +1,53 @@
+{
+  "id": "L146",
+  "title": "Estacion Ferrocarril Guadalajara Fachada Historica",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L146_estacion_ferrocarril_guadalajara_fachada_histo.glb",
+  "builderScript": "build_L146.mjs",
+  "lat": 20.6594,
+  "lon": -103.3554,
+  "catedralOffsetM": [
+    -821.3,
+    0,
+    1917.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 66,
+    "heightY": 18,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L146_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 1700060,
+    "kb": 1660.21,
+    "vertices": 38182,
+    "triangles": 51980,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -35.2968,
+      0,
+      -21.4328
+    ],
+    "bboxMax": [
+      36.5862,
+      17.78,
+      19
+    ]
+  }
+}

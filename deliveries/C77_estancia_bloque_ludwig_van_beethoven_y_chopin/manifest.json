@@ -1,0 +1,54 @@
+{
+  "id": "C77",
+  "title": "Estancia Bloque Ludwig van Beethoven y Chopin",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C77_estancia_bloque_ludwig_van_beethoven_y_chopin.glb",
+  "builderScript": "build_C77.mjs",
+  "lat": 20.6698,
+  "lon": -103.4294,
+  "catedralOffsetM": [
+    -8514.7,
+    0,
+    766.1
+  ],
+  "yawDeg": 6,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C77_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3250692,
+    "kb": 3174.5,
+    "vertices": 75276,
+    "triangles": 87094,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      15.077,
+      46
+    ]
+  }
+}

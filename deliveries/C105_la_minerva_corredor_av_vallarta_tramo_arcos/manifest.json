@@ -1,0 +1,54 @@
+{
+  "id": "C105",
+  "title": "La Minerva Corredor Av Vallarta Tramo Arcos",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C105_la_minerva_corredor_av_vallarta_tramo_arcos.glb",
+  "builderScript": "build_C105.mjs",
+  "lat": 20.6745,
+  "lon": -103.3842,
+  "catedralOffsetM": [
+    -3815.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C105_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 4129284,
+    "kb": 4032.5,
+    "vertices": 97572,
+    "triangles": 99738,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.927,
+      46
+    ]
+  }
+}

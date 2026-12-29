@@ -1,0 +1,53 @@
+{
+  "id": "L103",
+  "title": "Museo Regional de Guadalajara Patio Colonial",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L103_museo_regional_de_guadalajara_patio_colonial.glb",
+  "builderScript": "build_L103.mjs",
+  "lat": 20.6776,
+  "lon": -103.3458,
+  "catedralOffsetM": [
+    176.7,
+    0,
+    -97.4
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 16,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L103_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2313244,
+    "kb": 2259.03,
+    "vertices": 55730,
+    "triangles": 49146,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -26.2207,
+      0,
+      -25.5449
+    ],
+    "bboxMax": [
+      25.697,
+      16,
+      26.6344
+    ]
+  }
+}

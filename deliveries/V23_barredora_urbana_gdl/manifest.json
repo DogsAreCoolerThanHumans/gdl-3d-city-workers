@@ -1,0 +1,53 @@
+{
+  "id": "V23",
+  "title": "Barredora Urbana Municipal GDL",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V23_barredora_urbana_gdl.glb",
+  "builderScript": "build_V23.mjs",
+  "lat": 20.67795,
+  "lon": -103.3474,
+  "catedralOffsetM": [
+    10.4,
+    0,
+    -136.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.1,
+    "heightY": 2.6,
+    "depthZ": 5.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "BarredoraGDL_Root",
+    "Compact_Chassis_And_Wheels",
+    "Panoramic_Forward_Glass_Cab",
+    "Twin_Rotating_Gutter_Brooms",
+    "Underbody_Suction_Nozzle",
+    "Cylindrical_Debris_Hopper",
+    "Water_Tank_And_Spray_Hoses",
+    "Amber_Safety_Beacon_And_Lights"
+  ],
+  "stats": {
+    "bytes": 1217080,
+    "kb": 1188.55,
+    "vertices": 28886,
+    "triangles": 25650,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 8,
+    "bboxMin": [
+      -1.0526,
+      0,
+      -2.6418
+    ],
+    "bboxMax": [
+      1.0527,
+      2.6,
+      2.6027
+    ]
+  }
+}

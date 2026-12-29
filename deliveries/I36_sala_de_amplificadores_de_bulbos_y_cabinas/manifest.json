@@ -1,0 +1,67 @@
+{
+  "id": "I36",
+  "title": "Sala de Amplificadores de Bulbos y Cabinas",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I36_sala_de_amplificadores_de_bulbos_y_cabinas.glb",
+  "builderScript": "build_I36.mjs",
+  "lat": 20.6743,
+  "lon": -103.4251,
+  "catedralOffsetM": [
+    -8067.7,
+    0,
+    267.9
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "I36_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Rafael Sanzio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 15.4,
+      "widthM": 3.6,
+      "heightM": 4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3082956,
+    "kb": 3010.7,
+    "vertices": 74554,
+    "triangles": 61744,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      14,
+      19
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "P43",
+  "title": "Kit Puente Peatonal Metalico Av Vallarta y Periferico",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P43_kit_puente_peatonal_metalico_av_vallarta_y_per.glb",
+  "builderScript": "build_P43.mjs",
+  "lat": 20.6745,
+  "lon": -103.425,
+  "catedralOffsetM": [
+    -8057.3,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 36,
+    "heightY": 8.6,
+    "depthZ": 12
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "P43_Root",
+    "Module_A_Primary_Asset",
+    "Module_B_Corner_Or_Variant",
+    "Module_C_Secondary_Fixture",
+    "Module_D_Canopy_Or_Cover",
+    "Module_E_Signage_Or_Details",
+    "Module_F_Curb_Or_Base_Plinth",
+    "Module_G_Accent_Hardware"
+  ],
+  "stats": {
+    "bytes": 1930076,
+    "kb": 1884.84,
+    "vertices": 47115,
+    "triangles": 35384,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -17.6,
+      0,
+      -5.725
+    ],
+    "bboxMax": [
+      17.6,
+      8.488,
+      5.675
+    ]
+  }
+}

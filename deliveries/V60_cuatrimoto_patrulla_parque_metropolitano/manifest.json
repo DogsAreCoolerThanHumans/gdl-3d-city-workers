@@ -1,0 +1,54 @@
+{
+  "id": "V60",
+  "title": "Cuatrimoto Patrulla Parque Metropolitano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V60_cuatrimoto_patrulla_parque_metropolitano.glb",
+  "builderScript": "build_V60.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.24,
+    "heightY": 1.32,
+    "depthZ": 2.25
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V60_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 1293224,
+    "kb": 1262.91,
+    "vertices": 30421,
+    "triangles": 29024,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -0.62,
+      0,
+      -1.1147
+    ],
+    "bboxMax": [
+      0.62,
+      1.32,
+      1.1094
+    ]
+  }
+}

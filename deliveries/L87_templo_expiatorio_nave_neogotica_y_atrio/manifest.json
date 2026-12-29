@@ -1,0 +1,67 @@
+{
+  "id": "L87",
+  "title": "Templo Expiatorio Nave Neogotica y Atrio",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L87_templo_expiatorio_nave_neogotica_y_atrio.glb",
+  "builderScript": "build_L87.mjs",
+  "lat": 20.6758,
+  "lon": -103.3586,
+  "catedralOffsetM": [
+    -1154,
+    0,
+    101.9
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 52,
+    "depthZ": 64
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L87_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Manuel Lopez Cotilla / Plaza Expiatorio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 18,
+      "widthM": 3.2,
+      "heightM": 4,
+      "hollowDepthM": 6.4
+    }
+  ],
+  "stats": {
+    "bytes": 4109060,
+    "kb": 4012.75,
+    "vertices": 100926,
+    "triangles": 75054,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -22,
+      0,
+      -32
+    ],
+    "bboxMax": [
+      22,
+      52,
+      32
+    ]
+  }
+}

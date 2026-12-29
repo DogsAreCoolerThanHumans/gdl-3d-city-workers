@@ -1,0 +1,53 @@
+{
+  "id": "P42",
+  "title": "Kit Puestos Callejeros Tacos Tortas Tejuino y Elotes",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P42_kit_puestos_callejeros_tacos_tortas_tejuino_y.glb",
+  "builderScript": "build_P42.mjs",
+  "lat": 20.6745,
+  "lon": -103.425,
+  "catedralOffsetM": [
+    -8057.3,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 18,
+    "heightY": 3.2,
+    "depthZ": 16
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "P42_Root",
+    "Module_A_Primary_Asset",
+    "Module_B_Corner_Or_Variant",
+    "Module_C_Secondary_Fixture",
+    "Module_D_Canopy_Or_Cover",
+    "Module_E_Signage_Or_Details",
+    "Module_F_Curb_Or_Base_Plinth",
+    "Module_G_Accent_Hardware"
+  ],
+  "stats": {
+    "bytes": 2131680,
+    "kb": 2081.72,
+    "vertices": 50781,
+    "triangles": 46996,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -7.9,
+      0,
+      -6.4
+    ],
+    "bboxMax": [
+      7.9,
+      3.12,
+      6.4
+    ]
+  }
+}

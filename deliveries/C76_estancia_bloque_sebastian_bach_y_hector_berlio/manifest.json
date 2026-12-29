@@ -1,0 +1,68 @@
+{
+  "id": "C76",
+  "title": "Estancia Bloque Sebastian Bach y Hector Berlioz",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C76_estancia_bloque_sebastian_bach_y_hector_berlio.glb",
+  "builderScript": "build_C76.mjs",
+  "lat": 20.6712,
+  "lon": -103.4272,
+  "catedralOffsetM": [
+    -8286,
+    0,
+    611.1
+  ],
+  "yawDeg": 6,
+  "streetFrontAzimuthDeg": 6,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C76_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Sebastian Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": -13,
+      "widthM": 2.85,
+      "heightM": 3.6,
+      "hollowDepthM": 5.8
+    }
+  ],
+  "stats": {
+    "bytes": 3915972,
+    "kb": 3824.19,
+    "vertices": 95672,
+    "triangles": 73540,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 7,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.82,
+      46
+    ]
+  }
+}

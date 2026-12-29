@@ -1,0 +1,67 @@
+{
+  "id": "L93",
+  "title": "Palacio de Gobierno de Jalisco Fachada Barroca",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L93_palacio_de_gobierno_de_jalisco_fachada_barroca.glb",
+  "builderScript": "build_L93.mjs",
+  "lat": 20.6762,
+  "lon": -103.3464,
+  "catedralOffsetM": [
+    114.4,
+    0,
+    57.6
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 56,
+    "heightY": 18,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L93_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Corona / Plaza de Armas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 16,
+      "widthM": 3.4,
+      "heightM": 4,
+      "hollowDepthM": 6.2
+    }
+  ],
+  "stats": {
+    "bytes": 3859116,
+    "kb": 3768.67,
+    "vertices": 94995,
+    "triangles": 68320,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -28.4163,
+      0,
+      -24.01
+    ],
+    "bboxMax": [
+      28.693,
+      18.82,
+      24.01
+    ]
+  }
+}

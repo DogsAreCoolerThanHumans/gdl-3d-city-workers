@@ -1,0 +1,67 @@
+{
+  "id": "L76",
+  "title": "Camara de Comercio de Guadalajara Torre",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L76_camara_de_comercio_de_guadalajara_torre.glb",
+  "builderScript": "build_L76.mjs",
+  "lat": 20.6756,
+  "lon": -103.3944,
+  "catedralOffsetM": [
+    -4876,
+    0,
+    124
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 38,
+    "depthZ": 40
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L76_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Vallarta",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 14,
+      "widthM": 3.4,
+      "heightM": 4,
+      "hollowDepthM": 5.8
+    }
+  ],
+  "stats": {
+    "bytes": 3048596,
+    "kb": 2977.14,
+    "vertices": 74537,
+    "triangles": 56704,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -22.379,
+      0,
+      -20.4676
+    ],
+    "bboxMax": [
+      22.01,
+      38,
+      20.01
+    ]
+  }
+}

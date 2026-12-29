@@ -1,0 +1,53 @@
+{
+  "id": "C52",
+  "title": "Av. Naciones Unidas y Juan Palomar Bloque Comercial",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C52_naciones_unidas_juan_palomar_bloque_comercial.glb",
+  "builderScript": "build_C52.mjs",
+  "lat": 20.68285,
+  "lon": -103.41845,
+  "catedralOffsetM": [
+    -7376.3,
+    0,
+    -678.7
+  ],
+  "yawDeg": 95,
+  "dimensionsM": {
+    "widthX": 70,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "NacionesUnidas_Palomar_Root",
+    "Banquetas_016m_Beveled_Curbs",
+    "Wheelchair_Corner_Ramps",
+    "Commercial_Driveway_Aprons",
+    "OffAsphalt_TreePits",
+    "MultiVolume_Glazed_Corner_Block",
+    "White_Waterproof_Azoteas",
+    "Rooftop_Solar_HVAC_Skylights"
+  ],
+  "stats": {
+    "bytes": 2148404,
+    "kb": 2098.05,
+    "vertices": 48616,
+    "triangles": 63920,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -37.9397,
+      -0.0005,
+      -25.0725
+    ],
+    "bboxMax": [
+      37.7525,
+      18.1,
+      25.0541
+    ]
+  }
+}

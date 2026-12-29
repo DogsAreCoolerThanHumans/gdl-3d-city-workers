@@ -1,0 +1,53 @@
+{
+  "id": "C33",
+  "title": "Calle Tiziano Esquina Velazquez Bloque Residencial",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C33_calle_tiziano_esquina_velazquez_bloque.glb",
+  "builderScript": "build_C33.mjs",
+  "lat": 20.67488,
+  "lon": -103.42685,
+  "catedralOffsetM": [
+    -8249.6,
+    0,
+    203.7
+  ],
+  "yawDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 62,
+    "heightY": 13.5,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "Tiziano_Velazquez_Root",
+    "Banquetas_016m_Beveled",
+    "Wheelchair_Corner_Ramps",
+    "Driveway_Aprons_Grates",
+    "OffAsphalt_TreePits",
+    "MultiVolume_Corner_Residences",
+    "Azoteas_Terracotta_White_Coats",
+    "Rooftop_Skylights_Solar_Units"
+  ],
+  "stats": {
+    "bytes": 2074528,
+    "kb": 2025.91,
+    "vertices": 47984,
+    "triangles": 55424,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -34.8867,
+      -0.0005,
+      -21.5403
+    ],
+    "bboxMax": [
+      34.0063,
+      13.32,
+      22.0513
+    ]
+  }
+}

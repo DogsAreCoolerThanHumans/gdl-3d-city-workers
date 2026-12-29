@@ -1,0 +1,53 @@
+{
+  "id": "C31",
+  "title": "Calle Durero Bloque Poniente hacia Velazquez",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C31_calle_durero_bloque_poniente_velazquez.glb",
+  "builderScript": "build_C31.mjs",
+  "lat": 20.67408,
+  "lon": -103.42675,
+  "catedralOffsetM": [
+    -8239.2,
+    0,
+    292.3
+  ],
+  "yawDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 13.5,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Durero_Poniente_Root",
+    "Banquetas_016m_Beveled_Curbs",
+    "Wheelchair_Corner_Ramps",
+    "Residential_Driveway_Aprons",
+    "OffAsphalt_TreePits_Canopies",
+    "MultiVolume_Residential_Facades",
+    "Terracotta_Azoteas_Parapets",
+    "Rooftop_Skylights_Solar_HVAC"
+  ],
+  "stats": {
+    "bytes": 2001140,
+    "kb": 1954.24,
+    "vertices": 46104,
+    "triangles": 54464,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -34.4007,
+      -0.0005,
+      -22.5554
+    ],
+    "bboxMax": [
+      34.3847,
+      12.4267,
+      21.6398
+    ]
+  }
+}

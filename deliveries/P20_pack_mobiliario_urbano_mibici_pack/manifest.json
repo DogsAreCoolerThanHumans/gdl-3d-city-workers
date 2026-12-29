@@ -1,0 +1,54 @@
+{
+  "id": "P20",
+  "title": "Pack Mobiliario Urbano MiBici y Estaciones",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P20_pack_mobiliario_urbano_mibici_pack.glb",
+  "builderScript": "build_P20.mjs",
+  "lat": 20.6754,
+  "lon": -103.3665,
+  "catedralOffsetM": [
+    -1975.3,
+    0,
+    146.1
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 18,
+    "heightY": 3.2,
+    "depthZ": 12
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "MobiliarioMiBici_Root",
+    "Sidewalk_Tactile_Platform",
+    "MiBici_16Dock_Solar_Station",
+    "Sculpted_Orange_City_Bikes_10x",
+    "Timber_And_Steel_Parklet",
+    "Dual_Stream_Recycling_Bins",
+    "Ciclovia_Curb_And_Flex_Bollards",
+    "Concrete_Planter_Benches",
+    "Solar_Smart_Charging_Totem"
+  ],
+  "stats": {
+    "bytes": 1797144,
+    "kb": 1755.02,
+    "vertices": 41276,
+    "triangles": 47142,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -9,
+      0,
+      -6
+    ],
+    "bboxMax": [
+      9,
+      3.12,
+      6
+    ]
+  }
+}

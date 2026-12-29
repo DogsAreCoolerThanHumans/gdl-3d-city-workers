@@ -1,0 +1,54 @@
+{
+  "id": "L30",
+  "title": "PALCCO Palacio de la Cultura y los Congresos",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L30_palcco_palacio_cultura_congresos.glb",
+  "builderScript": "build_L30.mjs",
+  "lat": 20.7308,
+  "lon": -103.43165,
+  "catedralOffsetM": [
+    -8748.7,
+    0,
+    -5987.5
+  ],
+  "yawDeg": 180,
+  "dimensionsM": {
+    "widthX": 108,
+    "heightY": 30,
+    "depthZ": 82
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Palcco_Root",
+    "Tiered_Dropoff_Plaza",
+    "Colonnaded_Entry_Loggia",
+    "Stacked_Travertine_Volumes",
+    "Diagonal_BriseSoleil_Louvers",
+    "Main_Theater_Flytower",
+    "Cantilevered_Rooftop_Forum",
+    "Sculptural_Access_Ramps",
+    "Plaza_Uplight_Totems"
+  ],
+  "stats": {
+    "bytes": 2003604,
+    "kb": 1956.64,
+    "vertices": 45956,
+    "triangles": 54194,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -54,
+      0,
+      -41
+    ],
+    "bboxMax": [
+      54,
+      29.75,
+      41
+    ]
+  }
+}

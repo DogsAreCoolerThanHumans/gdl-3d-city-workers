@@ -1,0 +1,54 @@
+{
+  "id": "I11",
+  "title": "Nave Principal Templo Expiatorio Bóvedas y Vitrales",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "I11_nave_principal_templo_expiatorio.glb",
+  "builderScript": "build_I11.mjs",
+  "lat": 20.67576,
+  "lon": -103.35905,
+  "catedralOffsetM": [
+    -1200.8,
+    0,
+    106.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 34,
+    "heightY": 32,
+    "depthZ": 62
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "NaveExpiatorio_Root",
+    "Checkered_Marble_Nave_Floor",
+    "Clustered_Gothic_Columns",
+    "Ribbed_Groin_Vault_Ceiling",
+    "Traceried_Rose_And_Lancet_Windows",
+    "Carved_High_Altar_Baldachin",
+    "Side_Aisle_Pointed_Arcades",
+    "Walnut_Nave_Pews_Rows",
+    "Gothic_Bronze_Chandeliers"
+  ],
+  "stats": {
+    "bytes": 2335804,
+    "kb": 2281.06,
+    "vertices": 55759,
+    "triangles": 52580,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 5,
+    "bboxMin": [
+      -17,
+      0,
+      -31
+    ],
+    "bboxMax": [
+      17,
+      31.48,
+      31
+    ]
+  }
+}

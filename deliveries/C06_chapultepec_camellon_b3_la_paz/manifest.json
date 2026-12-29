@@ -1,0 +1,54 @@
+{
+  "id": "C06",
+  "title": "Av. Chapultepec Sur Camellón Cultural Bloque 3 (La Paz–Libertad)",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C06_chapultepec_camellon_b3_la_paz.glb",
+  "builderScript": "build_C06.mjs",
+  "lat": 20.6711,
+  "lon": -103.3685,
+  "catedralOffsetM": [
+    -2183.3,
+    0,
+    622.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 34,
+    "heightY": 14.5,
+    "depthZ": 150
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "ChapuB3_Root",
+    "Roadways_And_Pedestrian_Islands",
+    "Amphitheater_Median_Benches",
+    "Mural_Exhibition_Pavilion",
+    "Porfirian_Corner_Townhouses",
+    "East_Design_Boutique_Row",
+    "Jacaranda_Tree_Colonnade",
+    "MiBici_Dock_Bay",
+    "Median_Lamp_Posts"
+  ],
+  "stats": {
+    "bytes": 3127112,
+    "kb": 3053.82,
+    "vertices": 76472,
+    "triangles": 58548,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -17,
+      0,
+      -75
+    ],
+    "bboxMax": [
+      17,
+      14.44,
+      75
+    ]
+  }
+}

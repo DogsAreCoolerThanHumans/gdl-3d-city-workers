@@ -1,0 +1,54 @@
+{
+  "id": "I13",
+  "title": "Galería Casa Clavigero Patio y Escalera Escultórica",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I13_galeria_casa_clavigero_patio.glb",
+  "builderScript": "build_I13.mjs",
+  "lat": 20.67432,
+  "lon": -103.36265,
+  "catedralOffsetM": [
+    -1575.1,
+    0,
+    265.7
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 24,
+    "heightY": 10.5,
+    "depthZ": 32
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "PatioClavigero_Root",
+    "Clay_Tile_Gallery_Floor",
+    "Monolithic_Stucco_Gallery_Walls",
+    "Floating_Sculptural_Staircase",
+    "Carved_Timber_Lattice_Screens",
+    "Sunlit_Cloister_Courtyard",
+    "Basalt_Reflection_Fountain",
+    "Curated_Art_Plinths",
+    "Warm_Gallery_Wash_Lights"
+  ],
+  "stats": {
+    "bytes": 2244536,
+    "kb": 2191.93,
+    "vertices": 54214,
+    "triangles": 45186,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -12.02,
+      0,
+      -16
+    ],
+    "bboxMax": [
+      12.02,
+      10.42,
+      16.13
+    ]
+  }
+}

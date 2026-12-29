@@ -1,0 +1,54 @@
+{
+  "id": "C133",
+  "title": "Italia Providencia Bloque Montevideo y Ottawa",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C133_italia_providencia_bloque_montevideo_y_ottawa.glb",
+  "builderScript": "build_C133.mjs",
+  "lat": 20.6964,
+  "lon": -103.3812,
+  "catedralOffsetM": [
+    -3503.6,
+    0,
+    -2178.9
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C133_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3633112,
+    "kb": 3547.96,
+    "vertices": 84332,
+    "triangles": 96202,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.427,
+      46
+    ]
+  }
+}

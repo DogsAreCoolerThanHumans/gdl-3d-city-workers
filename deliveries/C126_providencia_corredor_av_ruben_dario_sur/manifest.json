@@ -1,0 +1,54 @@
+{
+  "id": "C126",
+  "title": "Providencia Corredor Av Ruben Dario Sur",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C126_providencia_corredor_av_ruben_dario_sur.glb",
+  "builderScript": "build_C126.mjs",
+  "lat": 20.6884,
+  "lon": -103.3862,
+  "catedralOffsetM": [
+    -4023.4,
+    0,
+    -1293.2
+  ],
+  "yawDeg": 8,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C126_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 2493816,
+    "kb": 2435.37,
+    "vertices": 56532,
+    "triangles": 73130,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.26,
+      46
+    ]
+  }
+}

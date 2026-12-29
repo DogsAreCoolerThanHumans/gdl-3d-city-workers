@@ -1,0 +1,54 @@
+{
+  "id": "C121",
+  "title": "Colonia Americana Calle Lerdo de Tejada",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C121_colonia_americana_calle_lerdo_de_tejada.glb",
+  "builderScript": "build_C121.mjs",
+  "lat": 20.6704,
+  "lon": -103.3712,
+  "catedralOffsetM": [
+    -2464,
+    0,
+    699.7
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "C121_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3607212,
+    "kb": 3522.67,
+    "vertices": 85086,
+    "triangles": 87624,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      16.619,
+      46
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "I39",
+  "title": "Teatro Degollado Foyer y Sala Dorada",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "I39_teatro_degollado_foyer_y_sala_dorada.glb",
+  "builderScript": "build_I39.mjs",
+  "lat": 20.6771,
+  "lon": -103.3446,
+  "catedralOffsetM": [
+    301.5,
+    0,
+    -42.1
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "I39_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves"
+  ],
+  "stats": {
+    "bytes": 1892832,
+    "kb": 1848.47,
+    "vertices": 45546,
+    "triangles": 39652,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -22,
+      0,
+      -19.16
+    ],
+    "bboxMax": [
+      22,
+      13.71,
+      19.16
+    ]
+  }
+}

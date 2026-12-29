@@ -1,0 +1,54 @@
+{
+  "id": "C157",
+  "title": "Zapopan Centro Av Laureles y Calle Eva Briseno",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C157_zapopan_centro_av_laureles_y_calle_eva_briseno.glb",
+  "builderScript": "build_C157.mjs",
+  "lat": 20.7232,
+  "lon": -103.3924,
+  "catedralOffsetM": [
+    -4668,
+    0,
+    -5146
+  ],
+  "yawDeg": 18,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C157_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 4009604,
+    "kb": 3915.63,
+    "vertices": 94358,
+    "triangles": 99074,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.927,
+      46
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V29",
+  "title": "Pipa de Agua SIAPA Guadalajara 10000L",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V29_pipa_de_agua_siapa_guadalajara_10000l.glb",
+  "builderScript": "build_V29.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.45,
+    "heightY": 3.05,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V29_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 1167912,
+    "kb": 1140.54,
+    "vertices": 26045,
+    "triangles": 35150,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.35,
+      0,
+      -3.845
+    ],
+    "bboxMax": [
+      1.35,
+      3.0009,
+      3.96
+    ]
+  }
+}

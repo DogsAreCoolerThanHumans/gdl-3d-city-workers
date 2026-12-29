@@ -1,0 +1,54 @@
+{
+  "id": "C152",
+  "title": "Centro Historico Av Federalismo Tramo Mezquitan",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C152_centro_historico_av_federalismo_tramo_mezquita.glb",
+  "builderScript": "build_C152.mjs",
+  "lat": 20.6852,
+  "lon": -103.3552,
+  "catedralOffsetM": [
+    -800.5,
+    0,
+    -938.9
+  ],
+  "yawDeg": 2,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "C152_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3763588,
+    "kb": 3675.38,
+    "vertices": 88258,
+    "triangles": 94674,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      16.077,
+      46
+    ]
+  }
+}

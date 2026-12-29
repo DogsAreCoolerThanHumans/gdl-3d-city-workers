@@ -1,0 +1,53 @@
+{
+  "id": "L64",
+  "title": "Torre Corporativa y Basamento Comercial Av. Patria Norte",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L64_torre_corporativa_basamento_av_patria_norte.glb",
+  "builderScript": "build_L64.mjs",
+  "lat": 20.68035,
+  "lon": -103.41975,
+  "catedralOffsetM": [
+    -7511.5,
+    0,
+    -401.9
+  ],
+  "yawDeg": 16,
+  "dimensionsM": {
+    "widthX": 62,
+    "heightY": 42,
+    "depthZ": 52
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "TorrePatriaNorte_Root",
+    "Pedestrian_Plaza_016m_Curbs",
+    "Wheelchair_Ramps_Parking_Apron",
+    "OffAsphalt_Plaza_TreePits",
+    "TwoStory_Retail_Podium_Colonnade",
+    "TenStory_Glass_Travertine_Tower",
+    "Bronze_Sunshades_And_Terraces",
+    "Rooftop_Penthouse_HVAC_Solar"
+  ],
+  "stats": {
+    "bytes": 1865496,
+    "kb": 1821.77,
+    "vertices": 42244,
+    "triangles": 55314,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -31.9913,
+      0,
+      -26
+    ],
+    "bboxMax": [
+      31.3256,
+      42.25,
+      26.1845
+    ]
+  }
+}

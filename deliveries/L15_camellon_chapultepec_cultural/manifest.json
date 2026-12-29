@@ -1,0 +1,52 @@
+{
+  "id": "L15",
+  "title": "Camellón Cultural Av. Chapultepec Completo",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L15_camellon_chapultepec_cultural.glb",
+  "builderScript": "build_L15.mjs",
+  "lat": 20.6742,
+  "lon": -103.3685,
+  "catedralOffsetM": [
+    -2183.3,
+    0,
+    279
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 26,
+    "heightY": 12,
+    "depthZ": 160
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Chapultepec_Root",
+    "Checkered_Median_Deck",
+    "Jacaranda_Tree_Colonnade",
+    "Central_Fountain_Basin",
+    "Book_Stall_And_Pergolas",
+    "Cultural_Lamp_Posts",
+    "Sculpture_Pedestals"
+  ],
+  "stats": {
+    "bytes": 1139844,
+    "kb": 1113.13,
+    "vertices": 26881,
+    "triangles": 26104,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -15.1016,
+      0,
+      -88.8
+    ],
+    "bboxMax": [
+      15.1095,
+      10.488,
+      88.8
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "L38",
+  "title": "Plaza de Toros Nuevo Progreso Monumental",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L38_plaza_toros_nuevo_progreso.glb",
+  "builderScript": "build_L38.mjs",
+  "lat": 20.70342,
+  "lon": -103.32665,
+  "catedralOffsetM": [
+    2167.7,
+    0,
+    -2956.1
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 124,
+    "heightY": 32,
+    "depthZ": 124
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "NuevoProgreso_Root",
+    "Circular_Concourse_Plinth",
+    "Radial_Concrete_Buttresses",
+    "Cantilevered_Upper_Ring",
+    "Stepped_Circular_Seating_Bowl",
+    "Sand_Ruedo_And_Red_Callejon",
+    "Arched_Ticket_Portals",
+    "VIP_Box_Roof_Crown",
+    "Perimeter_Ring_Floodlights"
+  ],
+  "stats": {
+    "bytes": 2897416,
+    "kb": 2829.51,
+    "vertices": 70614,
+    "triangles": 55708,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -62,
+      0,
+      -62
+    ],
+    "bboxMax": [
+      62,
+      31.88,
+      62
+    ]
+  }
+}

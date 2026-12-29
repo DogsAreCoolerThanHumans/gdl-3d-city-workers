@@ -1,0 +1,54 @@
+{
+  "id": "C18",
+  "title": "Barrio de Mexicaltzingo Corredor Histórico y Teatro Diana",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C18_barrio_mexicaltzingo_corridor.glb",
+  "builderScript": "build_C18.mjs",
+  "lat": 20.6686,
+  "lon": -103.3502,
+  "catedralOffsetM": [
+    -280.7,
+    0,
+    899
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 34,
+    "heightY": 16,
+    "depthZ": 165
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Mexicaltzingo_Root",
+    "Flagstone_Street_And_Curbs",
+    "West_Colonial_Townhouse_Row",
+    "East_Cenaduria_Shop_Row",
+    "Neighborhood_Plaza_Kiosco",
+    "Timber_Shutters_And_Balconies",
+    "Terracotta_Eave_Overhangs",
+    "Laurel_Plaza_Trees",
+    "Corner_Lantern_Brackets"
+  ],
+  "stats": {
+    "bytes": 3756224,
+    "kb": 3668.19,
+    "vertices": 92557,
+    "triangles": 67496,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -17,
+      0,
+      -82.5
+    ],
+    "bboxMax": [
+      17,
+      15.8,
+      82.5
+    ]
+  }
+}

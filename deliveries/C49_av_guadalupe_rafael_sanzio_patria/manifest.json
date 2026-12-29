@@ -1,0 +1,53 @@
+{
+  "id": "C49",
+  "title": "Av. Guadalupe Tramo Rafael Sanzio a Av. Patria",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C49_av_guadalupe_rafael_sanzio_patria.glb",
+  "builderScript": "build_C49.mjs",
+  "lat": 20.66945,
+  "lon": -103.42585,
+  "catedralOffsetM": [
+    -8145.7,
+    0,
+    804.9
+  ],
+  "yawDeg": 100,
+  "dimensionsM": {
+    "widthX": 124,
+    "heightY": 16.5,
+    "depthZ": 46
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Guadalupe_SanzioPatria_Root",
+    "Central_Camellon_Median",
+    "Raised_Banquetas_016m_Curbs",
+    "Wheelchair_Ramps_Driveway_Aprons",
+    "OffAsphalt_TreePits_Canopies",
+    "MultiVolume_DiningRetail_Blocks",
+    "Terracotta_White_Azoteas",
+    "Rooftop_Skylights_HVAC_Solar"
+  ],
+  "stats": {
+    "bytes": 2103404,
+    "kb": 2054.11,
+    "vertices": 47548,
+    "triangles": 62676,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -62,
+      -0.0005,
+      -23
+    ],
+    "bboxMax": [
+      62,
+      15.44,
+      23
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "L48",
+  "title": "Ex-Convento del Carmen Centro Cultural",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "L48_ex_convento_del_carmen.glb",
+  "builderScript": "build_L48.mjs",
+  "lat": 20.67525,
+  "lon": -103.35395,
+  "catedralOffsetM": [
+    -670.6,
+    0,
+    162.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 58,
+    "heightY": 18,
+    "depthZ": 52
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "ExConventoCarmen_Root",
+    "Juarez_Cantera_Plinth",
+    "Colonnaded_Entrance_Portal",
+    "Outer_Convent_Stone_Walls",
+    "Two_Story_Cloister_Arcades",
+    "Central_Courtyard_Fountain",
+    "Terracotta_Eave_Overhangs",
+    "Wrought_Iron_Window_Grilles",
+    "Courtyard_Orange_Trees_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 2212444,
+    "kb": 2160.59,
+    "vertices": 53594,
+    "triangles": 45006,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -29,
+      0,
+      -26
+    ],
+    "bboxMax": [
+      29,
+      18.11,
+      28.0191
+    ]
+  }
+}

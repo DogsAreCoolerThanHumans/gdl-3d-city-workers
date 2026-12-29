@@ -1,0 +1,52 @@
+{
+  "id": "L10",
+  "title": "El Parián de Tlaquepaque",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L10_el_parian_tlaquepaque.glb",
+  "builderScript": "build_L10.mjs",
+  "lat": 20.63945,
+  "lon": -103.31145,
+  "catedralOffsetM": [
+    3747.9,
+    0,
+    4126.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 74,
+    "heightY": 16.5,
+    "depthZ": 74
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "Parian_Root",
+    "Courtyard_Paving_And_Planters",
+    "Four_Perimeter_Portales_Arcades",
+    "Corner_Pediments_And_Parapets",
+    "Central_Mariachi_Kiosco",
+    "Terracotta_Tile_Eaves",
+    "Festive_Banners_And_Warm_Lanterns"
+  ],
+  "stats": {
+    "bytes": 3123956,
+    "kb": 3050.74,
+    "vertices": 78119,
+    "triangles": 49220,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 6,
+    "bboxMin": [
+      -37,
+      0,
+      -37
+    ],
+    "bboxMax": [
+      37,
+      15.52,
+      37
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V37",
+  "title": "Grua Plataforma Asistencia Vial Guadalajara",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V37_grua_plataforma_asistencia_vial_guadalajara.glb",
+  "builderScript": "build_V37.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.4,
+    "heightY": 2.55,
+    "depthZ": 7.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V37_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 936564,
+    "kb": 914.61,
+    "vertices": 20837,
+    "triangles": 27848,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.2808,
+      0,
+      -3.95
+    ],
+    "bboxMax": [
+      1.2808,
+      2.62,
+      3.97
+    ]
+  }
+}

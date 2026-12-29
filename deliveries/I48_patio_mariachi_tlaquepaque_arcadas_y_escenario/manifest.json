@@ -1,0 +1,53 @@
+{
+  "id": "I48",
+  "title": "Patio Mariachi Tlaquepaque Arcadas y Escenario",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I48_patio_mariachi_tlaquepaque_arcadas_y_escenario.glb",
+  "builderScript": "build_I48.mjs",
+  "lat": 20.6396,
+  "lon": -103.3114,
+  "catedralOffsetM": [
+    3753.1,
+    0,
+    4109.7
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "I48_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves"
+  ],
+  "stats": {
+    "bytes": 3161760,
+    "kb": 3087.66,
+    "vertices": 74066,
+    "triangles": 80032,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 8,
+    "bboxMin": [
+      -22.27,
+      0,
+      -19.27
+    ],
+    "bboxMax": [
+      22.27,
+      13.6129,
+      19.27
+    ]
+  }
+}

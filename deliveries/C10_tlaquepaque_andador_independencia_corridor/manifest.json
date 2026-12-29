@@ -1,0 +1,54 @@
+{
+  "id": "C10",
+  "title": "Tlaquepaque Andador Independencia Corredor Artesanal Completo",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C10_tlaquepaque_andador_independencia_corridor.glb",
+  "builderScript": "build_C10.mjs",
+  "lat": 20.6403,
+  "lon": -103.3127,
+  "catedralOffsetM": [
+    3618,
+    0,
+    4032.2
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 30,
+    "heightY": 15,
+    "depthZ": 180
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "TlaquepaqueCorridor_Root",
+    "Porphyry_Cobble_Promenade",
+    "North_Artisan_Gallery_Row",
+    "South_Colonial_Mansion_Row",
+    "Terracotta_Barrel_Tile_Eaves",
+    "Papel_Picado_Festival_Canopy",
+    "Bronze_Art_Sculpture_Nodes",
+    "Talavera_Clay_Planters",
+    "Wrought_Iron_Wall_Lanterns"
+  ],
+  "stats": {
+    "bytes": 3990184,
+    "kb": 3896.66,
+    "vertices": 98861,
+    "triangles": 68354,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -14.81,
+      0,
+      -89.8
+    ],
+    "bboxMax": [
+      14.81,
+      15.009,
+      89.8
+    ]
+  }
+}

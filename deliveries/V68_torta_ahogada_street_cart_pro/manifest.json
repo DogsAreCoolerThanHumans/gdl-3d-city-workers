@@ -1,0 +1,53 @@
+{
+  "id": "V68",
+  "title": "Guadalajara Torta Ahogada Stainless Cart + Umbrella & Salsa Pots",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V68_torta_ahogada_street_cart_pro.glb",
+  "builderScript": "build_V68.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 3.4,
+    "heightY": 2.7,
+    "depthZ": 3.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1112044,
+    "kb": 1085.98,
+    "vertices": 24038,
+    "triangles": 38688,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.68,
+      0.0002,
+      -1.68
+    ],
+    "bboxMax": [
+      1.68,
+      2.66,
+      1.68
+    ]
+  }
+}

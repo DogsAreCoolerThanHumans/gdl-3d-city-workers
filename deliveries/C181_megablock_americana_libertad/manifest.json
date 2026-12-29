@@ -1,0 +1,74 @@
+{
+  "id": "C181",
+  "title": "Megablock Col. Americana — Calle Libertad & Mansions",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C181_megablock_americana_libertad.glb",
+  "builderScript": "build_C181.mjs",
+  "lat": 20.6739,
+  "lon": -103.3665,
+  "catedralOffsetM": [
+    -1975.3,
+    0,
+    312.2
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 16.5,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "street_asphalt_markings",
+    "banqueta_016m_ramps",
+    "entrance_main",
+    "entrance_secondary",
+    "hollow_foyer_ground",
+    "buildings_4_facades",
+    "azotea_waterproof_parapets"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Libertad",
+      "side": "+Z",
+      "localX": -6,
+      "localZ": 12,
+      "widthM": 2.4,
+      "heightM": 3.2,
+      "hollowDepthM": 5.5
+    },
+    {
+      "id": "entrance_secondary",
+      "streetName": "Calle Libertad",
+      "side": "+Z",
+      "localX": 8,
+      "localZ": 12,
+      "widthM": 2.2,
+      "heightM": 3,
+      "hollowDepthM": 4.5
+    }
+  ],
+  "stats": {
+    "bytes": 4303152,
+    "kb": 4202.3,
+    "vertices": 97664,
+    "triangles": 128344,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -37.5782,
+      0,
+      -22.2731
+    ],
+    "bboxMax": [
+      36.7105,
+      16.869,
+      20.9552
+    ]
+  }
+}

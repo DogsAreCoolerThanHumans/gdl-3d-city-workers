@@ -1,0 +1,74 @@
+{
+  "id": "C180",
+  "title": "Megablock Av. Clouthier & Galerias Approach",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C180_megablock_galerias_clouthier.glb",
+  "builderScript": "build_C180.mjs",
+  "lat": 20.6788,
+  "lon": -103.4315,
+  "catedralOffsetM": [
+    -8733.1,
+    0,
+    -230.3
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 70,
+    "heightY": 19.8,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "street_asphalt_markings",
+    "banqueta_016m_ramps",
+    "entrance_main",
+    "entrance_secondary",
+    "hollow_foyer_ground",
+    "buildings_4_facades",
+    "azotea_waterproof_parapets"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Manuel J. Clouthier",
+      "side": "+Z",
+      "localX": -6,
+      "localZ": 12,
+      "widthM": 2.4,
+      "heightM": 3.2,
+      "hollowDepthM": 5.5
+    },
+    {
+      "id": "entrance_secondary",
+      "streetName": "Av. Manuel J. Clouthier",
+      "side": "+Z",
+      "localX": 8,
+      "localZ": 12,
+      "widthM": 2.2,
+      "heightM": 3,
+      "hollowDepthM": 4.5
+    }
+  ],
+  "stats": {
+    "bytes": 4149024,
+    "kb": 4051.78,
+    "vertices": 92746,
+    "triangles": 132036,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -38.3851,
+      0,
+      -21.8714
+    ],
+    "bboxMax": [
+      38.0776,
+      19.86,
+      20.4296
+    ]
+  }
+}

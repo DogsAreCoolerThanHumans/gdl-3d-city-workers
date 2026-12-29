@@ -1,0 +1,63 @@
+{
+  "id": "I64",
+  "title": "Walkable Custom Guitar Luthier & Tube Amp Workshop",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "I64_interior_luthier_workshop_gdl.glb",
+  "builderScript": "build_I64.mjs",
+  "lat": 20.6731,
+  "lon": -103.4242,
+  "catedralOffsetM": [
+    -7974.1,
+    0,
+    400.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 18,
+    "heightY": 5.4,
+    "depthZ": 20
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "primary_structure",
+    "entrance_main",
+    "walkable_floor_slab",
+    "architectural_canopy",
+    "interior_furniture_or_facade",
+    "warm_oled_lighting"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Acceso Principal",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8,
+      "widthM": 2.8,
+      "heightM": 3.4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3259492,
+    "kb": 3183.1,
+    "vertices": 73543,
+    "triangles": 99606,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 6,
+    "bboxMin": [
+      -9,
+      0,
+      -8
+    ],
+    "bboxMax": [
+      9,
+      5.3,
+      12
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "C177",
+  "title": "Megablock Real Vallarta Norte — Av. Miguel Angel & Patria",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C177_megablock_real_vallarta_n.glb",
+  "builderScript": "build_C177.mjs",
+  "lat": 20.6754,
+  "lon": -103.4258,
+  "catedralOffsetM": [
+    -8140.5,
+    0,
+    146.1
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 17.6,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "street_asphalt_markings",
+    "banqueta_016m_ramps",
+    "entrance_main",
+    "entrance_secondary",
+    "hollow_foyer_ground",
+    "buildings_4_facades",
+    "azotea_waterproof_parapets"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Miguel Angel",
+      "side": "+Z",
+      "localX": -6,
+      "localZ": 12,
+      "widthM": 2.4,
+      "heightM": 3.2,
+      "hollowDepthM": 5.5
+    },
+    {
+      "id": "entrance_secondary",
+      "streetName": "Av. Miguel Angel",
+      "side": "+Z",
+      "localX": 8,
+      "localZ": 12,
+      "widthM": 2.2,
+      "heightM": 3,
+      "hollowDepthM": 4.5
+    }
+  ],
+  "stats": {
+    "bytes": 4309780,
+    "kb": 4208.77,
+    "vertices": 97578,
+    "triangles": 129552,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -36.6068,
+      0,
+      -22.4958
+    ],
+    "bboxMax": [
+      35.9435,
+      17.7278,
+      20.1592
+    ]
+  }
+}

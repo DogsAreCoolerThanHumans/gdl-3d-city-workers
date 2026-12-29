@@ -1,0 +1,74 @@
+{
+  "id": "C185",
+  "title": "Megablock Providencia — Av. Ruben Dario Towers",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C185_megablock_providencia_ruben_dario.glb",
+  "builderScript": "build_C185.mjs",
+  "lat": 20.6962,
+  "lon": -103.3886,
+  "catedralOffsetM": [
+    -4273,
+    0,
+    -2156.7
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 70,
+    "heightY": 31,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "street_asphalt_markings",
+    "banqueta_016m_ramps",
+    "entrance_main",
+    "entrance_secondary",
+    "hollow_foyer_ground",
+    "buildings_4_facades",
+    "azotea_waterproof_parapets"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Ruben Dario",
+      "side": "+Z",
+      "localX": -6,
+      "localZ": 12,
+      "widthM": 2.4,
+      "heightM": 3.2,
+      "hollowDepthM": 5.5
+    },
+    {
+      "id": "entrance_secondary",
+      "streetName": "Av. Ruben Dario",
+      "side": "+Z",
+      "localX": 8,
+      "localZ": 12,
+      "widthM": 2.2,
+      "heightM": 3,
+      "hollowDepthM": 4.5
+    }
+  ],
+  "stats": {
+    "bytes": 4310636,
+    "kb": 4209.61,
+    "vertices": 95806,
+    "triangles": 140604,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -38.8404,
+      0,
+      -22.408
+    ],
+    "bboxMax": [
+      38.2927,
+      30.81,
+      20.3903
+    ]
+  }
+}

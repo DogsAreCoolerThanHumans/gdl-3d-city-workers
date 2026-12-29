@@ -1,0 +1,55 @@
+{
+  "id": "A26",
+  "title": "Rotoplas Tinaco Turbo Flood-Surfing Hydro-Raft (LÃ³pez Mateos Edition)",
+  "category": "articulated",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "A26_tinaco_rotoplas_jet_raft_meme.glb",
+  "builderScript": "build_A26.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 3.26,
+    "heightY": 2.5,
+    "depthZ": 4.97
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "A26_Root",
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1504392,
+    "kb": 1469.13,
+    "vertices": 32426,
+    "triangles": 52552,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -1.6306,
+      0,
+      -2.6437
+    ],
+    "bboxMax": [
+      1.6306,
+      2.5044,
+      2.33
+    ]
+  }
+}

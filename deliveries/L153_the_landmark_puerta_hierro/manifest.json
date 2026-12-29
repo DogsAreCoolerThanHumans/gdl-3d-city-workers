@@ -1,0 +1,65 @@
+{
+  "id": "L153",
+  "title": "The Landmark Guadalajara â€” Open-Air Luxury Promenade",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L153_the_landmark_puerta_hierro.glb",
+  "builderScript": "build_L153.mjs",
+  "lat": 20.7116,
+  "lon": -103.4126,
+  "catedralOffsetM": [
+    -6768.1,
+    0,
+    -3861.7
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 30.45,
+    "depthZ": 42.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Acceso Principal",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8,
+      "widthM": 2.8,
+      "heightM": 3.4,
+      "hollowDepthM": 6
+    }
+  ],
+  "parts": [
+    "L153_Root",
+    "primary_structure",
+    "entrance_main",
+    "walkable_floor_slab",
+    "architectural_canopy",
+    "interior_furniture_or_facade",
+    "warm_oled_lighting"
+  ],
+  "stats": {
+    "bytes": 3003444,
+    "kb": 2933.05,
+    "vertices": 65579,
+    "triangles": 103924,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 8,
+    "bboxMin": [
+      -24,
+      0,
+      -26.5
+    ],
+    "bboxMax": [
+      24,
+      30.45,
+      16.2
+    ]
+  }
+}

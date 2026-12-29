@@ -1,0 +1,65 @@
+{
+  "id": "I61",
+  "title": "Walkable Sky-Lobby & Rooftop Lounge â€” Ciudad Granja Tower",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I61_interior_cedros_1180_sky_lobby.glb",
+  "builderScript": "build_I61.mjs",
+  "lat": 20.68568,
+  "lon": -103.45409,
+  "catedralOffsetM": [
+    -11081.6,
+    0,
+    -992
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 34.8,
+    "heightY": 16.8,
+    "depthZ": 32.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "I61_Root",
+    "primary_structure",
+    "entrance_main",
+    "walkable_floor_slab",
+    "architectural_canopy",
+    "interior_furniture_or_facade",
+    "warm_oled_lighting"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Acceso Principal",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8,
+      "widthM": 2.8,
+      "heightM": 3.4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3817408,
+    "kb": 3727.94,
+    "vertices": 87959,
+    "triangles": 104890,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -17.4,
+      0,
+      -20.4
+    ],
+    "bboxMax": [
+      17.4,
+      16.8,
+      12
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "C175",
+  "title": "San Juan de OcotÃ¡n Traditional Portals Corridor",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C175_san_juan_ocotan_plaza_corridor.glb",
+  "builderScript": "build_C175.mjs",
+  "lat": 20.6902,
+  "lon": -103.4551,
+  "catedralOffsetM": [
+    -11186.6,
+    0,
+    -1492.4
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 56.27,
+    "heightY": 17.36,
+    "depthZ": 36.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. AviaciÃ³n",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 5
+    }
+  ],
+  "parts": [
+    "C175_Root",
+    "road_cobble_asphalt",
+    "banqueta_016m_curbs",
+    "entrance_main",
+    "facade_buildings_row",
+    "azotea_rooftops",
+    "tree_wells_jacaranda"
+  ],
+  "stats": {
+    "bytes": 3470196,
+    "kb": 3388.86,
+    "vertices": 77643,
+    "triangles": 108759,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 8,
+    "bboxMin": [
+      -28.2638,
+      0,
+      -14.2
+    ],
+    "bboxMax": [
+      28.0104,
+      17.36,
+      22.3
+    ]
+  }
+}

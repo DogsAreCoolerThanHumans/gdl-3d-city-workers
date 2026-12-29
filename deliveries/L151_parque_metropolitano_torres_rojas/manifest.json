@@ -1,0 +1,65 @@
+{
+  "id": "L151",
+  "title": "Parque Metropolitano â€” Torres Rojas & Bike Plaza",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L151_parque_metropolitano_torres_rojas.glb",
+  "builderScript": "build_L151.mjs",
+  "lat": 20.6716,
+  "lon": -103.4404,
+  "catedralOffsetM": [
+    -9658.3,
+    0,
+    566.9
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 61.01,
+    "heightY": 27.26,
+    "depthZ": 48.09
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L151_Root",
+    "primary_structure",
+    "entrance_main",
+    "walkable_floor_slab",
+    "architectural_canopy",
+    "interior_furniture_or_facade",
+    "warm_oled_lighting"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Acceso Principal",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8,
+      "widthM": 2.8,
+      "heightM": 3.4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3057996,
+    "kb": 2986.32,
+    "vertices": 67212,
+    "triangles": 104112,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 6,
+    "bboxMin": [
+      -30.2023,
+      0,
+      -20.5908
+    ],
+    "bboxMax": [
+      30.8078,
+      27.26,
+      27.5
+    ]
+  }
+}

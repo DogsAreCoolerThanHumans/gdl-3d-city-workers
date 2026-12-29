@@ -1,0 +1,65 @@
+{
+  "id": "L152",
+  "title": "Oxxo Inception Guadalajara â€” Iconic Corner Double-Store Meme",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L152_oxxo_inception_double_store.glb",
+  "builderScript": "build_L152.mjs",
+  "lat": 20.6749,
+  "lon": -103.4282,
+  "catedralOffsetM": [
+    -8390,
+    0,
+    201.5
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 41.39,
+    "heightY": 14.36,
+    "depthZ": 31.56
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L152_Root",
+    "primary_structure",
+    "entrance_main",
+    "walkable_floor_slab",
+    "architectural_canopy",
+    "interior_furniture_or_facade",
+    "warm_oled_lighting"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Acceso Principal",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8,
+      "widthM": 2.8,
+      "heightM": 3.4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3587088,
+    "kb": 3503.02,
+    "vertices": 83473,
+    "triangles": 94010,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -20.8537,
+      0,
+      -15.5643
+    ],
+    "bboxMax": [
+      20.5368,
+      14.36,
+      16
+    ]
+  }
+}

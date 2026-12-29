@@ -1,0 +1,55 @@
+{
+  "id": "V66",
+  "title": "La Minerva Widebody Drift Coupe with Vented Hood & Wing",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V66_drift_coupe_minerva_widebody.glb",
+  "builderScript": "build_V66.mjs",
+  "lat": 20.67672,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    0
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.19,
+    "heightY": 1.51,
+    "depthZ": 4.85
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V66_Root",
+    "chassis_body_curved",
+    "cabin_interior_seats",
+    "glass_windshield_tinted",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "lights_head_tail"
+  ],
+  "stats": {
+    "bytes": 1430656,
+    "kb": 1397.13,
+    "vertices": 30476,
+    "triangles": 52102,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -1.0941,
+      0,
+      -2.4193
+    ],
+    "bboxMax": [
+      1.0941,
+      1.51,
+      2.4268
+    ]
+  }
+}

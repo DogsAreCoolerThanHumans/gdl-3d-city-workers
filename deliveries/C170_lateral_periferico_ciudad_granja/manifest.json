@@ -1,0 +1,65 @@
+{
+  "id": "C170",
+  "title": "Lateral PerifÃ©rico Poniente & CiclovÃ­a Ciudad Granja",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C170_lateral_periferico_ciudad_granja.glb",
+  "builderScript": "build_C170.mjs",
+  "lat": 20.6859,
+  "lon": -103.4508,
+  "catedralOffsetM": [
+    -10739.6,
+    0,
+    -1016.4
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 70,
+    "heightY": 22.94,
+    "depthZ": 38.03
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C170_Root",
+    "road_cobble_asphalt",
+    "banqueta_016m_curbs",
+    "entrance_main",
+    "facade_buildings_row",
+    "azotea_rooftops",
+    "tree_wells_jacaranda"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Lateral PerifÃ©rico Poniente",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 5
+    }
+  ],
+  "stats": {
+    "bytes": 3321548,
+    "kb": 3243.7,
+    "vertices": 73631,
+    "triangles": 108352,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 8,
+    "bboxMin": [
+      -35.5,
+      0,
+      -11
+    ],
+    "bboxMax": [
+      34.5,
+      22.94,
+      27.03
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "C186",
+  "title": "Megablock Chapalita â€” Av. Guadalupe & Glorieta",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C186_megablock_chapalita_guadalupe.glb",
+  "builderScript": "build_C186.mjs",
+  "lat": 20.6656,
+  "lon": -103.4011,
+  "catedralOffsetM": [
+    -5572.5,
+    0,
+    1231.2
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 50,
+    "heightY": 19.42,
+    "depthZ": 47.18
+  },
+  "uiAccentHex": "#FF6B00",
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Guadalupe",
+      "side": "+Z",
+      "localX": -6,
+      "localZ": 12,
+      "widthM": 2.4,
+      "heightM": 3.2,
+      "hollowDepthM": 5.5
+    },
+    {
+      "id": "entrance_secondary",
+      "streetName": "Av. Guadalupe",
+      "side": "+Z",
+      "localX": 8,
+      "localZ": 12,
+      "widthM": 2.2,
+      "heightM": 3,
+      "hollowDepthM": 4.5
+    }
+  ],
+  "parts": [
+    "C186_Root",
+    "street_asphalt_markings",
+    "banqueta_016m_ramps",
+    "entrance_main",
+    "entrance_secondary",
+    "hollow_foyer_ground",
+    "buildings_4_facades",
+    "azotea_waterproof_parapets"
+  ],
+  "stats": {
+    "bytes": 4079984,
+    "kb": 3984.36,
+    "vertices": 91366,
+    "triangles": 126902,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 8,
+    "bboxMin": [
+      -25,
+      0,
+      -20.8
+    ],
+    "bboxMax": [
+      25,
+      19.42,
+      26.3836
+    ]
+  }
+}

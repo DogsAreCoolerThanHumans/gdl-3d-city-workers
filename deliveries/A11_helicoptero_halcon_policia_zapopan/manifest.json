@@ -1,0 +1,53 @@
+{
+  "id": "A11",
+  "title": "Helicoptero Halcon Policia Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "A11_helicoptero_halcon_policia_zapopan.glb",
+  "builderScript": "build_A11.mjs",
+  "lat": 20.6767,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    2.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 11.2,
+    "heightY": 3.45,
+    "depthZ": 12.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "A11_Root",
+    "Lead_Module_Chassis",
+    "Articulated_Bellows_Or_Fuselage",
+    "Trailing_Module_Or_Tail",
+    "Bogies_Wheels_Or_Skids",
+    "Cabin_Glazing_And_Doors",
+    "Roof_Pantograph_Rotors_Or_HVAC",
+    "LED_Destination_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 1031252,
+    "kb": 1007.08,
+    "vertices": 22739,
+    "triangles": 32292,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -3.9636,
+      0.0004,
+      -6.875
+    ],
+    "bboxMax": [
+      3.9636,
+      3.38,
+      4.2136
+    ]
+  }
+}

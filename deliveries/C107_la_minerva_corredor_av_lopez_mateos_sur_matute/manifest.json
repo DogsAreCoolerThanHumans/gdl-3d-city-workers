@@ -1,0 +1,54 @@
+{
+  "id": "C107",
+  "title": "La Minerva Corredor Av Lopez Mateos Sur Matute",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C107_la_minerva_corredor_av_lopez_mateos_sur_matute.glb",
+  "builderScript": "build_C107.mjs",
+  "lat": 20.6694,
+  "lon": -103.3894,
+  "catedralOffsetM": [
+    -4356.1,
+    0,
+    810.4
+  ],
+  "yawDeg": 8,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "C107_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3608436,
+    "kb": 3523.86,
+    "vertices": 84164,
+    "triangles": 93098,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.677,
+      46
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "L129",
+  "title": "Casa de la Cultura Jalisciense Fachada",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L129_casa_de_la_cultura_jalisciense_fachada.glb",
+  "builderScript": "build_L129.mjs",
+  "lat": 20.6608,
+  "lon": -103.3504,
+  "catedralOffsetM": [
+    -301.5,
+    0,
+    1762.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 46,
+    "heightY": 18,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L129_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2288524,
+    "kb": 2234.89,
+    "vertices": 50920,
+    "triangles": 73770,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -25.9884,
+      0,
+      -21.7855
+    ],
+    "bboxMax": [
+      26.1365,
+      18.25,
+      20.9013
+    ]
+  }
+}

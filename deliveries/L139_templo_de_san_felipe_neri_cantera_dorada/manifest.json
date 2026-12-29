@@ -1,0 +1,53 @@
+{
+  "id": "L139",
+  "title": "Templo de San Felipe Neri Cantera Dorada",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L139_templo_de_san_felipe_neri_cantera_dorada.glb",
+  "builderScript": "build_L139.mjs",
+  "lat": 20.6788,
+  "lon": -103.3496,
+  "catedralOffsetM": [
+    -218.3,
+    0,
+    -230.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 38,
+    "heightY": 30,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L139_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 1746104,
+    "kb": 1705.18,
+    "vertices": 38950,
+    "triangles": 55320,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -19.6166,
+      0,
+      -22.6145
+    ],
+    "bboxMax": [
+      20.14,
+      29.8,
+      22.0863
+    ]
+  }
+}

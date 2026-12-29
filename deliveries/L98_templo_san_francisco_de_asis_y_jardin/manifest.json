@@ -1,0 +1,53 @@
+{
+  "id": "L98",
+  "title": "Templo San Francisco de Asis y Jardin",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L98_templo_san_francisco_de_asis_y_jardin.glb",
+  "builderScript": "build_L98.mjs",
+  "lat": 20.6716,
+  "lon": -103.3472,
+  "catedralOffsetM": [
+    31.2,
+    0,
+    566.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 42,
+    "heightY": 32,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L98_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2138248,
+    "kb": 2088.13,
+    "vertices": 47830,
+    "triangles": 67398,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -22.4063,
+      0,
+      -26.1432
+    ],
+    "bboxMax": [
+      22.6879,
+      31.8,
+      24.4996
+    ]
+  }
+}

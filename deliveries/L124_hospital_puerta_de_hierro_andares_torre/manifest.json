@@ -1,0 +1,53 @@
+{
+  "id": "L124",
+  "title": "Hospital Puerta de Hierro Andares Torre",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L124_hospital_puerta_de_hierro_andares_torre.glb",
+  "builderScript": "build_L124.mjs",
+  "lat": 20.7126,
+  "lon": -103.4106,
+  "catedralOffsetM": [
+    -6560.2,
+    0,
+    -3972.5
+  ],
+  "yawDeg": 18,
+  "dimensionsM": {
+    "widthX": 54,
+    "heightY": 42,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L124_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2070752,
+    "kb": 2022.22,
+    "vertices": 46056,
+    "triangles": 66804,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -30.2865,
+      0,
+      -23.8414
+    ],
+    "bboxMax": [
+      29.4655,
+      41.88,
+      22
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "I34",
+  "title": "Mercado San Juan de Dios Zona Birria y Tortas",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "I34_mercado_san_juan_de_dios_zona_birria_y_tortas.glb",
+  "builderScript": "build_I34.mjs",
+  "lat": 20.6752,
+  "lon": -103.3392,
+  "catedralOffsetM": [
+    862.9,
+    0,
+    168.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "I34_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves"
+  ],
+  "stats": {
+    "bytes": 2276252,
+    "kb": 2222.9,
+    "vertices": 53492,
+    "triangles": 56584,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.5,
+      19
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "L137",
+  "title": "Monumento a los Ninos Heroes Chapultepec Plazoleta",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L137_monumento_a_los_ninos_heroes_chapultepec_plazo.glb",
+  "builderScript": "build_L137.mjs",
+  "lat": 20.6666,
+  "lon": -103.3688,
+  "catedralOffsetM": [
+    -2214.5,
+    0,
+    1120.4
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 14,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L137_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2561992,
+    "kb": 2501.95,
+    "vertices": 56990,
+    "triangles": 83076,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -24.5515,
+      0,
+      -24.3171
+    ],
+    "bboxMax": [
+      24.0227,
+      14.52,
+      24.6101
+    ]
+  }
+}

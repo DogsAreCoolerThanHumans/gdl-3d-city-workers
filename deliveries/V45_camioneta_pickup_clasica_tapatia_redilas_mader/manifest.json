@@ -1,0 +1,54 @@
+{
+  "id": "V45",
+  "title": "Camioneta Pickup Clasica Tapatia Redilas Madera",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V45_camioneta_pickup_clasica_tapatia_redilas_mader.glb",
+  "builderScript": "build_V45.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.02,
+    "heightY": 1.92,
+    "depthZ": 5.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V45_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 778420,
+    "kb": 760.18,
+    "vertices": 17045,
+    "triangles": 24210,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -1.0056,
+      0.0006,
+      -2.72
+    ],
+    "bboxMax": [
+      1.0056,
+      1.905,
+      2.71
+    ]
+  }
+}

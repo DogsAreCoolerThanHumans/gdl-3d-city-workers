@@ -1,0 +1,65 @@
+{
+  "id": "I66",
+  "title": "Walkable Mercado Corona Multi-Level Atrium & Stalls",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I66_interior_mercado_corona_atrium.glb",
+  "builderScript": "build_I66.mjs",
+  "lat": 20.6766,
+  "lon": -103.3496,
+  "catedralOffsetM": [
+    -218.3,
+    0,
+    13.3
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 36.6,
+    "heightY": 15.9,
+    "depthZ": 34.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "I66_Root",
+    "primary_structure",
+    "entrance_main",
+    "walkable_floor_slab",
+    "architectural_canopy",
+    "interior_furniture_or_facade",
+    "warm_oled_lighting"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Acceso Principal",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8,
+      "widthM": 2.8,
+      "heightM": 3.4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3534412,
+    "kb": 3451.57,
+    "vertices": 81391,
+    "triangles": 97276,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 7,
+    "bboxMin": [
+      -18.3,
+      0,
+      -22.3
+    ],
+    "bboxMax": [
+      18.3,
+      15.9,
+      12
+    ]
+  }
+}

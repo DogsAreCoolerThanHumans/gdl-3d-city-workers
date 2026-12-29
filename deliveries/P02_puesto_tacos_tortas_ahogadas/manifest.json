@@ -1,0 +1,51 @@
+{
+  "id": "P02",
+  "title": "Puesto de Tacos y Tortas Ahogadas",
+  "category": "prop_pbr",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "P02_puesto_tacos_tortas_ahogadas.glb",
+  "builderScript": "build_P02.mjs",
+  "lat": 20.6758,
+  "lon": -103.3451,
+  "catedralOffsetM": [
+    249.5,
+    0,
+    101.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 4.2,
+    "heightY": 2.95,
+    "depthZ": 3.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "PuestoTacos_Root",
+    "Canopy_Frame_And_Striped_Tarp",
+    "Stainless_Plancha_And_Counter",
+    "Trompo_Al_Pastor_And_Salsa_Bar",
+    "Stools_And_Dining_Shelf",
+    "Warm_Hanging_Light_And_Menu_Board"
+  ],
+  "stats": {
+    "bytes": 238508,
+    "kb": 232.92,
+    "vertices": 5494,
+    "triangles": 4684,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 6,
+    "bboxMin": [
+      -2.06,
+      0,
+      -1.6525
+    ],
+    "bboxMax": [
+      2.06,
+      2.8825,
+      1.6525
+    ]
+  }
+}

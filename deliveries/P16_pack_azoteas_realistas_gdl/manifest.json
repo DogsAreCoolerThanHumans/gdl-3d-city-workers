@@ -1,0 +1,54 @@
+{
+  "id": "P16",
+  "title": "Pack Azoteas Realistas (Tinacos, Calentadores Solares, Domos)",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "P16_pack_azoteas_realistas_gdl.glb",
+  "builderScript": "build_P16.mjs",
+  "lat": 20.6741,
+  "lon": -103.3568,
+  "catedralOffsetM": [
+    -966.9,
+    0,
+    290.1
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 16,
+    "heightY": 4.4,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "AzoteasPack_Root",
+    "Parapet_Roof_Slab_Sample",
+    "Ribbed_Tinacos_And_Pedestals",
+    "Evacuated_Tube_Solar_Heaters",
+    "Acrylic_Skylight_Domes_And_Curbs",
+    "Rooftop_HVAC_Condenser_Units",
+    "Concrete_Lavadero_And_Clothesline",
+    "Metal_Access_Hatch_And_Ladder",
+    "Antenna_Masts_And_Brick_Vents"
+  ],
+  "stats": {
+    "bytes": 1257516,
+    "kb": 1228.04,
+    "vertices": 29310,
+    "triangles": 31456,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 5,
+    "bboxMin": [
+      -7.9,
+      0,
+      -6.92
+    ],
+    "bboxMax": [
+      7.9,
+      4.25,
+      6.9
+    ]
+  }
+}

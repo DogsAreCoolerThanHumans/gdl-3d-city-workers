@@ -1,0 +1,51 @@
+{
+  "id": "P01",
+  "title": "Kiosko y Bancas de Hierro Forjado",
+  "category": "prop_pbr",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "P01_kiosko_bancas_hierro_forjado.glb",
+  "builderScript": "build_P01.mjs",
+  "lat": 20.67618,
+  "lon": -103.34712,
+  "catedralOffsetM": [
+    39.5,
+    0,
+    59.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 18,
+    "heightY": 13.5,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Kiosko_Root",
+    "Octagonal_Cantera_Plinth_And_Steps",
+    "Eight_Ornate_Cast_Iron_Columns",
+    "Wrought_Iron_Balustrade_And_Arches",
+    "Verdigris_Copper_Dome_And_Finial",
+    "Eight_Plaza_Benches_And_Lanterns"
+  ],
+  "stats": {
+    "bytes": 817060,
+    "kb": 797.91,
+    "vertices": 19042,
+    "triangles": 20068,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 6,
+    "bboxMin": [
+      -8.95,
+      0,
+      -8.95
+    ],
+    "bboxMax": [
+      8.95,
+      14.6,
+      8.95
+    ]
+  }
+}

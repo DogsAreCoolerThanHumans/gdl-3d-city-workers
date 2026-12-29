@@ -1,0 +1,54 @@
+{
+  "id": "I08",
+  "title": "Invernadero Art-Nouveau Parque Alcalde Interior",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "I08_invernadero_art_nouveau_parque_alcalde.glb",
+  "builderScript": "build_I08.mjs",
+  "lat": 20.69215,
+  "lon": -103.35145,
+  "catedralOffsetM": [
+    -410.7,
+    0,
+    -1708.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 34,
+    "heightY": 16.5,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "InvernaderoAlcalde_Root",
+    "Cobbled_Botanical_Paths",
+    "Cast_Iron_Filigree_Arches",
+    "Central_Glass_Dome_Lantern",
+    "Raised_Stone_Planting_Beds",
+    "Tropical_Palm_And_Fern_Clusters",
+    "Koi_Stream_And_Footbridge",
+    "Elevated_Iron_Catwalk",
+    "Warm_Conservatory_Globes"
+  ],
+  "stats": {
+    "bytes": 1544024,
+    "kb": 1507.84,
+    "vertices": 35514,
+    "triangles": 41800,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -17,
+      0,
+      -24
+    ],
+    "bboxMax": [
+      17,
+      16.7189,
+      24
+    ]
+  }
+}

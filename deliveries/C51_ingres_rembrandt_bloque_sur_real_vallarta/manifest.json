@@ -1,0 +1,53 @@
+{
+  "id": "C51",
+  "title": "Calle Ingres y Rembrandt Bloque Sur Real Vallarta",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemini-web-swarm",
+  "glbFile": "C51_ingres_rembrandt_bloque_sur_real_vallarta.glb",
+  "builderScript": "build_C51.mjs",
+  "lat": 20.67145,
+  "lon": -103.42785,
+  "catedralOffsetM": [
+    -8353.6,
+    0,
+    583.5
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 13.5,
+    "depthZ": 40
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Ingres_Rembrandt_Root",
+    "Raised_Banquetas_016m_Curbs",
+    "Tactile_Wheelchair_Ramps",
+    "Sloped_Driveway_Aprons",
+    "OffAsphalt_TreePits",
+    "MultiVolume_Neighborhood_Block",
+    "Terracotta_White_Azoteas",
+    "Rooftop_Skylights_Solar_HVAC"
+  ],
+  "stats": {
+    "bytes": 1999848,
+    "kb": 1952.98,
+    "vertices": 46072,
+    "triangles": 54448,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -33.4932,
+      -0.0005,
+      -22.3714
+    ],
+    "bboxMax": [
+      35.7486,
+      12.2267,
+      22.8084
+    ]
+  }
+}

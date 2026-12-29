@@ -1,0 +1,65 @@
+{
+  "id": "C173",
+  "title": "Circuito JVC & Estadio Akron Approach Promenade",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C173_circuito_jvc_akron_approach.glb",
+  "builderScript": "build_C173.mjs",
+  "lat": 20.6826,
+  "lon": -103.4598,
+  "catedralOffsetM": [
+    -11675.3,
+    0,
+    -651
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 57.8,
+    "heightY": 18.8,
+    "depthZ": 37.28
+  },
+  "uiAccentHex": "#FF6B00",
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Circuito JVC",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 5
+    }
+  ],
+  "parts": [
+    "C173_Root",
+    "road_cobble_asphalt",
+    "banqueta_016m_curbs",
+    "entrance_main",
+    "facade_buildings_row",
+    "azotea_rooftops",
+    "tree_wells_jacaranda"
+  ],
+  "stats": {
+    "bytes": 3403764,
+    "kb": 3323.99,
+    "vertices": 75709,
+    "triangles": 109302,
+    "nodes": 7,
+    "meshes": 6,
+    "materials": 8,
+    "bboxMin": [
+      -28.6962,
+      0,
+      -14.2
+    ],
+    "bboxMax": [
+      29.1007,
+      18.8,
+      23.08
+    ]
+  }
+}

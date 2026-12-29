@@ -1,0 +1,68 @@
+{
+  "id": "C110",
+  "title": "Chapalita Corredor Av Guadalupe y Nino Obrero",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C110_chapalita_corredor_av_guadalupe_y_nino_obrero.glb",
+  "builderScript": "build_C110.mjs",
+  "lat": 20.6664,
+  "lon": -103.4042,
+  "catedralOffsetM": [
+    -5894.8,
+    0,
+    1142.6
+  ],
+  "yawDeg": 86,
+  "streetFrontAzimuthDeg": 86,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C110_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Guadalupe",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": -13.5,
+      "widthM": 3.6,
+      "heightM": 4.04,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3907056,
+    "kb": 3815.48,
+    "vertices": 94590,
+    "triangles": 78088,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.54,
+      46
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "C100",
+  "title": "Ciudad Granja Corredor Calzada Central Norte",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C100_ciudad_granja_corredor_calzada_central_norte.glb",
+  "builderScript": "build_C100.mjs",
+  "lat": 20.6808,
+  "lon": -103.4404,
+  "catedralOffsetM": [
+    -9658.3,
+    0,
+    -451.7
+  ],
+  "yawDeg": 10,
+  "streetFrontAzimuthDeg": 10,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C100_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calzada Central",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": -14,
+      "widthM": 3.4,
+      "heightM": 3.8,
+      "hollowDepthM": 6.2
+    }
+  ],
+  "stats": {
+    "bytes": 3937616,
+    "kb": 3845.33,
+    "vertices": 95374,
+    "triangles": 78018,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 9,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.9,
+      46
+    ]
+  }
+}

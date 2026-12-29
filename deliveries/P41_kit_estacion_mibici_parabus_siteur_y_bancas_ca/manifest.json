@@ -1,0 +1,53 @@
+{
+  "id": "P41",
+  "title": "Kit Estacion MiBici Parabus SITEUR y Bancas Cantera",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P41_kit_estacion_mibici_parabus_siteur_y_bancas_ca.glb",
+  "builderScript": "build_P41.mjs",
+  "lat": 20.6745,
+  "lon": -103.425,
+  "catedralOffsetM": [
+    -8057.3,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 22,
+    "heightY": 3.8,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "P41_Root",
+    "Module_A_Primary_Asset",
+    "Module_B_Corner_Or_Variant",
+    "Module_C_Secondary_Fixture",
+    "Module_D_Canopy_Or_Cover",
+    "Module_E_Signage_Or_Details",
+    "Module_F_Curb_Or_Base_Plinth",
+    "Module_G_Accent_Hardware"
+  ],
+  "stats": {
+    "bytes": 1770016,
+    "kb": 1728.53,
+    "vertices": 40292,
+    "triangles": 50808,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -11,
+      0,
+      -7
+    ],
+    "bboxMax": [
+      11.05,
+      3.72,
+      7
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "C15",
+  "title": "Bosque Los Colomos Sendero Jardín Japonés y Pinar",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C15_bosque_colomos_jardin_japones_trail.glb",
+  "builderScript": "build_C15.mjs",
+  "lat": 20.7052,
+  "lon": -103.3941,
+  "catedralOffsetM": [
+    -4844.8,
+    0,
+    -3153.2
+  ],
+  "yawDeg": 20,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 20,
+    "depthZ": 175
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "ColomosTrail_Root",
+    "Volcanic_Curb_Jogging_Trail",
+    "Rocky_Stream_And_Cascades",
+    "Timber_Arched_Footbridges",
+    "Ocote_Pine_Forest_Groves",
+    "Bamboo_And_Fern_Thickets",
+    "Stone_Pagoda_Lanterns",
+    "Porfirian_Aqueduct_Segment",
+    "Rustic_Timber_Pavilion"
+  ],
+  "stats": {
+    "bytes": 2622460,
+    "kb": 2561,
+    "vertices": 61563,
+    "triangles": 64012,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -21.8,
+      0,
+      -87.2
+    ],
+    "bboxMax": [
+      21.8545,
+      18.8745,
+      87.2
+    ]
+  }
+}

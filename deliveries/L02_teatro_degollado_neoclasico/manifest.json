@@ -1,0 +1,53 @@
+{
+  "id": "L02",
+  "title": "Teatro Degollado Neoclásico",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "DogsAreCoolerThanHumans",
+  "glbFile": "L02_teatro_degollado_neoclasico.glb",
+  "builderScript": "build_L02.mjs",
+  "lat": 20.67704,
+  "lon": -103.3446,
+  "catedralOffsetM": [
+    301.5,
+    0,
+    -35.4
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 46,
+    "heightY": 24.5,
+    "depthZ": 94
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "Degollado_Root",
+    "Stepped_Podium_Base",
+    "Portico_16_Corinthian_Columns",
+    "Pediment_Apollo_Muses_Relief",
+    "Main_Auditorium_Block_And_Pilasters",
+    "Side_Arched_Colonnades",
+    "Roof_Cornice_And_Balustrade",
+    "Entrance_Bronze_Doors_And_Lanterns"
+  ],
+  "stats": {
+    "bytes": 1450656,
+    "kb": 1416.66,
+    "vertices": 34932,
+    "triangles": 30164,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -22.6,
+      0,
+      -46.2
+    ],
+    "bboxMax": [
+      22.6,
+      25.35,
+      46.2
+    ]
+  }
+}

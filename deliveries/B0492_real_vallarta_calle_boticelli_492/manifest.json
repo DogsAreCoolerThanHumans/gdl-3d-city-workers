@@ -1,0 +1,64 @@
+{
+  "id": "B0492",
+  "title": "Bloque Real Vallarta Calle Boticelli #492",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0492_real_vallarta_calle_boticelli_492.glb",
+  "builderScript": "build_B0492.mjs",
+  "lat": 20.676474,
+  "lon": -103.426924,
+  "catedralOffsetM": [
+    -8257.3,
+    0,
+    27.2
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 7.6,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0492_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Boticelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 581764,
+    "kb": 568.13,
+    "vertices": 13973,
+    "triangles": 9464,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.7485,
+      0,
+      -6.26
+    ],
+    "bboxMax": [
+      7.5137,
+      9.63,
+      9.4889
+    ]
+  }
+}

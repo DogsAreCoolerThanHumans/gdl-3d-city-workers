@@ -1,0 +1,64 @@
+{
+  "id": "B0713",
+  "title": "Bloque Corredor Av. Vallarta Calle Road #713",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0713_corredor_av_vallarta_calle_road_713.glb",
+  "builderScript": "build_B0713.mjs",
+  "lat": 20.677295,
+  "lon": -103.424014,
+  "catedralOffsetM": [
+    -7954.8,
+    0,
+    -63.7
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 28.8,
+    "heightY": 7.6,
+    "depthZ": 12.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0713_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Road",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.05,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 933044,
+    "kb": 911.18,
+    "vertices": 22754,
+    "triangles": 15164,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -16.5845,
+      0,
+      -6.41
+    ],
+    "bboxMax": [
+      15.9911,
+      9.63,
+      9.5839
+    ]
+  }
+}

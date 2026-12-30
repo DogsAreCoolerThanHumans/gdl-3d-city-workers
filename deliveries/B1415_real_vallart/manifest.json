@@ -1,0 +1,64 @@
+{
+  "id": "B1415",
+  "title": "Bloque Real Vallarta Calle Goya #1415",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1415_real_vallart.glb",
+  "builderScript": "build_B1415.mjs",
+  "lat": 20.675703,
+  "lon": -103.423069,
+  "catedralOffsetM": [
+    -7856.5,
+    0,
+    112.6
+  ],
+  "yawDeg": 7.2,
+  "streetFrontAzimuthDeg": 7.2,
+  "dimensionsM": {
+    "widthX": 6.7,
+    "heightY": 7.6,
+    "depthZ": 5.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1415_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.6,
+      "widthM": 2.81,
+      "heightM": 3.35,
+      "hollowDepthM": 2.7
+    }
+  ],
+  "stats": {
+    "bytes": 662848,
+    "kb": 647.31,
+    "vertices": 16184,
+    "triangles": 9286,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -4.02,
+      0,
+      -3.06
+    ],
+    "bboxMax": [
+      4.02,
+      9.9,
+      5.114
+    ]
+  }
+}

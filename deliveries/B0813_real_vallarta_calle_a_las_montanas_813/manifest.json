@@ -1,0 +1,64 @@
+{
+  "id": "B0813",
+  "title": "Bloque Real Vallarta Calle a las Montañas #813",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0813_real_vallarta_calle_a_las_montanas_813.glb",
+  "builderScript": "build_B0813.mjs",
+  "lat": 20.675541,
+  "lon": -103.421248,
+  "catedralOffsetM": [
+    -7667.2,
+    0,
+    130.5
+  ],
+  "yawDeg": 11.2,
+  "streetFrontAzimuthDeg": 11.2,
+  "dimensionsM": {
+    "widthX": 32.8,
+    "heightY": 7.6,
+    "depthZ": 18.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0813_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1062688,
+    "kb": 1037.78,
+    "vertices": 25988,
+    "triangles": 17222,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -18.4404,
+      0,
+      -9.76
+    ],
+    "bboxMax": [
+      18.5171,
+      9.63,
+      13.3865
+    ]
+  }
+}

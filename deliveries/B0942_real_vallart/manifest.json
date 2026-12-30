@@ -1,0 +1,64 @@
+{
+  "id": "B0942",
+  "title": "Bloque Real Vallarta Av. Miguel Angel #942",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0942_real_vallart.glb",
+  "builderScript": "build_B0942.mjs",
+  "lat": 20.673391,
+  "lon": -103.426413,
+  "catedralOffsetM": [
+    -8204.2,
+    0,
+    368.6
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 10.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0942_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Miguel Angel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 684160,
+    "kb": 668.13,
+    "vertices": 16653,
+    "triangles": 10020,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -6.07,
+      0,
+      -2.83
+    ],
+    "bboxMax": [
+      6.2492,
+      10.5757,
+      5.5434
+    ]
+  }
+}

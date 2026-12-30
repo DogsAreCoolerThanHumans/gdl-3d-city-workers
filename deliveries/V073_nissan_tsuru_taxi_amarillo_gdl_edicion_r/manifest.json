@@ -1,0 +1,54 @@
+{
+  "id": "V073",
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V073_nissan_tsuru_taxi_amarillo_gdl_edicion_r.glb",
+  "builderScript": "build_V073.mjs",
+  "lat": 20.678111,
+  "lon": -103.428765,
+  "catedralOffsetM": [
+    -8448.7,
+    0,
+    -154
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V073_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 580764,
+    "kb": 567.15,
+    "vertices": 13185,
+    "triangles": 14700,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.868,
+      0,
+      -2.215
+    ],
+    "bboxMax": [
+      0.868,
+      1.53,
+      2.215
+    ]
+  }
+}

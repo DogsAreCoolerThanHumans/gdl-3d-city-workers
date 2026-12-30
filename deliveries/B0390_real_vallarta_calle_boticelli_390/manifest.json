@@ -1,0 +1,64 @@
+{
+  "id": "B0390",
+  "title": "Bloque Real Vallarta Calle Boticelli #390",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0390_real_vallarta_calle_boticelli_390.glb",
+  "builderScript": "build_B0390.mjs",
+  "lat": 20.675985,
+  "lon": -103.427116,
+  "catedralOffsetM": [
+    -8277.3,
+    0,
+    81.4
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 7.6,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0390_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Boticelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.05,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.17
+    }
+  ],
+  "stats": {
+    "bytes": 488908,
+    "kb": 477.45,
+    "vertices": 11639,
+    "triangles": 7994,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.3632,
+      0,
+      -3.41
+    ],
+    "bboxMax": [
+      6.9054,
+      9.48,
+      6.0578
+    ]
+  }
+}

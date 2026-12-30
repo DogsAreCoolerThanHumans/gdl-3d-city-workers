@@ -1,0 +1,64 @@
+{
+  "id": "B0681",
+  "title": "Bloque Av. Rafael Sanzio Calle Service #681",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0681_av_rafael_sanzio_calle_service_681.glb",
+  "builderScript": "build_B0681.mjs",
+  "lat": 20.676128,
+  "lon": -103.428378,
+  "catedralOffsetM": [
+    -8408.5,
+    0,
+    65.5
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 7.5,
+    "heightY": 7.6,
+    "depthZ": 7.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0681_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Service",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.85,
+      "widthM": 3.15,
+      "heightM": 3.35,
+      "hollowDepthM": 4
+    }
+  ],
+  "stats": {
+    "bytes": 445664,
+    "kb": 435.22,
+    "vertices": 10509,
+    "triangles": 7422,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.6054,
+      0,
+      -4.21
+    ],
+    "bboxMax": [
+      4.9318,
+      9.48,
+      6.4054
+    ]
+  }
+}

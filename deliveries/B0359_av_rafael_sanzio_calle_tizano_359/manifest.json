@@ -1,0 +1,64 @@
+{
+  "id": "B0359",
+  "title": "Bloque Av. Rafael Sanzio Calle Tizano #359",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0359_av_rafael_sanzio_calle_tizano_359.glb",
+  "builderScript": "build_B0359.mjs",
+  "lat": 20.674809,
+  "lon": -103.428021,
+  "catedralOffsetM": [
+    -8371.4,
+    0,
+    211.6
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 16.4,
+    "heightY": 7.6,
+    "depthZ": 37.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0359_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Tizano",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 18.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 806824,
+    "kb": 787.91,
+    "vertices": 19644,
+    "triangles": 12652,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.0246,
+      0,
+      -19.26
+    ],
+    "bboxMax": [
+      9.9784,
+      9.63,
+      22.6727
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V406",
+  "title": "Chevrolet Aveo Sedan Urbano — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V406_chevrolet_aveo_sedan_urbano_edicion_patr.glb",
+  "builderScript": "build_V406.mjs",
+  "lat": 20.659584,
+  "lon": -103.384352,
+  "catedralOffsetM": [
+    -3831.3,
+    0,
+    1897.2
+  ],
+  "yawDeg": 120.2,
+  "streetFrontAzimuthDeg": 120.2,
+  "dimensionsM": {
+    "widthX": 1.71,
+    "heightY": 1.5,
+    "depthZ": 4.31
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V406_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 573852,
+    "kb": 560.4,
+    "vertices": 13017,
+    "triangles": 14556,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.8823,
+      0,
+      -2.22
+    ],
+    "bboxMax": [
+      0.8823,
+      1.4899,
+      2.22
+    ]
+  }
+}

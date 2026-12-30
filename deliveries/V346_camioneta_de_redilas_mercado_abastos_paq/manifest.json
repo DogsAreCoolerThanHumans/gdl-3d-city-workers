@@ -1,0 +1,54 @@
+{
+  "id": "V346",
+  "title": "Camioneta de Redilas Mercado Abastos — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V346_camioneta_de_redilas_mercado_abastos_paq.glb",
+  "builderScript": "build_V346.mjs",
+  "lat": 20.693238,
+  "lon": -103.373426,
+  "catedralOffsetM": [
+    -2695.4,
+    0,
+    -1828.8
+  ],
+  "yawDeg": 1.7,
+  "streetFrontAzimuthDeg": 1.7,
+  "dimensionsM": {
+    "widthX": 2.15,
+    "heightY": 2.55,
+    "depthZ": 5.85
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V346_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 554932,
+    "kb": 541.93,
+    "vertices": 13032,
+    "triangles": 11328,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.0912,
+      0,
+      -2.915
+    ],
+    "bboxMax": [
+      1.0912,
+      2.6114,
+      2.975
+    ]
+  }
+}

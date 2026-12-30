@@ -1,0 +1,64 @@
+{
+  "id": "B0105",
+  "title": "Bloque Real Vallarta Calle Goya #105",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0105_real_vallarta_calle_goya_105.glb",
+  "builderScript": "build_B0105.mjs",
+  "lat": 20.673795,
+  "lon": -103.423755,
+  "catedralOffsetM": [
+    -7927.9,
+    0,
+    323.8
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 11.9,
+    "heightY": 7.6,
+    "depthZ": 16.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0105_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.05,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 630784,
+    "kb": 616,
+    "vertices": 15169,
+    "triangles": 10172,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.7538,
+      0,
+      -8.41
+    ],
+    "bboxMax": [
+      7.4553,
+      9.63,
+      12.0269
+    ]
+  }
+}

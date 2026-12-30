@@ -1,0 +1,64 @@
+{
+  "id": "C190",
+  "title": "Plaza Galerias Corredor Rafael Sanzio Sur — Tramo 1",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C190_plaza_galerias_corredor_rafael_sanzio_su.glb",
+  "builderScript": "build_C190.mjs",
+  "lat": 20.6752,
+  "lon": -103.4314,
+  "catedralOffsetM": [
+    -8722.7,
+    0,
+    168.3
+  ],
+  "yawDeg": 11.9,
+  "streetFrontAzimuthDeg": 11.9,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C190_Root",
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Plaza",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11,
+      "widthM": 3.6,
+      "heightM": 4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 2130716,
+    "kb": 2080.78,
+    "vertices": 52190,
+    "triangles": 38112,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -32.01,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      32.01,
+      17.92,
+      22
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V364",
+  "title": "VW Vocho Restomod Baja Chapu — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V364_vw_vocho_restomod_baja_chapu_version_tal.glb",
+  "builderScript": "build_V364.mjs",
+  "lat": 20.695874,
+  "lon": -103.347997,
+  "catedralOffsetM": [
+    -51.7,
+    0,
+    -2120.6
+  ],
+  "yawDeg": 171.9,
+  "streetFrontAzimuthDeg": 171.9,
+  "dimensionsM": {
+    "widthX": 1.62,
+    "heightY": 1.54,
+    "depthZ": 4.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V364_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 636620,
+    "kb": 621.7,
+    "vertices": 14350,
+    "triangles": 17028,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.8196,
+      0,
+      -2.121
+    ],
+    "bboxMax": [
+      0.8196,
+      1.585,
+      2.1
+    ]
+  }
+}

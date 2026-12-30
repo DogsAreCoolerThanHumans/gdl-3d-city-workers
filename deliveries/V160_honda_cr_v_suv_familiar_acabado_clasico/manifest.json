@@ -1,0 +1,54 @@
+{
+  "id": "V160",
+  "title": "Honda CR-V SUV Familiar — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V160_honda_cr_v_suv_familiar_acabado_clasico.glb",
+  "builderScript": "build_V160.mjs",
+  "lat": 20.672671,
+  "lon": -103.390095,
+  "catedralOffsetM": [
+    -4428.4,
+    0,
+    448.3
+  ],
+  "yawDeg": 28.5,
+  "streetFrontAzimuthDeg": 28.5,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V160_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 591460,
+    "kb": 577.6,
+    "vertices": 13473,
+    "triangles": 14752,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9535,
+      0,
+      -2.38
+    ],
+    "bboxMax": [
+      0.9535,
+      1.73,
+      2.38
+    ]
+  }
+}

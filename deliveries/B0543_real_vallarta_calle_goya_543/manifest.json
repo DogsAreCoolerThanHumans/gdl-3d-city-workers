@@ -1,0 +1,64 @@
+{
+  "id": "B0543",
+  "title": "Bloque Real Vallarta Calle Goya #543",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0543_real_vallarta_calle_goya_543.glb",
+  "builderScript": "build_B0543.mjs",
+  "lat": 20.676178,
+  "lon": -103.422991,
+  "catedralOffsetM": [
+    -7848.4,
+    0,
+    60
+  ],
+  "yawDeg": 7.4,
+  "streetFrontAzimuthDeg": 7.4,
+  "dimensionsM": {
+    "widthX": 12.1,
+    "heightY": 7.6,
+    "depthZ": 12.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0543_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 569868,
+    "kb": 556.51,
+    "vertices": 13661,
+    "triangles": 9212,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.6295,
+      0,
+      -6.56
+    ],
+    "bboxMax": [
+      7.7452,
+      9.48,
+      9.3262
+    ]
+  }
+}

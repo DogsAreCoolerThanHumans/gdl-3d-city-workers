@@ -1,0 +1,64 @@
+{
+  "id": "B0746",
+  "title": "Bloque Corredor Av. Vallarta Calle Miguel Ángel #746",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0746_corredor_av_vallarta_calle_miguel_angel.glb",
+  "builderScript": "build_B0746.mjs",
+  "lat": 20.677573,
+  "lon": -103.424666,
+  "catedralOffsetM": [
+    -8022.6,
+    0,
+    -94.4
+  ],
+  "yawDeg": 10.6,
+  "streetFrontAzimuthDeg": 10.6,
+  "dimensionsM": {
+    "widthX": 11.8,
+    "heightY": 11.2,
+    "depthZ": 16.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0746_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 775488,
+    "kb": 757.31,
+    "vertices": 18737,
+    "triangles": 12596,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.4266,
+      0,
+      -8.61
+    ],
+    "bboxMax": [
+      7.7644,
+      13.08,
+      12.3681
+    ]
+  }
+}

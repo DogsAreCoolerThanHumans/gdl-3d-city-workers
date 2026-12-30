@@ -1,0 +1,54 @@
+{
+  "id": "V295",
+  "title": "Policia de Guadalajara Patrulla Interceptor — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V295_policia_de_guadalajara_patrulla_intercep.glb",
+  "builderScript": "build_V295.mjs",
+  "lat": 20.683367,
+  "lon": -103.381593,
+  "catedralOffsetM": [
+    -3544.5,
+    0,
+    -735.9
+  ],
+  "yawDeg": 31.8,
+  "streetFrontAzimuthDeg": 31.8,
+  "dimensionsM": {
+    "widthX": 1.92,
+    "heightY": 1.62,
+    "depthZ": 5.05
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V295_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 579616,
+    "kb": 566.03,
+    "vertices": 13177,
+    "triangles": 14560,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.982,
+      0,
+      -2.59
+    ],
+    "bboxMax": [
+      0.982,
+      1.725,
+      2.635
+    ]
+  }
+}

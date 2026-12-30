@@ -1,0 +1,64 @@
+{
+  "id": "B0347",
+  "title": "Bloque Real Vallarta Calle Boticelli #347",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0347_real_vallarta_calle_boticelli_347.glb",
+  "builderScript": "build_B0347.mjs",
+  "lat": 20.675934,
+  "lon": -103.423839,
+  "catedralOffsetM": [
+    -7936.6,
+    0,
+    87
+  ],
+  "yawDeg": 103.6,
+  "streetFrontAzimuthDeg": 103.6,
+  "dimensionsM": {
+    "widthX": 6.1,
+    "heightY": 7.6,
+    "depthZ": 7.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0347_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Boticelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.8,
+      "widthM": 2.56,
+      "heightM": 3.35,
+      "hollowDepthM": 3.95
+    }
+  ],
+  "stats": {
+    "bytes": 446084,
+    "kb": 435.63,
+    "vertices": 10493,
+    "triangles": 7454,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.9087,
+      0,
+      -4.16
+    ],
+    "bboxMax": [
+      3.9461,
+      9.48,
+      6.203
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0641",
+  "title": "Bloque Real Vallarta Calle Doctores #641",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0641_real_vallarta_calle_doctores_641.glb",
+  "builderScript": "build_B0641.mjs",
+  "lat": 20.670709,
+  "lon": -103.422963,
+  "catedralOffsetM": [
+    -7845.5,
+    0,
+    665.5
+  ],
+  "yawDeg": 31,
+  "streetFrontAzimuthDeg": 31,
+  "dimensionsM": {
+    "widthX": 18.5,
+    "heightY": 11.2,
+    "depthZ": 18.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0641_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Doctores",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 841032,
+    "kb": 821.32,
+    "vertices": 20632,
+    "triangles": 12570,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -12.0545,
+      0,
+      -9.56
+    ],
+    "bboxMax": [
+      11.9253,
+      13.23,
+      14.0456
+    ]
+  }
+}

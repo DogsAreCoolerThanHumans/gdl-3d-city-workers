@@ -1,0 +1,54 @@
+{
+  "id": "V123",
+  "title": "VW Vocho Sedan Clasico 1994 — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V123_vw_vocho_sedan_clasico_1994_version_noct.glb",
+  "builderScript": "build_V123.mjs",
+  "lat": 20.67532,
+  "lon": -103.425243,
+  "catedralOffsetM": [
+    -8082.6,
+    0,
+    155
+  ],
+  "yawDeg": 160.3,
+  "streetFrontAzimuthDeg": 160.3,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V123_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 633804,
+    "kb": 618.95,
+    "vertices": 14341,
+    "triangles": 16620,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.786,
+      0,
+      -2.09
+    ],
+    "bboxMax": [
+      0.786,
+      1.4848,
+      2.09
+    ]
+  }
+}

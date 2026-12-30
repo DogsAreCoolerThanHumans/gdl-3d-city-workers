@@ -1,0 +1,54 @@
+{
+  "id": "V234",
+  "title": "Nissan Tsuru Sitio Blanco Zapopan — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V234_nissan_tsuru_sitio_blanco_zapopan_varian.glb",
+  "builderScript": "build_V234.mjs",
+  "lat": 20.67818,
+  "lon": -103.417655,
+  "catedralOffsetM": [
+    -7293.7,
+    0,
+    -161.6
+  ],
+  "yawDeg": 104.9,
+  "streetFrontAzimuthDeg": 104.9,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V234_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 578340,
+    "kb": 564.79,
+    "vertices": 13129,
+    "triangles": 14632,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.868,
+      0,
+      -2.215
+    ],
+    "bboxMax": [
+      0.868,
+      1.53,
+      2.215
+    ]
+  }
+}

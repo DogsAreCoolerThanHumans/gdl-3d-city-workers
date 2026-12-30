@@ -1,0 +1,64 @@
+{
+  "id": "B0400",
+  "title": "Bloque Real Vallarta Calle Goya #400",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0400_real_vallarta_calle_goya_400.glb",
+  "builderScript": "build_B0400.mjs",
+  "lat": 20.670721,
+  "lon": -103.424938,
+  "catedralOffsetM": [
+    -8050.8,
+    0,
+    664.2
+  ],
+  "yawDeg": 28.5,
+  "streetFrontAzimuthDeg": 28.5,
+  "dimensionsM": {
+    "widthX": 36,
+    "heightY": 7.6,
+    "depthZ": 19.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0400_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.95,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1066424,
+    "kb": 1041.43,
+    "vertices": 26084,
+    "triangles": 17270,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -19.897,
+      0,
+      -10.31
+    ],
+    "bboxMax": [
+      20.4851,
+      9.63,
+      14.0984
+    ]
+  }
+}

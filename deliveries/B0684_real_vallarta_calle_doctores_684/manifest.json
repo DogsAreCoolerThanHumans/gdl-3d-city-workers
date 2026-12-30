@@ -1,0 +1,64 @@
+{
+  "id": "B0684",
+  "title": "Bloque Real Vallarta Calle Doctores #684",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0684_real_vallarta_calle_doctores_684.glb",
+  "builderScript": "build_B0684.mjs",
+  "lat": 20.671294,
+  "lon": -103.422149,
+  "catedralOffsetM": [
+    -7760.9,
+    0,
+    600.7
+  ],
+  "yawDeg": 30.9,
+  "streetFrontAzimuthDeg": 30.9,
+  "dimensionsM": {
+    "widthX": 20.9,
+    "heightY": 7.6,
+    "depthZ": 21.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0684_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Doctores",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.55,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 855380,
+    "kb": 835.33,
+    "vertices": 20890,
+    "triangles": 13416,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -13.0282,
+      0,
+      -10.91
+    ],
+    "bboxMax": [
+      12.3341,
+      9.63,
+      14.9203
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0676",
+  "title": "Bloque Real Vallarta Calle Millet #676",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0676_real_vallarta_calle_millet_676.glb",
+  "builderScript": "build_B0676.mjs",
+  "lat": 20.676707,
+  "lon": -103.427679,
+  "catedralOffsetM": [
+    -8335.8,
+    0,
+    1.4
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 8.7,
+    "heightY": 7.6,
+    "depthZ": 9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0676_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.5,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.68
+    }
+  ],
+  "stats": {
+    "bytes": 458828,
+    "kb": 448.07,
+    "vertices": 10865,
+    "triangles": 7490,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.7694,
+      0,
+      -4.86
+    ],
+    "bboxMax": [
+      6.0999,
+      9.48,
+      7.5149
+    ]
+  }
+}

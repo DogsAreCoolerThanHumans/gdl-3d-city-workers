@@ -1,0 +1,64 @@
+{
+  "id": "B0609",
+  "title": "Bloque Real Vallarta Calle Goya #609",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0609_real_vallarta_calle_goya_609.glb",
+  "builderScript": "build_B0609.mjs",
+  "lat": 20.676335,
+  "lon": -103.422879,
+  "catedralOffsetM": [
+    -7836.8,
+    0,
+    42.6
+  ],
+  "yawDeg": 7.4,
+  "streetFrontAzimuthDeg": 7.4,
+  "dimensionsM": {
+    "widthX": 22.2,
+    "heightY": 7.6,
+    "depthZ": 21.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0609_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 880236,
+    "kb": 859.61,
+    "vertices": 21504,
+    "triangles": 13728,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -13.7832,
+      0,
+      -11.26
+    ],
+    "bboxMax": [
+      13.2147,
+      9.63,
+      15.1306
+    ]
+  }
+}

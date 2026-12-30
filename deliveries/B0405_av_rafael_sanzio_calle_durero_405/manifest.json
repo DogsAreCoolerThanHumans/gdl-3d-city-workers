@@ -1,0 +1,64 @@
+{
+  "id": "B0405",
+  "title": "Bloque Av. Rafael Sanzio Calle Durero #405",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0405_av_rafael_sanzio_calle_durero_405.glb",
+  "builderScript": "build_B0405.mjs",
+  "lat": 20.67449,
+  "lon": -103.428327,
+  "catedralOffsetM": [
+    -8403.2,
+    0,
+    246.9
+  ],
+  "yawDeg": 105.1,
+  "streetFrontAzimuthDeg": 105.1,
+  "dimensionsM": {
+    "widthX": 15.7,
+    "heightY": 7.7,
+    "depthZ": 15.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0405_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 656720,
+    "kb": 641.33,
+    "vertices": 15864,
+    "triangles": 10326,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.0459,
+      0,
+      -8.16
+    ],
+    "bboxMax": [
+      9.9827,
+      9.73,
+      11.6602
+    ]
+  }
+}

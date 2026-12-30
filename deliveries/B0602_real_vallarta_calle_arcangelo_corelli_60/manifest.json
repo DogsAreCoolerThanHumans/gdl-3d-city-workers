@@ -1,0 +1,64 @@
+{
+  "id": "B0602",
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #602",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0602_real_vallarta_calle_arcangelo_corelli_60.glb",
+  "builderScript": "build_B0602.mjs",
+  "lat": 20.673488,
+  "lon": -103.421563,
+  "catedralOffsetM": [
+    -7700,
+    0,
+    357.8
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 19.6,
+    "heightY": 7.6,
+    "depthZ": 21.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0602_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Arcángelo Corelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.55,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 840528,
+    "kb": 820.83,
+    "vertices": 20498,
+    "triangles": 13152,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -12.1315,
+      0,
+      -10.91
+    ],
+    "bboxMax": [
+      11.6148,
+      9.63,
+      14.8052
+    ]
+  }
+}

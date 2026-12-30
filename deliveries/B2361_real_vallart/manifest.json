@@ -1,0 +1,64 @@
+{
+  "id": "B2361",
+  "title": "Bloque Real Vallarta Calle Van Gogh #2361",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2361_real_vallart.glb",
+  "builderScript": "build_B2361.mjs",
+  "lat": 20.677817,
+  "lon": -103.427531,
+  "catedralOffsetM": [
+    -8320.4,
+    0,
+    -121.5
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 17.5,
+    "heightY": 11.2,
+    "depthZ": 13
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B2361_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Van Gogh",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.5,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1190712,
+    "kb": 1162.8,
+    "vertices": 29437,
+    "triangles": 17726,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.6252,
+      0,
+      -6.96
+    ],
+    "bboxMax": [
+      9.9992,
+      13.805,
+      10.5901
+    ]
+  }
+}

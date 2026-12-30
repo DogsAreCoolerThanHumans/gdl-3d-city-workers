@@ -1,0 +1,64 @@
+{
+  "id": "B0736",
+  "title": "Bloque Corredor Av. Vallarta Calle Van Gogh #736",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0736_corredor_av_vallarta_calle_van_gogh_736.glb",
+  "builderScript": "build_B0736.mjs",
+  "lat": 20.677156,
+  "lon": -103.423443,
+  "catedralOffsetM": [
+    -7895.4,
+    0,
+    -48.3
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 25.8,
+    "heightY": 7.6,
+    "depthZ": 27.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0736_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Van Gogh",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 13.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1082456,
+    "kb": 1057.09,
+    "vertices": 26528,
+    "triangles": 17420,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -14.8378,
+      0,
+      -13.96
+    ],
+    "bboxMax": [
+      15.1432,
+      9.63,
+      17.9939
+    ]
+  }
+}

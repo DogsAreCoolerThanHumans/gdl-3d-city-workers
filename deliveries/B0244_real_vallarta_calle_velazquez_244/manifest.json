@@ -1,0 +1,64 @@
+{
+  "id": "B0244",
+  "title": "Bloque Real Vallarta Calle Velázquez #244",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0244_real_vallarta_calle_velazquez_244.glb",
+  "builderScript": "build_B0244.mjs",
+  "lat": 20.675609,
+  "lon": -103.426465,
+  "catedralOffsetM": [
+    -8209.6,
+    0,
+    123
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 16.2,
+    "heightY": 7.6,
+    "depthZ": 11.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0244_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 612060,
+    "kb": 597.71,
+    "vertices": 14736,
+    "triangles": 9654,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.0788,
+      0,
+      -6.01
+    ],
+    "bboxMax": [
+      10.2088,
+      9.63,
+      8.8207
+    ]
+  }
+}

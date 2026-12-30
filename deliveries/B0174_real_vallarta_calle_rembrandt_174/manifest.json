@@ -1,0 +1,64 @@
+{
+  "id": "B0174",
+  "title": "Bloque Real Vallarta Calle Rembrandt #174",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0174_real_vallarta_calle_rembrandt_174.glb",
+  "builderScript": "build_B0174.mjs",
+  "lat": 20.674953,
+  "lon": -103.423912,
+  "catedralOffsetM": [
+    -7944.2,
+    0,
+    195.6
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 21.4,
+    "heightY": 7.6,
+    "depthZ": 19.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0174_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rembrandt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 813448,
+    "kb": 794.38,
+    "vertices": 19810,
+    "triangles": 12768,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -13.0381,
+      0,
+      -10.06
+    ],
+    "bboxMax": [
+      12.7173,
+      9.63,
+      13.5747
+    ]
+  }
+}

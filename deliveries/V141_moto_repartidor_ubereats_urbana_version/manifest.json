@@ -1,0 +1,54 @@
+{
+  "id": "V141",
+  "title": "Moto Repartidor UberEats Urbana — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V141_moto_repartidor_ubereats_urbana_version.glb",
+  "builderScript": "build_V141.mjs",
+  "lat": 20.671534,
+  "lon": -103.395823,
+  "catedralOffsetM": [
+    -5023.9,
+    0,
+    574.2
+  ],
+  "yawDeg": 23.2,
+  "streetFrontAzimuthDeg": 23.2,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.26,
+    "depthZ": 2.05
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V141_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 443164,
+    "kb": 432.78,
+    "vertices": 10041,
+    "triangles": 10656,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.3986,
+      0,
+      -0.985
+    ],
+    "bboxMax": [
+      0.3986,
+      1.25,
+      0.9881
+    ]
+  }
+}

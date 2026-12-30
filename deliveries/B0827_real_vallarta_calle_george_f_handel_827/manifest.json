@@ -1,0 +1,36 @@
+{
+  "id": "B0827",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle George F. Handel #827",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0827_real_vallarta_calle_george_f_handel_827.glb",
+  "builderScript": "build_B0827.mjs",
+  "lat": 20.675435,
+  "lon": -103.421095,
+  "catedralOffsetM": [
+    -7651.3,
+    0,
+    142.3
+  ],
+  "yawDeg": 142.5,
+  "streetFrontAzimuthDeg": 142.5,
+  "dimensionsM": {
+    "widthX": 20.6,
+    "heightY": 7.6,
+    "depthZ": 13.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 10024,
+  "vertices": 17757,
+  "kb": 706.39
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1369",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Avenida Patria #1369",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1369_real_vallart.glb",
+  "builderScript": "build_B1369.mjs",
+  "lat": 20.672826,
+  "lon": -103.422401,
+  "catedralOffsetM": [
+    -7787.1,
+    0,
+    431.1
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 18.6,
+    "heightY": 7.6,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10100,
+  "vertices": 16803,
+  "kb": 674.68
+}

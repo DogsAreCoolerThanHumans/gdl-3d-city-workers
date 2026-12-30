@@ -1,0 +1,36 @@
+{
+  "id": "B2506",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Millet #2506",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2506_av_vallarta.glb",
+  "builderScript": "build_B2506.mjs",
+  "lat": 20.678081,
+  "lon": -103.427377,
+  "catedralOffsetM": [
+    -8304.4,
+    0,
+    -150.7
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 11.8,
+    "heightY": 7.6,
+    "depthZ": 5.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9050,
+  "vertices": 16036,
+  "kb": 635.73
+}

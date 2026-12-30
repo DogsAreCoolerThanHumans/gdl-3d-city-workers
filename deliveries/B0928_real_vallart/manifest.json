@@ -1,0 +1,36 @@
+{
+  "id": "B0928",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #928",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0928_real_vallart.glb",
+  "builderScript": "build_B0928.mjs",
+  "lat": 20.673569,
+  "lon": -103.426273,
+  "catedralOffsetM": [
+    -8189.6,
+    0,
+    348.9
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 5.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8312,
+  "vertices": 12833,
+  "kb": 520.35
+}

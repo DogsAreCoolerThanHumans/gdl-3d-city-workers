@@ -1,0 +1,36 @@
+{
+  "id": "B0960",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Georges Bizet #960",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0960_real_vallart.glb",
+  "builderScript": "build_B0960.mjs",
+  "lat": 20.672665,
+  "lon": -103.426043,
+  "catedralOffsetM": [
+    -8165.7,
+    0,
+    448.9
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 5.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7896,
+  "vertices": 13118,
+  "kb": 525.54
+}

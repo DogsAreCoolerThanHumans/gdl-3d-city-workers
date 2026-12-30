@@ -1,0 +1,36 @@
+{
+  "id": "B0621",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Velázquez #621",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0621_real_vallarta_calle_velazquez_621.glb",
+  "builderScript": "build_B0621.mjs",
+  "lat": 20.670841,
+  "lon": -103.427812,
+  "catedralOffsetM": [
+    -8349.6,
+    0,
+    650.9
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 11.2,
+    "depthZ": 17.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 12652,
+  "vertices": 21557,
+  "kb": 854.57
+}

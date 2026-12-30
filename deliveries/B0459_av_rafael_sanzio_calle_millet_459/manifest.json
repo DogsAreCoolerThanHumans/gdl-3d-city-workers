@@ -1,0 +1,36 @@
+{
+  "id": "B0459",
+  "wave": 10,
+  "title": "Bloque Av. Rafael Sanzio Calle Millet #459",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0459_av_rafael_sanzio_calle_millet_459.glb",
+  "builderScript": "build_B0459.mjs",
+  "lat": 20.675379,
+  "lon": -103.428077,
+  "catedralOffsetM": [
+    -8377.2,
+    0,
+    148.5
+  ],
+  "yawDeg": 13.6,
+  "streetFrontAzimuthDeg": 13.6,
+  "dimensionsM": {
+    "widthX": 12,
+    "heightY": 7.6,
+    "depthZ": 21.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 8124,
+  "vertices": 14085,
+  "kb": 565.29
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1147",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #1147",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1147_real_vallart.glb",
+  "builderScript": "build_B1147.mjs",
+  "lat": 20.674466,
+  "lon": -103.423335,
+  "catedralOffsetM": [
+    -7884.2,
+    0,
+    249.6
+  ],
+  "yawDeg": 100.1,
+  "streetFrontAzimuthDeg": 100.1,
+  "dimensionsM": {
+    "widthX": 18.3,
+    "heightY": 7.6,
+    "depthZ": 16.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10346,
+  "vertices": 17752,
+  "kb": 706.83
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1126",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Rembrandt #1126",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1126_real_vallart.glb",
+  "builderScript": "build_B1126.mjs",
+  "lat": 20.675458,
+  "lon": -103.426114,
+  "catedralOffsetM": [
+    -8173.1,
+    0,
+    139.7
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 10.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7974,
+  "vertices": 13023,
+  "kb": 528.48
+}

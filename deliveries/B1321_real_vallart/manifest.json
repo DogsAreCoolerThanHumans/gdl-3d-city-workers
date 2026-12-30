@@ -1,0 +1,36 @@
+{
+  "id": "B1321",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Boticelli #1321",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1321_real_vallart.glb",
+  "builderScript": "build_B1321.mjs",
+  "lat": 20.675185,
+  "lon": -103.422958,
+  "catedralOffsetM": [
+    -7845,
+    0,
+    169.9
+  ],
+  "yawDeg": 102.5,
+  "streetFrontAzimuthDeg": 102.5,
+  "dimensionsM": {
+    "widthX": 5.6,
+    "heightY": 7.6,
+    "depthZ": 5.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8138,
+  "vertices": 13103,
+  "kb": 529.66
+}

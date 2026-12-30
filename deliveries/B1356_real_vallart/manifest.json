@@ -1,0 +1,36 @@
+{
+  "id": "B1356",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #1356",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1356_real_vallart.glb",
+  "builderScript": "build_B1356.mjs",
+  "lat": 20.671017,
+  "lon": -103.424124,
+  "catedralOffsetM": [
+    -7966.2,
+    0,
+    631.4
+  ],
+  "yawDeg": 98.2,
+  "streetFrontAzimuthDeg": 98.2,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8930,
+  "vertices": 13047,
+  "kb": 532.27
+}

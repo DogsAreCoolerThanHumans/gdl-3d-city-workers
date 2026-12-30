@@ -1,0 +1,36 @@
+{
+  "id": "B0988",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Tizano #988",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0988_real_vallart.glb",
+  "builderScript": "build_B0988.mjs",
+  "lat": 20.674411,
+  "lon": -103.424281,
+  "catedralOffsetM": [
+    -7982.5,
+    0,
+    255.6
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 5.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7796,
+  "vertices": 12697,
+  "kb": 516.81
+}

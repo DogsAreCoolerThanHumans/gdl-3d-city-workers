@@ -1,0 +1,36 @@
+{
+  "id": "B1477",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #1477",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1477_real_vallart.glb",
+  "builderScript": "build_B1477.mjs",
+  "lat": 20.671728,
+  "lon": -103.42803,
+  "catedralOffsetM": [
+    -8372.3,
+    0,
+    552.7
+  ],
+  "yawDeg": 103.5,
+  "streetFrontAzimuthDeg": 103.5,
+  "dimensionsM": {
+    "widthX": 6.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9024,
+  "vertices": 14777,
+  "kb": 593.7
+}

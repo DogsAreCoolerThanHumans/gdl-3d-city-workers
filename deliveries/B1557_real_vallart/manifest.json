@@ -1,0 +1,36 @@
+{
+  "id": "B1557",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1557",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1557_real_vallart.glb",
+  "builderScript": "build_B1557.mjs",
+  "lat": 20.676914,
+  "lon": -103.424854,
+  "catedralOffsetM": [
+    -8042.1,
+    0,
+    -21.5
+  ],
+  "yawDeg": 25.6,
+  "streetFrontAzimuthDeg": 25.6,
+  "dimensionsM": {
+    "widthX": 4.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7756,
+  "vertices": 12627,
+  "kb": 515.77
+}

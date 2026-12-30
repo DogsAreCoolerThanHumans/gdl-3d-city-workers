@@ -1,0 +1,36 @@
+{
+  "id": "B0421",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle del Greco #421",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0421_real_vallarta_calle_del_greco_421.glb",
+  "builderScript": "build_B0421.mjs",
+  "lat": 20.676558,
+  "lon": -103.425777,
+  "catedralOffsetM": [
+    -8138.1,
+    0,
+    17.9
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 8.9,
+    "heightY": 7.6,
+    "depthZ": 7.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 8172,
+  "vertices": 13173,
+  "kb": 532.79
+}

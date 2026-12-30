@@ -1,0 +1,36 @@
+{
+  "id": "B0794",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #794",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0794_real_vallarta_calle_johann_sebastian_bac.glb",
+  "builderScript": "build_B0794.mjs",
+  "lat": 20.672211,
+  "lon": -103.421075,
+  "catedralOffsetM": [
+    -7649.2,
+    0,
+    499.2
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 18.6,
+    "heightY": 7.6,
+    "depthZ": 31.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 10024,
+  "vertices": 17757,
+  "kb": 706.42
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B0907",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Durero #907",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0907_real_vallart.glb",
+  "builderScript": "build_B0907.mjs",
+  "lat": 20.674085,
+  "lon": -103.425644,
+  "catedralOffsetM": [
+    -8124.2,
+    0,
+    291.7
+  ],
+  "yawDeg": 107.2,
+  "streetFrontAzimuthDeg": 107.2,
+  "dimensionsM": {
+    "widthX": 7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8178,
+  "vertices": 13609,
+  "kb": 547.66
+}

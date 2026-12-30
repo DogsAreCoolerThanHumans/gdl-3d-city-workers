@@ -1,0 +1,36 @@
+{
+  "id": "B1730",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #1730",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1730_rafael_sanzi.glb",
+  "builderScript": "build_B1730.mjs",
+  "lat": 20.673318,
+  "lon": -103.429266,
+  "catedralOffsetM": [
+    -8500.8,
+    0,
+    376.7
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8566,
+  "vertices": 13349,
+  "kb": 540.77
+}

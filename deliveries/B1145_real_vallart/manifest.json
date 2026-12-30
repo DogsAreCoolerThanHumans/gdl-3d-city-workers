@@ -1,0 +1,36 @@
+{
+  "id": "B1145",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1145",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1145_real_vallart.glb",
+  "builderScript": "build_B1145.mjs",
+  "lat": 20.675276,
+  "lon": -103.426648,
+  "catedralOffsetM": [
+    -8228.6,
+    0,
+    159.9
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 21.1,
+    "heightY": 7.6,
+    "depthZ": 19.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9238,
+  "vertices": 14529,
+  "kb": 585.38
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V116",
+  "wave": 11,
+  "title": "Nissan Versa Sedan Urbano — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V116_nissan_versa_sedan_urbano_version_noctur.glb",
+  "builderScript": "build_V116.mjs",
+  "lat": 20.680441,
+  "lon": -103.424337,
+  "catedralOffsetM": [
+    -7988.4,
+    0,
+    -412
+  ],
+  "yawDeg": 15.1,
+  "streetFrontAzimuthDeg": 15.1,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12248,
+  "vertices": 20452,
+  "kb": 809.04
+}

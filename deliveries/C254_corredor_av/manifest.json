@@ -1,0 +1,36 @@
+{
+  "id": "C254",
+  "wave": 23,
+  "title": "Corredor Av. Beethoven Parque Metropolitano",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "C254_corredor_av.glb",
+  "builderScript": "build_C254.mjs",
+  "lat": 20.671,
+  "lon": -103.4384,
+  "catedralOffsetM": [
+    -9450.4,
+    0,
+    633.3
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "triangles": 32320,
+  "vertices": 51703,
+  "kb": 2036.56
+}

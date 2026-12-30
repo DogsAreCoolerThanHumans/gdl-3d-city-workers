@@ -1,0 +1,36 @@
+{
+  "id": "B1180",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Georges Bizet #1180",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1180_real_vallart.glb",
+  "builderScript": "build_B1180.mjs",
+  "lat": 20.672901,
+  "lon": -103.427602,
+  "catedralOffsetM": [
+    -8327.8,
+    0,
+    422.8
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 11.7,
+    "heightY": 7.6,
+    "depthZ": 7.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9764,
+  "vertices": 15946,
+  "kb": 640.06
+}

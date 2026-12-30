@@ -1,0 +1,36 @@
+{
+  "id": "B1161",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Avenida Patria #1161",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1161_real_vallart.glb",
+  "builderScript": "build_B1161.mjs",
+  "lat": 20.673111,
+  "lon": -103.42313,
+  "catedralOffsetM": [
+    -7862.9,
+    0,
+    399.6
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 5,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7898,
+  "vertices": 12664,
+  "kb": 514.48
+}

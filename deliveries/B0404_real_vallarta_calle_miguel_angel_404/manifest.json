@@ -1,0 +1,36 @@
+{
+  "id": "B0404",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #404",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0404_real_vallarta_calle_miguel_angel_404.glb",
+  "builderScript": "build_B0404.mjs",
+  "lat": 20.670746,
+  "lon": -103.42596,
+  "catedralOffsetM": [
+    -8157.1,
+    0,
+    661.4
+  ],
+  "yawDeg": 9.9,
+  "streetFrontAzimuthDeg": 9.9,
+  "dimensionsM": {
+    "widthX": 7.2,
+    "heightY": 7.6,
+    "depthZ": 8.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 7772,
+  "vertices": 12661,
+  "kb": 513.17
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1422",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Durero #1422",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1422_rafael_sanzi.glb",
+  "builderScript": "build_B1422.mjs",
+  "lat": 20.67473,
+  "lon": -103.428325,
+  "catedralOffsetM": [
+    -8403,
+    0,
+    220.3
+  ],
+  "yawDeg": 105.1,
+  "streetFrontAzimuthDeg": 105.1,
+  "dimensionsM": {
+    "widthX": 9.5,
+    "heightY": 7.6,
+    "depthZ": 5.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9068,
+  "vertices": 14631,
+  "kb": 590.52
+}

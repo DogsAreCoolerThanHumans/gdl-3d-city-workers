@@ -1,0 +1,36 @@
+{
+  "id": "C251",
+  "wave": 23,
+  "title": "Corredor Calle Independencia Tlaquepaque",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "C251_corredor_cal.glb",
+  "builderScript": "build_C251.mjs",
+  "lat": 20.6396,
+  "lon": -103.3114,
+  "catedralOffsetM": [
+    3753.1,
+    0,
+    4109.7
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "triangles": 33094,
+  "vertices": 53343,
+  "kb": 2098.74
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1726",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #1726",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1726_real_vallart.glb",
+  "builderScript": "build_B1726.mjs",
+  "lat": 20.673541,
+  "lon": -103.421428,
+  "catedralOffsetM": [
+    -7685.9,
+    0,
+    352
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 6.1,
+    "heightY": 7.6,
+    "depthZ": 5.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7830,
+  "vertices": 12755,
+  "kb": 520.72
+}

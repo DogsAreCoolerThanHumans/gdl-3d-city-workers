@@ -1,0 +1,36 @@
+{
+  "id": "B0913",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Durero #913",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0913_real_vallart.glb",
+  "builderScript": "build_B0913.mjs",
+  "lat": 20.673269,
+  "lon": -103.424715,
+  "catedralOffsetM": [
+    -8027.7,
+    0,
+    382.1
+  ],
+  "yawDeg": 106.9,
+  "streetFrontAzimuthDeg": 106.9,
+  "dimensionsM": {
+    "widthX": 9.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7934,
+  "vertices": 12943,
+  "kb": 525.43
+}

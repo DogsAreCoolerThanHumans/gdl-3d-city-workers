@@ -1,0 +1,36 @@
+{
+  "id": "B0677",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle del Greco #677",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0677_real_vallarta_calle_del_greco_677.glb",
+  "builderScript": "build_B0677.mjs",
+  "lat": 20.677137,
+  "lon": -103.426836,
+  "catedralOffsetM": [
+    -8248.2,
+    0,
+    -46.2
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 11.5,
+    "heightY": 7.6,
+    "depthZ": 15.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 7788,
+  "vertices": 13413,
+  "kb": 538.86
+}

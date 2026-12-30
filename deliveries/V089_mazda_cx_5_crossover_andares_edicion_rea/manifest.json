@@ -1,0 +1,38 @@
+{
+  "id": "V089",
+  "wave": 11,
+  "title": "Mazda CX-5 Crossover Andares — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V089_mazda_cx_5_crossover_andares_edicion_rea.glb",
+  "builderScript": "build_V089.mjs",
+  "lat": 20.67237,
+  "lon": -103.436288,
+  "catedralOffsetM": [
+    -9230.8,
+    0,
+    481.6
+  ],
+  "yawDeg": 158.8,
+  "streetFrontAzimuthDeg": 158.8,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 1.68,
+    "depthZ": 4.55
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12480,
+  "vertices": 20608,
+  "kb": 815.86
+}

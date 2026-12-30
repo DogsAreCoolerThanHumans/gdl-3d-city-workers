@@ -1,0 +1,36 @@
+{
+  "id": "B0633",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Avenida Patria #633",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0633_real_vallarta_avenida_patria_633.glb",
+  "builderScript": "build_B0633.mjs",
+  "lat": 20.67007,
+  "lon": -103.424428,
+  "catedralOffsetM": [
+    -7997.8,
+    0,
+    736.3
+  ],
+  "yawDeg": 24.7,
+  "streetFrontAzimuthDeg": 24.7,
+  "dimensionsM": {
+    "widthX": 15.3,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 8260,
+  "vertices": 14229,
+  "kb": 572.04
+}

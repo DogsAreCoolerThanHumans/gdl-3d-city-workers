@@ -1,0 +1,36 @@
+{
+  "id": "B0930",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Tizano #930",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0930_real_vallart.glb",
+  "builderScript": "build_B0930.mjs",
+  "lat": 20.674466,
+  "lon": -103.425692,
+  "catedralOffsetM": [
+    -8129.2,
+    0,
+    249.6
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 10.3,
+    "heightY": 7.6,
+    "depthZ": 5.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7984,
+  "vertices": 13043,
+  "kb": 528.4
+}

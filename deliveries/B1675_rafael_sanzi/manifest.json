@@ -1,0 +1,36 @@
+{
+  "id": "B1675",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Matisse #1675",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1675_rafael_sanzi.glb",
+  "builderScript": "build_B1675.mjs",
+  "lat": 20.674298,
+  "lon": -103.429071,
+  "catedralOffsetM": [
+    -8480.5,
+    0,
+    268.2
+  ],
+  "yawDeg": 14,
+  "streetFrontAzimuthDeg": 14,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 5.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9514,
+  "vertices": 16488,
+  "kb": 656.78
+}

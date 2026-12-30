@@ -1,0 +1,36 @@
+{
+  "id": "B0932",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Tizano #932",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0932_real_vallart.glb",
+  "builderScript": "build_B0932.mjs",
+  "lat": 20.674161,
+  "lon": -103.424545,
+  "catedralOffsetM": [
+    -8010,
+    0,
+    283.3
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 15.3,
+    "heightY": 7.6,
+    "depthZ": 8.4
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9364,
+  "vertices": 16070,
+  "kb": 642.84
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1612",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Millet #1612",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1612_rafael_sanzi.glb",
+  "builderScript": "build_B1612.mjs",
+  "lat": 20.674486,
+  "lon": -103.428875,
+  "catedralOffsetM": [
+    -8460.2,
+    0,
+    247.3
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 6.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7802,
+  "vertices": 12689,
+  "kb": 516.57
+}

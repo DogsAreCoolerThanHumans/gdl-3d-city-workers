@@ -1,0 +1,36 @@
+{
+  "id": "B1640",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Van Gogh #1640",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1640_real_vallart.glb",
+  "builderScript": "build_B1640.mjs",
+  "lat": 20.676684,
+  "lon": -103.423654,
+  "catedralOffsetM": [
+    -7917.4,
+    0,
+    4
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 7.8,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9084,
+  "vertices": 14408,
+  "kb": 582.77
+}

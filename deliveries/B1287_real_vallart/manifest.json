@@ -1,0 +1,36 @@
+{
+  "id": "B1287",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #1287",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1287_real_vallart.glb",
+  "builderScript": "build_B1287.mjs",
+  "lat": 20.671077,
+  "lon": -103.424666,
+  "catedralOffsetM": [
+    -8022.6,
+    0,
+    624.8
+  ],
+  "yawDeg": 97.4,
+  "streetFrontAzimuthDeg": 97.4,
+  "dimensionsM": {
+    "widthX": 7.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7842,
+  "vertices": 12759,
+  "kb": 520.06
+}

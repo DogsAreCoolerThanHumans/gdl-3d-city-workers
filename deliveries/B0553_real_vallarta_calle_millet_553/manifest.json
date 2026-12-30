@@ -1,0 +1,36 @@
+{
+  "id": "B0553",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Millet #553",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0553_real_vallarta_calle_millet_553.glb",
+  "builderScript": "build_B0553.mjs",
+  "lat": 20.676154,
+  "lon": -103.427818,
+  "catedralOffsetM": [
+    -8350.3,
+    0,
+    62.7
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 11.9,
+    "heightY": 7.6,
+    "depthZ": 6.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 7332,
+  "vertices": 12501,
+  "kb": 505.05
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1267",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Durero #1267",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1267_rafael_sanzi.glb",
+  "builderScript": "build_B1267.mjs",
+  "lat": 20.674585,
+  "lon": -103.42786,
+  "catedralOffsetM": [
+    -8354.6,
+    0,
+    236.4
+  ],
+  "yawDeg": 105.1,
+  "streetFrontAzimuthDeg": 105.1,
+  "dimensionsM": {
+    "widthX": 9.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8892,
+  "vertices": 14197,
+  "kb": 570.13
+}

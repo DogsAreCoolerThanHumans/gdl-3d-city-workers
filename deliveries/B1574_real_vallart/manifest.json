@@ -1,0 +1,36 @@
+{
+  "id": "B1574",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #1574",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1574_real_vallart.glb",
+  "builderScript": "build_B1574.mjs",
+  "lat": 20.670813,
+  "lon": -103.423394,
+  "catedralOffsetM": [
+    -7890.3,
+    0,
+    654
+  ],
+  "yawDeg": 90.9,
+  "streetFrontAzimuthDeg": 90.9,
+  "dimensionsM": {
+    "widthX": 10.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9072,
+  "vertices": 15223,
+  "kb": 608.07
+}

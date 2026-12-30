@@ -1,0 +1,36 @@
+{
+  "id": "B1133",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Rembrandt #1133",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1133_real_vallart.glb",
+  "builderScript": "build_B1133.mjs",
+  "lat": 20.675113,
+  "lon": -103.42392,
+  "catedralOffsetM": [
+    -7945,
+    0,
+    177.9
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 19.4,
+    "heightY": 7.6,
+    "depthZ": 8.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10098,
+  "vertices": 17577,
+  "kb": 699.32
+}

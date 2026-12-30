@@ -1,0 +1,36 @@
+{
+  "id": "B1504",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #1504",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1504_real_vallart.glb",
+  "builderScript": "build_B1504.mjs",
+  "lat": 20.671274,
+  "lon": -103.423025,
+  "catedralOffsetM": [
+    -7852,
+    0,
+    603
+  ],
+  "yawDeg": 140.7,
+  "streetFrontAzimuthDeg": 140.7,
+  "dimensionsM": {
+    "widthX": 15.9,
+    "heightY": 7.6,
+    "depthZ": 4.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8686,
+  "vertices": 13975,
+  "kb": 567.01
+}

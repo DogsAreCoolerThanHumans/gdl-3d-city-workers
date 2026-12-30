@@ -1,0 +1,36 @@
+{
+  "id": "B0909",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #909",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0909_real_vallart.glb",
+  "builderScript": "build_B0909.mjs",
+  "lat": 20.673402,
+  "lon": -103.425971,
+  "catedralOffsetM": [
+    -8158.2,
+    0,
+    367.4
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 20.6,
+    "heightY": 7.6,
+    "depthZ": 10
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10192,
+  "vertices": 18150,
+  "kb": 719.97
+}

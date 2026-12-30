@@ -1,0 +1,36 @@
+{
+  "id": "B1497",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1497",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1497_real_vallart.glb",
+  "builderScript": "build_B1497.mjs",
+  "lat": 20.676779,
+  "lon": -103.42493,
+  "catedralOffsetM": [
+    -8050,
+    0,
+    -6.5
+  ],
+  "yawDeg": 25.6,
+  "streetFrontAzimuthDeg": 25.6,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9416,
+  "vertices": 16586,
+  "kb": 659.65
+}

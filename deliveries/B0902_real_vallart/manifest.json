@@ -1,0 +1,36 @@
+{
+  "id": "B0902",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Durero #902",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0902_real_vallart.glb",
+  "builderScript": "build_B0902.mjs",
+  "lat": 20.673799,
+  "lon": -103.425741,
+  "catedralOffsetM": [
+    -8134.3,
+    0,
+    323.4
+  ],
+  "yawDeg": 107.1,
+  "streetFrontAzimuthDeg": 107.1,
+  "dimensionsM": {
+    "widthX": 5.7,
+    "heightY": 7.6,
+    "depthZ": 4.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8836,
+  "vertices": 13561,
+  "kb": 549.01
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B0978",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Durero #978",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0978_real_vallart.glb",
+  "builderScript": "build_B0978.mjs",
+  "lat": 20.674263,
+  "lon": -103.426483,
+  "catedralOffsetM": [
+    -8211.5,
+    0,
+    272
+  ],
+  "yawDeg": 107.2,
+  "streetFrontAzimuthDeg": 107.2,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7756,
+  "vertices": 12627,
+  "kb": 514.11
+}

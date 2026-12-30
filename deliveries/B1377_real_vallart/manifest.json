@@ -1,0 +1,36 @@
+{
+  "id": "B1377",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1377",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1377_real_vallart.glb",
+  "builderScript": "build_B1377.mjs",
+  "lat": 20.670756,
+  "lon": -103.424817,
+  "catedralOffsetM": [
+    -8038.3,
+    0,
+    660.3
+  ],
+  "yawDeg": 28.5,
+  "streetFrontAzimuthDeg": 28.5,
+  "dimensionsM": {
+    "widthX": 5.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7896,
+  "vertices": 13082,
+  "kb": 526.71
+}

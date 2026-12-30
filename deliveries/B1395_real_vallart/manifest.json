@@ -1,0 +1,36 @@
+{
+  "id": "B1395",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #1395",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1395_real_vallart.glb",
+  "builderScript": "build_B1395.mjs",
+  "lat": 20.671348,
+  "lon": -103.427352,
+  "catedralOffsetM": [
+    -8301.8,
+    0,
+    594.8
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 6.1,
+    "heightY": 7.6,
+    "depthZ": 5.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7838,
+  "vertices": 12771,
+  "kb": 520.48
+}

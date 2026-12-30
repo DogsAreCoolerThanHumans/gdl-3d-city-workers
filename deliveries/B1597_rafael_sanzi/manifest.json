@@ -1,0 +1,36 @@
+{
+  "id": "B1597",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Millet #1597",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1597_rafael_sanzi.glb",
+  "builderScript": "build_B1597.mjs",
+  "lat": 20.6744,
+  "lon": -103.428864,
+  "catedralOffsetM": [
+    -8459,
+    0,
+    256.9
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 6.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7928,
+  "vertices": 12906,
+  "kb": 519.09
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1063",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1063",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1063_real_vallart.glb",
+  "builderScript": "build_B1063.mjs",
+  "lat": 20.673883,
+  "lon": -103.423628,
+  "catedralOffsetM": [
+    -7914.6,
+    0,
+    314.1
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 8.6,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8996,
+  "vertices": 14513,
+  "kb": 583.5
+}

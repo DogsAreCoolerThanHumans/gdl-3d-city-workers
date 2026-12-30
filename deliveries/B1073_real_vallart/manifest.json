@@ -1,0 +1,36 @@
+{
+  "id": "B1073",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1073",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1073_real_vallart.glb",
+  "builderScript": "build_B1073.mjs",
+  "lat": 20.671942,
+  "lon": -103.425669,
+  "catedralOffsetM": [
+    -8126.8,
+    0,
+    529
+  ],
+  "yawDeg": 10.4,
+  "streetFrontAzimuthDeg": 10.4,
+  "dimensionsM": {
+    "widthX": 7.6,
+    "heightY": 7.6,
+    "depthZ": 5.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9572,
+  "vertices": 16090,
+  "kb": 643.96
+}

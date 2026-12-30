@@ -1,0 +1,36 @@
+{
+  "id": "B1522",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Boticelli #1522",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1522_real_vallart.glb",
+  "builderScript": "build_B1522.mjs",
+  "lat": 20.676175,
+  "lon": -103.427468,
+  "catedralOffsetM": [
+    -8313.9,
+    0,
+    60.3
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 9.8,
+    "heightY": 7.6,
+    "depthZ": 7.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8524,
+  "vertices": 13377,
+  "kb": 540.7
+}

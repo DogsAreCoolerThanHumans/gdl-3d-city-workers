@@ -1,0 +1,36 @@
+{
+  "id": "B1550",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle a las Montañas #1550",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1550_real_vallart.glb",
+  "builderScript": "build_B1550.mjs",
+  "lat": 20.67305,
+  "lon": -103.421877,
+  "catedralOffsetM": [
+    -7732.6,
+    0,
+    406.3
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9418,
+  "vertices": 16640,
+  "kb": 661.55
+}

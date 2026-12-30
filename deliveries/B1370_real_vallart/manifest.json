@@ -1,0 +1,36 @@
+{
+  "id": "B1370",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle del Greco #1370",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1370_real_vallart.glb",
+  "builderScript": "build_B1370.mjs",
+  "lat": 20.6765,
+  "lon": -103.425339,
+  "catedralOffsetM": [
+    -8092.5,
+    0,
+    24.4
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 10,
+    "heightY": 7.6,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9726,
+  "vertices": 16163,
+  "kb": 647.43
+}

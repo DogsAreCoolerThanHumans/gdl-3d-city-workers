@@ -1,0 +1,36 @@
+{
+  "id": "B1210",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Tizano #1210",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1210_rafael_sanzi.glb",
+  "builderScript": "build_B1210.mjs",
+  "lat": 20.674741,
+  "lon": -103.427571,
+  "catedralOffsetM": [
+    -8324.6,
+    0,
+    219.1
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 7.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8104,
+  "vertices": 13114,
+  "kb": 529.07
+}

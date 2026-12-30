@@ -1,0 +1,36 @@
+{
+  "id": "B1392",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Wolfgang Amadeus Mozart #1392",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1392_real_vallart.glb",
+  "builderScript": "build_B1392.mjs",
+  "lat": 20.672549,
+  "lon": -103.428271,
+  "catedralOffsetM": [
+    -8397.4,
+    0,
+    461.8
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 8.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8560,
+  "vertices": 13828,
+  "kb": 556.84
+}

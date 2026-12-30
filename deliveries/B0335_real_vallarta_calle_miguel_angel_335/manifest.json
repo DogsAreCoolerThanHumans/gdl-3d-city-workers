@@ -1,0 +1,36 @@
+{
+  "id": "B0335",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #335",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0335_real_vallarta_calle_miguel_angel_335.glb",
+  "builderScript": "build_B0335.mjs",
+  "lat": 20.676287,
+  "lon": -103.425496,
+  "catedralOffsetM": [
+    -8108.9,
+    0,
+    47.9
+  ],
+  "yawDeg": 23,
+  "streetFrontAzimuthDeg": 23,
+  "dimensionsM": {
+    "widthX": 6.8,
+    "heightY": 7.6,
+    "depthZ": 9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 7376,
+  "vertices": 11941,
+  "kb": 484.67
+}

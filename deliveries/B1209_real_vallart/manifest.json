@@ -1,0 +1,36 @@
+{
+  "id": "B1209",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1209",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1209_real_vallart.glb",
+  "builderScript": "build_B1209.mjs",
+  "lat": 20.671291,
+  "lon": -103.425841,
+  "catedralOffsetM": [
+    -8144.7,
+    0,
+    601.1
+  ],
+  "yawDeg": 10.4,
+  "streetFrontAzimuthDeg": 10.4,
+  "dimensionsM": {
+    "widthX": 16.6,
+    "heightY": 7.6,
+    "depthZ": 12.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10124,
+  "vertices": 16118,
+  "kb": 648.16
+}

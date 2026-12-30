@@ -1,0 +1,36 @@
+{
+  "id": "B1408",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Avenida Patria #1408",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1408_real_vallart.glb",
+  "builderScript": "build_B1408.mjs",
+  "lat": 20.671008,
+  "lon": -103.423837,
+  "catedralOffsetM": [
+    -7936.4,
+    0,
+    632.4
+  ],
+  "yawDeg": 30.8,
+  "streetFrontAzimuthDeg": 30.8,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8570,
+  "vertices": 14255,
+  "kb": 571.87
+}

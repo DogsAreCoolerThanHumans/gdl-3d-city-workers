@@ -1,0 +1,36 @@
+{
+  "id": "B0712",
+  "wave": 10,
+  "title": "Bloque Corredor Av. Vallarta Calle Van Gogh #712",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0712_corredor_av_vallarta_calle_van_gogh_712.glb",
+  "builderScript": "build_B0712.mjs",
+  "lat": 20.677491,
+  "lon": -103.425065,
+  "catedralOffsetM": [
+    -8064,
+    0,
+    -85.4
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 9.1,
+    "heightY": 7.6,
+    "depthZ": 21.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 7248,
+  "vertices": 12405,
+  "kb": 501.13
+}

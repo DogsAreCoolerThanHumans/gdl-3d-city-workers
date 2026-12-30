@@ -1,0 +1,36 @@
+{
+  "id": "B1495",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Doctores #1495",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1495_real_vallart.glb",
+  "builderScript": "build_B1495.mjs",
+  "lat": 20.672238,
+  "lon": -103.422294,
+  "catedralOffsetM": [
+    -7776,
+    0,
+    496.2
+  ],
+  "yawDeg": 9.8,
+  "streetFrontAzimuthDeg": 9.8,
+  "dimensionsM": {
+    "widthX": 20.3,
+    "heightY": 7.6,
+    "depthZ": 9.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8798,
+  "vertices": 13975,
+  "kb": 563.36
+}

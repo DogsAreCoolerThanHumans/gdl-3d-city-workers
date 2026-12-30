@@ -1,0 +1,36 @@
+{
+  "id": "B1717",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle del Greco #1717",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1717_real_vallart.glb",
+  "builderScript": "build_B1717.mjs",
+  "lat": 20.677094,
+  "lon": -103.426568,
+  "catedralOffsetM": [
+    -8220.3,
+    0,
+    -41.4
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 10.9,
+    "heightY": 7.6,
+    "depthZ": 9.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9218,
+  "vertices": 14447,
+  "kb": 582.38
+}

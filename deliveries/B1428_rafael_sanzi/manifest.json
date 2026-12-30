@@ -1,0 +1,36 @@
+{
+  "id": "B1428",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Millet #1428",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1428_rafael_sanzi.glb",
+  "builderScript": "build_B1428.mjs",
+  "lat": 20.674804,
+  "lon": -103.428314,
+  "catedralOffsetM": [
+    -8401.8,
+    0,
+    212.1
+  ],
+  "yawDeg": 13.1,
+  "streetFrontAzimuthDeg": 13.1,
+  "dimensionsM": {
+    "widthX": 6.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7920,
+  "vertices": 12980,
+  "kb": 522.45
+}

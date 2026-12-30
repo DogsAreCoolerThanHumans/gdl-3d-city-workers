@@ -1,0 +1,36 @@
+{
+  "id": "B1242",
+  "wave": 17,
+  "title": "Bloque Real Vallarta — Total #1242",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1242_real_vallart.glb",
+  "builderScript": "build_B1242.mjs",
+  "lat": 20.672213,
+  "lon": -103.423198,
+  "catedralOffsetM": [
+    -7869.9,
+    0,
+    499
+  ],
+  "yawDeg": 20.8,
+  "streetFrontAzimuthDeg": 20.8,
+  "dimensionsM": {
+    "widthX": 17.6,
+    "heightY": 7.6,
+    "depthZ": 15.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9850,
+  "vertices": 16303,
+  "kb": 653.96
+}

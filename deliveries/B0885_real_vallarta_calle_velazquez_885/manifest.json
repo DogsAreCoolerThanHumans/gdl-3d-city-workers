@@ -1,0 +1,36 @@
+{
+  "id": "B0885",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Velázquez #885",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0885_real_vallarta_calle_velazquez_885.glb",
+  "builderScript": "build_B0885.mjs",
+  "lat": 20.669217,
+  "lon": -103.427346,
+  "catedralOffsetM": [
+    -8301.2,
+    0,
+    830.7
+  ],
+  "yawDeg": 175.1,
+  "streetFrontAzimuthDeg": 175.1,
+  "dimensionsM": {
+    "widthX": 35.3,
+    "heightY": 7.6,
+    "depthZ": 14.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 10480,
+  "vertices": 18669,
+  "kb": 741.16
+}

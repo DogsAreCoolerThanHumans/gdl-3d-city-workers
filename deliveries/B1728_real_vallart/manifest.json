@@ -1,0 +1,36 @@
+{
+  "id": "B1728",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #1728",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1728_real_vallart.glb",
+  "builderScript": "build_B1728.mjs",
+  "lat": 20.671744,
+  "lon": -103.428734,
+  "catedralOffsetM": [
+    -8445.5,
+    0,
+    550.9
+  ],
+  "yawDeg": 103.5,
+  "streetFrontAzimuthDeg": 103.5,
+  "dimensionsM": {
+    "widthX": 17.2,
+    "heightY": 11.2,
+    "depthZ": 16.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11472,
+  "vertices": 21791,
+  "kb": 853.77
+}

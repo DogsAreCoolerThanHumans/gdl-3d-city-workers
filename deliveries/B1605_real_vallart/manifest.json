@@ -1,0 +1,36 @@
+{
+  "id": "B1605",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Van Gogh #1605",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1605_real_vallart.glb",
+  "builderScript": "build_B1605.mjs",
+  "lat": 20.676715,
+  "lon": -103.423845,
+  "catedralOffsetM": [
+    -7937.2,
+    0,
+    0.6
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 8.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8366,
+  "vertices": 13851,
+  "kb": 556.44
+}

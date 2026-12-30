@@ -1,0 +1,36 @@
+{
+  "id": "B1110",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1110",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1110_real_vallart.glb",
+  "builderScript": "build_B1110.mjs",
+  "lat": 20.674187,
+  "lon": -103.423441,
+  "catedralOffsetM": [
+    -7895.2,
+    0,
+    280.4
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 20.8,
+    "heightY": 8.6,
+    "depthZ": 12.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8938,
+  "vertices": 13929,
+  "kb": 562.52
+}

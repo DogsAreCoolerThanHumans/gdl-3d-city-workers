@@ -1,0 +1,36 @@
+{
+  "id": "B1139",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Wolfgang Amadeus Mozart #1139",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1139_real_vallart.glb",
+  "builderScript": "build_B1139.mjs",
+  "lat": 20.671682,
+  "lon": -103.424647,
+  "catedralOffsetM": [
+    -8020.6,
+    0,
+    557.8
+  ],
+  "yawDeg": 99.8,
+  "streetFrontAzimuthDeg": 99.8,
+  "dimensionsM": {
+    "widthX": 17.7,
+    "heightY": 7.6,
+    "depthZ": 7.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9420,
+  "vertices": 15941,
+  "kb": 637.07
+}

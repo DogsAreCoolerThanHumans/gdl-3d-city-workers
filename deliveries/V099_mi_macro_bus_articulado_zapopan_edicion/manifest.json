@@ -1,0 +1,38 @@
+{
+  "id": "V099",
+  "wave": 11,
+  "title": "Mi Macro Bus Articulado Zapopan — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V099_mi_macro_bus_articulado_zapopan_edicion.glb",
+  "builderScript": "build_V099.mjs",
+  "lat": 20.67132,
+  "lon": -103.430753,
+  "catedralOffsetM": [
+    -8655.4,
+    0,
+    597.9
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13584,
+  "vertices": 23028,
+  "kb": 911.57
+}

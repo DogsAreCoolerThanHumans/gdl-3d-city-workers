@@ -1,0 +1,36 @@
+{
+  "id": "B1117",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Rembrandt #1117",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1117_real_vallart.glb",
+  "builderScript": "build_B1117.mjs",
+  "lat": 20.675224,
+  "lon": -103.424232,
+  "catedralOffsetM": [
+    -7977.4,
+    0,
+    165.6
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 7.9,
+    "heightY": 7.6,
+    "depthZ": 6.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7932,
+  "vertices": 12939,
+  "kb": 526.11
+}

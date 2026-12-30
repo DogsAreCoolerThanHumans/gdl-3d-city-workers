@@ -1,0 +1,36 @@
+{
+  "id": "B1732",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #1732",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1732_real_vallart.glb",
+  "builderScript": "build_B1732.mjs",
+  "lat": 20.672278,
+  "lon": -103.421685,
+  "catedralOffsetM": [
+    -7712.6,
+    0,
+    491.8
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9418,
+  "vertices": 16640,
+  "kb": 661.55
+}

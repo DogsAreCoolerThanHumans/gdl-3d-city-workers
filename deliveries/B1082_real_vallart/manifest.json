@@ -1,0 +1,36 @@
+{
+  "id": "B1082",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1082",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1082_real_vallart.glb",
+  "builderScript": "build_B1082.mjs",
+  "lat": 20.675012,
+  "lon": -103.426465,
+  "catedralOffsetM": [
+    -8209.6,
+    0,
+    189.1
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 12,
+    "heightY": 7.6,
+    "depthZ": 9.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8490,
+  "vertices": 12785,
+  "kb": 519.64
+}

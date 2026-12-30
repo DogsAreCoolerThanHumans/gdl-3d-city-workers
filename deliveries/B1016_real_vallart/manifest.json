@@ -1,0 +1,36 @@
+{
+  "id": "B1016",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Tizano #1016",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1016_real_vallart.glb",
+  "builderScript": "build_B1016.mjs",
+  "lat": 20.674827,
+  "lon": -103.426149,
+  "catedralOffsetM": [
+    -8176.7,
+    0,
+    209.6
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 17.7,
+    "heightY": 7.6,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8764,
+  "vertices": 13999,
+  "kb": 563.98
+}

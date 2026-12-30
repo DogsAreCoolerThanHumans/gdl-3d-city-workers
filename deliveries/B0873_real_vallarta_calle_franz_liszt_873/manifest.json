@@ -1,0 +1,36 @@
+{
+  "id": "B0873",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #873",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0873_real_vallarta_calle_franz_liszt_873.glb",
+  "builderScript": "build_B0873.mjs",
+  "lat": 20.670426,
+  "lon": -103.42897,
+  "catedralOffsetM": [
+    -8470,
+    0,
+    696.8
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 10.5,
+    "heightY": 7.6,
+    "depthZ": 24.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 8412,
+  "vertices": 14697,
+  "kb": 589.39
+}

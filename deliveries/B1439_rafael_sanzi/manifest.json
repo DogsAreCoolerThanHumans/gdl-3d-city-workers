@@ -1,0 +1,36 @@
+{
+  "id": "B1439",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Millet #1439",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1439_rafael_sanzi.glb",
+  "builderScript": "build_B1439.mjs",
+  "lat": 20.674204,
+  "lon": -103.428538,
+  "catedralOffsetM": [
+    -8425.1,
+    0,
+    278.6
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 16.5,
+    "heightY": 8.1,
+    "depthZ": 15.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9652,
+  "vertices": 16646,
+  "kb": 664.75
+}

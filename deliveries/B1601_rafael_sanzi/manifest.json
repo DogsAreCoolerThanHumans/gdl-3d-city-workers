@@ -1,0 +1,36 @@
+{
+  "id": "B1601",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Millet #1601",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1601_rafael_sanzi.glb",
+  "builderScript": "build_B1601.mjs",
+  "lat": 20.675382,
+  "lon": -103.428438,
+  "catedralOffsetM": [
+    -8414.7,
+    0,
+    148.1
+  ],
+  "yawDeg": 13.6,
+  "streetFrontAzimuthDeg": 13.6,
+  "dimensionsM": {
+    "widthX": 14,
+    "heightY": 7.6,
+    "depthZ": 9.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9942,
+  "vertices": 15899,
+  "kb": 638.57
+}

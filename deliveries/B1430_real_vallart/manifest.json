@@ -1,0 +1,36 @@
+{
+  "id": "B1430",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle del Greco #1430",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1430_real_vallart.glb",
+  "builderScript": "build_B1430.mjs",
+  "lat": 20.676622,
+  "lon": -103.425757,
+  "catedralOffsetM": [
+    -8136,
+    0,
+    10.9
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 10,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8050,
+  "vertices": 13175,
+  "kb": 533.39
+}

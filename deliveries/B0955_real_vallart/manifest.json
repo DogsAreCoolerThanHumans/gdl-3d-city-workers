@@ -1,0 +1,36 @@
+{
+  "id": "B0955",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Durero #955",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0955_real_vallart.glb",
+  "builderScript": "build_B0955.mjs",
+  "lat": 20.673174,
+  "lon": -103.424243,
+  "catedralOffsetM": [
+    -7978.6,
+    0,
+    392.6
+  ],
+  "yawDeg": 106.9,
+  "streetFrontAzimuthDeg": 106.9,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7916,
+  "vertices": 13026,
+  "kb": 524.02
+}

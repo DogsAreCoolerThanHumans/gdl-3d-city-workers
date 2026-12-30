@@ -1,0 +1,36 @@
+{
+  "id": "B1000",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1000",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1000_real_vallart.glb",
+  "builderScript": "build_B1000.mjs",
+  "lat": 20.674966,
+  "lon": -103.425275,
+  "catedralOffsetM": [
+    -8085.9,
+    0,
+    194.2
+  ],
+  "yawDeg": 171.5,
+  "streetFrontAzimuthDeg": 171.5,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8188,
+  "vertices": 13138,
+  "kb": 528.78
+}

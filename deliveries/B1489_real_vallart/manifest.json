@@ -1,0 +1,36 @@
+{
+  "id": "B1489",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle del Greco #1489",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1489_real_vallart.glb",
+  "builderScript": "build_B1489.mjs",
+  "lat": 20.676686,
+  "lon": -103.426211,
+  "catedralOffsetM": [
+    -8183.2,
+    0,
+    3.8
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 11.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9084,
+  "vertices": 15319,
+  "kb": 612.35
+}

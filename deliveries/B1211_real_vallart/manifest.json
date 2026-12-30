@@ -1,0 +1,36 @@
+{
+  "id": "B1211",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Avenida Patria #1211",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1211_real_vallart.glb",
+  "builderScript": "build_B1211.mjs",
+  "lat": 20.672969,
+  "lon": -103.42292,
+  "catedralOffsetM": [
+    -7841,
+    0,
+    415.3
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 10.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8576,
+  "vertices": 13817,
+  "kb": 557.3
+}

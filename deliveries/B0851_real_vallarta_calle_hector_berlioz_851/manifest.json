@@ -1,0 +1,36 @@
+{
+  "id": "B0851",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #851",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0851_real_vallarta_calle_hector_berlioz_851.glb",
+  "builderScript": "build_B0851.mjs",
+  "lat": 20.671204,
+  "lon": -103.421275,
+  "catedralOffsetM": [
+    -7670,
+    0,
+    610.7
+  ],
+  "yawDeg": 63.1,
+  "streetFrontAzimuthDeg": 63.1,
+  "dimensionsM": {
+    "widthX": 11.2,
+    "heightY": 7.6,
+    "depthZ": 5.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 7164,
+  "vertices": 12165,
+  "kb": 492.16
+}

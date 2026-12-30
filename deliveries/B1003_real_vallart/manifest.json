@@ -1,0 +1,36 @@
+{
+  "id": "B1003",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #1003",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1003_real_vallart.glb",
+  "builderScript": "build_B1003.mjs",
+  "lat": 20.672461,
+  "lon": -103.424582,
+  "catedralOffsetM": [
+    -8013.8,
+    0,
+    471.5
+  ],
+  "yawDeg": 106,
+  "streetFrontAzimuthDeg": 106,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 7.6,
+    "depthZ": 5.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8018,
+  "vertices": 12729,
+  "kb": 519.21
+}

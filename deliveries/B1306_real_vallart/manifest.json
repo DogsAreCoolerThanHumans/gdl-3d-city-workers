@@ -1,0 +1,36 @@
+{
+  "id": "B1306",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1306",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1306_real_vallart.glb",
+  "builderScript": "build_B1306.mjs",
+  "lat": 20.676046,
+  "lon": -103.426573,
+  "catedralOffsetM": [
+    -8220.8,
+    0,
+    74.6
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 4.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7754,
+  "vertices": 12623,
+  "kb": 514.79
+}

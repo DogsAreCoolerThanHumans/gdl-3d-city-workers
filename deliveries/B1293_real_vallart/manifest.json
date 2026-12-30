@@ -1,0 +1,36 @@
+{
+  "id": "B1293",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Rembrandt #1293",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1293_real_vallart.glb",
+  "builderScript": "build_B1293.mjs",
+  "lat": 20.675448,
+  "lon": -103.427375,
+  "catedralOffsetM": [
+    -8304.2,
+    0,
+    140.8
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 14.6,
+    "heightY": 7.6,
+    "depthZ": 8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8222,
+  "vertices": 13047,
+  "kb": 529.95
+}

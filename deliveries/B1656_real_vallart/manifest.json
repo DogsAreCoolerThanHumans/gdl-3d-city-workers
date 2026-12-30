@@ -1,0 +1,36 @@
+{
+  "id": "B1656",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Boticelli #1656",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1656_real_vallart.glb",
+  "builderScript": "build_B1656.mjs",
+  "lat": 20.676547,
+  "lon": -103.42739,
+  "catedralOffsetM": [
+    -8305.8,
+    0,
+    19.2
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 14.4,
+    "heightY": 7.6,
+    "depthZ": 8.5
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9376,
+  "vertices": 15986,
+  "kb": 638.37
+}

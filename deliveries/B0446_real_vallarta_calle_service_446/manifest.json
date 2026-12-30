@@ -1,0 +1,36 @@
+{
+  "id": "B0446",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Service #446",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0446_real_vallarta_calle_service_446.glb",
+  "builderScript": "build_B0446.mjs",
+  "lat": 20.673176,
+  "lon": -103.422122,
+  "catedralOffsetM": [
+    -7758.1,
+    0,
+    392.4
+  ],
+  "yawDeg": 100.1,
+  "streetFrontAzimuthDeg": 100.1,
+  "dimensionsM": {
+    "widthX": 6.4,
+    "heightY": 7.6,
+    "depthZ": 10.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 6992,
+  "vertices": 11209,
+  "kb": 457.52
+}

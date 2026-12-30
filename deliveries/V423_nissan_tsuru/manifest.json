@@ -1,0 +1,38 @@
+{
+  "id": "V423",
+  "wave": 19,
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V423_nissan_tsuru.glb",
+  "builderScript": "build_V423.mjs",
+  "lat": 20.675076,
+  "lon": -103.4258,
+  "catedralOffsetM": [
+    -8140.5,
+    0,
+    182
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12604,
+  "vertices": 21352,
+  "kb": 842.73
+}

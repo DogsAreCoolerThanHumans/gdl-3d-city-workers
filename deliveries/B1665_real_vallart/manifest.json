@@ -1,0 +1,36 @@
+{
+  "id": "B1665",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle del Greco #1665",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1665_real_vallart.glb",
+  "builderScript": "build_B1665.mjs",
+  "lat": 20.67684,
+  "lon": -103.426885,
+  "catedralOffsetM": [
+    -8253.3,
+    0,
+    -13.3
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 19.8,
+    "heightY": 7.6,
+    "depthZ": 5.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8860,
+  "vertices": 14323,
+  "kb": 578.63
+}

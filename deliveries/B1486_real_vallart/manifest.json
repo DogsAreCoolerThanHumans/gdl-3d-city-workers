@@ -1,0 +1,36 @@
+{
+  "id": "B1486",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #1486",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1486_real_vallart.glb",
+  "builderScript": "build_B1486.mjs",
+  "lat": 20.67063,
+  "lon": -103.426477,
+  "catedralOffsetM": [
+    -8210.8,
+    0,
+    674.3
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 4.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9250,
+  "vertices": 13459,
+  "kb": 548.64
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B0966",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #966",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0966_real_vallart.glb",
+  "builderScript": "build_B0966.mjs",
+  "lat": 20.674801,
+  "lon": -103.425289,
+  "catedralOffsetM": [
+    -8087.3,
+    0,
+    212.5
+  ],
+  "yawDeg": 177.7,
+  "streetFrontAzimuthDeg": 177.7,
+  "dimensionsM": {
+    "widthX": 8.9,
+    "heightY": 7.6,
+    "depthZ": 5.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8518,
+  "vertices": 13885,
+  "kb": 558.56
+}

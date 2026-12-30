@@ -1,0 +1,36 @@
+{
+  "id": "B1389",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Tizano #1389",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1389_rafael_sanzi.glb",
+  "builderScript": "build_B1389.mjs",
+  "lat": 20.674945,
+  "lon": -103.42814,
+  "catedralOffsetM": [
+    -8383.7,
+    0,
+    196.5
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 5.6,
+    "heightY": 7.6,
+    "depthZ": 4.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9300,
+  "vertices": 14153,
+  "kb": 573.36
+}

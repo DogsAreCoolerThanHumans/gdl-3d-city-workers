@@ -1,0 +1,36 @@
+{
+  "id": "B1553",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1553",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1553_real_vallart.glb",
+  "builderScript": "build_B1553.mjs",
+  "lat": 20.676681,
+  "lon": -103.426705,
+  "catedralOffsetM": [
+    -8234.5,
+    0,
+    4.3
+  ],
+  "yawDeg": 11.2,
+  "streetFrontAzimuthDeg": 11.2,
+  "dimensionsM": {
+    "widthX": 5.4,
+    "heightY": 7.6,
+    "depthZ": 5.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7800,
+  "vertices": 12705,
+  "kb": 517.98
+}

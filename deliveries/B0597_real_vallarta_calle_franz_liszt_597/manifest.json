@@ -1,0 +1,36 @@
+{
+  "id": "B0597",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #597",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0597_real_vallarta_calle_franz_liszt_597.glb",
+  "builderScript": "build_B0597.mjs",
+  "lat": 20.670184,
+  "lon": -103.426312,
+  "catedralOffsetM": [
+    -8193.7,
+    0,
+    723.6
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 14.4,
+    "heightY": 11.2,
+    "depthZ": 19.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 11584,
+  "vertices": 21005,
+  "kb": 828.86
+}

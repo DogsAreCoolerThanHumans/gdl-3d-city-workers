@@ -1,0 +1,36 @@
+{
+  "id": "B0816",
+  "wave": 10,
+  "title": "Bloque Av. Rafael Sanzio Calle Georges Bizet #816",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0816_av_rafael_sanzio_calle_georges_bizet_816.glb",
+  "builderScript": "build_B0816.mjs",
+  "lat": 20.673046,
+  "lon": -103.429908,
+  "catedralOffsetM": [
+    -8567.5,
+    0,
+    406.8
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 8.2,
+    "heightY": 7.6,
+    "depthZ": 21.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 7128,
+  "vertices": 12237,
+  "kb": 494.49
+}

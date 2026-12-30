@@ -1,0 +1,36 @@
+{
+  "id": "B1480",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle a las Montañas #1480",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1480_real_vallart.glb",
+  "builderScript": "build_B1480.mjs",
+  "lat": 20.673728,
+  "lon": -103.421997,
+  "catedralOffsetM": [
+    -7745.1,
+    0,
+    331.3
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7756,
+  "vertices": 12627,
+  "kb": 514.11
+}

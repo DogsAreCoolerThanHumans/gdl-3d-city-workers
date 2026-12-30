@@ -1,0 +1,36 @@
+{
+  "id": "B1099",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Rembrandt #1099",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1099_real_vallart.glb",
+  "builderScript": "build_B1099.mjs",
+  "lat": 20.675388,
+  "lon": -103.425742,
+  "catedralOffsetM": [
+    -8134.4,
+    0,
+    147.5
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 5.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7762,
+  "vertices": 12629,
+  "kb": 514.22
+}

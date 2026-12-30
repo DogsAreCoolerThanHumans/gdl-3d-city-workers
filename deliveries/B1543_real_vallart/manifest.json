@@ -1,0 +1,36 @@
+{
+  "id": "B1543",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle del Greco #1543",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1543_real_vallart.glb",
+  "builderScript": "build_B1543.mjs",
+  "lat": 20.676873,
+  "lon": -103.425823,
+  "catedralOffsetM": [
+    -8142.9,
+    0,
+    -16.9
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 6.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7794,
+  "vertices": 12683,
+  "kb": 517.14
+}

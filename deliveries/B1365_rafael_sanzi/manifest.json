@@ -1,0 +1,36 @@
+{
+  "id": "B1365",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Rembrandt #1365",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1365_rafael_sanzi.glb",
+  "builderScript": "build_B1365.mjs",
+  "lat": 20.675439,
+  "lon": -103.42772,
+  "catedralOffsetM": [
+    -8340.1,
+    0,
+    141.8
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 5.6,
+    "heightY": 7.6,
+    "depthZ": 4.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9466,
+  "vertices": 16574,
+  "kb": 659.52
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1637",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #1637",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1637_real_vallart.glb",
+  "builderScript": "build_B1637.mjs",
+  "lat": 20.670331,
+  "lon": -103.426489,
+  "catedralOffsetM": [
+    -8212.1,
+    0,
+    707.4
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 5.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8244,
+  "vertices": 12871,
+  "kb": 522.11
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1496",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1496",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1496_real_vallart.glb",
+  "builderScript": "build_B1496.mjs",
+  "lat": 20.676786,
+  "lon": -103.425029,
+  "catedralOffsetM": [
+    -8060.3,
+    0,
+    -7.3
+  ],
+  "yawDeg": 28.9,
+  "streetFrontAzimuthDeg": 28.9,
+  "dimensionsM": {
+    "widthX": 10,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7946,
+  "vertices": 12967,
+  "kb": 527.14
+}

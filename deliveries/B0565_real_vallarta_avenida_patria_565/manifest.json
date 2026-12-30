@@ -1,0 +1,36 @@
+{
+  "id": "B0565",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Avenida Patria #565",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0565_real_vallarta_avenida_patria_565.glb",
+  "builderScript": "build_B0565.mjs",
+  "lat": 20.670249,
+  "lon": -103.424463,
+  "catedralOffsetM": [
+    -8001.5,
+    0,
+    716.4
+  ],
+  "yawDeg": 24.7,
+  "streetFrontAzimuthDeg": 24.7,
+  "dimensionsM": {
+    "widthX": 13.5,
+    "heightY": 7.6,
+    "depthZ": 19.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 9120,
+  "vertices": 16077,
+  "kb": 642.04
+}

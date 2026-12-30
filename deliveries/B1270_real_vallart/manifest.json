@@ -1,0 +1,36 @@
+{
+  "id": "B1270",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1270",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1270_real_vallart.glb",
+  "builderScript": "build_B1270.mjs",
+  "lat": 20.675755,
+  "lon": -103.426839,
+  "catedralOffsetM": [
+    -8248.5,
+    0,
+    106.8
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 19,
+    "heightY": 7.6,
+    "depthZ": 5.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9970,
+  "vertices": 16794,
+  "kb": 671.05
+}

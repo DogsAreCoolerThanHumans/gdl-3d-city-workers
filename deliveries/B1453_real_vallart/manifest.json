@@ -1,0 +1,36 @@
+{
+  "id": "B1453",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Rembrandt #1453",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1453_real_vallart.glb",
+  "builderScript": "build_B1453.mjs",
+  "lat": 20.675851,
+  "lon": -103.427603,
+  "catedralOffsetM": [
+    -8327.9,
+    0,
+    96.2
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 11.4,
+    "heightY": 7.6,
+    "depthZ": 6.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9176,
+  "vertices": 15413,
+  "kb": 618.66
+}

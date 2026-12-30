@@ -1,0 +1,38 @@
+{
+  "id": "V092",
+  "wave": 11,
+  "title": "Ford Lobo F-150 Troca Zapopan — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V092_ford_lobo_f_150_troca_zapopan_edicion_re.glb",
+  "builderScript": "build_V092.mjs",
+  "lat": 20.681541,
+  "lon": -103.434705,
+  "catedralOffsetM": [
+    -9066.3,
+    0,
+    -533.8
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 2.03,
+    "heightY": 1.96,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11660,
+  "vertices": 18994,
+  "kb": 754.28
+}

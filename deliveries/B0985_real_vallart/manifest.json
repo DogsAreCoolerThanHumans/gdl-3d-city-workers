@@ -1,0 +1,36 @@
+{
+  "id": "B0985",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Tizano #985",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0985_real_vallart.glb",
+  "builderScript": "build_B0985.mjs",
+  "lat": 20.674868,
+  "lon": -103.425587,
+  "catedralOffsetM": [
+    -8118.3,
+    0,
+    205
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 6.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9484,
+  "vertices": 16276,
+  "kb": 649.17
+}

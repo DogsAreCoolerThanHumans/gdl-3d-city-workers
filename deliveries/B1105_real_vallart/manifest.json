@@ -1,0 +1,36 @@
+{
+  "id": "B1105",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1105",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1105_real_vallart.glb",
+  "builderScript": "build_B1105.mjs",
+  "lat": 20.675026,
+  "lon": -103.426587,
+  "catedralOffsetM": [
+    -8222.3,
+    0,
+    187.6
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 8.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9552,
+  "vertices": 16174,
+  "kb": 646.82
+}

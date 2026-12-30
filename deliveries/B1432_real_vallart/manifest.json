@@ -1,0 +1,36 @@
+{
+  "id": "B1432",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1432",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1432_real_vallart.glb",
+  "builderScript": "build_B1432.mjs",
+  "lat": 20.670579,
+  "lon": -103.42539,
+  "catedralOffsetM": [
+    -8097.8,
+    0,
+    679.9
+  ],
+  "yawDeg": 9.8,
+  "streetFrontAzimuthDeg": 9.8,
+  "dimensionsM": {
+    "widthX": 5.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7908,
+  "vertices": 13106,
+  "kb": 527.63
+}

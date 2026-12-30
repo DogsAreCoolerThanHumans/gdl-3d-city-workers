@@ -1,0 +1,36 @@
+{
+  "id": "B1591",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Boticelli #1591",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1591_real_vallart.glb",
+  "builderScript": "build_B1591.mjs",
+  "lat": 20.676625,
+  "lon": -103.42699,
+  "catedralOffsetM": [
+    -8264.2,
+    0,
+    10.5
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 7.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9536,
+  "vertices": 15952,
+  "kb": 638.9
+}

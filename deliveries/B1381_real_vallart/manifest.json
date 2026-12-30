@@ -1,0 +1,36 @@
+{
+  "id": "B1381",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #1381",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1381_real_vallart.glb",
+  "builderScript": "build_B1381.mjs",
+  "lat": 20.67083,
+  "lon": -103.426279,
+  "catedralOffsetM": [
+    -8190.3,
+    0,
+    652.1
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 14.8,
+    "heightY": 7.6,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8838,
+  "vertices": 14279,
+  "kb": 577.71
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B0882",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Real Vallarta #882",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0882_real_vallarta_calle_real_vallarta_882.glb",
+  "builderScript": "build_B0882.mjs",
+  "lat": 20.669787,
+  "lon": -103.422407,
+  "catedralOffsetM": [
+    -7787.7,
+    0,
+    767.6
+  ],
+  "yawDeg": 1.7,
+  "streetFrontAzimuthDeg": 1.7,
+  "dimensionsM": {
+    "widthX": 37.3,
+    "heightY": 7.6,
+    "depthZ": 22.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 10840,
+  "vertices": 19389,
+  "kb": 768.63
+}

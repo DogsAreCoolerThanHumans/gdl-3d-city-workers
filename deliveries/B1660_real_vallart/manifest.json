@@ -1,0 +1,36 @@
+{
+  "id": "B1660",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1660",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1660_real_vallart.glb",
+  "builderScript": "build_B1660.mjs",
+  "lat": 20.676639,
+  "lon": -103.423455,
+  "catedralOffsetM": [
+    -7896.7,
+    0,
+    9
+  ],
+  "yawDeg": 7.4,
+  "streetFrontAzimuthDeg": 7.4,
+  "dimensionsM": {
+    "widthX": 6.1,
+    "heightY": 7.6,
+    "depthZ": 5.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7838,
+  "vertices": 12771,
+  "kb": 520.46
+}

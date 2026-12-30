@@ -1,0 +1,36 @@
+{
+  "id": "B1364",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Boticelli #1364",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1364_real_vallart.glb",
+  "builderScript": "build_B1364.mjs",
+  "lat": 20.675953,
+  "lon": -103.427123,
+  "catedralOffsetM": [
+    -8278,
+    0,
+    84.9
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 9.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7930,
+  "vertices": 12935,
+  "kb": 525.97
+}

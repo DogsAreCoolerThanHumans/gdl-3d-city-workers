@@ -1,0 +1,36 @@
+{
+  "id": "B1160",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Rembrandt #1160",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1160_real_vallart.glb",
+  "builderScript": "build_B1160.mjs",
+  "lat": 20.6752,
+  "lon": -103.423816,
+  "catedralOffsetM": [
+    -7934.2,
+    0,
+    168.3
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 5.9,
+    "heightY": 7.6,
+    "depthZ": 5.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9502,
+  "vertices": 16516,
+  "kb": 657.71
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B0961",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Durero #961",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0961_real_vallart.glb",
+  "builderScript": "build_B0961.mjs",
+  "lat": 20.674368,
+  "lon": -103.426298,
+  "catedralOffsetM": [
+    -8192.2,
+    0,
+    260.4
+  ],
+  "yawDeg": 107.2,
+  "streetFrontAzimuthDeg": 107.2,
+  "dimensionsM": {
+    "widthX": 5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8244,
+  "vertices": 12661,
+  "kb": 515.5
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1708",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1708",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1708_real_vallart.glb",
+  "builderScript": "build_B1708.mjs",
+  "lat": 20.676521,
+  "lon": -103.423005,
+  "catedralOffsetM": [
+    -7849.9,
+    0,
+    22
+  ],
+  "yawDeg": 7.4,
+  "streetFrontAzimuthDeg": 7.4,
+  "dimensionsM": {
+    "widthX": 5,
+    "heightY": 7.6,
+    "depthZ": 4.8
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7892,
+  "vertices": 13182,
+  "kb": 527.75
+}

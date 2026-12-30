@@ -1,0 +1,36 @@
+{
+  "id": "B1723",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #1723",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1723_real_vallart.glb",
+  "builderScript": "build_B1723.mjs",
+  "lat": 20.673885,
+  "lon": -103.421441,
+  "catedralOffsetM": [
+    -7687.3,
+    0,
+    313.9
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 6.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7948,
+  "vertices": 12892,
+  "kb": 518.73
+}

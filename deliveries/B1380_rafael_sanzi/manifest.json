@@ -1,0 +1,36 @@
+{
+  "id": "B1380",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Millet #1380",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1380_rafael_sanzi.glb",
+  "builderScript": "build_B1380.mjs",
+  "lat": 20.673272,
+  "lon": -103.428431,
+  "catedralOffsetM": [
+    -8414,
+    0,
+    381.7
+  ],
+  "yawDeg": 11.8,
+  "streetFrontAzimuthDeg": 11.8,
+  "dimensionsM": {
+    "widthX": 12.8,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8540,
+  "vertices": 13371,
+  "kb": 540.59
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1225",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1225",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1225_real_vallart.glb",
+  "builderScript": "build_B1225.mjs",
+  "lat": 20.671287,
+  "lon": -103.424697,
+  "catedralOffsetM": [
+    -8025.8,
+    0,
+    601.5
+  ],
+  "yawDeg": 29.7,
+  "streetFrontAzimuthDeg": 29.7,
+  "dimensionsM": {
+    "widthX": 5.8,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9470,
+  "vertices": 16264,
+  "kb": 648.69
+}

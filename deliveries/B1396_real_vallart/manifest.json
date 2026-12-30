@@ -1,0 +1,36 @@
+{
+  "id": "B1396",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1396",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1396_real_vallart.glb",
+  "builderScript": "build_B1396.mjs",
+  "lat": 20.675653,
+  "lon": -103.423087,
+  "catedralOffsetM": [
+    -7858.4,
+    0,
+    118.1
+  ],
+  "yawDeg": 7.2,
+  "streetFrontAzimuthDeg": 7.2,
+  "dimensionsM": {
+    "widthX": 10.8,
+    "heightY": 7.6,
+    "depthZ": 5.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9666,
+  "vertices": 16087,
+  "kb": 644.43
+}

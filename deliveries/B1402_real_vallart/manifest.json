@@ -1,0 +1,36 @@
+{
+  "id": "B1402",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #1402",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1402_real_vallart.glb",
+  "builderScript": "build_B1402.mjs",
+  "lat": 20.670925,
+  "lon": -103.426654,
+  "catedralOffsetM": [
+    -8229.2,
+    0,
+    641.6
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 21.9,
+    "heightY": 7.6,
+    "depthZ": 6.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9856,
+  "vertices": 15681,
+  "kb": 629.57
+}

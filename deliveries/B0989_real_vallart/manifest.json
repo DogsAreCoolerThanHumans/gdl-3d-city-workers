@@ -1,0 +1,36 @@
+{
+  "id": "B0989",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Durero #989",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0989_real_vallart.glb",
+  "builderScript": "build_B0989.mjs",
+  "lat": 20.673532,
+  "lon": -103.423987,
+  "catedralOffsetM": [
+    -7952,
+    0,
+    353
+  ],
+  "yawDeg": 106.9,
+  "streetFrontAzimuthDeg": 106.9,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9478,
+  "vertices": 16472,
+  "kb": 656
+}

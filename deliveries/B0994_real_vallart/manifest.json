@@ -1,0 +1,36 @@
+{
+  "id": "B0994",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #994",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0994_real_vallart.glb",
+  "builderScript": "build_B0994.mjs",
+  "lat": 20.672935,
+  "lon": -103.426564,
+  "catedralOffsetM": [
+    -8219.9,
+    0,
+    419.1
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 14.6,
+    "heightY": 7.6,
+    "depthZ": 4.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9806,
+  "vertices": 15601,
+  "kb": 628.18
+}

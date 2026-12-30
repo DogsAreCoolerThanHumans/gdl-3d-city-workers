@@ -1,0 +1,36 @@
+{
+  "id": "B1192",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Durero #1192",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1192_rafael_sanzi.glb",
+  "builderScript": "build_B1192.mjs",
+  "lat": 20.674633,
+  "lon": -103.427551,
+  "catedralOffsetM": [
+    -8322.5,
+    0,
+    231.1
+  ],
+  "yawDeg": 105.1,
+  "streetFrontAzimuthDeg": 105.1,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 7.6,
+    "depthZ": 9.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8928,
+  "vertices": 13057,
+  "kb": 530.98
+}

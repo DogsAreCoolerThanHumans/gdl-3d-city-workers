@@ -1,0 +1,36 @@
+{
+  "id": "B1600",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle del Greco #1600",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1600_real_vallart.glb",
+  "builderScript": "build_B1600.mjs",
+  "lat": 20.676979,
+  "lon": -103.425827,
+  "catedralOffsetM": [
+    -8143.3,
+    0,
+    -28.7
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7930,
+  "vertices": 12935,
+  "kb": 525.97
+}

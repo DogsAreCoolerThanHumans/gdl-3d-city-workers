@@ -1,0 +1,36 @@
+{
+  "id": "B1463",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Wolfgang Amadeus Mozart #1463",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1463_real_vallart.glb",
+  "builderScript": "build_B1463.mjs",
+  "lat": 20.672116,
+  "lon": -103.428238,
+  "catedralOffsetM": [
+    -8393.9,
+    0,
+    509.7
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8606,
+  "vertices": 12669,
+  "kb": 516.27
+}

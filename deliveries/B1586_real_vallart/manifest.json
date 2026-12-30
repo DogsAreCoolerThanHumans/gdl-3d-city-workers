@@ -1,0 +1,36 @@
+{
+  "id": "B1586",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Doctores #1586",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1586_real_vallart.glb",
+  "builderScript": "build_B1586.mjs",
+  "lat": 20.671912,
+  "lon": -103.422251,
+  "catedralOffsetM": [
+    -7771.5,
+    0,
+    532.3
+  ],
+  "yawDeg": 16.7,
+  "streetFrontAzimuthDeg": 16.7,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7908,
+  "vertices": 13010,
+  "kb": 524.24
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1022",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Rembrandt #1022",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1022_real_vallart.glb",
+  "builderScript": "build_B1022.mjs",
+  "lat": 20.675053,
+  "lon": -103.425389,
+  "catedralOffsetM": [
+    -8097.7,
+    0,
+    184.6
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8072,
+  "vertices": 12619,
+  "kb": 511.39
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1190",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1190",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1190_real_vallart.glb",
+  "builderScript": "build_B1190.mjs",
+  "lat": 20.675242,
+  "lon": -103.427074,
+  "catedralOffsetM": [
+    -8272.9,
+    0,
+    163.6
+  ],
+  "yawDeg": 9.7,
+  "streetFrontAzimuthDeg": 9.7,
+  "dimensionsM": {
+    "widthX": 6.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9482,
+  "vertices": 16310,
+  "kb": 650.36
+}

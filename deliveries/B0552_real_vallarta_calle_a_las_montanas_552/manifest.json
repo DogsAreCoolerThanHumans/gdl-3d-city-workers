@@ -1,0 +1,36 @@
+{
+  "id": "B0552",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle a las Montañas #552",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0552_real_vallarta_calle_a_las_montanas_552.glb",
+  "builderScript": "build_B0552.mjs",
+  "lat": 20.67282,
+  "lon": -103.421791,
+  "catedralOffsetM": [
+    -7723.7,
+    0,
+    431.8
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 12.1,
+    "heightY": 7.6,
+    "depthZ": 8.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 7356,
+  "vertices": 12549,
+  "kb": 506.08
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1323",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1323",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1323_real_vallart.glb",
+  "builderScript": "build_B1323.mjs",
+  "lat": 20.675973,
+  "lon": -103.426855,
+  "catedralOffsetM": [
+    -8250.1,
+    0,
+    82.7
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 7.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9536,
+  "vertices": 15952,
+  "kb": 638.9
+}

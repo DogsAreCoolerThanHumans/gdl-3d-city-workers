@@ -1,0 +1,36 @@
+{
+  "id": "B1481",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #1481",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1481_real_vallart.glb",
+  "builderScript": "build_B1481.mjs",
+  "lat": 20.676579,
+  "lon": -103.4242,
+  "catedralOffsetM": [
+    -7974.1,
+    0,
+    15.6
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 15.7,
+    "heightY": 7.6,
+    "depthZ": 11.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10178,
+  "vertices": 17232,
+  "kb": 687.67
+}

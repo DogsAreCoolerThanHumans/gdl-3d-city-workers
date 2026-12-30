@@ -1,0 +1,36 @@
+{
+  "id": "B1004",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Tizano #1004",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1004_real_vallart.glb",
+  "builderScript": "build_B1004.mjs",
+  "lat": 20.674862,
+  "lon": -103.425939,
+  "catedralOffsetM": [
+    -8154.9,
+    0,
+    205.7
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 4.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9418,
+  "vertices": 16622,
+  "kb": 660.93
+}

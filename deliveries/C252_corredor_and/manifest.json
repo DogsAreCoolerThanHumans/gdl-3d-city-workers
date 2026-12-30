@@ -1,0 +1,36 @@
+{
+  "id": "C252",
+  "wave": 23,
+  "title": "Corredor Andador 20 de Noviembre Zapopan",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "C252_corredor_and.glb",
+  "builderScript": "build_C252.mjs",
+  "lat": 20.7204,
+  "lon": -103.3902,
+  "catedralOffsetM": [
+    -4439.3,
+    0,
+    -4836
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "triangles": 33094,
+  "vertices": 53343,
+  "kb": 2098.74
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2504",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #2504",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2504_plaza_galeri.glb",
+  "builderScript": "build_B2504.mjs",
+  "lat": 20.677391,
+  "lon": -103.428594,
+  "catedralOffsetM": [
+    -8430.9,
+    0,
+    -74.3
+  ],
+  "yawDeg": 13.5,
+  "streetFrontAzimuthDeg": 13.5,
+  "dimensionsM": {
+    "widthX": 20.8,
+    "heightY": 8.7,
+    "depthZ": 13.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10168,
+  "vertices": 16018,
+  "kb": 643.29
+}

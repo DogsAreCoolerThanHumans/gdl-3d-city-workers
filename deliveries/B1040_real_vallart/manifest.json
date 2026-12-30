@@ -1,0 +1,36 @@
+{
+  "id": "B1040",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1040",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1040_real_vallart.glb",
+  "builderScript": "build_B1040.mjs",
+  "lat": 20.673873,
+  "lon": -103.423755,
+  "catedralOffsetM": [
+    -7927.9,
+    0,
+    315.2
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 16.6,
+    "heightY": 7.6,
+    "depthZ": 5.8
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9316,
+  "vertices": 15624,
+  "kb": 625.24
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1175",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Tizano #1175",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1175_real_vallart.glb",
+  "builderScript": "build_B1175.mjs",
+  "lat": 20.675116,
+  "lon": -103.427061,
+  "catedralOffsetM": [
+    -8271.6,
+    0,
+    177.6
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 9.7,
+    "heightY": 7.6,
+    "depthZ": 5.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9646,
+  "vertices": 16055,
+  "kb": 643.2
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1407",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #1407",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1407_real_vallart.glb",
+  "builderScript": "build_B1407.mjs",
+  "lat": 20.670703,
+  "lon": -103.42597,
+  "catedralOffsetM": [
+    -8158.1,
+    0,
+    666.2
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 7.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8152,
+  "vertices": 13210,
+  "kb": 531.89
+}

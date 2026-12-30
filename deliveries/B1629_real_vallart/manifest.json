@@ -1,0 +1,36 @@
+{
+  "id": "B1629",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #1629",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1629_real_vallart.glb",
+  "builderScript": "build_B1629.mjs",
+  "lat": 20.672025,
+  "lon": -103.428602,
+  "catedralOffsetM": [
+    -8431.8,
+    0,
+    519.8
+  ],
+  "yawDeg": 103.5,
+  "streetFrontAzimuthDeg": 103.5,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7858,
+  "vertices": 13240,
+  "kb": 529.6
+}

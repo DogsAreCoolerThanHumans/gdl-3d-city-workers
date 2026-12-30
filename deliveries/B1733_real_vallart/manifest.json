@@ -1,0 +1,36 @@
+{
+  "id": "B1733",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Van Gogh #1733",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1733_real_vallart.glb",
+  "builderScript": "build_B1733.mjs",
+  "lat": 20.677291,
+  "lon": -103.425775,
+  "catedralOffsetM": [
+    -8137.9,
+    0,
+    -63.2
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 4.8,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7874,
+  "vertices": 13182,
+  "kb": 529.29
+}

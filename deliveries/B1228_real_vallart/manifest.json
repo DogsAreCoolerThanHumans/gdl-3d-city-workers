@@ -1,0 +1,36 @@
+{
+  "id": "B1228",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Rembrandt #1228",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1228_real_vallart.glb",
+  "builderScript": "build_B1228.mjs",
+  "lat": 20.675277,
+  "lon": -103.427216,
+  "catedralOffsetM": [
+    -8287.7,
+    0,
+    159.8
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 4.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7756,
+  "vertices": 12627,
+  "kb": 514.94
+}

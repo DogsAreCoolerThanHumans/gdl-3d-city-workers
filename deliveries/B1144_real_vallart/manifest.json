@@ -1,0 +1,36 @@
+{
+  "id": "B1144",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Rembrandt #1144",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1144_real_vallart.glb",
+  "builderScript": "build_B1144.mjs",
+  "lat": 20.675572,
+  "lon": -103.426034,
+  "catedralOffsetM": [
+    -8164.8,
+    0,
+    127.1
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 15.9,
+    "heightY": 7.6,
+    "depthZ": 19.2
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9772,
+  "vertices": 16886,
+  "kb": 672.27
+}

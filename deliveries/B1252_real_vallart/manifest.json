@@ -1,0 +1,36 @@
+{
+  "id": "B1252",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1252",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1252_real_vallart.glb",
+  "builderScript": "build_B1252.mjs",
+  "lat": 20.675792,
+  "lon": -103.426643,
+  "catedralOffsetM": [
+    -8228.1,
+    0,
+    102.7
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 12.3,
+    "heightY": 7.6,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9152,
+  "vertices": 15537,
+  "kb": 622.08
+}

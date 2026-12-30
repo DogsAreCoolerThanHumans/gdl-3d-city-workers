@@ -1,0 +1,36 @@
+{
+  "id": "B1366",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #1366",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1366_rafael_sanzi.glb",
+  "builderScript": "build_B1366.mjs",
+  "lat": 20.672987,
+  "lon": -103.428341,
+  "catedralOffsetM": [
+    -8404.6,
+    0,
+    413.3
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 4.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7874,
+  "vertices": 13182,
+  "kb": 528.48
+}

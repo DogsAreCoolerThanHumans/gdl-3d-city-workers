@@ -1,0 +1,36 @@
+{
+  "id": "B1437",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Rembrandt #1437",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1437_rafael_sanzi.glb",
+  "builderScript": "build_B1437.mjs",
+  "lat": 20.67557,
+  "lon": -103.427837,
+  "catedralOffsetM": [
+    -8352.2,
+    0,
+    127.3
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 8.9,
+    "heightY": 7.6,
+    "depthZ": 6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7950,
+  "vertices": 12975,
+  "kb": 526.61
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B0987",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Tizano #987",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0987_real_vallart.glb",
+  "builderScript": "build_B0987.mjs",
+  "lat": 20.674586,
+  "lon": -103.424466,
+  "catedralOffsetM": [
+    -8001.8,
+    0,
+    236.3
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 11.6,
+    "heightY": 7.6,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9060,
+  "vertices": 14311,
+  "kb": 576.67
+}

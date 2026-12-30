@@ -1,0 +1,38 @@
+{
+  "id": "V100",
+  "wave": 11,
+  "title": "Moto Repartidor Rappi Mochila Naranja — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V100_moto_repartidor_rappi_mochila_naranja_ed.glb",
+  "builderScript": "build_V100.mjs",
+  "lat": 20.67509,
+  "lon": -103.436708,
+  "catedralOffsetM": [
+    -9274.5,
+    0,
+    180.5
+  ],
+  "yawDeg": 20.3,
+  "streetFrontAzimuthDeg": 20.3,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.28,
+    "depthZ": 2.08
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10180,
+  "vertices": 17008,
+  "kb": 674.89
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B0914",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #914",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0914_real_vallart.glb",
+  "builderScript": "build_B0914.mjs",
+  "lat": 20.674319,
+  "lon": -103.425233,
+  "catedralOffsetM": [
+    -8081.5,
+    0,
+    265.8
+  ],
+  "yawDeg": 10.1,
+  "streetFrontAzimuthDeg": 10.1,
+  "dimensionsM": {
+    "widthX": 7.5,
+    "heightY": 7.6,
+    "depthZ": 5.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9560,
+  "vertices": 16066,
+  "kb": 643.04
+}

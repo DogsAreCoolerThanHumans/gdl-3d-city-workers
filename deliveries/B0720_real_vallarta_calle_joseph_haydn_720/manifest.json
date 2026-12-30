@@ -1,0 +1,36 @@
+{
+  "id": "B0720",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #720",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0720_real_vallarta_calle_joseph_haydn_720.glb",
+  "builderScript": "build_B0720.mjs",
+  "lat": 20.67328,
+  "lon": -103.421198,
+  "catedralOffsetM": [
+    -7662,
+    0,
+    380.9
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 6.1,
+    "heightY": 7.6,
+    "depthZ": 15.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 7340,
+  "vertices": 11941,
+  "kb": 485.29
+}

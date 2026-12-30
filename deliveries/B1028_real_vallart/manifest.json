@@ -1,0 +1,36 @@
+{
+  "id": "B1028",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Tizano #1028",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1028_real_vallart.glb",
+  "builderScript": "build_B1028.mjs",
+  "lat": 20.674953,
+  "lon": -103.425971,
+  "catedralOffsetM": [
+    -8158.2,
+    0,
+    195.6
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 5.7,
+    "heightY": 7.6,
+    "depthZ": 5.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7820,
+  "vertices": 12735,
+  "kb": 518.31
+}

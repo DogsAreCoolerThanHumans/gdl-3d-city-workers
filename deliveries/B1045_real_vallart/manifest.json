@@ -1,0 +1,36 @@
+{
+  "id": "B1045",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Tizano #1045",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1045_real_vallart.glb",
+  "builderScript": "build_B1045.mjs",
+  "lat": 20.674826,
+  "lon": -103.426386,
+  "catedralOffsetM": [
+    -8201.4,
+    0,
+    209.7
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 8.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9548,
+  "vertices": 16026,
+  "kb": 641.57
+}

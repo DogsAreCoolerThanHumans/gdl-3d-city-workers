@@ -1,0 +1,36 @@
+{
+  "id": "B0945",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #945",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0945_real_vallart.glb",
+  "builderScript": "build_B0945.mjs",
+  "lat": 20.672702,
+  "lon": -103.425846,
+  "catedralOffsetM": [
+    -8145.2,
+    0,
+    444.9
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 4.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8084,
+  "vertices": 12531,
+  "kb": 508.4
+}

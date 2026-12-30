@@ -1,0 +1,36 @@
+{
+  "id": "B1344",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Rembrandt #1344",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1344_rafael_sanzi.glb",
+  "builderScript": "build_B1344.mjs",
+  "lat": 20.675407,
+  "lon": -103.427663,
+  "catedralOffsetM": [
+    -8334.1,
+    0,
+    145.4
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 7.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8160,
+  "vertices": 13477,
+  "kb": 542.09
+}

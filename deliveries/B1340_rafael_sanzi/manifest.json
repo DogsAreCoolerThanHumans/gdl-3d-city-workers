@@ -1,0 +1,36 @@
+{
+  "id": "B1340",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Tizano #1340",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1340_rafael_sanzi.glb",
+  "builderScript": "build_B1340.mjs",
+  "lat": 20.675171,
+  "lon": -103.427839,
+  "catedralOffsetM": [
+    -8352.4,
+    0,
+    171.5
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 4.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7754,
+  "vertices": 12623,
+  "kb": 514.79
+}

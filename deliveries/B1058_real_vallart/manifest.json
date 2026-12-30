@@ -1,0 +1,36 @@
+{
+  "id": "B1058",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1058",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1058_real_vallart.glb",
+  "builderScript": "build_B1058.mjs",
+  "lat": 20.672913,
+  "lon": -103.426909,
+  "catedralOffsetM": [
+    -8255.8,
+    0,
+    421.5
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 13.5,
+    "heightY": 7.6,
+    "depthZ": 6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8118,
+  "vertices": 12929,
+  "kb": 525.15
+}

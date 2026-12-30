@@ -1,0 +1,36 @@
+{
+  "id": "B1469",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1469",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1469_real_vallart.glb",
+  "builderScript": "build_B1469.mjs",
+  "lat": 20.676712,
+  "lon": -103.424986,
+  "catedralOffsetM": [
+    -8055.8,
+    0,
+    0.9
+  ],
+  "yawDeg": 28.9,
+  "streetFrontAzimuthDeg": 28.9,
+  "dimensionsM": {
+    "widthX": 8.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8558,
+  "vertices": 14191,
+  "kb": 569.55
+}

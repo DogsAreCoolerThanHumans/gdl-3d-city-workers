@@ -1,0 +1,36 @@
+{
+  "id": "B1291",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1291",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1291_real_vallart.glb",
+  "builderScript": "build_B1291.mjs",
+  "lat": 20.671996,
+  "lon": -103.427571,
+  "catedralOffsetM": [
+    -8324.6,
+    0,
+    523
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 21.6,
+    "heightY": 7.6,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9910,
+  "vertices": 14825,
+  "kb": 599.74
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1361",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Durero #1361",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1361_rafael_sanzi.glb",
+  "builderScript": "build_B1361.mjs",
+  "lat": 20.674719,
+  "lon": -103.428153,
+  "catedralOffsetM": [
+    -8385.1,
+    0,
+    221.5
+  ],
+  "yawDeg": 105.1,
+  "streetFrontAzimuthDeg": 105.1,
+  "dimensionsM": {
+    "widthX": 8.8,
+    "heightY": 7.6,
+    "depthZ": 5.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9604,
+  "vertices": 15901,
+  "kb": 637.54
+}

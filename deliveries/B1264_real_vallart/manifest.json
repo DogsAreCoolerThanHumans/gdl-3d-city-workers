@@ -1,0 +1,36 @@
+{
+  "id": "B1264",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1264",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1264_real_vallart.glb",
+  "builderScript": "build_B1264.mjs",
+  "lat": 20.671198,
+  "lon": -103.424527,
+  "catedralOffsetM": [
+    -8008.1,
+    0,
+    611.4
+  ],
+  "yawDeg": 29.7,
+  "streetFrontAzimuthDeg": 29.7,
+  "dimensionsM": {
+    "widthX": 5.3,
+    "heightY": 7.6,
+    "depthZ": 4.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8104,
+  "vertices": 13145,
+  "kb": 530.91
+}

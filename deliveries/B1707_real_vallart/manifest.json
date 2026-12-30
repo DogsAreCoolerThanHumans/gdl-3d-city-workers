@@ -1,0 +1,36 @@
+{
+  "id": "B1707",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Van Gogh #1707",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1707_real_vallart.glb",
+  "builderScript": "build_B1707.mjs",
+  "lat": 20.677262,
+  "lon": -103.425337,
+  "catedralOffsetM": [
+    -8092.3,
+    0,
+    -60
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 5.5,
+    "heightY": 7.6,
+    "depthZ": 4.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9464,
+  "vertices": 16520,
+  "kb": 657.64
+}

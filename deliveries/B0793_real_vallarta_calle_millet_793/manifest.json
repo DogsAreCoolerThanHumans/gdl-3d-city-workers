@@ -1,0 +1,36 @@
+{
+  "id": "B0793",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Millet #793",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0793_real_vallarta_calle_millet_793.glb",
+  "builderScript": "build_B0793.mjs",
+  "lat": 20.671583,
+  "lon": -103.429326,
+  "catedralOffsetM": [
+    -8507,
+    0,
+    568.7
+  ],
+  "yawDeg": 13.1,
+  "streetFrontAzimuthDeg": 13.1,
+  "dimensionsM": {
+    "widthX": 8.4,
+    "heightY": 7.6,
+    "depthZ": 6.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 8016,
+  "vertices": 12933,
+  "kb": 523.38
+}

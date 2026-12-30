@@ -1,0 +1,36 @@
+{
+  "id": "B1338",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1338",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1338_real_vallart.glb",
+  "builderScript": "build_B1338.mjs",
+  "lat": 20.67179,
+  "lon": -103.427592,
+  "catedralOffsetM": [
+    -8326.8,
+    0,
+    545.8
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 14.5,
+    "heightY": 7.6,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9532,
+  "vertices": 16406,
+  "kb": 653.96
+}

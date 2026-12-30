@@ -1,0 +1,36 @@
+{
+  "id": "B1587",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Boticelli #1587",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1587_real_vallart.glb",
+  "builderScript": "build_B1587.mjs",
+  "lat": 20.676445,
+  "lon": -103.427306,
+  "catedralOffsetM": [
+    -8297,
+    0,
+    30.4
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 8.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9320,
+  "vertices": 15639,
+  "kb": 624.9
+}

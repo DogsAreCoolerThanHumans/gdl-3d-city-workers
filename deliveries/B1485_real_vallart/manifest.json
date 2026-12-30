@@ -1,0 +1,36 @@
+{
+  "id": "B1485",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Boticelli #1485",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1485_real_vallart.glb",
+  "builderScript": "build_B1485.mjs",
+  "lat": 20.67637,
+  "lon": -103.426999,
+  "catedralOffsetM": [
+    -8265.1,
+    0,
+    38.8
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 4.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7866,
+  "vertices": 13256,
+  "kb": 531.02
+}

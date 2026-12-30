@@ -1,0 +1,36 @@
+{
+  "id": "B1661",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1661",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1661_real_vallart.glb",
+  "builderScript": "build_B1661.mjs",
+  "lat": 20.677085,
+  "lon": -103.424779,
+  "catedralOffsetM": [
+    -8034.3,
+    0,
+    -40.4
+  ],
+  "yawDeg": 10.1,
+  "streetFrontAzimuthDeg": 10.1,
+  "dimensionsM": {
+    "widthX": 5.5,
+    "heightY": 7.6,
+    "depthZ": 4.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9464,
+  "vertices": 16424,
+  "kb": 654.27
+}

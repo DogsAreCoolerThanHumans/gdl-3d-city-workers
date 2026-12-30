@@ -1,0 +1,36 @@
+{
+  "id": "B1626",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle del Greco #1626",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1626_real_vallart.glb",
+  "builderScript": "build_B1626.mjs",
+  "lat": 20.677012,
+  "lon": -103.42592,
+  "catedralOffsetM": [
+    -8152.9,
+    0,
+    -32.3
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 7.6,
+    "depthZ": 7.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8042,
+  "vertices": 13159,
+  "kb": 533.63
+}

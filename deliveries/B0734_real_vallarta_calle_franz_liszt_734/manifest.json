@@ -1,0 +1,36 @@
+{
+  "id": "B0734",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #734",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0734_real_vallarta_calle_franz_liszt_734.glb",
+  "builderScript": "build_B0734.mjs",
+  "lat": 20.671031,
+  "lon": -103.428551,
+  "catedralOffsetM": [
+    -8426.5,
+    0,
+    629.9
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 15.7,
+    "heightY": 11.2,
+    "depthZ": 19.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 11684,
+  "vertices": 21077,
+  "kb": 832.85
+}

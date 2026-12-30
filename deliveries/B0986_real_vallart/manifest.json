@@ -1,0 +1,36 @@
+{
+  "id": "B0986",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Tizano #986",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0986_real_vallart.glb",
+  "builderScript": "build_B0986.mjs",
+  "lat": 20.674713,
+  "lon": -103.426042,
+  "catedralOffsetM": [
+    -8165.6,
+    0,
+    222.2
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 6.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7940,
+  "vertices": 12894,
+  "kb": 518.73
+}

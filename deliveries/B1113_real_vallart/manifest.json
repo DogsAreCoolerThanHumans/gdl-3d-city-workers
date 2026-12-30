@@ -1,0 +1,36 @@
+{
+  "id": "B1113",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1113",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1113_real_vallart.glb",
+  "builderScript": "build_B1113.mjs",
+  "lat": 20.673599,
+  "lon": -103.423327,
+  "catedralOffsetM": [
+    -7883.4,
+    0,
+    345.5
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9610,
+  "vertices": 15947,
+  "kb": 639.2
+}

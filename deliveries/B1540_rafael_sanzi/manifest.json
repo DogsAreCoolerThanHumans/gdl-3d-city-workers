@@ -1,0 +1,36 @@
+{
+  "id": "B1540",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Millet #1540",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1540_rafael_sanzi.glb",
+  "builderScript": "build_B1540.mjs",
+  "lat": 20.674264,
+  "lon": -103.42878,
+  "catedralOffsetM": [
+    -8450.3,
+    0,
+    271.9
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 18.7,
+    "heightY": 7.6,
+    "depthZ": 17.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9548,
+  "vertices": 14231,
+  "kb": 575.88
+}

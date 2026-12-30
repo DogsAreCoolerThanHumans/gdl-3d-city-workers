@@ -1,0 +1,36 @@
+{
+  "id": "B0995",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Tizano #995",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0995_real_vallart.glb",
+  "builderScript": "build_B0995.mjs",
+  "lat": 20.674855,
+  "lon": -103.425853,
+  "catedralOffsetM": [
+    -8146,
+    0,
+    206.5
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 6.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7768,
+  "vertices": 12622,
+  "kb": 509.8
+}

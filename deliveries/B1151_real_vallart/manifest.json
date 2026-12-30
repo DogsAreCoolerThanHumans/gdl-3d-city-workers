@@ -1,0 +1,36 @@
+{
+  "id": "B1151",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Tizano #1151",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1151_real_vallart.glb",
+  "builderScript": "build_B1151.mjs",
+  "lat": 20.674678,
+  "lon": -103.427264,
+  "catedralOffsetM": [
+    -8292.7,
+    0,
+    226.1
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 6.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7956,
+  "vertices": 12987,
+  "kb": 527.92
+}

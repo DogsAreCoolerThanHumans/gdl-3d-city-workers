@@ -1,0 +1,36 @@
+{
+  "id": "B1519",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Rembrandt #1519",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1519_rafael_sanzi.glb",
+  "builderScript": "build_B1519.mjs",
+  "lat": 20.675848,
+  "lon": -103.427849,
+  "catedralOffsetM": [
+    -8353.5,
+    0,
+    96.5
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 5.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7776,
+  "vertices": 12657,
+  "kb": 516.12
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1427",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1427",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1427_real_vallart.glb",
+  "builderScript": "build_B1427.mjs",
+  "lat": 20.671252,
+  "lon": -103.427362,
+  "catedralOffsetM": [
+    -8302.9,
+    0,
+    605.4
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 7.7,
+    "heightY": 7.6,
+    "depthZ": 6.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9600,
+  "vertices": 16174,
+  "kb": 647.08
+}

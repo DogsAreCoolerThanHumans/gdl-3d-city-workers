@@ -1,0 +1,36 @@
+{
+  "id": "B1013",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Georges Bizet #1013",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1013_real_vallart.glb",
+  "builderScript": "build_B1013.mjs",
+  "lat": 20.672772,
+  "lon": -103.426562,
+  "catedralOffsetM": [
+    -8219.7,
+    0,
+    437.1
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 5.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9464,
+  "vertices": 16254,
+  "kb": 648.28
+}

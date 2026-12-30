@@ -1,0 +1,36 @@
+{
+  "id": "B5162",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Colinas #5162",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5162_av_vallarta.glb",
+  "builderScript": "build_B5162.mjs",
+  "lat": 20.67616,
+  "lon": -103.41782,
+  "catedralOffsetM": [
+    -7310.8,
+    0,
+    62
+  ],
+  "yawDeg": 31.2,
+  "streetFrontAzimuthDeg": 31.2,
+  "dimensionsM": {
+    "widthX": 21,
+    "heightY": 24.9,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 16552,
+  "vertices": 30355,
+  "kb": 1187.35
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2503",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #2503",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2503_real_vallart.glb",
+  "builderScript": "build_B2503.mjs",
+  "lat": 20.671563,
+  "lon": -103.430033,
+  "catedralOffsetM": [
+    -8580.5,
+    0,
+    571
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 7.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8500,
+  "vertices": 11698,
+  "kb": 486.21
+}

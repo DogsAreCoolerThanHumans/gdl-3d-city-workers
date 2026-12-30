@@ -1,0 +1,36 @@
+{
+  "id": "B1029",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1029",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1029_real_vallart.glb",
+  "builderScript": "build_B1029.mjs",
+  "lat": 20.67291,
+  "lon": -103.423986,
+  "catedralOffsetM": [
+    -7951.9,
+    0,
+    421.8
+  ],
+  "yawDeg": 8.2,
+  "streetFrontAzimuthDeg": 8.2,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9564,
+  "vertices": 16098,
+  "kb": 644.2
+}

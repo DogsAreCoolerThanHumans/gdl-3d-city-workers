@@ -1,0 +1,36 @@
+{
+  "id": "B0508",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #508",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0508_real_vallarta_calle_richard_wagner_508.glb",
+  "builderScript": "build_B0508.mjs",
+  "lat": 20.671008,
+  "lon": -103.427446,
+  "catedralOffsetM": [
+    -8311.6,
+    0,
+    632.4
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 20.1,
+    "heightY": 7.6,
+    "depthZ": 15.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 9640,
+  "vertices": 16989,
+  "kb": 677.14
+}

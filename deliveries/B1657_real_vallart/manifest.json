@@ -1,0 +1,36 @@
+{
+  "id": "B1657",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle a las Montañas #1657",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1657_real_vallart.glb",
+  "builderScript": "build_B1657.mjs",
+  "lat": 20.67402,
+  "lon": -103.421642,
+  "catedralOffsetM": [
+    -7708.2,
+    0,
+    298.9
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 15.1,
+    "heightY": 11.2,
+    "depthZ": 13.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10390,
+  "vertices": 16143,
+  "kb": 648.07
+}

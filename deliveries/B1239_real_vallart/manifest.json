@@ -1,0 +1,36 @@
+{
+  "id": "B1239",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #1239",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1239_real_vallart.glb",
+  "builderScript": "build_B1239.mjs",
+  "lat": 20.674685,
+  "lon": -103.422999,
+  "catedralOffsetM": [
+    -7849.3,
+    0,
+    225.3
+  ],
+  "yawDeg": 100.1,
+  "streetFrontAzimuthDeg": 100.1,
+  "dimensionsM": {
+    "widthX": 7.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9536,
+  "vertices": 15992,
+  "kb": 640.31
+}

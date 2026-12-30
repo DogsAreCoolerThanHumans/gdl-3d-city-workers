@@ -1,0 +1,36 @@
+{
+  "id": "B1461",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #1461",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1461_rafael_sanzi.glb",
+  "builderScript": "build_B1461.mjs",
+  "lat": 20.672842,
+  "lon": -103.428543,
+  "catedralOffsetM": [
+    -8425.6,
+    0,
+    429.4
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 6.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7708,
+  "vertices": 12520,
+  "kb": 505.86
+}

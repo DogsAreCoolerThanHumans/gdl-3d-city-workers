@@ -1,0 +1,36 @@
+{
+  "id": "B0963",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Durero #963",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0963_real_vallart.glb",
+  "builderScript": "build_B0963.mjs",
+  "lat": 20.674026,
+  "lon": -103.42652,
+  "catedralOffsetM": [
+    -8215.3,
+    0,
+    298.3
+  ],
+  "yawDeg": 107.1,
+  "streetFrontAzimuthDeg": 107.1,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9418,
+  "vertices": 16640,
+  "kb": 661.55
+}

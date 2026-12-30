@@ -1,0 +1,36 @@
+{
+  "id": "B1712",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #1712",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1712_real_vallart.glb",
+  "builderScript": "build_B1712.mjs",
+  "lat": 20.672957,
+  "lon": -103.421527,
+  "catedralOffsetM": [
+    -7696.2,
+    0,
+    416.6
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 18,
+    "heightY": 7.6,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9660,
+  "vertices": 16565,
+  "kb": 661.94
+}

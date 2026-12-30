@@ -1,0 +1,36 @@
+{
+  "id": "B1315",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1315",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1315_real_vallart.glb",
+  "builderScript": "build_B1315.mjs",
+  "lat": 20.676101,
+  "lon": -103.424175,
+  "catedralOffsetM": [
+    -7971.5,
+    0,
+    68.5
+  ],
+  "yawDeg": 174.9,
+  "streetFrontAzimuthDeg": 174.9,
+  "dimensionsM": {
+    "widthX": 5.8,
+    "heightY": 7.6,
+    "depthZ": 5.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7950,
+  "vertices": 12516,
+  "kb": 507.98
+}

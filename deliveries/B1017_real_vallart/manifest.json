@@ -1,0 +1,36 @@
+{
+  "id": "B1017",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1017",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1017_real_vallart.glb",
+  "builderScript": "build_B1017.mjs",
+  "lat": 20.675041,
+  "lon": -103.425301,
+  "catedralOffsetM": [
+    -8088.6,
+    0,
+    185.9
+  ],
+  "yawDeg": 170.3,
+  "streetFrontAzimuthDeg": 170.3,
+  "dimensionsM": {
+    "widthX": 5.4,
+    "heightY": 7.6,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7808,
+  "vertices": 12721,
+  "kb": 517.72
+}

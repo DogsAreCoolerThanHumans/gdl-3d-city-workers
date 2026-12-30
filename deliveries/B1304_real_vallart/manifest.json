@@ -1,0 +1,36 @@
+{
+  "id": "B1304",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1304",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1304_real_vallart.glb",
+  "builderScript": "build_B1304.mjs",
+  "lat": 20.67602,
+  "lon": -103.424094,
+  "catedralOffsetM": [
+    -7963.1,
+    0,
+    77.5
+  ],
+  "yawDeg": 3.6,
+  "streetFrontAzimuthDeg": 3.6,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 6.6
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9046,
+  "vertices": 13774,
+  "kb": 558.65
+}

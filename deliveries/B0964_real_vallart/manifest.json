@@ -1,0 +1,36 @@
+{
+  "id": "B0964",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Georges Bizet #964",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0964_real_vallart.glb",
+  "builderScript": "build_B0964.mjs",
+  "lat": 20.672557,
+  "lon": -103.425904,
+  "catedralOffsetM": [
+    -8151.3,
+    0,
+    460.9
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 5.5,
+    "heightY": 7.6,
+    "depthZ": 5.3
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7924,
+  "vertices": 12572,
+  "kb": 508.99
+}

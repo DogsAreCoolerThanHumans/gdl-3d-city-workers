@@ -1,0 +1,36 @@
+{
+  "id": "B0563",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Velázquez #563",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0563_real_vallarta_calle_velazquez_563.glb",
+  "builderScript": "build_B0563.mjs",
+  "lat": 20.671135,
+  "lon": -103.42792,
+  "catedralOffsetM": [
+    -8360.9,
+    0,
+    618.3
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 12.5,
+    "heightY": 7.6,
+    "depthZ": 41.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 8148,
+  "vertices": 14133,
+  "kb": 566.45
+}

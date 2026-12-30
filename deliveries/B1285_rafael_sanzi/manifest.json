@@ -1,0 +1,36 @@
+{
+  "id": "B1285",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Tizano #1285",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1285_rafael_sanzi.glb",
+  "builderScript": "build_B1285.mjs",
+  "lat": 20.674783,
+  "lon": -103.427827,
+  "catedralOffsetM": [
+    -8351.2,
+    0,
+    214.5
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 9.1,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9044,
+  "vertices": 14277,
+  "kb": 576.27
+}

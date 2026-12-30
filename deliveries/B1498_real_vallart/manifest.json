@@ -1,0 +1,36 @@
+{
+  "id": "B1498",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #1498",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1498_real_vallart.glb",
+  "builderScript": "build_B1498.mjs",
+  "lat": 20.67415,
+  "lon": -103.422001,
+  "catedralOffsetM": [
+    -7745.5,
+    0,
+    284.5
+  ],
+  "yawDeg": 83.2,
+  "streetFrontAzimuthDeg": 83.2,
+  "dimensionsM": {
+    "widthX": 16.5,
+    "heightY": 7.6,
+    "depthZ": 13.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9604,
+  "vertices": 16550,
+  "kb": 661.09
+}

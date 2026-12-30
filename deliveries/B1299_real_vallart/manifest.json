@@ -1,0 +1,36 @@
+{
+  "id": "B1299",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Boticelli #1299",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1299_real_vallart.glb",
+  "builderScript": "build_B1299.mjs",
+  "lat": 20.676269,
+  "lon": -103.42555,
+  "catedralOffsetM": [
+    -8114.5,
+    0,
+    49.9
+  ],
+  "yawDeg": 102,
+  "streetFrontAzimuthDeg": 102,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8288,
+  "vertices": 12445,
+  "kb": 506.53
+}

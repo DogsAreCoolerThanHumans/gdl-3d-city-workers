@@ -1,0 +1,38 @@
+{
+  "id": "V103",
+  "wave": 11,
+  "title": "Scooter Motoneta Chapultepec — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V103_scooter_motoneta_chapultepec_edicion_rea.glb",
+  "builderScript": "build_V103.mjs",
+  "lat": 20.679669,
+  "lon": -103.435348,
+  "catedralOffsetM": [
+    -9133.1,
+    0,
+    -326.5
+  ],
+  "yawDeg": 101.2,
+  "streetFrontAzimuthDeg": 101.2,
+  "dimensionsM": {
+    "widthX": 0.76,
+    "heightY": 1.14,
+    "depthZ": 1.85
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10456,
+  "vertices": 17540,
+  "kb": 695.23
+}

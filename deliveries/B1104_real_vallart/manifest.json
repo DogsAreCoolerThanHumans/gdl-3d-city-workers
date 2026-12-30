@@ -1,0 +1,36 @@
+{
+  "id": "B1104",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1104",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1104_real_vallart.glb",
+  "builderScript": "build_B1104.mjs",
+  "lat": 20.674535,
+  "lon": -103.427028,
+  "catedralOffsetM": [
+    -8268.1,
+    0,
+    241.9
+  ],
+  "yawDeg": 8.9,
+  "streetFrontAzimuthDeg": 8.9,
+  "dimensionsM": {
+    "widthX": 8.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7882,
+  "vertices": 12839,
+  "kb": 522.31
+}

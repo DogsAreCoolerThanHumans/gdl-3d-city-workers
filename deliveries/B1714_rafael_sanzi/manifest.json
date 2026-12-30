@@ -1,0 +1,36 @@
+{
+  "id": "B1714",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Matisse #1714",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1714_rafael_sanzi.glb",
+  "builderScript": "build_B1714.mjs",
+  "lat": 20.674038,
+  "lon": -103.429215,
+  "catedralOffsetM": [
+    -8495.5,
+    0,
+    296.9
+  ],
+  "yawDeg": 14,
+  "streetFrontAzimuthDeg": 14,
+  "dimensionsM": {
+    "widthX": 13.3,
+    "heightY": 7.6,
+    "depthZ": 9.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8238,
+  "vertices": 13169,
+  "kb": 534.3
+}

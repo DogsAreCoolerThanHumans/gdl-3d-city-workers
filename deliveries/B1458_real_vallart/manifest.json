@@ -1,0 +1,36 @@
+{
+  "id": "B1458",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Wolfgang Amadeus Mozart #1458",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1458_real_vallart.glb",
+  "builderScript": "build_B1458.mjs",
+  "lat": 20.672057,
+  "lon": -103.428187,
+  "catedralOffsetM": [
+    -8388.6,
+    0,
+    516.3
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 20.5,
+    "heightY": 7.6,
+    "depthZ": 6.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8968,
+  "vertices": 14539,
+  "kb": 586.84
+}

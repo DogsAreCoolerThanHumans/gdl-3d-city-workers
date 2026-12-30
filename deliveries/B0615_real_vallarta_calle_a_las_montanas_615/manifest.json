@@ -1,0 +1,36 @@
+{
+  "id": "B0615",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle a las Montañas #615",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0615_real_vallarta_calle_a_las_montanas_615.glb",
+  "builderScript": "build_B0615.mjs",
+  "lat": 20.673834,
+  "lon": -103.421541,
+  "catedralOffsetM": [
+    -7697.7,
+    0,
+    319.5
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 24.4,
+    "heightY": 7.6,
+    "depthZ": 18.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 10660,
+  "vertices": 19029,
+  "kb": 754.01
+}

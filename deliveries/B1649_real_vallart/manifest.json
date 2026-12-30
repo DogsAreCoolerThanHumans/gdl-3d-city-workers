@@ -1,0 +1,36 @@
+{
+  "id": "B1649",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1649",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1649_real_vallart.glb",
+  "builderScript": "build_B1649.mjs",
+  "lat": 20.67018,
+  "lon": -103.424718,
+  "catedralOffsetM": [
+    -8028,
+    0,
+    724.1
+  ],
+  "yawDeg": 17.9,
+  "streetFrontAzimuthDeg": 17.9,
+  "dimensionsM": {
+    "widthX": 11.4,
+    "heightY": 7.6,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9774,
+  "vertices": 16006,
+  "kb": 642.24
+}

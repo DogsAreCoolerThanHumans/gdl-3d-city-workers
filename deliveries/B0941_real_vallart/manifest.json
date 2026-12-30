@@ -1,0 +1,36 @@
+{
+  "id": "B0941",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #941",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0941_real_vallart.glb",
+  "builderScript": "build_B0941.mjs",
+  "lat": 20.672831,
+  "lon": -103.426051,
+  "catedralOffsetM": [
+    -8166.6,
+    0,
+    430.6
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9418,
+  "vertices": 16640,
+  "kb": 661.55
+}

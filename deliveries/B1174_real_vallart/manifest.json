@@ -1,0 +1,36 @@
+{
+  "id": "B1174",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1174",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1174_real_vallart.glb",
+  "builderScript": "build_B1174.mjs",
+  "lat": 20.67162,
+  "lon": -103.424379,
+  "catedralOffsetM": [
+    -7992.7,
+    0,
+    564.6
+  ],
+  "yawDeg": 28,
+  "streetFrontAzimuthDeg": 28,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 7.6,
+    "depthZ": 9.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8638,
+  "vertices": 13879,
+  "kb": 561.63
+}

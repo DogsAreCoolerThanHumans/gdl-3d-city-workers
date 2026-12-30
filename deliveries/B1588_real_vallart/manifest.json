@@ -1,0 +1,36 @@
+{
+  "id": "B1588",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1588",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1588_real_vallart.glb",
+  "builderScript": "build_B1588.mjs",
+  "lat": 20.676979,
+  "lon": -103.425079,
+  "catedralOffsetM": [
+    -8065.5,
+    0,
+    -28.7
+  ],
+  "yawDeg": 25.6,
+  "streetFrontAzimuthDeg": 25.6,
+  "dimensionsM": {
+    "widthX": 7.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7842,
+  "vertices": 12759,
+  "kb": 520.07
+}

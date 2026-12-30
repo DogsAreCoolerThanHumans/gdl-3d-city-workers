@@ -1,0 +1,36 @@
+{
+  "id": "B4843",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias — Galerías Guadalajara #4843",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4843_plaza_galeri.glb",
+  "builderScript": "build_B4843.mjs",
+  "lat": 20.67696,
+  "lon": -103.431965,
+  "catedralOffsetM": [
+    -8781.4,
+    0,
+    -26.6
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 140,
+    "heightY": 18.2,
+    "depthZ": 140
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 18952,
+  "vertices": 32191,
+  "kb": 1267.45
+}

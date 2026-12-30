@@ -1,0 +1,36 @@
+{
+  "id": "B1538",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Boticelli #1538",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1538_real_vallart.glb",
+  "builderScript": "build_B1538.mjs",
+  "lat": 20.676418,
+  "lon": -103.42717,
+  "catedralOffsetM": [
+    -8282.9,
+    0,
+    33.4
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 9.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9580,
+  "vertices": 15747,
+  "kb": 631.96
+}

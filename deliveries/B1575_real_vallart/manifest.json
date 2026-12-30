@@ -1,0 +1,36 @@
+{
+  "id": "B1575",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle del Greco #1575",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1575_real_vallart.glb",
+  "builderScript": "build_B1575.mjs",
+  "lat": 20.676965,
+  "lon": -103.42525,
+  "catedralOffsetM": [
+    -8083.3,
+    0,
+    -27.1
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 9.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9474,
+  "vertices": 15329,
+  "kb": 615.71
+}

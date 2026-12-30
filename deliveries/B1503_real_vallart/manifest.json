@@ -1,0 +1,36 @@
+{
+  "id": "B1503",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1503",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1503_real_vallart.glb",
+  "builderScript": "build_B1503.mjs",
+  "lat": 20.6766,
+  "lon": -103.426583,
+  "catedralOffsetM": [
+    -8221.9,
+    0,
+    13.3
+  ],
+  "yawDeg": 11.2,
+  "streetFrontAzimuthDeg": 11.2,
+  "dimensionsM": {
+    "widthX": 10.9,
+    "heightY": 7.6,
+    "depthZ": 7.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9194,
+  "vertices": 14651,
+  "kb": 589.43
+}

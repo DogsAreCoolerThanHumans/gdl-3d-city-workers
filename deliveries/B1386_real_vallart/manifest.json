@@ -1,0 +1,36 @@
+{
+  "id": "B1386",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #1386",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1386_real_vallart.glb",
+  "builderScript": "build_B1386.mjs",
+  "lat": 20.671122,
+  "lon": -103.426988,
+  "catedralOffsetM": [
+    -8264,
+    0,
+    619.8
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 5.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9440,
+  "vertices": 16526,
+  "kb": 657.7
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1559",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Rembrandt #1559",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1559_real_vallart.glb",
+  "builderScript": "build_B1559.mjs",
+  "lat": 20.676044,
+  "lon": -103.427787,
+  "catedralOffsetM": [
+    -8347,
+    0,
+    74.8
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7912,
+  "vertices": 12820,
+  "kb": 517.59
+}

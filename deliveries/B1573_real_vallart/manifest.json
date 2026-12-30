@@ -1,0 +1,36 @@
+{
+  "id": "B1573",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Boticelli #1573",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1573_real_vallart.glb",
+  "builderScript": "build_B1573.mjs",
+  "lat": 20.67627,
+  "lon": -103.427524,
+  "catedralOffsetM": [
+    -8319.7,
+    0,
+    49.8
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 10.5,
+    "heightY": 7.6,
+    "depthZ": 5.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9678,
+  "vertices": 16133,
+  "kb": 646.13
+}

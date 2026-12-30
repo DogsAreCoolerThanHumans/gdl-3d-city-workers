@@ -1,0 +1,36 @@
+{
+  "id": "C253",
+  "wave": 23,
+  "title": "Corredor Calz. Independencia San Juan de Dios",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "C253_corredor_cal.glb",
+  "builderScript": "build_C253.mjs",
+  "lat": 20.6754,
+  "lon": -103.3404,
+  "catedralOffsetM": [
+    738.2,
+    0,
+    146.1
+  ],
+  "yawDeg": 5,
+  "streetFrontAzimuthDeg": 5,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "triangles": 33094,
+  "vertices": 53343,
+  "kb": 2098.74
+}

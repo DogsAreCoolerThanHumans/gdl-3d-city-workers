@@ -1,0 +1,36 @@
+{
+  "id": "B1521",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1521",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1521_real_vallart.glb",
+  "builderScript": "build_B1521.mjs",
+  "lat": 20.67614,
+  "lon": -103.423188,
+  "catedralOffsetM": [
+    -7868.9,
+    0,
+    64.2
+  ],
+  "yawDeg": 7.2,
+  "streetFrontAzimuthDeg": 7.2,
+  "dimensionsM": {
+    "widthX": 20,
+    "heightY": 8,
+    "depthZ": 18.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9888,
+  "vertices": 17021,
+  "kb": 679.33
+}

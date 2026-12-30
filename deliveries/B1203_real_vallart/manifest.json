@@ -1,0 +1,36 @@
+{
+  "id": "B1203",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #1203",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1203_real_vallart.glb",
+  "builderScript": "build_B1203.mjs",
+  "lat": 20.674291,
+  "lon": -103.422967,
+  "catedralOffsetM": [
+    -7845.9,
+    0,
+    268.9
+  ],
+  "yawDeg": 100.2,
+  "streetFrontAzimuthDeg": 100.2,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9416,
+  "vertices": 16490,
+  "kb": 656.29
+}

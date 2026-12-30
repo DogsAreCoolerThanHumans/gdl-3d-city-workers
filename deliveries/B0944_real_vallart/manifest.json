@@ -1,0 +1,36 @@
+{
+  "id": "B0944",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Tizano #944",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0944_real_vallart.glb",
+  "builderScript": "build_B0944.mjs",
+  "lat": 20.674628,
+  "lon": -103.425504,
+  "catedralOffsetM": [
+    -8109.7,
+    0,
+    231.6
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 5.5,
+    "heightY": 7.6,
+    "depthZ": 5.1
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7920,
+  "vertices": 12564,
+  "kb": 508.68
+}

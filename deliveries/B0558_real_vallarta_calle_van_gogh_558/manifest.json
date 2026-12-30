@@ -1,0 +1,36 @@
+{
+  "id": "B0558",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Van Gogh #558",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0558_real_vallarta_calle_van_gogh_558.glb",
+  "builderScript": "build_B0558.mjs",
+  "lat": 20.676811,
+  "lon": -103.423964,
+  "catedralOffsetM": [
+    -7949.6,
+    0,
+    -10.1
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 9.1,
+    "heightY": 7.6,
+    "depthZ": 10.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 8328,
+  "vertices": 13413,
+  "kb": 542.96
+}

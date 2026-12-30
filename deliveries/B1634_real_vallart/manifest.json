@@ -1,0 +1,36 @@
+{
+  "id": "B1634",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #1634",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1634_real_vallart.glb",
+  "builderScript": "build_B1634.mjs",
+  "lat": 20.676918,
+  "lon": -103.424283,
+  "catedralOffsetM": [
+    -7982.7,
+    0,
+    -21.9
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 13.2,
+    "heightY": 7.6,
+    "depthZ": 17.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8758,
+  "vertices": 14209,
+  "kb": 574.7
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B0450",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Goya #450",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0450_real_vallarta_calle_goya_450.glb",
+  "builderScript": "build_B0450.mjs",
+  "lat": 20.670541,
+  "lon": -103.42512,
+  "catedralOffsetM": [
+    -8069.8,
+    0,
+    684.1
+  ],
+  "yawDeg": 23.6,
+  "streetFrontAzimuthDeg": 23.6,
+  "dimensionsM": {
+    "widthX": 39.5,
+    "heightY": 7.6,
+    "depthZ": 30.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 10828,
+  "vertices": 19365,
+  "kb": 766.92
+}

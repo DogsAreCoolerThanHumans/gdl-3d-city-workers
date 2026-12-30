@@ -1,0 +1,36 @@
+{
+  "id": "B1319",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Rembrandt #1319",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1319_real_vallart.glb",
+  "builderScript": "build_B1319.mjs",
+  "lat": 20.675501,
+  "lon": -103.427459,
+  "catedralOffsetM": [
+    -8312.9,
+    0,
+    135
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 9.7,
+    "heightY": 7.6,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9658,
+  "vertices": 16207,
+  "kb": 648.63
+}

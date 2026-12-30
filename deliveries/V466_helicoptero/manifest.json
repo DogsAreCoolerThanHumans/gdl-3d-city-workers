@@ -1,0 +1,36 @@
+{
+  "id": "V466",
+  "wave": 19,
+  "title": "Helicoptero Halcon Zapopan — Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V466_helicoptero.glb",
+  "builderScript": "build_V466.mjs",
+  "lat": 20.675949,
+  "lon": -103.427352,
+  "catedralOffsetM": [
+    -8301.8,
+    0,
+    85.4
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 3.2,
+    "heightY": 3.45,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "aircraft_fuselage",
+    "main_rotor",
+    "tail_rotor",
+    "landing_skids",
+    "cockpit_glass"
+  ],
+  "triangles": 12592,
+  "vertices": 12724,
+  "kb": 533.42
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B0505",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Velázquez #505",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0505_real_vallarta_calle_velazquez_505.glb",
+  "builderScript": "build_B0505.mjs",
+  "lat": 20.676616,
+  "lon": -103.426676,
+  "catedralOffsetM": [
+    -8231.5,
+    0,
+    11.5
+  ],
+  "yawDeg": 11.2,
+  "streetFrontAzimuthDeg": 11.2,
+  "dimensionsM": {
+    "widthX": 7.5,
+    "heightY": 7.6,
+    "depthZ": 9.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 7880,
+  "vertices": 12841,
+  "kb": 520.22
+}

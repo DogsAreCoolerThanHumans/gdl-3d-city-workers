@@ -1,0 +1,36 @@
+{
+  "id": "B1262",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Tizano #1262",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1262_rafael_sanzi.glb",
+  "builderScript": "build_B1262.mjs",
+  "lat": 20.675102,
+  "lon": -103.427533,
+  "catedralOffsetM": [
+    -8320.6,
+    0,
+    179.1
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 9.4,
+    "heightY": 7.6,
+    "depthZ": 7.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9704,
+  "vertices": 16169,
+  "kb": 647.55
+}

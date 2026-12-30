@@ -1,0 +1,36 @@
+{
+  "id": "B1077",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1077",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1077_real_vallart.glb",
+  "builderScript": "build_B1077.mjs",
+  "lat": 20.67274,
+  "lon": -103.423775,
+  "catedralOffsetM": [
+    -7929.9,
+    0,
+    440.6
+  ],
+  "yawDeg": 8.2,
+  "streetFrontAzimuthDeg": 8.2,
+  "dimensionsM": {
+    "widthX": 15,
+    "heightY": 18.2,
+    "depthZ": 12.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12848,
+  "vertices": 21851,
+  "kb": 865.86
+}

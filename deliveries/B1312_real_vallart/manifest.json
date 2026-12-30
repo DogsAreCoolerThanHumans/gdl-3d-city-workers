@@ -1,0 +1,36 @@
+{
+  "id": "B1312",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #1312",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1312_real_vallart.glb",
+  "builderScript": "build_B1312.mjs",
+  "lat": 20.671111,
+  "lon": -103.424241,
+  "catedralOffsetM": [
+    -7978.4,
+    0,
+    621
+  ],
+  "yawDeg": 98.2,
+  "streetFrontAzimuthDeg": 98.2,
+  "dimensionsM": {
+    "widthX": 14.3,
+    "heightY": 7.6,
+    "depthZ": 7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8872,
+  "vertices": 13465,
+  "kb": 545.82
+}

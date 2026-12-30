@@ -1,0 +1,36 @@
+{
+  "id": "B0845",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Service #845",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0845_real_vallarta_calle_service_845.glb",
+  "builderScript": "build_B0845.mjs",
+  "lat": 20.67056,
+  "lon": -103.421874,
+  "catedralOffsetM": [
+    -7732.3,
+    0,
+    682
+  ],
+  "yawDeg": 33.3,
+  "streetFrontAzimuthDeg": 33.3,
+  "dimensionsM": {
+    "widthX": 26.4,
+    "heightY": 7.6,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 10372,
+  "vertices": 18453,
+  "kb": 732.89
+}

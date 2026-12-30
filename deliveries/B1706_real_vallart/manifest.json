@@ -1,0 +1,36 @@
+{
+  "id": "B1706",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Boticelli #1706",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1706_real_vallart.glb",
+  "builderScript": "build_B1706.mjs",
+  "lat": 20.676602,
+  "lon": -103.427555,
+  "catedralOffsetM": [
+    -8322.9,
+    0,
+    13.1
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 19.5,
+    "heightY": 7.6,
+    "depthZ": 10.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9128,
+  "vertices": 14859,
+  "kb": 598.98
+}

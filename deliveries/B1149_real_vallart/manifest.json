@@ -1,0 +1,36 @@
+{
+  "id": "B1149",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Georges Bizet #1149",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1149_real_vallart.glb",
+  "builderScript": "build_B1149.mjs",
+  "lat": 20.672887,
+  "lon": -103.427428,
+  "catedralOffsetM": [
+    -8309.7,
+    0,
+    424.4
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 6.5,
+    "heightY": 7.6,
+    "depthZ": 5.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8494,
+  "vertices": 13472,
+  "kb": 546.45
+}

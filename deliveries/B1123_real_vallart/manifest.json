@@ -1,0 +1,36 @@
+{
+  "id": "B1123",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1123",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1123_real_vallart.glb",
+  "builderScript": "build_B1123.mjs",
+  "lat": 20.67531,
+  "lon": -103.424326,
+  "catedralOffsetM": [
+    -7987.2,
+    0,
+    156.1
+  ],
+  "yawDeg": 24.6,
+  "streetFrontAzimuthDeg": 24.6,
+  "dimensionsM": {
+    "widthX": 6.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7938,
+  "vertices": 12926,
+  "kb": 519.86
+}

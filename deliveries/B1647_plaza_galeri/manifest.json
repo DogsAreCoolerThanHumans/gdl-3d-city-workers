@@ -1,0 +1,36 @@
+{
+  "id": "B1647",
+  "wave": 17,
+  "title": "Bloque Plaza Galerias Calle Millet #1647",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1647_plaza_galeri.glb",
+  "builderScript": "build_B1647.mjs",
+  "lat": 20.676166,
+  "lon": -103.427878,
+  "catedralOffsetM": [
+    -8356.5,
+    0,
+    61.3
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 11.8,
+    "heightY": 7.6,
+    "depthZ": 6.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8060,
+  "vertices": 12813,
+  "kb": 520.77
+}

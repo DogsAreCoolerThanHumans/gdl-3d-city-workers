@@ -1,0 +1,36 @@
+{
+  "id": "B1222",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Tizano #1222",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1222_real_vallart.glb",
+  "builderScript": "build_B1222.mjs",
+  "lat": 20.675098,
+  "lon": -103.427355,
+  "catedralOffsetM": [
+    -8302.1,
+    0,
+    179.6
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 10.5,
+    "heightY": 7.6,
+    "depthZ": 10.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9260,
+  "vertices": 15779,
+  "kb": 632.02
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1716",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Doctores #1716",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1716_real_vallart.glb",
+  "builderScript": "build_B1716.mjs",
+  "lat": 20.671247,
+  "lon": -103.422387,
+  "catedralOffsetM": [
+    -7785.6,
+    0,
+    605.9
+  ],
+  "yawDeg": 30.9,
+  "streetFrontAzimuthDeg": 30.9,
+  "dimensionsM": {
+    "widthX": 21.7,
+    "heightY": 7.7,
+    "depthZ": 12.9
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9756,
+  "vertices": 16757,
+  "kb": 667.68
+}

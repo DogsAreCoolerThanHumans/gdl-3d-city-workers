@@ -1,0 +1,36 @@
+{
+  "id": "B1638",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle a las Montañas #1638",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1638_real_vallart.glb",
+  "builderScript": "build_B1638.mjs",
+  "lat": 20.673441,
+  "lon": -103.421674,
+  "catedralOffsetM": [
+    -7711.5,
+    0,
+    363
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 7.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7866,
+  "vertices": 12807,
+  "kb": 521.09
+}

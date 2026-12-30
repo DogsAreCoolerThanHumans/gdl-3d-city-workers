@@ -1,0 +1,36 @@
+{
+  "id": "B0938",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #938",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0938_real_vallart.glb",
+  "builderScript": "build_B0938.mjs",
+  "lat": 20.672749,
+  "lon": -103.42583,
+  "catedralOffsetM": [
+    -8143.6,
+    0,
+    439.6
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 4.9,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8852,
+  "vertices": 13249,
+  "kb": 538.93
+}

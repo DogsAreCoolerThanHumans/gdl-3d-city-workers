@@ -1,0 +1,36 @@
+{
+  "id": "B1563",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle del Greco #1563",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1563_real_vallart.glb",
+  "builderScript": "build_B1563.mjs",
+  "lat": 20.676853,
+  "lon": -103.426229,
+  "catedralOffsetM": [
+    -8185.1,
+    0,
+    -14.7
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 17,
+    "heightY": 8,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9624,
+  "vertices": 16493,
+  "kb": 657.58
+}

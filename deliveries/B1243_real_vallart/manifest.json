@@ -1,0 +1,36 @@
+{
+  "id": "B1243",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1243",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1243_real_vallart.glb",
+  "builderScript": "build_B1243.mjs",
+  "lat": 20.675713,
+  "lon": -103.426722,
+  "catedralOffsetM": [
+    -8236.3,
+    0,
+    111.5
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 5.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9436,
+  "vertices": 16588,
+  "kb": 659.84
+}

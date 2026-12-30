@@ -1,0 +1,36 @@
+{
+  "id": "B1085",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Rembrandt #1085",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1085_real_vallart.glb",
+  "builderScript": "build_B1085.mjs",
+  "lat": 20.675125,
+  "lon": -103.426307,
+  "catedralOffsetM": [
+    -8193.2,
+    0,
+    176.6
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8832,
+  "vertices": 14239,
+  "kb": 572.89
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1690",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Van Gogh #1690",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1690_real_vallart.glb",
+  "builderScript": "build_B1690.mjs",
+  "lat": 20.677219,
+  "lon": -103.425371,
+  "catedralOffsetM": [
+    -8095.9,
+    0,
+    -55.2
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 7.6,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9080,
+  "vertices": 14447,
+  "kb": 584.15
+}

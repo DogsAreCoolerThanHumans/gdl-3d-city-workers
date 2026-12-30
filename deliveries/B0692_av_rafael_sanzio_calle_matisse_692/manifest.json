@@ -1,0 +1,36 @@
+{
+  "id": "B0692",
+  "wave": 10,
+  "title": "Bloque Av. Rafael Sanzio Calle Matisse #692",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0692_av_rafael_sanzio_calle_matisse_692.glb",
+  "builderScript": "build_B0692.mjs",
+  "lat": 20.674746,
+  "lon": -103.429237,
+  "catedralOffsetM": [
+    -8497.8,
+    0,
+    218.6
+  ],
+  "yawDeg": 14,
+  "streetFrontAzimuthDeg": 14,
+  "dimensionsM": {
+    "widthX": 12.2,
+    "heightY": 8.6,
+    "depthZ": 16.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 8196,
+  "vertices": 14229,
+  "kb": 569.97
+}

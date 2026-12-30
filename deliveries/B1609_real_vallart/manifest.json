@@ -1,0 +1,36 @@
+{
+  "id": "B1609",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #1609",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1609_real_vallart.glb",
+  "builderScript": "build_B1609.mjs",
+  "lat": 20.671687,
+  "lon": -103.428351,
+  "catedralOffsetM": [
+    -8405.7,
+    0,
+    557.2
+  ],
+  "yawDeg": 103.5,
+  "streetFrontAzimuthDeg": 103.5,
+  "dimensionsM": {
+    "widthX": 14.6,
+    "heightY": 7.6,
+    "depthZ": 13.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9532,
+  "vertices": 16190,
+  "kb": 646.45
+}

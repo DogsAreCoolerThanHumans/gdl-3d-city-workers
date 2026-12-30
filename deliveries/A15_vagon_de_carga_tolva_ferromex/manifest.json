@@ -1,0 +1,53 @@
+{
+  "id": "A15",
+  "title": "Vagon de Carga Tolva Ferromex",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "A15_vagon_de_carga_tolva_ferromex.glb",
+  "builderScript": "build_A15.mjs",
+  "lat": 20.6767,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    2.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 3.08,
+    "heightY": 4.45,
+    "depthZ": 16.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "A15_Root",
+    "Lead_Module_Chassis",
+    "Articulated_Bellows_Or_Fuselage",
+    "Trailing_Module_Or_Tail",
+    "Bogies_Wheels_Or_Skids",
+    "Cabin_Glazing_And_Doors",
+    "Roof_Pantograph_Rotors_Or_HVAC",
+    "LED_Destination_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 1410820,
+    "kb": 1377.75,
+    "vertices": 30732,
+    "triangles": 48908,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.53,
+      -0.001,
+      -8.21
+    ],
+    "bboxMax": [
+      1.53,
+      4.47,
+      8.21
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "P46",
+  "title": "Kit Mobiliario Terraza Cafe Chapultepec Sombrillas",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "P46_kit_mobiliario_terraza_cafe_chapultepec_sombri.glb",
+  "builderScript": "build_P46.mjs",
+  "lat": 20.6745,
+  "lon": -103.425,
+  "catedralOffsetM": [
+    -8057.3,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 18,
+    "heightY": 3.4,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "P46_Root",
+    "Module_A_Primary_Asset",
+    "Module_B_Corner_Or_Variant",
+    "Module_C_Secondary_Fixture",
+    "Module_D_Canopy_Or_Cover",
+    "Module_E_Signage_Or_Details",
+    "Module_F_Curb_Or_Base_Plinth",
+    "Module_G_Accent_Hardware"
+  ],
+  "stats": {
+    "bytes": 1460272,
+    "kb": 1426.05,
+    "vertices": 33380,
+    "triangles": 40976,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -8.9124,
+      0,
+      -8.988
+    ],
+    "bboxMax": [
+      9.0951,
+      3.7473,
+      8.9975
+    ]
+  }
+}

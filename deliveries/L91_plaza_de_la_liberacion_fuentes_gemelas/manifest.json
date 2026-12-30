@@ -1,0 +1,67 @@
+{
+  "id": "L91",
+  "title": "Plaza de la Liberacion Fuentes Gemelas",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L91_plaza_de_la_liberacion_fuentes_gemelas.glb",
+  "builderScript": "build_L91.mjs",
+  "lat": 20.6768,
+  "lon": -103.3458,
+  "catedralOffsetM": [
+    176.7,
+    0,
+    -8.9
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 10,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L91_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Hidalgo",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.6,
+      "widthM": 4.4,
+      "heightM": 4.3,
+      "hollowDepthM": 5.6
+    }
+  ],
+  "stats": {
+    "bytes": 3605104,
+    "kb": 3520.61,
+    "vertices": 86941,
+    "triangles": 74714,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      34,
+      9.94,
+      22
+    ]
+  }
+}

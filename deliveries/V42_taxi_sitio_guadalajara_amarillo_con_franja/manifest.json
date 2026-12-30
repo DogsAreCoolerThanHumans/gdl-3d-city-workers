@@ -1,0 +1,54 @@
+{
+  "id": "V42",
+  "title": "Taxi Sitio Guadalajara Amarillo con Franja",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V42_taxi_sitio_guadalajara_amarillo_con_franja.glb",
+  "builderScript": "build_V42.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.5,
+    "depthZ": 4.52
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V42_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 850424,
+    "kb": 830.49,
+    "vertices": 18841,
+    "triangles": 25464,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -0.9788,
+      0,
+      -2.26
+    ],
+    "bboxMax": [
+      0.9788,
+      1.59,
+      2.24
+    ]
+  }
+}

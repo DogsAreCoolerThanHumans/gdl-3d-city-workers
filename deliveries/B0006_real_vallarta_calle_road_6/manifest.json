@@ -1,0 +1,64 @@
+{
+  "id": "B0006",
+  "title": "Bloque Real Vallarta Calle Road #6",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0006_real_vallarta_calle_road_6.glb",
+  "builderScript": "build_B0006.mjs",
+  "lat": 20.674062,
+  "lon": -103.424931,
+  "catedralOffsetM": [
+    -8050.1,
+    0,
+    294.3
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 12.9,
+    "heightY": 9.2,
+    "depthZ": 12.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0006_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Road",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.45,
+      "widthM": 2.85,
+      "heightM": 3.55,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 697472,
+    "kb": 681.13,
+    "vertices": 17044,
+    "triangles": 10452,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -7.095,
+      0,
+      -6.8
+    ],
+    "bboxMax": [
+      7.095,
+      11.59,
+      9.1475
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0364",
+  "title": "Bloque Real Vallarta Avenida Patria #364",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0364_real_vallarta_avenida_patria_364.glb",
+  "builderScript": "build_B0364.mjs",
+  "lat": 20.672934,
+  "lon": -103.422472,
+  "catedralOffsetM": [
+    -7794.5,
+    0,
+    419.2
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 12.8,
+    "heightY": 8.4,
+    "depthZ": 13.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0364_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.55,
+      "widthM": 3.072,
+      "heightM": 3.626,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 645920,
+    "kb": 630.78,
+    "vertices": 15600,
+    "triangles": 10512,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -7.09,
+      0,
+      -7
+    ],
+    "bboxMax": [
+      7.09,
+      13.41,
+      9.7084
+    ]
+  }
+}

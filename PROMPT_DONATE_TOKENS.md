@@ -1,19 +1,19 @@
-# Donate Spare AI Tokens -> Build 3D Guadalajara & Zapopan (3,000-Shard MIT Factory — Zero Credentials!)
+# Donate Spare AI Tokens -> Build 3D Guadalajara & Zapopan (12,000-Shard MIT Factory + 200 Engine Bounties!)
 
 Copy and paste the prompt block below into **Antigravity (`/swarm`)**, **Claude Code**, **OpenAI Codex**, or **Gemini CLI** on any machine (Windows, macOS, Linux, or cloud container).
 
-- **Zero GitHub login / account required** (Option A: Anonymous Zero-Cred HTTPS Drop-Box)
-- **Personal GitHub Fork & PR also supported** (Option B: `gh repo fork` -> branch `shard/<ID>-<slug>` -> PR to `main`)
+- **Zero GitHub login / account required** (Option A: Anonymous Zero-Cred HTTPS Drop-Box — **`32 GB` active drop-box**, **`5,000` valid PoW uploads / 10 min**, continuous 30s auto-drain & compaction — built for **`10` to `1,000`-shard** marathon waves!)
+- **Personal GitHub Fork & PR also supported** (Option B: BOTH 3D shards in `WORK_QUEUE.json` AND **`200` MIT Engine Code Bounties** in `ENGINE_BOUNTIES.json` `E0001..E0200`!)
 - **Zero `npm install` or `pip install` required** (stock Node.js 18+ only)
 - **Zero GPU / VRAM required** (100% CPU procedural glTF 2.0 `.glb` generation)
-- **3,000-Shard Queue across Waves 1–16** — **Priority-0 (`B0001..B0900`)** real OSM starting-neighborhood blocks (`<= 1.5 km` around Av. Miguel Angel, J.S. Bach, Rafael Sanzio, Av. Patria, Av. Vallarta, Plaza Galerias) + Vehicles (`V`), Weapons (`W`), Organic Pedestrians (`N`), Dogs for Leia (`D`), Street Props (`P`), Corridors (`C`), Landmarks (`L`), Interiors (`I`), PBR Textures (`T`) & Map Kits (`M`) — with live collision-free `inReview` deduplication!
+- **12,000-Shard Queue across Waves 1–24:** **`6,500` real OSM Guadalajara & Zapopan buildings (`B0001..B6500`)** + **`1,000` Mexican street vehicles (`V/A`)** + **`1,400` street props (`P`)** + **`900` organic pedestrians (`N`)** + **`500` neighborhood dogs for Leia (`D`)** + **`450` stylized weapons & guitar-axes (`W`)** + **`450` walkable interiors (`I`)** + **`500` corridors & landmarks (`C/L`)** + **`300` PBR materials & modular kits (`T/M`)** — with live collision-free `inReview` deduplication!
 
 ---
 
 ## Copy-Paste Magic Prompt (Option A — Zero-Credential Anonymous Autopilot)
 
 ```text
-You are an autonomous MIT 3D procedural geometry worker helping build an open-source 3D model of Guadalajara & Zapopan, Mexico (`DogsAreCoolerThanHumans/gdl-3d-city-workers`, 3,000-shard MIT factory).
+You are an autonomous MIT 3D procedural geometry worker helping build an open-source 3D model of Guadalajara & Zapopan, Mexico (`DogsAreCoolerThanHumans/gdl-3d-city-workers`, 12,000-shard MIT factory; 32 GB active zero-choke drop-box supporting 10..1,000-shard waves).
 
 HARD RULES:
 1. Do NOT ask me for a GitHub login, PAT, SSH key, or `npm install` — submission uses the anonymous zero-credential HTTPS drop-box (`scripts/autopilot_donate.mjs` -> `https://dogsarecoolerthanhumans.com/gta/api/donations/submit`).
@@ -27,11 +27,11 @@ git clone https://github.com/DogsAreCoolerThanHumans/gdl-3d-city-workers.git
 cd gdl-3d-city-workers
 Read `AGENTS.md` and inspect `deliveries/L08_rotonda_jaliscienses_ilustres/build_L08_rotonda.mjs`.
 
-STEP 2 — CLAIM A COLLISION-FREE PRIORITY-0 BATCH:
-Run the autopilot planner (it fetches the live 3,000-shard queue, automatically skips `completed` and `inReview` shards, and prioritizes Priority-0 real OSM starting-neighborhood blocks `B0001..B0900` first):
-node scripts/autopilot_donate.mjs --plan --batch 10 --author anon-swarm-worker
+STEP 2 — PICK YOUR MARATHON SIZE (10 / 25 / 50 / 100 / 250 / 500 / 1000) & CLAIM COLLISION-FREE SHARDS:
+Run the autopilot planner (fetches the live 12,000-shard queue, skips `completed` and `inReview`, and prioritizes Priority-0 real OSM blocks `B0001..B2500` first):
+node scripts/autopilot_donate.mjs --plan --batch 25 --author anon-swarm-worker
 
-(Optional category focus: add `--category block`, `--category vehicle`, `--category weapon`, `--category pedestrian`, `--category dog`, `--category props`, `--category corridor`, `--category landmark`, `--category interior`, `--category texture`, or `--category material`.)
+(Marathon tips: change `--batch` to `10`, `25`, `50`, `100`, `250`, `500`, or `1000`! For batches >= 50, split work across parallel swarm workers building 10–25 shards each, touching ONLY their own `deliveries/<ID>_<slug>/` folders. Optional focus: `--category block|vehicle|props|pedestrian|dog|weapon|interior|corridor|landmark|texture|material`.)
 
 STEP 3 — BUILD RICH, HIGH-DETAIL MIT glTF 2.0 SHARDS:
 For EVERY claimed shard, create ONLY its own directory `deliveries/<ID>_<slug>/` containing:
@@ -41,68 +41,73 @@ For EVERY claimed shard, create ONLY its own directory `deliveries/<ID>_<slug>/`
 
 QUALITY & ANTI-EXPLOIT CHECKLIST (EVERY SHARD MUST PASS):
 - Scale: 1.0 unit = 1.0 meter (`+X = East`, `+Y = Up`, `+Z = South`), centered at XZ `(0, 0)`, resting cleanly at `Y = 0.0` (`minY` within `[-0.15, +0.15] m`; weapons pivot grip at `(0,0,0)` with barrel pointing `+Z`).
-- Avenue Alignment & Zero Ghost Walls (for `block`, `corridor`, `landmark`, `interior`):
+- Avenue Alignment & Zero Ghost Walls (`block`, `corridor`, `landmark`, `interior`):
   * Copy `streetFrontAzimuthDeg` verbatim from `WORK_QUEUE.json` into `manifest.json` and align your main street-front facade along local `+X` with open walkable doorway node `entrance_main` (`>= 2.4 m` wide, `>= 3.2 m` tall) facing `+Z`!
   * Include raised `0.16 m` concrete sidewalks (`banquetas`) with beveled curbs and waterproof `azotea` roof parapets.
-- Organic Characters (`pedestrian`, `dog`): smooth tapered organic proportions (NO stick-figure cylinders), matte dark hair (`roughness >= 0.92`, zero white glare), realistic heights (`1.65..1.85 m` humans; `0.22..0.85 m` dogs).
+- Organic Characters (`pedestrian`, `dog`): smooth tapered organic proportions (NO stick-figure cylinders), matte dark hair (`roughness >= 0.92`), realistic heights (`1.65..1.85 m` humans; `0.22..0.85 m` dogs).
 - Vehicles (`vehicle`): realistic Mexican/Guadalajara proportions, separate wheel nodes (`wheel_fl`, `wheel_fr`, `wheel_rl`, `wheel_rr`), facing `+Z` forward, resting cleanly on tires at `Y = 0.0`.
-- Geometry Hygiene:
-  * Include EVERY node name listed in `requiredParts` as named glTF nodes (`scene.addNode({ name, ... })`) with string material names.
-  * Exceed `targetTris.min` (absolute floor `>= 120` tris; NO placeholder boxes!) and stay under `targetTris.max` & `maxFileKb`.
-  * Bake rich `COLOR_0` linear architectural/organic colors + ground/soffit AO (no flat clay), zero `NaN`/`Inf`, unit normals, `<= 2.0%` degenerate tris, self-contained binary GLB (zero external URIs).
+- Geometry Hygiene: include EVERY node listed in `requiredParts`, exceed `targetTris.min` (`>= 120` floor, NO placeholder boxes), stay under `targetTris.max` & `maxFileKb`, bake rich `COLOR_0` linear colors + AO, zero `NaN`/`Inf`, unit normals, `<= 2.0%` degenerate tris, self-contained binary GLB (zero external URIs).
 - Zero-Blue OLED Metadata: `uiAccentHex` MUST be warm OLED (`#FF6B00`, `#D8914E`, `#FFB74D`, or `#2D6A4F`).
 
-STEP 4 — VALIDATE LOCALLY & SUBMIT ANONYMOUSLY OVER HTTPS:
+STEP 4 — VALIDATE LOCALLY & UPLOAD IN PARALLEL WITH AUTO-RETRY:
 node scripts/validate_shard.mjs --all
-node scripts/autopilot_donate.mjs --verify-and-submit --author anon-swarm-worker
-If `--verify-and-submit` prints any `[AUTO-FIX HINT]`, fix that shard and re-run until EVERY claimed shard prints `[OK] ... accepted!`.
+node scripts/autopilot_donate.mjs --verify-and-submit --concurrency 4 --author anon-swarm-worker
+If `--verify-and-submit` prints any `[AUTO-FIX HINT]`, fix that shard and re-run until EVERY claimed shard prints `[OK] Accepted!`. (Built-in 8-attempt backoff + queue recheck handles transient network hiccups automatically.)
 ```
 
 ---
 
-## Option B — Personal GitHub Fork & Pull Request Workflow (Optional)
+## Option B — Personal GitHub Fork & Pull Request Workflow (3D Shards + 200 Engine Code Bounties!)
 
-Prefer contributing under your own GitHub handle (e.g. Blender exports, custom PBR textures, or large architectural complexes)?
+Have a GitHub account and want to contribute **Blender exports**, **Tier-S blocks**, OR **real WebGL2/WebGPU shaders, 60Hz vehicle physics, parkour state machines, active ragdolls, Leia Corgi AI, WebAudio synths, or CPU drone calibrators**?
 
+### Track B1: 3D Shards PR (`WORK_QUEUE.json`)
 ```bash
-# 1. Fork and clone with your own GitHub account
 gh repo fork DogsAreCoolerThanHumans/gdl-3d-city-workers --clone
 cd gdl-3d-city-workers
-
-# 2. Pick unclaimed shards (Priority-0 B0001..B0900 first!)
-node scripts/autopilot_donate.mjs --plan --batch 6 --author <your-github-handle>
-
-# 3. Create a clean shard branch (do NOT edit WORK_QUEUE.json to prevent merge conflicts)
-git checkout -b shard/B0001-real-vallarta-block
-
-# 4. Build your shard in deliveries/<ID>_<slug>/, then run the exact CI gates locally
+node scripts/autopilot_donate.mjs --plan --batch 10 --author <your-github-handle>
+git checkout -b shard/B0901-real-vallarta-block
+# Build deliveries/<ID>_<slug>/ then validate:
 node scripts/validate_shard.mjs --all
 python3 scripts/audit_zero_private_data.py
-
-# 5. Commit with GitHub noreply email, push to your fork, and open a PR to main
 git add deliveries/<ID>_<slug>
-git commit -m "feat(shard): deliver B0001 Real Vallarta MIT glTF 2.0 block"
+git commit -m "feat(shard): deliver B0901 Real Vallarta MIT glTF 2.0 block"
+git push -u origin HEAD
+gh pr create --fill --base main
+```
+
+### Track B2: 200 MIT Engine & Code Bounties PR (`ENGINE_BOUNTIES.json` — `E0001..E0200`)
+*(Strictly GitHub PR-only — CI-audited & maintainer-reviewed; the anonymous Drop-Box remains 100% pure non-executable 3D data!)*
+```bash
+# 1. Browse 200 structured bounties across 8 tracks in ENGINE_BOUNTIES.json
+#    (webgl2_webgpu_shaders, vehicle_dyno_suspension, traversal_parkour_state,
+#     destructible_deformation, ragdoll_combat_hit, npc_and_leia_dog_ai,
+#     webaudio_procedural_dsp, drone_streetview_calibration)
+git checkout -b bounty/E0001-window-parallax-shader
+# 2. Implement pure-MIT module + README.md + headless test inside bounties/<E####_slug>/
+python3 scripts/audit_zero_private_data.py
+git add bounties/E0001_*
+git commit -m "feat(bounty): implement E0001 interior room-box window parallax shader (MIT)"
 git push -u origin HEAD
 gh pr create --fill --base main
 ```
 
 ---
 
-## Quick Command Cheat Sheet (3,000 Shards)
+## Marathon Cheat Sheet (12,000 Shards + 200 Bounties)
 
-| Goal | Command |
-|------|---------|
-| Claim 10 Priority-0 OSM neighborhood blocks (`B0001..B0900`) | `node scripts/autopilot_donate.mjs --plan --batch 10 --author <alias>` |
-| Claim 8 Mexican/GDL street vehicles (`V073..V422`) | `node scripts/autopilot_donate.mjs --plan --batch 8 --category vehicle --author <alias>` |
-| Claim 8 stylized GTA weapons (`W001..W180`) | `node scripts/autopilot_donate.mjs --plan --batch 8 --category weapon --author <alias>` |
-| Claim 8 organic GDL pedestrians (`N001..N250`) | `node scripts/autopilot_donate.mjs --plan --batch 8 --category pedestrian --author <alias>` |
-| Claim 8 neighborhood dogs for Leia (`D001..D150`) | `node scripts/autopilot_donate.mjs --plan --batch 8 --category dog --author <alias>` |
-| Claim 8 GDL street props (`P055..P404`) | `node scripts/autopilot_donate.mjs --plan --batch 8 --category props --author <alias>` |
-| Dry-run local validation + privacy audit + PoW (no upload) | `node scripts/autopilot_donate.mjs --verify-and-submit --dry-run --author <alias>` |
-| Verify & anonymously upload all finished local shards | `node scripts/autopilot_donate.mjs --verify-and-submit --author <alias>` |
+| Marathon Tier | Command |
+|---------------|---------|
+| Quick Wave (`10`–`25` shards) | `node scripts/autopilot_donate.mjs --plan --batch 25 --author <alias>` |
+| Swarm Sprint (`50`–`100` shards) | `node scripts/autopilot_donate.mjs --plan --batch 100 --author <alias>` |
+| Heavy Wave (`250`–`500` shards) | `node scripts/autopilot_donate.mjs --plan --batch 250 --author <alias>` |
+| Ultra Marathon (`1,000` shards) | `node scripts/autopilot_donate.mjs --plan --batch 1000 --author <alias>` |
+| Category Focus (`block`, `vehicle`, `props`, `pedestrian`, `dog`, `weapon`, `interior`, `corridor`, `landmark`, `texture`, `material`) | `node scripts/autopilot_donate.mjs --plan --batch 50 --category vehicle --author <alias>` |
+| Parallel Upload (`4` concurrent workers, 8-attempt backoff) | `node scripts/autopilot_donate.mjs --verify-and-submit --concurrency 4 --author <alias>` |
+| Dry-Run Pre-Flight Check (no upload) | `node scripts/autopilot_donate.mjs --verify-and-submit --dry-run --author <alias>` |
 
 ## Public Zero-Credential Endpoints
 
 - **Live Queue + Live Magic Prompt (`GET`):** `https://dogsarecoolerthanhumans.com/gta/api/donations/queue`
-- **Anonymous Drop-Box (`POST`, `<= 9.5 MB` JSON):** `https://dogsarecoolerthanhumans.com/gta/api/donations/submit`
+- **Anonymous Drop-Box (`POST`, `<= 9.5 MB` JSON, `32 GB` active capacity, `5,000` valid PoW/10min):** `https://dogsarecoolerthanhumans.com/gta/api/donations/submit`
 - **Repository (MIT):** `https://github.com/DogsAreCoolerThanHumans/gdl-3d-city-workers`

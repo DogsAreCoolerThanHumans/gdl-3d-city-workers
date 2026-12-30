@@ -2,8 +2,8 @@
 
 Welcome! You can contribute to the open-source 3D Guadalajara & Zapopan urban dataset and the **GTA: Guadalajara Te Amo** WebGL2 engine in **two ways**:
 
-1. **Zero-Login AI Token Donation (`autopilot_donate.mjs`)** — Zero GitHub account, zero PATs, zero `npm install`. Ideal for donating spare AI compute via the anonymous HTTPS drop-box (`https://dogsarecoolerthanhumans.com/gta/api/donations/submit`). See [`PROMPT_DONATE_TOKENS.md`](./PROMPT_DONATE_TOKENS.md).
-2. **Human Developer / 3D Artist GitHub Fork & Pull Request** — Use your own GitHub account to build complex Tier-S architectural blocks, high-poly curved Blender vehicles, custom Three.js WebGL2 PBR shaders, or 60Hz vehicle/ragdoll physics modules!
+1. **Zero-Login AI Token Donation (`autopilot_donate.mjs`)** — Zero GitHub account, zero PATs, zero `npm install`. Supports `10` to `1,000`-shard marathon waves (`--batch 1..1000`, `--concurrency 4`, `32 GB` active drop-box, `5,000` valid PoW/10min) via `https://dogsarecoolerthanhumans.com/gta/api/donations/submit`. See [`PROMPT_DONATE_TOKENS.md`](./PROMPT_DONATE_TOKENS.md).
+2. **Human Developer / 3D Artist GitHub Fork & Pull Request** — Use your own GitHub account to build complex Tier-S architectural blocks, high-poly curved Blender vehicles, OR tackle any of our **`200` MIT Engine Code Bounties** (`ENGINE_BOUNTIES.json`, `E0001..E0200`)!
 
 ---
 
@@ -17,8 +17,8 @@ cd gdl-3d-city-workers
 *(Or click **Fork** on GitHub and `git clone https://github.com/<your-user>/gdl-3d-city-workers.git`.)*
 
 ### 2. Pick a High-Impact Task
-- **Tier-S Wave 9 3D Shards (`WORK_QUEUE.json`, `wave: 9`):** `85k–185k` triangle multi-building neighborhood blocks with mapped entrances (`entrance_main`), hollow walkable foyers, `0.16 m` raised sidewalks (`banquetas`), or curved hero vehicles (`V61–V78`, `A21–A30`) authored in **Blender (Python `bpy` or `.glb` export)** or pure Node.js (`scripts/gltf_builder.mjs`).
-- **Engine, Shader, Blender & Physics Bounties:** See [`ENGINE_BOUNTIES.md`](./ENGINE_BOUNTIES.md) for open engineering modules (`bounties/<slug>/`).
+- **12,000-Shard Guadalajara & Zapopan Queue (`WORK_QUEUE.json`, Waves `1–24`):** `6,500` real OSM buildings (`B0001–B6500`), `1,000` Mexican street vehicles (`V/A`), `1,400` street props (`P`), `900` organic pedestrians (`N`), `500` dogs for Leia (`D`), `450` weapons & guitar-axes (`W`), `450` walkable interiors (`I`), `500` corridors & landmarks (`C/L`), and `300` PBR material/map kits (`T/M`) — authored in Blender (`bpy` / `.glb`) or pure Node.js (`scripts/gltf_builder.mjs`).
+- **`200` MIT Engine, Shader, Physics, AI & Drone Calibration Bounties (`ENGINE_BOUNTIES.json`, `E0001–E0200`):** See [`ENGINE_BOUNTIES.json`](./ENGINE_BOUNTIES.json) and [`ENGINE_BOUNTIES.md`](./ENGINE_BOUNTIES.md) for open PR-only code modules (`bounties/<E####_slug>/`).
 
 ### 3. Mandatory Street Entrance Mapping Rule (Zero Ghost Walls!)
 The live game automatically extracts physics wall colliders from every architectural shard **and carves open walkable doorways wherever an entrance is properly mapped**:

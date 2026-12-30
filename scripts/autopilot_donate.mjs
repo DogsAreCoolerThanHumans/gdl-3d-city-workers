@@ -18,10 +18,11 @@
  *                          collision-free randomized batch skipping inReview & local dirs.
  *   --verify-and-submit    Validate deliveries/* and shard/* branches, pre-scan private
  *                          data & banned builder primitives with clear auto-fix hints,
- *                          mine SHA-256 PoW, and upload with exponential backoff retries.
- *   --batch <N>            Shards to claim in --plan mode (default: 8, range 1..50).
- *   --wave <1|2|3|all>     Filter wave in --plan mode (default: all available).
- *   --category <CAT|all>   Filter category (corridor, landmark, interior, vehicle, props, prop_pbr).
+ *                          mine SHA-256 PoW, and upload in parallel with 8-attempt backoff.
+ *   --batch <N>            Shards to claim in --plan mode (default: 25, range 1..1000).
+ *   --concurrency <N>      Parallel upload workers in --verify-and-submit (default: 4, range 1..8).
+ *   --wave <1..24|all>     Filter wave in --plan mode (default: all available).
+ *   --category <CAT|all>   Filter category (block, corridor, landmark, interior, vehicle, props, weapon, pedestrian, dog, texture, material).
  *   --shard <ID>           Target one specific shard ID in --verify-and-submit mode.
  *   --author <ALIAS>       Public MIT contributor alias (default: anon-swarm-worker).
  *   --endpoint <URL>       Drop-box base URL (default: https://dogsarecoolerthanhumans.com/gta/api/donations).
@@ -113,7 +114,8 @@ function parseArgs(argv) {
   const opts = {
     plan: false,
     verifyAndSubmit: false,
-    batch: 8,
+    batch: 25,
+    concurrency: 4,
     wave: "all",
     category: "all",
     shard: null,
@@ -130,7 +132,8 @@ function parseArgs(argv) {
     const a = argv[i];
     if (a === "--plan") opts.plan = true;
     else if (a === "--verify-and-submit" || a === "--submit") opts.verifyAndSubmit = true;
-    else if (a === "--batch" && argv[i + 1]) opts.batch = Math.max(1, Math.min(50, parseInt(argv[++i], 10) || 8));
+    else if (a === "--batch" && argv[i + 1]) opts.batch = Math.max(1, Math.min(1000, parseInt(argv[++i], 10) || 25));
+    else if (a === "--concurrency" && argv[i + 1]) opts.concurrency = Math.max(1, Math.min(8, parseInt(argv[++i], 10) || 4));
     else if (a === "--wave" && argv[i + 1]) opts.wave = String(argv[++i]).trim().toLowerCase();
     else if (a === "--category" && argv[i + 1]) opts.category = String(argv[++i]).trim().toLowerCase();
     else if (a === "--shard" && argv[i + 1]) opts.shard = String(argv[++i]).trim().toUpperCase();
@@ -146,25 +149,29 @@ function parseArgs(argv) {
 }
 
 function printHelp() {
-  console.log(`Guadalajara 3D Autopilot Donation Runner (3,000-Shard MIT Factory — Zero-Install, Zero-Credentials)
+  console.log(`Guadalajara 3D Autopilot Donation Runner (12,000-Shard MIT Factory — Zero-Install, Zero-Credentials)
 
 Commands:
-  1) Claim a collision-free Priority-0 batch (B0001..B0900 starting-neighborhood blocks first!):
-     node scripts/autopilot_donate.mjs --plan --batch 10 --author <alias>
+  1) Claim a collision-free Priority-0 marathon batch (10 / 25 / 50 / 100 / 250 / 500 / 1000):
+     node scripts/autopilot_donate.mjs --plan --batch 25 --author <alias>
 
-  2) Validate, privacy-audit, mine PoW, and submit all local deliveries/ & shard/* branches:
-     node scripts/autopilot_donate.mjs --verify-and-submit --author <alias>
+  2) Validate, privacy-audit, mine PoW, and submit all local deliveries/ & shard/* branches in parallel:
+     node scripts/autopilot_donate.mjs --verify-and-submit --concurrency 4 --author <alias>
 
 Options:
-  --batch <N>            Shards to select in --plan (default 8, max 50)
-  --wave <1..16|all>     Filter wave in --plan (default all available; Priority-0 B0001.. claimed first!)
+  --batch <N>            Shards to select in --plan (default 25, range 1..1000)
+  --concurrency <N>      Bounded parallel upload workers in --verify-and-submit (default 4, range 1..8)
+  --wave <1..24|all>     Filter wave in --plan (default all available; Priority-0 B0001..B2500 claimed first!)
   --category <CAT|all>   Filter category (block, vehicle, weapon, pedestrian, dog, props, corridor, landmark, interior, texture, material)
-  --shard <ID>           Submit/verify one specific shard ID (e.g. B0001, V073, W001, N001, D001)
+  --shard <ID>           Submit/verify one specific shard ID (e.g. B0901, V423, P405, W181, N251, D151)
   --author <ALIAS>       Public MIT contributor alias (default anon-swarm-worker)
   --endpoint <URL>       Drop-box base URL (default ${DEFAULT_ENDPOINT})
   --dry-run              Run all local checks & PoW without uploading
   --force                Upload even if shard is currently marked inReview
   --json                 Output pure JSON in --plan mode
+
+Engine & Code Bounties (GitHub Fork/PR only — 200 tasks E0001..E0200):
+  Inspect ENGINE_BOUNTIES.json and open a PR under bounties/<E####_slug>/!
 `);
 }
 
@@ -456,7 +463,7 @@ async function runPlan(opts) {
       glbFile: s.glbFile,
       builderScript: `build_${s.id}.mjs`,
     })),
-    nextStepCommand: `node scripts/autopilot_donate.mjs --verify-and-submit --author ${opts.author}`,
+    nextStepCommand: `node scripts/autopilot_donate.mjs --verify-and-submit --concurrency ${opts.concurrency} --author ${opts.author}`,
   };
 
   if (opts.json) {
@@ -711,9 +718,12 @@ function materializeCandidate(cand) {
   return { absDir: tmpDir, cleanupDir: tmpDir, manifest, glbBuf, builderText, builderName };
 }
 
-async function uploadWithBackoff(endpoint, payload, maxAttempts = 4) {
+async function uploadWithBackoff(endpoint, payload, maxAttempts = 8) {
+  const retryableStatuses = new Set([408, 429, 502, 503, 504, 507]);
   let lastRes = null;
   let lastErr = null;
+  const sid = String(payload.shardId || "").toUpperCase();
+
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     try {
       const res = await httpRequestJson(`${endpoint}/submit`, "POST", payload, 60000);
@@ -721,17 +731,42 @@ async function uploadWithBackoff(endpoint, payload, maxAttempts = 4) {
         return { ok: true, status: res.status, json: res.json, attempts: attempt };
       }
       lastRes = res;
-      // Do not retry permanent validation/client errors (except 429 rate-limit & 408 timeout)
-      if (res.status >= 400 && res.status < 500 && res.status !== 429 && res.status !== 408) {
+      // Do not retry permanent validation/client errors (only retry 408/429/502/503/504/507)
+      if (res.status >= 400 && !retryableStatuses.has(res.status)) {
         return { ok: false, status: res.status, json: res.json, attempts: attempt };
       }
     } catch (err) {
       lastErr = err;
     }
+
     if (attempt < maxAttempts) {
-      const delayMs = Math.round(1500 * Math.pow(2, attempt - 1));
-      console.warn(`  [RETRY ${attempt}/${maxAttempts - 1}] Transient error (${lastErr ? lastErr.message : `HTTP ${lastRes?.status}`}), waiting ${(delayMs / 1000).toFixed(1)}s...`);
+      const baseMs = Math.min(30000, Math.round(1500 * Math.pow(1.8, attempt - 1)));
+      const jitterMs = Math.floor(Math.random() * 650);
+      const delayMs = baseMs + jitterMs;
+      const errLabel = lastErr ? lastErr.message : `HTTP ${lastRes?.status || 0}`;
+      console.warn(
+        `  [${sid}] [RETRY ${attempt}/${maxAttempts - 1}] Transient error (${errLabel}), waiting ${(delayMs / 1000).toFixed(1)}s & re-checking live queue...`
+      );
       await sleep(delayMs);
+
+      // Re-check live queue before retrying: if shard already landed or quarantine drained, react cleanly!
+      try {
+        const qRes = await httpRequestJson(`${endpoint}/queue`, "GET", null, 15000);
+        if (qRes.status === 200 && qRes.json?.ok) {
+          const completedSet = new Set((qRes.json.completedIds || []).map((id) => String(id).toUpperCase()));
+          const inRevSet = new Set((qRes.json.inReviewIds || []).map((id) => String(id).toUpperCase()));
+          if (completedSet.has(sid) || inRevSet.has(sid)) {
+            return {
+              ok: true,
+              status: 200,
+              json: { ok: true, alreadyLanded: true, quarantineId: "verified_on_queue_recheck", hotIngested: true },
+              attempts: attempt,
+            };
+          }
+        }
+      } catch {
+        // Ignore transient queue probe errors and continue upload retry
+      }
     }
   }
   return {
@@ -750,35 +785,42 @@ async function runVerifyAndSubmit(opts) {
     console.log(
       opts.shard
         ? `[INFO] No local delivery folder or shard/* branch found for ${opts.shard}.`
-        : "[INFO] No new Wave-2/Wave-3 deliveries found in deliveries/ or shard/* branches. Run --plan first to pick shards!"
+        : "[INFO] No new deliveries found in deliveries/ or shard/* branches. Run --plan first to pick shards!"
     );
     return 0;
   }
 
   let inReviewSet = new Set();
   if (!opts.force && !opts.dryRun) {
-    const live = await fetchLiveQueueWithFallback(opts.endpoint, 2);
+    const live = await fetchLiveQueueWithFallback(opts.endpoint, 3);
     inReviewSet = new Set((live.inReviewIds || []).map((id) => String(id).toUpperCase()));
   }
+
+  const concurrency = Math.max(1, Math.min(8, Number(opts.concurrency) || 4));
+  console.log(
+    `[RUN] Processing ${candidates.length} candidate(s) | concurrency=${concurrency} | dryRun=${opts.dryRun} | endpoint=${opts.endpoint}`
+  );
 
   const seenHashes = new Set();
   let accepted = 0;
   let skipped = 0;
   let failed = 0;
+  let cursor = 0;
 
-  for (const cand of candidates) {
-    console.log(`\n[CHECK] ${cand.source} (shard=${cand.shardId})`);
+  async function processCandidate(cand) {
+    const tag = cand.shardId || cand.source;
+    console.log(`\n[CHECK] [${tag}] ${cand.source}`);
     if (cand.parseError) {
-      console.error(`  [FAIL] ${cand.parseError}`);
-      console.error("  [AUTO-FIX HINT] Fix JSON syntax errors in manifest.json and re-run.");
+      console.error(`  [${tag}] [FAIL] ${cand.parseError}`);
+      console.error(`  [${tag}] [AUTO-FIX HINT] Fix JSON syntax errors in manifest.json and re-run.`);
       failed++;
-      continue;
+      return;
     }
 
     if (!opts.force && !opts.dryRun && inReviewSet.has(cand.shardId)) {
-      console.log(`  [SKIP] ${cand.shardId} is already inReview on the live drop-box (pass --force to re-submit).`);
+      console.log(`  [${tag}] [SKIP] Already inReview on live drop-box (pass --force to re-submit).`);
       skipped++;
-      continue;
+      return;
     }
 
     const mat = materializeCandidate(cand);
@@ -817,7 +859,7 @@ async function runVerifyAndSubmit(opts) {
       scanBuilderPrimitives(mat.builderText, mat.builderName, issues);
 
       if (issues.length > 0) {
-        console.error(`  [FAIL] ${cand.shardId} blocked locally before upload (${issues.length} issue(s)):`);
+        console.error(`  [${tag}] [FAIL] Blocked locally before upload (${issues.length} issue(s)):`);
         const printedHints = new Set();
         for (const it of issues.slice(0, 12)) {
           console.error(`    - ${it.msg}`);
@@ -827,15 +869,15 @@ async function runVerifyAndSubmit(opts) {
           }
         }
         failed++;
-        continue;
+        return;
       }
 
       const glbSha = sha256Hex(mat.glbBuf);
       const dedupKey = `${cand.shardId}:${glbSha}`;
       if (seenHashes.has(dedupKey)) {
-        console.log(`  [SKIP] Duplicate identical ${cand.shardId} (${glbSha.slice(0, 12)}) already processed in this run.`);
+        console.log(`  [${tag}] [SKIP] Duplicate identical ${cand.shardId} (${glbSha.slice(0, 12)}) already processed.`);
         skipped++;
-        continue;
+        return;
       }
       seenHashes.add(dedupKey);
 
@@ -857,35 +899,35 @@ async function runVerifyAndSubmit(opts) {
       const payloadBytes = Buffer.byteLength(JSON.stringify(payload), "utf8");
       if (payloadBytes > MAX_JSON_BODY_BYTES) {
         console.error(
-          `  [FAIL] ${cand.shardId} serialized JSON payload is ${(payloadBytes / (1024 * 1024)).toFixed(2)} MB (max 9.50 MB).`
+          `  [${tag}] [FAIL] Serialized JSON payload is ${(payloadBytes / (1024 * 1024)).toFixed(2)} MB (max 9.50 MB).`
         );
         console.error(
-          "  [AUTO-FIX HINT] Keep the .glb under 6144 KB (reduce cylinder/sphere segments slightly) so base64 JSON stays strictly under 9.5 MB."
+          `  [${tag}] [AUTO-FIX HINT] Keep the .glb under 6144 KB so base64 JSON stays strictly under 9.5 MB.`
         );
         failed++;
-        continue;
+        return;
       }
 
       const st = val.stats;
       console.log(
-        `  [PASS] Local pre-flight clean | ${st.triangles} tris | ${st.nodes} nodes | ${st.kb} KB | payload ${(payloadBytes / (1024 * 1024)).toFixed(2)} MB | PoW=${pow.nonce}`
+        `  [${tag}] [PASS] Pre-flight clean | ${st.triangles} tris | ${st.nodes} nodes | ${st.kb} KB | payload ${(payloadBytes / (1024 * 1024)).toFixed(2)} MB | PoW=${pow.nonce}`
       );
 
       if (opts.dryRun) {
-        console.log(`  [DRY-RUN] Ready to submit ${cand.shardId} to ${opts.endpoint}/submit`);
+        console.log(`  [${tag}] [DRY-RUN] Ready to submit to ${opts.endpoint}/submit`);
         accepted++;
-        continue;
+        return;
       }
 
-      console.log(`  [UPLOAD] POST ${opts.endpoint}/submit ...`);
-      const up = await uploadWithBackoff(opts.endpoint, payload, 4);
+      console.log(`  [${tag}] [UPLOAD] POST ${opts.endpoint}/submit ...`);
+      const up = await uploadWithBackoff(opts.endpoint, payload, 8);
       if (up.ok) {
         console.log(
-          `  [OK] ${cand.shardId} accepted! quarantine=${up.json.quarantineId || "ok"} hotIngested=${up.json.hotIngested} (attempts=${up.attempts})`
+          `  [${tag}] [OK] Accepted! quarantine=${up.json.quarantineId || "ok"} hotIngested=${up.json.hotIngested} (attempts=${up.attempts})`
         );
         accepted++;
       } else {
-        console.error(`  [FAIL] ${cand.shardId} HTTP ${up.status}: ${JSON.stringify(up.json)}`);
+        console.error(`  [${tag}] [FAIL] HTTP ${up.status}: ${JSON.stringify(up.json)}`);
         if (Array.isArray(up.json?.details)) {
           for (const d of up.json.details) {
             console.error(`    - server: ${d}`);
@@ -905,7 +947,20 @@ async function runVerifyAndSubmit(opts) {
     }
   }
 
-  console.log(`\n[SUMMARY] accepted=${accepted} skipped=${skipped} failed=${failed}`);
+  const workerCount = Math.min(concurrency, candidates.length);
+  const workers = [];
+  for (let w = 0; w < workerCount; w++) {
+    workers.push((async () => {
+      while (cursor < candidates.length) {
+        const myIdx = cursor++;
+        if (myIdx >= candidates.length) break;
+        await processCandidate(candidates[myIdx]);
+      }
+    })());
+  }
+  await Promise.all(workers);
+
+  console.log(`\n[SUMMARY] accepted=${accepted} skipped=${skipped} failed=${failed} (concurrency=${workerCount})`);
   return failed === 0 ? 0 : 1;
 }
 

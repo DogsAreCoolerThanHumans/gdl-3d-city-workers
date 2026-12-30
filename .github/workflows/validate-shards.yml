@@ -36,17 +36,20 @@ jobs:
       - name: Validate glTF 2.0 shards and manifests
         run: node scripts/validate_shard.mjs --all
 
-      - name: Verify 3,000-shard queue & SHARD_ID_RE invariants
+      - name: Verify 12,000-shard queue, 200 engine bounties & SHARD_ID_RE invariants
         run: |
           node --input-type=module -e '
             import fs from "node:fs";
             import { SHARD_ID_RE } from "./scripts/validate_shard.mjs";
             const q = JSON.parse(fs.readFileSync("WORK_QUEUE.json", "utf8"));
-            if (q.shards.length !== 3000) throw new Error("Expected 3000 shards, got " + q.shards.length);
-            for (const sample of ["L01","V01","C188","P54","I66","A26","B0001","B0900","V422","W001","N001","D001","T001","M001"]) {
+            if (q.shards.length !== 12000) throw new Error("Expected 12000 shards, got " + q.shards.length);
+            for (const sample of ["L01","V01","C188","P54","I66","A26","B0001","B6500","V974","P1400","W450","N900","D500","I450","C260","L240","T160","M140"]) {
               if (!SHARD_ID_RE.test(sample)) throw new Error("SHARD_ID_RE failed on " + sample);
             }
-            console.log("Queue & SHARD_ID_RE smoke check PASS: total=" + q.shards.length);
+            const eb = JSON.parse(fs.readFileSync("ENGINE_BOUNTIES.json", "utf8"));
+            if (!Array.isArray(eb.bounties) || eb.bounties.length !== 200) throw new Error("Expected 200 engine bounties, got " + (eb.bounties?.length ?? 0));
+            if (eb.dropboxAllowed !== false) throw new Error("ENGINE_BOUNTIES.json must keep dropboxAllowed=false");
+            console.log("Queue, Bounties & SHARD_ID_RE smoke check PASS: shards=" + q.shards.length + " bounties=" + eb.bounties.length);
           '
 
       - name: Run Zero-Private-Data & security audit

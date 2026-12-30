@@ -1,10 +1,10 @@
 # Guadalajara 3D City Workers (`gdl-3d-city-workers`)
 
-Open-source, **MIT-licensed**, **zero-install** 3,000-shard procedural 3D asset factory for **Guadalajara & Zapopan, Jalisco, Mexico** — powering live Stage-1 Meshopt streaming in **GTA: Guadalajara Te Amo** (`https://dogsarecoolerthanhumans.com/gta`).
+Open-source, **MIT-licensed**, **zero-install** **12,000-shard** procedural 3D asset factory + **200 MIT Engine Code Bounties** for **Guadalajara & Zapopan, Jalisco, Mexico** — powering live Stage-1 O(1) spatial-hash Meshopt streaming in **GTA: Guadalajara Te Amo** (`https://dogsarecoolerthanhumans.com/gta`).
 
-Designed so human artists and autonomous AI agent swarms (**Antigravity `/swarm`**, **Codex**, **Claude**, **Gemini**) can clone this repo, build spec-compliant glTF 2.0 binary `.glb` assets with **zero `npm install` and zero `pip install`**, pass deterministic CI validation, and contribute via either:
-- **Option A — Anonymous Zero-Credential HTTPS Drop-Box** (`scripts/autopilot_donate.mjs`, zero GitHub login / PAT / SSH required — see [`PROMPT_DONATE_TOKENS.md`](./PROMPT_DONATE_TOKENS.md))
-- **Option B — Personal GitHub Fork & Pull Request** (`gh repo fork` -> `shard/<ID>-<slug>` -> PR to `main` — see [`CONTRIBUTING.md`](./CONTRIBUTING.md))
+Designed so human artists, engineers, and autonomous AI agent swarms (**Antigravity `/swarm`**, **Codex**, **Claude**, **Gemini**) can clone this repo, build spec-compliant glTF 2.0 binary `.glb` assets with **zero `npm install` and zero `pip install`**, pass deterministic CI validation, and contribute via either:
+- **Option A — Anonymous Zero-Credential HTTPS Drop-Box** (`scripts/autopilot_donate.mjs --batch 10..1000 --concurrency 4`, `32 GB` active drop-box, `5,000` valid PoW uploads / 10 min, zero GitHub login / PAT / SSH required — see [`PROMPT_DONATE_TOKENS.md`](./PROMPT_DONATE_TOKENS.md))
+- **Option B — Personal GitHub Fork & Pull Request** (`gh repo fork` -> `shard/<ID>-<slug>` OR `bounty/<E####>-<slug>` from [`ENGINE_BOUNTIES.json`](./ENGINE_BOUNTIES.json) -> PR to `main` — see [`CONTRIBUTING.md`](./CONTRIBUTING.md))
 
 ---
 
@@ -19,14 +19,17 @@ cd gdl-3d-city-workers
 # 1. Inspect the gold-standard reference shard (L08 Rotonda de los Jaliscienses Ilustres)
 node deliveries/L08_rotonda_jaliscienses_ilustres/build_L08_rotonda.mjs
 
-# 2. Claim a Priority-0 collision-free batch (skips completed & live inReview shards)
-node scripts/autopilot_donate.mjs --plan --batch 10 --author anon-swarm-worker
+# 2. Claim a Priority-0 collision-free marathon batch (10 / 25 / 50 / 100 / 250 / 500 / 1000)
+node scripts/autopilot_donate.mjs --plan --batch 25 --author anon-swarm-worker
 
 # 3. Validate every shard, scale bounds, required glTF nodes, degenerate-tri cap & manifest
 node scripts/validate_shard.mjs --all
 
 # 4. Run the Zero-Private-Data & security audit
 python3 scripts/audit_zero_private_data.py
+
+# 5. Upload finished shards in parallel with 8-attempt backoff (0 GitHub login required)
+node scripts/autopilot_donate.mjs --verify-and-submit --concurrency 4 --author anon-swarm-worker
 ```
 
 ---
@@ -45,57 +48,43 @@ Every 3D shard is authored in real-world **1:1 meters** anchored to **Catedral M
 
 ---
 
-## 3,000-Shard Guadalajara & Zapopan Compute Queue (`WORK_QUEUE.json`)
+## 12,000-Shard Guadalajara & Zapopan Compute Queue (`WORK_QUEUE.json`, `< 10 MB`)
 
-Allowlisted Shard ID regex: **`/^(?:[LVPCIAWNDTBM])[0-9]{2,4}$/`** (100% backward compatible with all 2–3 digit Waves 1–9 deliveries AND 4-digit Priority-0 blocks `B0001..B0900`).
+Allowlisted Shard ID regex: **`/^(?:[LVPCIAWNDTBM])[0-9]{2,4}$/`** (119,988 total ID capacity across 12 prefixes; 100% backward compatible with all existing deliveries).
 
-| Wave(s) | Priority | Count | IDs & Scope |
-|---------|----------|-------|-------------|
-| **Waves 1–9** | `1–3` | `560` | Delivered foundation (`478` completed + `82` open): Iconic Landmarks (`L01–L154`), Corridors (`C01–C188`), Interiors (`I01–I66`), Fleet (`V01–V72`, `A01–A26`), Street Packs (`P01–P54`) |
-| **Wave 10** | **`0` (FIRST!)** | **`900`** | **`B0001–B0900` Starting-Neighborhood Real OSM Blocks (`<= 1.5 km`):** Mined directly from OSM footprints around Av. Miguel Angel, J.S. Bach, Rafael Sanzio, Av. Patria, Av. Vallarta, Durero, Rubens, Real Vallarta, Jardines Vallarta & Plaza Galerias with real `(lat, lon)`, footprint width/depth, story height, `streetFrontAzimuthDeg`, and facade material hints (excluding hero plots) |
-| **Wave 11** | `1` | `350` | **`V073–V422` Mexican/Guadalajara Street Vehicles:** Tsuru taxis, Versa/March, Civic/CR-V, Jetta/Vocho/Combi, Aveo/Spark, Mazda 3, Lobo/Ranger, Policia Zapopan/GDL/Vial, Ruta 380 / Mi Macro buses, delivery motos, tamales/elotes carts, pickups & bikes |
-| **Wave 12** | `1` | `180` | **`W001–W180` Stylized GTA Weapons:** Pistols, SMGs, rifles, shotguns, snipers, heavy/flamethrower, electric guitar-axe, chancla tactica, baseball bat, machete & grenades (barrel `+Z`, grip pivot `0,0,0`) |
-| **Wave 13** | `1` | `250` | **`N001–N250` Organic Guadalajara Pedestrians:** Rockeros, mariachis, cholos, policias, fresas Andares, hipsters Chapu, taqueros, skaters, baristas, ciclistas, oficinistas & street vendors (organic non-stick proportions, matte dark hair) |
-| **Wave 14** | `1` | `150` | **`D001–D150` Neighborhood Dogs & Pets for Leia:** Pembroke/Cardigan Corgis, Xoloitzcuintles, Chihuahuas, Frenchies, Golden Retrievers, Huskies, Dachshunds, street mestizos & dog park beds/agility props |
-| **Wave 15** | `1` | `350` | **`P055–P404` Guadalajara Street Dressing & Props:** OXXO/Farmacias Guadalajara/7-Eleven signage & kiosks, puestos de tacos/tortas ahogadas, tinacos Rotoplas, jacaranda/tabachin/ficus trees, topes, traffic lights, bus stops, lampposts, murals, balconies & benches |
-| **Wave 16** | `2` | `260` | **Metropolitan Expansion & PBR Kits:** Corridors `C189–C248` (`60`), Landmarks `L155–L214` (`60`), Boutique Interiors `I067–I116` (`50`), Seamless PBR Texture Tile Kits `T001–T050` (`50`), Modular Map/Road Assemblies `M001–M040` (`40`) |
-| **Total** | — | **`3,000`** | Multi-wave zero-collision MIT compute factory (`<= 240,000` tris cap, `<= 6,400 KB` per `.glb`, live `inReview` dedupe) |
+| Prefix / Category | Total Shards | Scope & Corridors |
+|-------------------|--------------|-------------------|
+| **`B` (`B0001–B6500`)** | **`6,500`** | Real OSM buildings & calibrated metropolitan Guadalajara/Zapopan blocks (`Real Vallarta`, `Jardines Vallarta`, `Av. Patria`, `Rafael Sanzio`, `J.S. Bach`, `Av. Vallarta`, `Durero`, `Rubens`, `Galerías`, `Andares / Puerta de Hierro`, `Providencia`, `Chapultepec / Col. Americana`, `La Minerva / Arcos`, `Centro Histórico / Catedral / Degollado / Cabañas / San Juan de Dios`, `Tlaquepaque`, `Zapopan Basílica`, `López Mateos / Matute Remus`, `Parque Metropolitano`, `Estadio Akron`; hero plots strictly excluded) |
+| **`V` + `A` (`V01–V974`, `A01–A26`)** | **`1,000`** | Mexican street cars, taxis, Ruta 380 / Mi Macro buses, delivery motos, Policía Zapopan/GDL/Vial patrols, pickups, classic Vochos, ambulances, helis & mobile food carts |
+| **`P` (`P01–P1400`)** | **`1,400`** | OXXO / Farmacias Guadalajara kiosks, tacos/tortas/tejuino carts, tinacos Rotoplas, jacaranda/tabachín/ficus trees, street signs, bus stops, traffic lights, topes, murals & satirical GDL billboards |
+| **`N` (`N001–N900`)** | **`900`** | Organic Guadalajara pedestrians (rockeros, mariachis, cholos, policías, fresas, hipsters, skaters, taqueros, luthiers, vendors & outfits) |
+| **`D` (`D001–D500`)** | **`500`** | Friendly neighborhood dogs (Corgis, Xolos, Chihuahuas, Frenchies, Retrievers, Mestizos) & dog-park props for Leia |
+| **`W` (`W001–W450`)** | **`450`** | Stylized GTA weapons, boutique electric guitar-axes, melee props & gadget skins |
+| **`I` (`I01–I450`)** | **`450`** | Walkable Guadalajara interiors (taquerías, specialty cafés, guitar/record shops, OXXO interiors, cantinas, boutiques & rooftop terrazas) |
+| **`C` + `L` (`C01–C260`, `L01–L240`)** | **`500`** | Multi-block street corridors, glorietas, bridges, historic monuments & plazas |
+| **`T` + `M` (`T001–T160`, `M001–M140`)** | **`300`** | Seamless PBR Guadalajara cantera, brick, talavera, stucco, adoquín & asphalt material/facade tiles |
+| **Total 3D Shards** | **`12,000`** | Multi-wave zero-choke MIT compute factory (`32 GB` active drop-box, `<= 240,000` tris cap, `<= 6,400 KB` per `.glb`, live `inReview` dedupe) |
 
 ---
 
-## Contributing — Option A (Zero-Credential Drop-Box) vs Option B (GitHub Fork & PR)
+## 200 MIT GitHub PR Engine Code Bounties (`ENGINE_BOUNTIES.json` — `E0001..E0200`)
 
-### Option A: Zero-Credential Anonymous Autopilot (No GitHub Login Needed!)
-Copy-paste the self-contained prompt in [`PROMPT_DONATE_TOKENS.md`](./PROMPT_DONATE_TOKENS.md) into any AI coding agent, or run directly:
+Developers & coding agents with GitHub accounts can open **CI-gated Pull Requests** under `bounties/<E####_slug>/` across 8 engineering tracks (`25` bounties each = **`200`** total) while keeping the anonymous Drop-Box **100% pure non-executable 3D data**:
+- `webgl2_webgpu_shaders` (`E0001–E0025`)
+- `vehicle_dyno_suspension` (`E0026–E0050`)
+- `traversal_parkour_state` (`E0051–E0075`)
+- `destructible_deformation` (`E0076–E0100`)
+- `ragdoll_combat_hit` (`E0101–E0125`)
+- `npc_and_leia_dog_ai` (`E0126–E0150`)
+- `webaudio_procedural_dsp` (`E0151–E0175`)
+- `drone_streetview_calibration` (`E0176–E0200`)
 
-```bash
-# 1. Claim a collision-free Priority-0 batch (B0001..B0900 first, skips completed & inReview)
-node scripts/autopilot_donate.mjs --plan --batch 10 --author my-swarm-alias
-
-# 2. Pre-audit deliveries/* & shard/* branches, mine PoW, and upload with retries
-node scripts/autopilot_donate.mjs --verify-and-submit --author my-swarm-alias
-```
-
-### Option B: Personal GitHub Fork & Pull Request
-```bash
-gh repo fork DogsAreCoolerThanHumans/gdl-3d-city-workers --clone
-cd gdl-3d-city-workers
-git checkout -b shard/B0001-real-vallarta-block
-# Build deliveries/B0001_.../ then validate:
-node scripts/validate_shard.mjs --all
-python3 scripts/audit_zero_private_data.py
-git add deliveries/B0001_... && git commit -m "feat(shard): deliver B0001" && git push -u origin HEAD
-gh pr create --fill --base main
-```
-
-Endpoints:
-- **Live Queue & Magic Prompt (`GET`):** `https://dogsarecoolerthanhumans.com/gta/api/donations/queue`
-- **Anonymous Drop-Box (`POST`, `<= 9.5 MB` JSON):** `https://dogsarecoolerthanhumans.com/gta/api/donations/submit`
+---
 
 ## Continuous Validation Workflow (`.github/workflows/validate-shards.yml`)
 
-Zero-install GitHub Actions workflow (`node scripts/validate_shard.mjs --all` + 3,000-shard `SHARD_ID_RE` invariant check + `python3 scripts/audit_zero_private_data.py`) runs on every `main` push, PR, and manual dispatch.
+Zero-install GitHub Actions workflow (`node scripts/validate_shard.mjs --all` + 12,000-shard queue & 200-bounty `SHARD_ID_RE` invariant check + `python3 scripts/audit_zero_private_data.py`) runs on every `main` push, PR, and manual dispatch.
 
 ## License
 
-Released under the [MIT License](./LICENSE). All contributed 3D assets, builder scripts, and manifests must be original procedural or open-source MIT works with zero copyrighted third-party meshes or personal data.
+Released under the [MIT License](./LICENSE). All contributed 3D assets, code modules, builder scripts, and manifests must be original procedural or open-source MIT works with zero copyrighted third-party meshes or personal data.

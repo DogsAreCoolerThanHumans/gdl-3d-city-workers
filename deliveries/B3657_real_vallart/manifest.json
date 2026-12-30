@@ -1,0 +1,36 @@
+{
+  "id": "B3657",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #3657",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3657_real_vallart.glb",
+  "builderScript": "build_B3657.mjs",
+  "lat": 20.67256,
+  "lon": -103.431489,
+  "catedralOffsetM": [
+    -8731.9,
+    0,
+    460.6
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 7.6,
+    "depthZ": 14.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8908,
+  "vertices": 15824,
+  "kb": 630.8
+}

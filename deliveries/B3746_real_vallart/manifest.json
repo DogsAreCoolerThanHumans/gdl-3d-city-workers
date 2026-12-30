@@ -1,0 +1,36 @@
+{
+  "id": "B3746",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #3746",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3746_real_vallart.glb",
+  "builderScript": "build_B3746.mjs",
+  "lat": 20.668829,
+  "lon": -103.421624,
+  "catedralOffsetM": [
+    -7706.3,
+    0,
+    873.7
+  ],
+  "yawDeg": 83.7,
+  "streetFrontAzimuthDeg": 83.7,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9269,
+  "vertices": 15806,
+  "kb": 633.18
+}

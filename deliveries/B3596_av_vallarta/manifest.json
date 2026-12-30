@@ -1,0 +1,36 @@
+{
+  "id": "B3596",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #3596",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3596_av_vallarta.glb",
+  "builderScript": "build_B3596.mjs",
+  "lat": 20.678927,
+  "lon": -103.427857,
+  "catedralOffsetM": [
+    -8354.3,
+    0,
+    -244.3
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 9.1,
+    "depthZ": 12.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9876,
+  "vertices": 15604,
+  "kb": 627.03
+}

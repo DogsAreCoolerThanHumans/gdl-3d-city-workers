@@ -1,0 +1,36 @@
+{
+  "id": "B3974",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #3974",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3974_real_vallart.glb",
+  "builderScript": "build_B3974.mjs",
+  "lat": 20.67019,
+  "lon": -103.430759,
+  "catedralOffsetM": [
+    -8656,
+    0,
+    723
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 6.7,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9775,
+  "vertices": 16592,
+  "kb": 664.57
+}

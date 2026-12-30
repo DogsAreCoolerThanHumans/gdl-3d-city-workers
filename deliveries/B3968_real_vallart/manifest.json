@@ -1,0 +1,36 @@
+{
+  "id": "B3968",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #3968",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3968_real_vallart.glb",
+  "builderScript": "build_B3968.mjs",
+  "lat": 20.667873,
+  "lon": -103.42761,
+  "catedralOffsetM": [
+    -8328.6,
+    0,
+    979.5
+  ],
+  "yawDeg": 168.1,
+  "streetFrontAzimuthDeg": 168.1,
+  "dimensionsM": {
+    "widthX": 19.4,
+    "heightY": 7.6,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10248,
+  "vertices": 16468,
+  "kb": 658.75
+}

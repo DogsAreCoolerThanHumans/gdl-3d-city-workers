@@ -1,0 +1,36 @@
+{
+  "id": "B3541",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #3541",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3541_real_vallart.glb",
+  "builderScript": "build_B3541.mjs",
+  "lat": 20.672201,
+  "lon": -103.419408,
+  "catedralOffsetM": [
+    -7475.9,
+    0,
+    500.3
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 21,
+    "heightY": 7.6,
+    "depthZ": 9.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9266,
+  "vertices": 15988,
+  "kb": 642.13
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3535",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Praderas #3535",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3535_av_vallarta.glb",
+  "builderScript": "build_B3535.mjs",
+  "lat": 20.678109,
+  "lon": -103.421523,
+  "catedralOffsetM": [
+    -7695.8,
+    0,
+    -153.8
+  ],
+  "yawDeg": 102.1,
+  "streetFrontAzimuthDeg": 102.1,
+  "dimensionsM": {
+    "widthX": 15.4,
+    "heightY": 8.3,
+    "depthZ": 13
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8848,
+  "vertices": 13920,
+  "kb": 566.27
+}

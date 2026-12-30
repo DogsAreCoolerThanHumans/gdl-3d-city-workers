@@ -1,0 +1,36 @@
+{
+  "id": "B3743",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #3743",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3743_av_vallarta.glb",
+  "builderScript": "build_B3743.mjs",
+  "lat": 20.679537,
+  "lon": -103.425554,
+  "catedralOffsetM": [
+    -8114.9,
+    0,
+    -311.9
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 7.2,
+    "heightY": 7.6,
+    "depthZ": 6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7850,
+  "vertices": 10517,
+  "kb": 438.06
+}

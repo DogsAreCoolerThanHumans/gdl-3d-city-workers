@@ -1,0 +1,36 @@
+{
+  "id": "B3951",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #3951",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3951_real_vallart.glb",
+  "builderScript": "build_B3951.mjs",
+  "lat": 20.667797,
+  "lon": -103.42339,
+  "catedralOffsetM": [
+    -7889.9,
+    0,
+    987.9
+  ],
+  "yawDeg": 1.8,
+  "streetFrontAzimuthDeg": 1.8,
+  "dimensionsM": {
+    "widthX": 5.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8066,
+  "vertices": 15830,
+  "kb": 622.63
+}

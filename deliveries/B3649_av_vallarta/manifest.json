@@ -1,0 +1,36 @@
+{
+  "id": "B3649",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Montañas #3649",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3649_av_vallarta.glb",
+  "builderScript": "build_B3649.mjs",
+  "lat": 20.676593,
+  "lon": -103.419986,
+  "catedralOffsetM": [
+    -7536,
+    0,
+    14.1
+  ],
+  "yawDeg": 51,
+  "streetFrontAzimuthDeg": 51,
+  "dimensionsM": {
+    "widthX": 5.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8116,
+  "vertices": 11534,
+  "kb": 476.26
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3537",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #3537",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3537_av_vallarta.glb",
+  "builderScript": "build_B3537.mjs",
+  "lat": 20.679202,
+  "lon": -103.426822,
+  "catedralOffsetM": [
+    -8246.7,
+    0,
+    -274.8
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 6.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8224,
+  "vertices": 15332,
+  "kb": 610.32
+}

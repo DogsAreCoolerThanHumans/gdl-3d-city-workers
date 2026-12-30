@@ -1,0 +1,36 @@
+{
+  "id": "B3857",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Colinas #3857",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3857_real_vallart.glb",
+  "builderScript": "build_B3857.mjs",
+  "lat": 20.674728,
+  "lon": -103.419052,
+  "catedralOffsetM": [
+    -7438.9,
+    0,
+    220.5
+  ],
+  "yawDeg": 51.7,
+  "streetFrontAzimuthDeg": 51.7,
+  "dimensionsM": {
+    "widthX": 10.3,
+    "heightY": 7.6,
+    "depthZ": 8.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8754,
+  "vertices": 15185,
+  "kb": 609.83
+}

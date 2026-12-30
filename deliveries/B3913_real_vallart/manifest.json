@@ -1,0 +1,36 @@
+{
+  "id": "B3913",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #3913",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3913_real_vallart.glb",
+  "builderScript": "build_B3913.mjs",
+  "lat": 20.670271,
+  "lon": -103.430737,
+  "catedralOffsetM": [
+    -8653.7,
+    0,
+    714
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8780,
+  "vertices": 13050,
+  "kb": 537.56
+}

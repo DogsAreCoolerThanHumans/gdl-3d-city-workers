@@ -1,0 +1,36 @@
+{
+  "id": "B3934",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #3934",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3934_rafael_sanzi.glb",
+  "builderScript": "build_B3934.mjs",
+  "lat": 20.674004,
+  "lon": -103.431817,
+  "catedralOffsetM": [
+    -8766,
+    0,
+    300.7
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 13.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8812,
+  "vertices": 14498,
+  "kb": 580.26
+}

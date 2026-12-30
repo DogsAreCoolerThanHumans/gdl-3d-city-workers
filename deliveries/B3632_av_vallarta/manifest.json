@@ -1,0 +1,36 @@
+{
+  "id": "B3632",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Velázquez #3632",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3632_av_vallarta.glb",
+  "builderScript": "build_B3632.mjs",
+  "lat": 20.679432,
+  "lon": -103.425857,
+  "catedralOffsetM": [
+    -8146.4,
+    0,
+    -300.3
+  ],
+  "yawDeg": 9.4,
+  "streetFrontAzimuthDeg": 9.4,
+  "dimensionsM": {
+    "widthX": 17.9,
+    "heightY": 8.2,
+    "depthZ": 17.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10392,
+  "vertices": 16436,
+  "kb": 659.29
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3750",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Wolfgang Amadeus Mozart #3750",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3750_rafael_sanzi.glb",
+  "builderScript": "build_B3750.mjs",
+  "lat": 20.67329,
+  "lon": -103.43166,
+  "catedralOffsetM": [
+    -8749.7,
+    0,
+    379.8
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 6.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8272,
+  "vertices": 16390,
+  "kb": 644.36
+}

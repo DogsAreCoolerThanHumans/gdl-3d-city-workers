@@ -1,0 +1,36 @@
+{
+  "id": "B3677",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #3677",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3677_real_vallart.glb",
+  "builderScript": "build_B3677.mjs",
+  "lat": 20.670269,
+  "lon": -103.420212,
+  "catedralOffsetM": [
+    -7559.5,
+    0,
+    714.2
+  ],
+  "yawDeg": 90.6,
+  "streetFrontAzimuthDeg": 90.6,
+  "dimensionsM": {
+    "widthX": 30.4,
+    "heightY": 7.6,
+    "depthZ": 18.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10876,
+  "vertices": 19374,
+  "kb": 771.18
+}

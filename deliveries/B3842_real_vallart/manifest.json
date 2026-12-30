@@ -1,0 +1,36 @@
+{
+  "id": "B3842",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #3842",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3842_real_vallart.glb",
+  "builderScript": "build_B3842.mjs",
+  "lat": 20.671308,
+  "lon": -103.431252,
+  "catedralOffsetM": [
+    -8707.3,
+    0,
+    599.2
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 30.2,
+    "heightY": 7.6,
+    "depthZ": 40.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11808,
+  "vertices": 21523,
+  "kb": 849.84
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3873",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #3873",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3873_real_vallart.glb",
+  "builderScript": "build_B3873.mjs",
+  "lat": 20.670284,
+  "lon": -103.419989,
+  "catedralOffsetM": [
+    -7536.3,
+    0,
+    712.6
+  ],
+  "yawDeg": 90.6,
+  "streetFrontAzimuthDeg": 90.6,
+  "dimensionsM": {
+    "widthX": 11.1,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8404,
+  "vertices": 15624,
+  "kb": 620.05
+}

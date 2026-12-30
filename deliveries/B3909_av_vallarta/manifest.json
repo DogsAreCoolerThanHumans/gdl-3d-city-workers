@@ -1,0 +1,36 @@
+{
+  "id": "B3909",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cimas #3909",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3909_av_vallarta.glb",
+  "builderScript": "build_B3909.mjs",
+  "lat": 20.676663,
+  "lon": -103.419775,
+  "catedralOffsetM": [
+    -7514.1,
+    0,
+    6.3
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 7.5,
+    "heightY": 7.6,
+    "depthZ": 5.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8296,
+  "vertices": 15476,
+  "kb": 615.01
+}

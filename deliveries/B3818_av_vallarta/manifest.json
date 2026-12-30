@@ -1,0 +1,36 @@
+{
+  "id": "B3818",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cumbres #3818",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3818_av_vallarta.glb",
+  "builderScript": "build_B3818.mjs",
+  "lat": 20.676223,
+  "lon": -103.419617,
+  "catedralOffsetM": [
+    -7497.6,
+    0,
+    55
+  ],
+  "yawDeg": 141.3,
+  "streetFrontAzimuthDeg": 141.3,
+  "dimensionsM": {
+    "widthX": 5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9675,
+  "vertices": 16648,
+  "kb": 665.13
+}

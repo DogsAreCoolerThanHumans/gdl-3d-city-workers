@@ -1,0 +1,36 @@
+{
+  "id": "B3856",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #3856",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3856_real_vallart.glb",
+  "builderScript": "build_B3856.mjs",
+  "lat": 20.673482,
+  "lon": -103.418944,
+  "catedralOffsetM": [
+    -7427.7,
+    0,
+    358.5
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 19,
+    "heightY": 7.6,
+    "depthZ": 6.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9346,
+  "vertices": 13538,
+  "kb": 551.37
+}

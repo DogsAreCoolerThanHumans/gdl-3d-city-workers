@@ -1,0 +1,36 @@
+{
+  "id": "B4004",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #4004",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4004_real_vallart.glb",
+  "builderScript": "build_B4004.mjs",
+  "lat": 20.669816,
+  "lon": -103.420194,
+  "catedralOffsetM": [
+    -7557.6,
+    0,
+    764.4
+  ],
+  "yawDeg": 90.6,
+  "streetFrontAzimuthDeg": 90.6,
+  "dimensionsM": {
+    "widthX": 10,
+    "heightY": 7.6,
+    "depthZ": 9.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9424,
+  "vertices": 15912,
+  "kb": 635.21
+}

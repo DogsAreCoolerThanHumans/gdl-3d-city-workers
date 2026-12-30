@@ -1,0 +1,36 @@
+{
+  "id": "B3995",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #3995",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3995_real_vallart.glb",
+  "builderScript": "build_B3995.mjs",
+  "lat": 20.672105,
+  "lon": -103.431696,
+  "catedralOffsetM": [
+    -8753.4,
+    0,
+    510.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 6.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7820,
+  "vertices": 10033,
+  "kb": 420.88
+}

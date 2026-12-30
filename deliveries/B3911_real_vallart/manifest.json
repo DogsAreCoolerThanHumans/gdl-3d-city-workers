@@ -1,0 +1,36 @@
+{
+  "id": "B3911",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #3911",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3911_real_vallart.glb",
+  "builderScript": "build_B3911.mjs",
+  "lat": 20.673793,
+  "lon": -103.418898,
+  "catedralOffsetM": [
+    -7422.9,
+    0,
+    324.1
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 15.9,
+    "heightY": 7.6,
+    "depthZ": 15.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8466,
+  "vertices": 13641,
+  "kb": 551.55
+}

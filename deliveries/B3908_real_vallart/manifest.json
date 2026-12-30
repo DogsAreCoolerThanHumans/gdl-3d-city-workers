@@ -1,0 +1,36 @@
+{
+  "id": "B3908",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #3908",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3908_real_vallart.glb",
+  "builderScript": "build_B3908.mjs",
+  "lat": 20.67198,
+  "lon": -103.431563,
+  "catedralOffsetM": [
+    -8739.6,
+    0,
+    524.8
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 22.1,
+    "heightY": 7.6,
+    "depthZ": 20
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10228,
+  "vertices": 16902,
+  "kb": 674.74
+}

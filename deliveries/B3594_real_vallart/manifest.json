@@ -1,0 +1,36 @@
+{
+  "id": "B3594",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #3594",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3594_real_vallart.glb",
+  "builderScript": "build_B3594.mjs",
+  "lat": 20.674022,
+  "lon": -103.419179,
+  "catedralOffsetM": [
+    -7452.1,
+    0,
+    298.7
+  ],
+  "yawDeg": 90.4,
+  "streetFrontAzimuthDeg": 90.4,
+  "dimensionsM": {
+    "widthX": 12.9,
+    "heightY": 7.6,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8628,
+  "vertices": 16886,
+  "kb": 664.72
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3855",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Johann Sebastián Bach #3855",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3855_rafael_sanzi.glb",
+  "builderScript": "build_B3855.mjs",
+  "lat": 20.674708,
+  "lon": -103.431652,
+  "catedralOffsetM": [
+    -8748.9,
+    0,
+    222.8
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8122,
+  "vertices": 15908,
+  "kb": 624.86
+}

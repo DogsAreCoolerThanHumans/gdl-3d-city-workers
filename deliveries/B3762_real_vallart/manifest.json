@@ -1,0 +1,36 @@
+{
+  "id": "B3762",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #3762",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3762_real_vallart.glb",
+  "builderScript": "build_B3762.mjs",
+  "lat": 20.667824,
+  "lon": -103.423932,
+  "catedralOffsetM": [
+    -7946.3,
+    0,
+    984.9
+  ],
+  "yawDeg": 1.8,
+  "streetFrontAzimuthDeg": 1.8,
+  "dimensionsM": {
+    "widthX": 4.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8236,
+  "vertices": 16318,
+  "kb": 641.59
+}

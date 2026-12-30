@@ -1,0 +1,36 @@
+{
+  "id": "B3952",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #3952",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3952_real_vallart.glb",
+  "builderScript": "build_B3952.mjs",
+  "lat": 20.672236,
+  "lon": -103.431681,
+  "catedralOffsetM": [
+    -8751.9,
+    0,
+    496.4
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 24.7,
+    "heightY": 7.6,
+    "depthZ": 7.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9638,
+  "vertices": 14060,
+  "kb": 571.46
+}

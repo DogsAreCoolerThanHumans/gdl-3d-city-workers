@@ -1,0 +1,36 @@
+{
+  "id": "B3730",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #3730",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3730_real_vallart.glb",
+  "builderScript": "build_B3730.mjs",
+  "lat": 20.667795,
+  "lon": -103.426447,
+  "catedralOffsetM": [
+    -8207.7,
+    0,
+    988.1
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 9.7,
+    "heightY": 7.6,
+    "depthZ": 8.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9110,
+  "vertices": 17984,
+  "kb": 705.36
+}

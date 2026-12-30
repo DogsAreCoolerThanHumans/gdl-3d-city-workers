@@ -1,0 +1,36 @@
+{
+  "id": "B3664",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #3664",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3664_real_vallart.glb",
+  "builderScript": "build_B3664.mjs",
+  "lat": 20.67385,
+  "lon": -103.419112,
+  "catedralOffsetM": [
+    -7445.1,
+    0,
+    317.8
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 28.8,
+    "heightY": 7.6,
+    "depthZ": 26.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10430,
+  "vertices": 15260,
+  "kb": 618.26
+}

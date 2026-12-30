@@ -1,0 +1,36 @@
+{
+  "id": "B3867",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #3867",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3867_av_vallarta.glb",
+  "builderScript": "build_B3867.mjs",
+  "lat": 20.679525,
+  "lon": -103.426607,
+  "catedralOffsetM": [
+    -8224.4,
+    0,
+    -310.6
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 18.8,
+    "heightY": 7.6,
+    "depthZ": 10.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9202,
+  "vertices": 17740,
+  "kb": 699.72
+}

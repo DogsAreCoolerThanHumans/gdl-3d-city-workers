@@ -1,0 +1,36 @@
+{
+  "id": "B3961",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #3961",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3961_rafael_sanzi.glb",
+  "builderScript": "build_B3961.mjs",
+  "lat": 20.675305,
+  "lon": -103.431608,
+  "catedralOffsetM": [
+    -8744.3,
+    0,
+    156.7
+  ],
+  "yawDeg": 102.5,
+  "streetFrontAzimuthDeg": 102.5,
+  "dimensionsM": {
+    "widthX": 17.9,
+    "heightY": 7.6,
+    "depthZ": 8.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8684,
+  "vertices": 15172,
+  "kb": 611.7
+}

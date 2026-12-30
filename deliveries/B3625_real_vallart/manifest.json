@@ -1,0 +1,36 @@
+{
+  "id": "B3625",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #3625",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3625_real_vallart.glb",
+  "builderScript": "build_B3625.mjs",
+  "lat": 20.669074,
+  "lon": -103.429249,
+  "catedralOffsetM": [
+    -8499,
+    0,
+    846.5
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 17.5,
+    "heightY": 21.3,
+    "depthZ": 14.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 14020,
+  "vertices": 23942,
+  "kb": 949.64
+}

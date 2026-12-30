@@ -1,0 +1,36 @@
+{
+  "id": "B3635",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Goya #3635",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3635_av_vallarta.glb",
+  "builderScript": "build_B3635.mjs",
+  "lat": 20.678884,
+  "lon": -103.422668,
+  "catedralOffsetM": [
+    -7814.8,
+    0,
+    -239.6
+  ],
+  "yawDeg": 7.6,
+  "streetFrontAzimuthDeg": 7.6,
+  "dimensionsM": {
+    "widthX": 17.6,
+    "heightY": 11.2,
+    "depthZ": 15
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9716,
+  "vertices": 16469,
+  "kb": 656.63
+}

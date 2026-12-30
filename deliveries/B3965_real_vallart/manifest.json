@@ -1,0 +1,36 @@
+{
+  "id": "B3965",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #3965",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3965_real_vallart.glb",
+  "builderScript": "build_B3965.mjs",
+  "lat": 20.672084,
+  "lon": -103.419042,
+  "catedralOffsetM": [
+    -7437.9,
+    0,
+    513.3
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 6.4,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8474,
+  "vertices": 13427,
+  "kb": 545.6
+}

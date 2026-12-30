@@ -1,0 +1,36 @@
+{
+  "id": "B3659",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #3659",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3659_real_vallart.glb",
+  "builderScript": "build_B3659.mjs",
+  "lat": 20.675255,
+  "lon": -103.419361,
+  "catedralOffsetM": [
+    -7471,
+    0,
+    162.2
+  ],
+  "yawDeg": 141.2,
+  "streetFrontAzimuthDeg": 141.2,
+  "dimensionsM": {
+    "widthX": 20.3,
+    "heightY": 7.6,
+    "depthZ": 5.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8262,
+  "vertices": 12681,
+  "kb": 514.99
+}

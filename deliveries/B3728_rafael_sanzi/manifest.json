@@ -1,0 +1,36 @@
+{
+  "id": "B3728",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Claude Debussy #3728",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3728_rafael_sanzi.glb",
+  "builderScript": "build_B3728.mjs",
+  "lat": 20.674799,
+  "lon": -103.431514,
+  "catedralOffsetM": [
+    -8734.5,
+    0,
+    212.7
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 5.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8756,
+  "vertices": 13026,
+  "kb": 528.19
+}

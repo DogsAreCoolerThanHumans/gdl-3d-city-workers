@@ -1,0 +1,36 @@
+{
+  "id": "B3779",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #3779",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3779_av_vallarta.glb",
+  "builderScript": "build_B3779.mjs",
+  "lat": 20.679515,
+  "lon": -103.426231,
+  "catedralOffsetM": [
+    -8185.3,
+    0,
+    -309.4
+  ],
+  "yawDeg": 11,
+  "streetFrontAzimuthDeg": 11,
+  "dimensionsM": {
+    "widthX": 23.3,
+    "heightY": 7.6,
+    "depthZ": 8.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8480,
+  "vertices": 13697,
+  "kb": 553.63
+}

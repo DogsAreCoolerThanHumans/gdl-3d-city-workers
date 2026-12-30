@@ -1,0 +1,36 @@
+{
+  "id": "B3540",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #3540",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3540_av_vallarta.glb",
+  "builderScript": "build_B3540.mjs",
+  "lat": 20.67937,
+  "lon": -103.425505,
+  "catedralOffsetM": [
+    -8109.8,
+    0,
+    -293.4
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 7,
+    "heightY": 7.6,
+    "depthZ": 6.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9638,
+  "vertices": 12816,
+  "kb": 525.07
+}

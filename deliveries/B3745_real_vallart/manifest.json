@@ -1,0 +1,36 @@
+{
+  "id": "B3745",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #3745",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3745_real_vallart.glb",
+  "builderScript": "build_B3745.mjs",
+  "lat": 20.667687,
+  "lon": -103.42525,
+  "catedralOffsetM": [
+    -8083.3,
+    0,
+    1000.1
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 25.1,
+    "heightY": 7.6,
+    "depthZ": 16.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10782,
+  "vertices": 19254,
+  "kb": 767.47
+}

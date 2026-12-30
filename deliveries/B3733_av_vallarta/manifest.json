@@ -1,0 +1,36 @@
+{
+  "id": "B3733",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cimas #3733",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3733_av_vallarta.glb",
+  "builderScript": "build_B3733.mjs",
+  "lat": 20.677417,
+  "lon": -103.420526,
+  "catedralOffsetM": [
+    -7592.1,
+    0,
+    -77.2
+  ],
+  "yawDeg": 141.9,
+  "streetFrontAzimuthDeg": 141.9,
+  "dimensionsM": {
+    "widthX": 24.1,
+    "heightY": 7.6,
+    "depthZ": 16.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11172,
+  "vertices": 20034,
+  "kb": 797.19
+}

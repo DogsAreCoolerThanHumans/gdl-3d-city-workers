@@ -1,0 +1,36 @@
+{
+  "id": "B3847",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Johann Sebastián Bach #3847",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3847_rafael_sanzi.glb",
+  "builderScript": "build_B3847.mjs",
+  "lat": 20.674015,
+  "lon": -103.431737,
+  "catedralOffsetM": [
+    -8757.7,
+    0,
+    299.5
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 11.9,
+    "heightY": 7.6,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8550,
+  "vertices": 12237,
+  "kb": 507.08
+}

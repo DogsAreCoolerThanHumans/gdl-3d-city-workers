@@ -1,0 +1,36 @@
+{
+  "id": "B3830",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #3830",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3830_real_vallart.glb",
+  "builderScript": "build_B3830.mjs",
+  "lat": 20.667645,
+  "lon": -103.425899,
+  "catedralOffsetM": [
+    -8150.8,
+    0,
+    1004.7
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 18.1,
+    "heightY": 7.6,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10736,
+  "vertices": 17833,
+  "kb": 713.85
+}

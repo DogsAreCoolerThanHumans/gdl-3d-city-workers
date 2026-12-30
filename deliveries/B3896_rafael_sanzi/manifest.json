@@ -1,0 +1,36 @@
+{
+  "id": "B3896",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Claude Debussy #3896",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3896_rafael_sanzi.glb",
+  "builderScript": "build_B3896.mjs",
+  "lat": 20.674886,
+  "lon": -103.43165,
+  "catedralOffsetM": [
+    -8748.7,
+    0,
+    203.1
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 7.8,
+    "heightY": 7.6,
+    "depthZ": 6.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9252,
+  "vertices": 14754,
+  "kb": 594.36
+}

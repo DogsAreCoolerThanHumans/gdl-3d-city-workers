@@ -1,0 +1,36 @@
+{
+  "id": "B3917",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cimas #3917",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3917_av_vallarta.glb",
+  "builderScript": "build_B3917.mjs",
+  "lat": 20.676368,
+  "lon": -103.419595,
+  "catedralOffsetM": [
+    -7495.4,
+    0,
+    39
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 13.5,
+    "heightY": 7.6,
+    "depthZ": 13.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9018,
+  "vertices": 16851,
+  "kb": 670.75
+}

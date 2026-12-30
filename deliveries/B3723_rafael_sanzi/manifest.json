@@ -1,0 +1,36 @@
+{
+  "id": "B3723",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Claude Debussy #3723",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3723_rafael_sanzi.glb",
+  "builderScript": "build_B3723.mjs",
+  "lat": 20.675013,
+  "lon": -103.431463,
+  "catedralOffsetM": [
+    -8729.2,
+    0,
+    189
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8046,
+  "vertices": 15790,
+  "kb": 621.07
+}

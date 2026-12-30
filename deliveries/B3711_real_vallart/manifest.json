@@ -1,0 +1,36 @@
+{
+  "id": "B3711",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #3711",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3711_real_vallart.glb",
+  "builderScript": "build_B3711.mjs",
+  "lat": 20.667762,
+  "lon": -103.424596,
+  "catedralOffsetM": [
+    -8015.3,
+    0,
+    991.8
+  ],
+  "yawDeg": 174.1,
+  "streetFrontAzimuthDeg": 174.1,
+  "dimensionsM": {
+    "widthX": 16.5,
+    "heightY": 11.2,
+    "depthZ": 11.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11722,
+  "vertices": 22780,
+  "kb": 891.68
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3947",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Johann Sebastián Bach #3947",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3947_rafael_sanzi.glb",
+  "builderScript": "build_B3947.mjs",
+  "lat": 20.674212,
+  "lon": -103.431816,
+  "catedralOffsetM": [
+    -8765.9,
+    0,
+    277.7
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 14.6,
+    "heightY": 7.6,
+    "depthZ": 13.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8348,
+  "vertices": 12575,
+  "kb": 511.7
+}

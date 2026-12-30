@@ -1,0 +1,36 @@
+{
+  "id": "B3667",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #3667",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3667_real_vallart.glb",
+  "builderScript": "build_B3667.mjs",
+  "lat": 20.667775,
+  "lon": -103.424765,
+  "catedralOffsetM": [
+    -8032.9,
+    0,
+    990.3
+  ],
+  "yawDeg": 174.1,
+  "streetFrontAzimuthDeg": 174.1,
+  "dimensionsM": {
+    "widthX": 19.8,
+    "heightY": 7.6,
+    "depthZ": 9.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8874,
+  "vertices": 13411,
+  "kb": 548.59
+}

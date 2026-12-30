@@ -1,0 +1,36 @@
+{
+  "id": "B3686",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Velázquez #3686",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3686_av_vallarta.glb",
+  "builderScript": "build_B3686.mjs",
+  "lat": 20.679482,
+  "lon": -103.425695,
+  "catedralOffsetM": [
+    -8129.5,
+    0,
+    -305.8
+  ],
+  "yawDeg": 9.4,
+  "streetFrontAzimuthDeg": 9.4,
+  "dimensionsM": {
+    "widthX": 18.1,
+    "heightY": 7.6,
+    "depthZ": 15.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10220,
+  "vertices": 16801,
+  "kb": 673.64
+}

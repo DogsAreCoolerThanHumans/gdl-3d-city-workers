@@ -1,0 +1,36 @@
+{
+  "id": "B3721",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #3721",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3721_plaza_galeri.glb",
+  "builderScript": "build_B3721.mjs",
+  "lat": 20.677935,
+  "lon": -103.429638,
+  "catedralOffsetM": [
+    -8539.5,
+    0,
+    -134.5
+  ],
+  "yawDeg": 13.3,
+  "streetFrontAzimuthDeg": 13.3,
+  "dimensionsM": {
+    "widthX": 19.4,
+    "heightY": 11.2,
+    "depthZ": 17.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10648,
+  "vertices": 18310,
+  "kb": 732.68
+}

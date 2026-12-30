@@ -1,0 +1,36 @@
+{
+  "id": "B3761",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #3761",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3761_real_vallart.glb",
+  "builderScript": "build_B3761.mjs",
+  "lat": 20.672096,
+  "lon": -103.431468,
+  "catedralOffsetM": [
+    -8729.7,
+    0,
+    511.9
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 17.2,
+    "heightY": 11.2,
+    "depthZ": 13.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11046,
+  "vertices": 19574,
+  "kb": 779.18
+}

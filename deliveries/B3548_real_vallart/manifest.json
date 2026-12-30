@@ -1,0 +1,36 @@
+{
+  "id": "B3548",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #3548",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3548_real_vallart.glb",
+  "builderScript": "build_B3548.mjs",
+  "lat": 20.668314,
+  "lon": -103.427767,
+  "catedralOffsetM": [
+    -8345,
+    0,
+    930.7
+  ],
+  "yawDeg": 168.4,
+  "streetFrontAzimuthDeg": 168.4,
+  "dimensionsM": {
+    "widthX": 15.7,
+    "heightY": 7.6,
+    "depthZ": 15.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9872,
+  "vertices": 15782,
+  "kb": 633.26
+}

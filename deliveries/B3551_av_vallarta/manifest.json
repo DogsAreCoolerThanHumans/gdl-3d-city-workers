@@ -1,0 +1,36 @@
+{
+  "id": "B3551",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cumbres #3551",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3551_av_vallarta.glb",
+  "builderScript": "build_B3551.mjs",
+  "lat": 20.677026,
+  "lon": -103.420398,
+  "catedralOffsetM": [
+    -7578.8,
+    0,
+    -33.9
+  ],
+  "yawDeg": 141.6,
+  "streetFrontAzimuthDeg": 141.6,
+  "dimensionsM": {
+    "widthX": 19.8,
+    "heightY": 7.6,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8298,
+  "vertices": 12927,
+  "kb": 523.81
+}

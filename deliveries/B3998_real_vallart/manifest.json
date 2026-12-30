@@ -1,0 +1,36 @@
+{
+  "id": "B3998",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #3998",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3998_real_vallart.glb",
+  "builderScript": "build_B3998.mjs",
+  "lat": 20.667731,
+  "lon": -103.427253,
+  "catedralOffsetM": [
+    -8291.5,
+    0,
+    995.2
+  ],
+  "yawDeg": 168.1,
+  "streetFrontAzimuthDeg": 168.1,
+  "dimensionsM": {
+    "widthX": 12.8,
+    "heightY": 7.6,
+    "depthZ": 11.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9716,
+  "vertices": 16543,
+  "kb": 661.62
+}

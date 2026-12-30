@@ -1,0 +1,36 @@
+{
+  "id": "B3962",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #3962",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3962_plaza_galeri.glb",
+  "builderScript": "build_B3962.mjs",
+  "lat": 20.67878,
+  "lon": -103.428838,
+  "catedralOffsetM": [
+    -8456.3,
+    0,
+    -228.1
+  ],
+  "yawDeg": 13.1,
+  "streetFrontAzimuthDeg": 13.1,
+  "dimensionsM": {
+    "widthX": 17.1,
+    "heightY": 11.2,
+    "depthZ": 14.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12156,
+  "vertices": 20611,
+  "kb": 818.91
+}

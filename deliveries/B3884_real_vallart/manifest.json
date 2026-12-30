@@ -1,0 +1,36 @@
+{
+  "id": "B3884",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #3884",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3884_real_vallart.glb",
+  "builderScript": "build_B3884.mjs",
+  "lat": 20.671846,
+  "lon": -103.419199,
+  "catedralOffsetM": [
+    -7454.2,
+    0,
+    539.6
+  ],
+  "yawDeg": 89.2,
+  "streetFrontAzimuthDeg": 89.2,
+  "dimensionsM": {
+    "widthX": 24.1,
+    "heightY": 7.6,
+    "depthZ": 19.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10364,
+  "vertices": 17488,
+  "kb": 696.16
+}

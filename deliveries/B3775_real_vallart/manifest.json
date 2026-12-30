@@ -1,0 +1,36 @@
+{
+  "id": "B3775",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #3775",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3775_real_vallart.glb",
+  "builderScript": "build_B3775.mjs",
+  "lat": 20.66853,
+  "lon": -103.422051,
+  "catedralOffsetM": [
+    -7750.7,
+    0,
+    906.8
+  ],
+  "yawDeg": 90.8,
+  "streetFrontAzimuthDeg": 90.8,
+  "dimensionsM": {
+    "widthX": 18.4,
+    "heightY": 7.6,
+    "depthZ": 17.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9110,
+  "vertices": 13767,
+  "kb": 561.64
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3882",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #3882",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3882_real_vallart.glb",
+  "builderScript": "build_B3882.mjs",
+  "lat": 20.668485,
+  "lon": -103.428748,
+  "catedralOffsetM": [
+    -8446.9,
+    0,
+    911.7
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 12,
+    "heightY": 7.6,
+    "depthZ": 10.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8700,
+  "vertices": 17030,
+  "kb": 671
+}

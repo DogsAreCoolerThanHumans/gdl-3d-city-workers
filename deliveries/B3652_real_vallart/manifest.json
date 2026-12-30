@@ -1,0 +1,36 @@
+{
+  "id": "B3652",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #3652",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3652_real_vallart.glb",
+  "builderScript": "build_B3652.mjs",
+  "lat": 20.668585,
+  "lon": -103.422163,
+  "catedralOffsetM": [
+    -7762.3,
+    0,
+    900.7
+  ],
+  "yawDeg": 90.8,
+  "streetFrontAzimuthDeg": 90.8,
+  "dimensionsM": {
+    "widthX": 15.8,
+    "heightY": 7.9,
+    "depthZ": 11
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9398,
+  "vertices": 14056,
+  "kb": 569.89
+}

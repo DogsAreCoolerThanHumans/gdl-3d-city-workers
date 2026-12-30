@@ -1,0 +1,36 @@
+{
+  "id": "B3930",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Toreros #3930",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3930_real_vallart.glb",
+  "builderScript": "build_B3930.mjs",
+  "lat": 20.668918,
+  "lon": -103.429466,
+  "catedralOffsetM": [
+    -8521.6,
+    0,
+    863.8
+  ],
+  "yawDeg": 172.5,
+  "streetFrontAzimuthDeg": 172.5,
+  "dimensionsM": {
+    "widthX": 40.7,
+    "heightY": 7.6,
+    "depthZ": 34.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10548,
+  "vertices": 20726,
+  "kb": 811.94
+}

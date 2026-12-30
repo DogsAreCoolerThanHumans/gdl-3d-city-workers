@@ -1,0 +1,36 @@
+{
+  "id": "B4008",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Claude Debussy #4008",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4008_rafael_sanzi.glb",
+  "builderScript": "build_B4008.mjs",
+  "lat": 20.675074,
+  "lon": -103.431727,
+  "catedralOffsetM": [
+    -8756.7,
+    0,
+    182.2
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 4.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9466,
+  "vertices": 12574,
+  "kb": 515.58
+}

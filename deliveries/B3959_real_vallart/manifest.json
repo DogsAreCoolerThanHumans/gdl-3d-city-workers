@@ -1,0 +1,36 @@
+{
+  "id": "B3959",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #3959",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3959_real_vallart.glb",
+  "builderScript": "build_B3959.mjs",
+  "lat": 20.67285,
+  "lon": -103.418895,
+  "catedralOffsetM": [
+    -7422.6,
+    0,
+    428.5
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 5.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7768,
+  "vertices": 10017,
+  "kb": 420.02
+}

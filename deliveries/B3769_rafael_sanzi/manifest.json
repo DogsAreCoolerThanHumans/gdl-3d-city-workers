@@ -1,0 +1,36 @@
+{
+  "id": "B3769",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Johann Sebastián Bach #3769",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3769_rafael_sanzi.glb",
+  "builderScript": "build_B3769.mjs",
+  "lat": 20.674651,
+  "lon": -103.431589,
+  "catedralOffsetM": [
+    -8742.3,
+    0,
+    229.1
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 19.3,
+    "heightY": 7.6,
+    "depthZ": 11.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9360,
+  "vertices": 16410,
+  "kb": 658.32
+}

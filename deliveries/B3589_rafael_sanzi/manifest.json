@@ -1,0 +1,36 @@
+{
+  "id": "B3589",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #3589",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3589_rafael_sanzi.glb",
+  "builderScript": "build_B3589.mjs",
+  "lat": 20.673743,
+  "lon": -103.431529,
+  "catedralOffsetM": [
+    -8736.1,
+    0,
+    329.6
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 7.8,
+    "heightY": 7.6,
+    "depthZ": 4.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8450,
+  "vertices": 12850,
+  "kb": 525.29
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3862",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #3862",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3862_real_vallart.glb",
+  "builderScript": "build_B3862.mjs",
+  "lat": 20.667858,
+  "lon": -103.427239,
+  "catedralOffsetM": [
+    -8290.1,
+    0,
+    981.2
+  ],
+  "yawDeg": 168.1,
+  "streetFrontAzimuthDeg": 168.1,
+  "dimensionsM": {
+    "widthX": 15.3,
+    "heightY": 7.6,
+    "depthZ": 13.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8950,
+  "vertices": 15108,
+  "kb": 602.45
+}

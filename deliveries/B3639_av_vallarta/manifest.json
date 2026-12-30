@@ -1,0 +1,36 @@
+{
+  "id": "B3639",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cumbres #3639",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3639_av_vallarta.glb",
+  "builderScript": "build_B3639.mjs",
+  "lat": 20.676322,
+  "lon": -103.419835,
+  "catedralOffsetM": [
+    -7520.3,
+    0,
+    44.1
+  ],
+  "yawDeg": 141.3,
+  "streetFrontAzimuthDeg": 141.3,
+  "dimensionsM": {
+    "widthX": 23.3,
+    "heightY": 7.6,
+    "depthZ": 21.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11398,
+  "vertices": 22132,
+  "kb": 867.07
+}

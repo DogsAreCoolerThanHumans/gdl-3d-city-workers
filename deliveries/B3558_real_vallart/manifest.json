@@ -1,0 +1,36 @@
+{
+  "id": "B3558",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #3558",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3558_real_vallart.glb",
+  "builderScript": "build_B3558.mjs",
+  "lat": 20.672158,
+  "lon": -103.431301,
+  "catedralOffsetM": [
+    -8712.4,
+    0,
+    505.1
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 16,
+    "heightY": 7.6,
+    "depthZ": 7.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8712,
+  "vertices": 17054,
+  "kb": 671.92
+}

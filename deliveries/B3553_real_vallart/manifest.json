@@ -1,0 +1,36 @@
+{
+  "id": "B3553",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #3553",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3553_real_vallart.glb",
+  "builderScript": "build_B3553.mjs",
+  "lat": 20.675949,
+  "lon": -103.419731,
+  "catedralOffsetM": [
+    -7509.5,
+    0,
+    85.4
+  ],
+  "yawDeg": 141.3,
+  "streetFrontAzimuthDeg": 141.3,
+  "dimensionsM": {
+    "widthX": 14.4,
+    "heightY": 11.2,
+    "depthZ": 13.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10490,
+  "vertices": 19170,
+  "kb": 761.96
+}

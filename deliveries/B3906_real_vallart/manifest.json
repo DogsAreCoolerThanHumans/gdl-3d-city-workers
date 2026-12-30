@@ -1,0 +1,36 @@
+{
+  "id": "B3906",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #3906",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3906_real_vallart.glb",
+  "builderScript": "build_B3906.mjs",
+  "lat": 20.667652,
+  "lon": -103.426488,
+  "catedralOffsetM": [
+    -8212,
+    0,
+    1004
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 18.8,
+    "heightY": 7.6,
+    "depthZ": 14.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9076,
+  "vertices": 17782,
+  "kb": 699.66
+}

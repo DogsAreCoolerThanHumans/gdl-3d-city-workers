@@ -1,0 +1,36 @@
+{
+  "id": "B3726",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Montañas #3726",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3726_av_vallarta.glb",
+  "builderScript": "build_B3726.mjs",
+  "lat": 20.676906,
+  "lon": -103.420126,
+  "catedralOffsetM": [
+    -7550.6,
+    0,
+    -20.6
+  ],
+  "yawDeg": 51,
+  "streetFrontAzimuthDeg": 51,
+  "dimensionsM": {
+    "widthX": 21.3,
+    "heightY": 7.6,
+    "depthZ": 10.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9016,
+  "vertices": 17662,
+  "kb": 694.28
+}

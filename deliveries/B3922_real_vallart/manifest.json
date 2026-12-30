@@ -1,0 +1,36 @@
+{
+  "id": "B3922",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #3922",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3922_real_vallart.glb",
+  "builderScript": "build_B3922.mjs",
+  "lat": 20.670342,
+  "lon": -103.419901,
+  "catedralOffsetM": [
+    -7527.2,
+    0,
+    706.1
+  ],
+  "yawDeg": 90.6,
+  "streetFrontAzimuthDeg": 90.6,
+  "dimensionsM": {
+    "widthX": 8.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7890,
+  "vertices": 15392,
+  "kb": 607.12
+}

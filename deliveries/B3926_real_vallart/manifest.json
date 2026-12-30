@@ -1,0 +1,36 @@
+{
+  "id": "B3926",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #3926",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3926_real_vallart.glb",
+  "builderScript": "build_B3926.mjs",
+  "lat": 20.674885,
+  "lon": -103.419018,
+  "catedralOffsetM": [
+    -7435.4,
+    0,
+    203.2
+  ],
+  "yawDeg": 141.8,
+  "streetFrontAzimuthDeg": 141.8,
+  "dimensionsM": {
+    "widthX": 14,
+    "heightY": 7.6,
+    "depthZ": 9.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10528,
+  "vertices": 17607,
+  "kb": 704.66
+}

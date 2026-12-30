@@ -1,0 +1,36 @@
+{
+  "id": "B3885",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #3885",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3885_real_vallart.glb",
+  "builderScript": "build_B3885.mjs",
+  "lat": 20.668189,
+  "lon": -103.428184,
+  "catedralOffsetM": [
+    -8388.3,
+    0,
+    944.5
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 17.9,
+    "heightY": 7.6,
+    "depthZ": 8.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8776,
+  "vertices": 15666,
+  "kb": 626.97
+}

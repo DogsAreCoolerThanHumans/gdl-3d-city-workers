@@ -1,0 +1,36 @@
+{
+  "id": "B3973",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #3973",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3973_real_vallart.glb",
+  "builderScript": "build_B3973.mjs",
+  "lat": 20.674749,
+  "lon": -103.418942,
+  "catedralOffsetM": [
+    -7427.5,
+    0,
+    218.2
+  ],
+  "yawDeg": 141.8,
+  "streetFrontAzimuthDeg": 141.8,
+  "dimensionsM": {
+    "widthX": 21.6,
+    "heightY": 7.6,
+    "depthZ": 13.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9978,
+  "vertices": 17646,
+  "kb": 705.41
+}

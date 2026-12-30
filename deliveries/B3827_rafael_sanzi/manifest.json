@@ -1,0 +1,36 @@
+{
+  "id": "B3827",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Wolfgang Amadeus Mozart #3827",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3827_rafael_sanzi.glb",
+  "builderScript": "build_B3827.mjs",
+  "lat": 20.673298,
+  "lon": -103.431722,
+  "catedralOffsetM": [
+    -8756.1,
+    0,
+    378.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7842,
+  "vertices": 10113,
+  "kb": 423.8
+}

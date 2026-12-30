@@ -1,0 +1,36 @@
+{
+  "id": "B3709",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle George F. Handel #3709",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3709_real_vallart.glb",
+  "builderScript": "build_B3709.mjs",
+  "lat": 20.669544,
+  "lon": -103.420817,
+  "catedralOffsetM": [
+    -7622.4,
+    0,
+    794.5
+  ],
+  "yawDeg": 177.8,
+  "streetFrontAzimuthDeg": 177.8,
+  "dimensionsM": {
+    "widthX": 39.2,
+    "heightY": 7.6,
+    "depthZ": 35.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11462,
+  "vertices": 20302,
+  "kb": 808.5
+}

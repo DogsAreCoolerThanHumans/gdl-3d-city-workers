@@ -1,0 +1,36 @@
+{
+  "id": "B3759",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cimas #3759",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3759_av_vallarta.glb",
+  "builderScript": "build_B3759.mjs",
+  "lat": 20.677475,
+  "lon": -103.420542,
+  "catedralOffsetM": [
+    -7593.8,
+    0,
+    -83.6
+  ],
+  "yawDeg": 141.9,
+  "streetFrontAzimuthDeg": 141.9,
+  "dimensionsM": {
+    "widthX": 13.1,
+    "heightY": 7.6,
+    "depthZ": 7.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8662,
+  "vertices": 16660,
+  "kb": 658.64
+}

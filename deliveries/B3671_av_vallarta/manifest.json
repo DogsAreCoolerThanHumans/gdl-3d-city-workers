@@ -1,0 +1,36 @@
+{
+  "id": "B3671",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Millet #3671",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3671_av_vallarta.glb",
+  "builderScript": "build_B3671.mjs",
+  "lat": 20.679163,
+  "lon": -103.427394,
+  "catedralOffsetM": [
+    -8306.2,
+    0,
+    -270.5
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 20.6,
+    "heightY": 8.3,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8602,
+  "vertices": 13767,
+  "kb": 555.12
+}

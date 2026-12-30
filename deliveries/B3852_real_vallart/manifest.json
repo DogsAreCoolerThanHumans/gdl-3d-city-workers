@@ -1,0 +1,36 @@
+{
+  "id": "B3852",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #3852",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3852_real_vallart.glb",
+  "builderScript": "build_B3852.mjs",
+  "lat": 20.675728,
+  "lon": -103.419353,
+  "catedralOffsetM": [
+    -7470.2,
+    0,
+    109.8
+  ],
+  "yawDeg": 141.3,
+  "streetFrontAzimuthDeg": 141.3,
+  "dimensionsM": {
+    "widthX": 6.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9292,
+  "vertices": 12388,
+  "kb": 507.19
+}

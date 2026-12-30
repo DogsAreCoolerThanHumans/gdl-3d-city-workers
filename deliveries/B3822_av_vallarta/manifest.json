@@ -1,0 +1,36 @@
+{
+  "id": "B3822",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cimas #3822",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3822_av_vallarta.glb",
+  "builderScript": "build_B3822.mjs",
+  "lat": 20.676285,
+  "lon": -103.419643,
+  "catedralOffsetM": [
+    -7500.3,
+    0,
+    48.2
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 6.4,
+    "heightY": 7.6,
+    "depthZ": 5.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8320,
+  "vertices": 16486,
+  "kb": 647.99
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3651",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #3651",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3651_real_vallart.glb",
+  "builderScript": "build_B3651.mjs",
+  "lat": 20.66798,
+  "lon": -103.427039,
+  "catedralOffsetM": [
+    -8269.3,
+    0,
+    967.6
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 7.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8154,
+  "vertices": 15972,
+  "kb": 628.95
+}

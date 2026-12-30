@@ -1,0 +1,36 @@
+{
+  "id": "B3990",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #3990",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3990_real_vallart.glb",
+  "builderScript": "build_B3990.mjs",
+  "lat": 20.667646,
+  "lon": -103.423806,
+  "catedralOffsetM": [
+    -7933.2,
+    0,
+    1004.6
+  ],
+  "yawDeg": 163.4,
+  "streetFrontAzimuthDeg": 163.4,
+  "dimensionsM": {
+    "widthX": 36.9,
+    "heightY": 7.6,
+    "depthZ": 18.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9844,
+  "vertices": 19318,
+  "kb": 757.42
+}

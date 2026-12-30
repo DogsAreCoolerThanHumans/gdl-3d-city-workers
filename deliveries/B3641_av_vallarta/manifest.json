@@ -1,0 +1,36 @@
+{
+  "id": "B3641",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cumbres #3641",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3641_av_vallarta.glb",
+  "builderScript": "build_B3641.mjs",
+  "lat": 20.677617,
+  "lon": -103.420809,
+  "catedralOffsetM": [
+    -7621.6,
+    0,
+    -99.3
+  ],
+  "yawDeg": 141.6,
+  "streetFrontAzimuthDeg": 141.6,
+  "dimensionsM": {
+    "widthX": 5.6,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8458,
+  "vertices": 13187,
+  "kb": 536.2
+}

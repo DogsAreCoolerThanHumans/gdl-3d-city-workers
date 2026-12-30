@@ -1,0 +1,36 @@
+{
+  "id": "B3623",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #3623",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3623_real_vallart.glb",
+  "builderScript": "build_B3623.mjs",
+  "lat": 20.673296,
+  "lon": -103.419149,
+  "catedralOffsetM": [
+    -7449,
+    0,
+    379.1
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 18.9,
+    "heightY": 7.6,
+    "depthZ": 15.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8564,
+  "vertices": 13657,
+  "kb": 551.02
+}

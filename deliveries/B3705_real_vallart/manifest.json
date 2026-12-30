@@ -1,0 +1,36 @@
+{
+  "id": "B3705",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #3705",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3705_real_vallart.glb",
+  "builderScript": "build_B3705.mjs",
+  "lat": 20.667739,
+  "lon": -103.425778,
+  "catedralOffsetM": [
+    -8138.2,
+    0,
+    994.3
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8168,
+  "vertices": 15532,
+  "kb": 615.41
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3791",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #3791",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3791_real_vallart.glb",
+  "builderScript": "build_B3791.mjs",
+  "lat": 20.668567,
+  "lon": -103.428732,
+  "catedralOffsetM": [
+    -8445.3,
+    0,
+    902.7
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8254,
+  "vertices": 11175,
+  "kb": 465.23
+}

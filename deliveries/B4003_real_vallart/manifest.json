@@ -1,0 +1,36 @@
+{
+  "id": "B4003",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #4003",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4003_real_vallart.glb",
+  "builderScript": "build_B4003.mjs",
+  "lat": 20.671448,
+  "lon": -103.431482,
+  "catedralOffsetM": [
+    -8731.2,
+    0,
+    583.7
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 5.9,
+    "heightY": 7.6,
+    "depthZ": 4.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8424,
+  "vertices": 10740,
+  "kb": 452.9
+}

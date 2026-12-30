@@ -1,0 +1,36 @@
+{
+  "id": "B3587",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Millet #3587",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3587_real_vallart.glb",
+  "builderScript": "build_B3587.mjs",
+  "lat": 20.669653,
+  "lon": -103.429865,
+  "catedralOffsetM": [
+    -8563.1,
+    0,
+    782.4
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 21.6,
+    "heightY": 7.6,
+    "depthZ": 17.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8754,
+  "vertices": 13755,
+  "kb": 555.61
+}

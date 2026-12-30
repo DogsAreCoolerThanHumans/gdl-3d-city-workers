@@ -1,0 +1,36 @@
+{
+  "id": "B3735",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #3735",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3735_av_vallarta.glb",
+  "builderScript": "build_B3735.mjs",
+  "lat": 20.67933,
+  "lon": -103.426986,
+  "catedralOffsetM": [
+    -8263.8,
+    0,
+    -289
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 18.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8778,
+  "vertices": 17220,
+  "kb": 677.36
+}

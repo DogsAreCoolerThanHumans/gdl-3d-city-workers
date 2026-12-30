@@ -1,0 +1,36 @@
+{
+  "id": "B3777",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Claude Debussy #3777",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3777_rafael_sanzi.glb",
+  "builderScript": "build_B3777.mjs",
+  "lat": 20.674945,
+  "lon": -103.431533,
+  "catedralOffsetM": [
+    -8736.5,
+    0,
+    196.5
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 15.1,
+    "heightY": 7.6,
+    "depthZ": 8.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8672,
+  "vertices": 15458,
+  "kb": 617.43
+}

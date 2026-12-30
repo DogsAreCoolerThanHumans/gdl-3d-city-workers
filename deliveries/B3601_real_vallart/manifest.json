@@ -1,0 +1,36 @@
+{
+  "id": "B3601",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Colinas #3601",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3601_real_vallart.glb",
+  "builderScript": "build_B3601.mjs",
+  "lat": 20.674983,
+  "lon": -103.419331,
+  "catedralOffsetM": [
+    -7467.9,
+    0,
+    192.3
+  ],
+  "yawDeg": 51.8,
+  "streetFrontAzimuthDeg": 51.8,
+  "dimensionsM": {
+    "widthX": 22.6,
+    "heightY": 7.6,
+    "depthZ": 7.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9122,
+  "vertices": 14844,
+  "kb": 601.1
+}

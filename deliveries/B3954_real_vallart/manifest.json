@@ -1,0 +1,36 @@
+{
+  "id": "B3954",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #3954",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3954_real_vallart.glb",
+  "builderScript": "build_B3954.mjs",
+  "lat": 20.667628,
+  "lon": -103.426629,
+  "catedralOffsetM": [
+    -8226.6,
+    0,
+    1006.6
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 14.9,
+    "heightY": 7.6,
+    "depthZ": 14.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8940,
+  "vertices": 17510,
+  "kb": 688.44
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3798",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Colinas #3798",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3798_real_vallart.glb",
+  "builderScript": "build_B3798.mjs",
+  "lat": 20.674813,
+  "lon": -103.419126,
+  "catedralOffsetM": [
+    -7446.6,
+    0,
+    211.1
+  ],
+  "yawDeg": 51.7,
+  "streetFrontAzimuthDeg": 51.7,
+  "dimensionsM": {
+    "widthX": 11.7,
+    "heightY": 7.6,
+    "depthZ": 10.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8688,
+  "vertices": 17006,
+  "kb": 670.92
+}

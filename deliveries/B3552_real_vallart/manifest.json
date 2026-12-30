@@ -1,0 +1,36 @@
+{
+  "id": "B3552",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Colinas #3552",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3552_real_vallart.glb",
+  "builderScript": "build_B3552.mjs",
+  "lat": 20.675064,
+  "lon": -103.419404,
+  "catedralOffsetM": [
+    -7475.5,
+    0,
+    183.3
+  ],
+  "yawDeg": 51.8,
+  "streetFrontAzimuthDeg": 51.8,
+  "dimensionsM": {
+    "widthX": 4.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9274,
+  "vertices": 12350,
+  "kb": 505.76
+}

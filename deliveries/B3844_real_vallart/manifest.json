@@ -1,0 +1,36 @@
+{
+  "id": "B3844",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #3844",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3844_real_vallart.glb",
+  "builderScript": "build_B3844.mjs",
+  "lat": 20.668872,
+  "lon": -103.429275,
+  "catedralOffsetM": [
+    -8501.7,
+    0,
+    868.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 18.6,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9294,
+  "vertices": 13464,
+  "kb": 547.63
+}

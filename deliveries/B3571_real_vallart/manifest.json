@@ -1,0 +1,36 @@
+{
+  "id": "B3571",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #3571",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3571_real_vallart.glb",
+  "builderScript": "build_B3571.mjs",
+  "lat": 20.671508,
+  "lon": -103.43109,
+  "catedralOffsetM": [
+    -8690.4,
+    0,
+    577
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 10.5,
+    "heightY": 7.6,
+    "depthZ": 6.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8452,
+  "vertices": 12172,
+  "kb": 504.25
+}

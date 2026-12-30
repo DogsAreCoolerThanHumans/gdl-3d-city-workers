@@ -1,0 +1,36 @@
+{
+  "id": "B3607",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #3607",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3607_real_vallart.glb",
+  "builderScript": "build_B3607.mjs",
+  "lat": 20.668346,
+  "lon": -103.422726,
+  "catedralOffsetM": [
+    -7820.9,
+    0,
+    927.1
+  ],
+  "yawDeg": 91.2,
+  "streetFrontAzimuthDeg": 91.2,
+  "dimensionsM": {
+    "widthX": 25.7,
+    "heightY": 7.6,
+    "depthZ": 8.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9244,
+  "vertices": 13251,
+  "kb": 546.8
+}

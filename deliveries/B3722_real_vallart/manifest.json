@@ -1,0 +1,36 @@
+{
+  "id": "B3722",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #3722",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3722_real_vallart.glb",
+  "builderScript": "build_B3722.mjs",
+  "lat": 20.667713,
+  "lon": -103.425131,
+  "catedralOffsetM": [
+    -8070.9,
+    0,
+    997.2
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 8.6,
+    "heightY": 7.6,
+    "depthZ": 5.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9699,
+  "vertices": 16404,
+  "kb": 657.58
+}

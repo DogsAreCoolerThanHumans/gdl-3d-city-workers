@@ -1,0 +1,36 @@
+{
+  "id": "B3605",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Claude Debussy #3605",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3605_rafael_sanzi.glb",
+  "builderScript": "build_B3605.mjs",
+  "lat": 20.674767,
+  "lon": -103.431423,
+  "catedralOffsetM": [
+    -8725.1,
+    0,
+    216.2
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 8.6,
+    "heightY": 7.6,
+    "depthZ": 5.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8574,
+  "vertices": 14731,
+  "kb": 591.2
+}

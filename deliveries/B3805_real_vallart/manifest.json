@@ -1,0 +1,36 @@
+{
+  "id": "B3805",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #3805",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3805_real_vallart.glb",
+  "builderScript": "build_B3805.mjs",
+  "lat": 20.668574,
+  "lon": -103.421942,
+  "catedralOffsetM": [
+    -7739.4,
+    0,
+    901.9
+  ],
+  "yawDeg": 90.8,
+  "streetFrontAzimuthDeg": 90.8,
+  "dimensionsM": {
+    "widthX": 14.7,
+    "heightY": 7.6,
+    "depthZ": 12.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9148,
+  "vertices": 14752,
+  "kb": 597.95
+}

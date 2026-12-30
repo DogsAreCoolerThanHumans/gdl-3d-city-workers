@@ -1,0 +1,36 @@
+{
+  "id": "B3550",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #3550",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3550_av_vallarta.glb",
+  "builderScript": "build_B3550.mjs",
+  "lat": 20.679354,
+  "lon": -103.42475,
+  "catedralOffsetM": [
+    -8031.3,
+    0,
+    -291.6
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 21.7,
+    "heightY": 7.6,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9006,
+  "vertices": 16972,
+  "kb": 669.21
+}

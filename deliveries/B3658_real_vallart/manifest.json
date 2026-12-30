@@ -1,0 +1,36 @@
+{
+  "id": "B3658",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #3658",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3658_real_vallart.glb",
+  "builderScript": "build_B3658.mjs",
+  "lat": 20.668171,
+  "lon": -103.42766,
+  "catedralOffsetM": [
+    -8333.8,
+    0,
+    946.5
+  ],
+  "yawDeg": 168.4,
+  "streetFrontAzimuthDeg": 168.4,
+  "dimensionsM": {
+    "widthX": 11.6,
+    "heightY": 7.6,
+    "depthZ": 9.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8986,
+  "vertices": 17466,
+  "kb": 686.41
+}

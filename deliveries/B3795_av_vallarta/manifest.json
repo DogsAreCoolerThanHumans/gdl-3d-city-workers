@@ -1,0 +1,36 @@
+{
+  "id": "B3795",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cimas #3795",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3795_av_vallarta.glb",
+  "builderScript": "build_B3795.mjs",
+  "lat": 20.67709,
+  "lon": -103.420187,
+  "catedralOffsetM": [
+    -7556.9,
+    0,
+    -41
+  ],
+  "yawDeg": 141.9,
+  "streetFrontAzimuthDeg": 141.9,
+  "dimensionsM": {
+    "widthX": 15.6,
+    "heightY": 7.6,
+    "depthZ": 7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8782,
+  "vertices": 16900,
+  "kb": 667.77
+}

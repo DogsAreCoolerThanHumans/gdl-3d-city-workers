@@ -1,0 +1,36 @@
+{
+  "id": "B3714",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #3714",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3714_real_vallart.glb",
+  "builderScript": "build_B3714.mjs",
+  "lat": 20.672252,
+  "lon": -103.419241,
+  "catedralOffsetM": [
+    -7458.6,
+    0,
+    494.7
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 21.5,
+    "heightY": 7.6,
+    "depthZ": 29.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9688,
+  "vertices": 19006,
+  "kb": 746.34
+}

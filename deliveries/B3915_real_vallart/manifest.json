@@ -1,0 +1,36 @@
+{
+  "id": "B3915",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #3915",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3915_real_vallart.glb",
+  "builderScript": "build_B3915.mjs",
+  "lat": 20.675634,
+  "lon": -103.419262,
+  "catedralOffsetM": [
+    -7460.7,
+    0,
+    120.2
+  ],
+  "yawDeg": 141.3,
+  "streetFrontAzimuthDeg": 141.3,
+  "dimensionsM": {
+    "widthX": 19.9,
+    "heightY": 7.6,
+    "depthZ": 21.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11434,
+  "vertices": 22204,
+  "kb": 869.81
+}

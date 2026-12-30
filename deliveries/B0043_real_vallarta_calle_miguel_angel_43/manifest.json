@@ -1,0 +1,64 @@
+{
+  "id": "B0043",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #43",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0043_real_vallarta_calle_miguel_angel_43.glb",
+  "builderScript": "build_B0043.mjs",
+  "lat": 20.67466,
+  "lon": -103.425318,
+  "catedralOffsetM": [
+    -8090.3,
+    0,
+    228.1
+  ],
+  "yawDeg": 1.1,
+  "streetFrontAzimuthDeg": 1.1,
+  "dimensionsM": {
+    "widthX": 20.6,
+    "heightY": 7.6,
+    "depthZ": 13.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0043_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.7,
+      "widthM": 3.3,
+      "heightM": 3.422,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 978568,
+    "kb": 955.63,
+    "vertices": 24348,
+    "triangles": 13320,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -10.95,
+      0,
+      -7.15
+    ],
+    "bboxMax": [
+      10.95,
+      9.135,
+      9.5392
+    ]
+  }
+}

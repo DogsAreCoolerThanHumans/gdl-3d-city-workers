@@ -1,0 +1,64 @@
+{
+  "id": "B0199",
+  "title": "Bloque Real Vallarta Calle Goya #199",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0199_real_vallarta_calle_goya_199.glb",
+  "builderScript": "build_B0199.mjs",
+  "lat": 20.671833,
+  "lon": -103.424267,
+  "catedralOffsetM": [
+    -7981.1,
+    0,
+    541.1
+  ],
+  "yawDeg": 28,
+  "streetFrontAzimuthDeg": 28,
+  "dimensionsM": {
+    "widthX": 25.2,
+    "heightY": 7.6,
+    "depthZ": 24.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0199_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 12.1,
+      "widthM": 3.3,
+      "heightM": 3.422,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 1214532,
+    "kb": 1186.07,
+    "vertices": 30396,
+    "triangles": 16344,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -13.25,
+      0,
+      -12.55
+    ],
+    "bboxMax": [
+      13.25,
+      9.135,
+      14.7876
+    ]
+  }
+}

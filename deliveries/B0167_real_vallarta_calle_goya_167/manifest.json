@@ -1,0 +1,64 @@
+{
+  "id": "B0167",
+  "title": "Bloque Real Vallarta Calle Goya #167",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0167_real_vallarta_calle_goya_167.glb",
+  "builderScript": "build_B0167.mjs",
+  "lat": 20.673456,
+  "lon": -103.423369,
+  "catedralOffsetM": [
+    -7887.7,
+    0,
+    361.4
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 23.2,
+    "heightY": 7.6,
+    "depthZ": 22
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0167_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11,
+      "widthM": 3.4,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 1123700,
+    "kb": 1097.36,
+    "vertices": 27556,
+    "triangles": 18540,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -12.5,
+      -0.0068,
+      -11.54
+    ],
+    "bboxMax": [
+      12.5,
+      9.68,
+      14.2078
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0196",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #196",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0196_real_vallarta_calle_miguel_angel_196.glb",
+  "builderScript": "build_B0196.mjs",
+  "lat": 20.67564,
+  "lon": -103.425503,
+  "catedralOffsetM": [
+    -8109.6,
+    0,
+    119.6
+  ],
+  "yawDeg": 178,
+  "streetFrontAzimuthDeg": 178,
+  "dimensionsM": {
+    "widthX": 10.7,
+    "heightY": 7.6,
+    "depthZ": 24.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0196_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 12.35,
+      "widthM": 2.6,
+      "heightM": 3.53,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 972636,
+    "kb": 949.84,
+    "vertices": 24293,
+    "triangles": 12816,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -5.88,
+      0,
+      -12.78
+    ],
+    "bboxMax": [
+      5.88,
+      9.94,
+      14.7104
+    ]
+  }
+}

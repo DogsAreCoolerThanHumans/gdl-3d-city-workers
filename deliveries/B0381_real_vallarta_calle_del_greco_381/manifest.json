@@ -1,0 +1,64 @@
+{
+  "id": "B0381",
+  "title": "Bloque Real Vallarta Calle del Greco #381",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0381_real_vallarta_calle_del_greco_381.glb",
+  "builderScript": "build_B0381.mjs",
+  "lat": 20.676154,
+  "lon": -103.423969,
+  "catedralOffsetM": [
+    -7950.1,
+    0,
+    62.7
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 10.4,
+    "heightY": 7.6,
+    "depthZ": 13.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0381_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle del Greco",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.95,
+      "widthM": 2.6,
+      "heightM": 3.53,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 790068,
+    "kb": 771.55,
+    "vertices": 19613,
+    "triangles": 10476,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -5.73,
+      0,
+      -7.38
+    ],
+    "bboxMax": [
+      5.73,
+      9.94,
+      9.1131
+    ]
+  }
+}

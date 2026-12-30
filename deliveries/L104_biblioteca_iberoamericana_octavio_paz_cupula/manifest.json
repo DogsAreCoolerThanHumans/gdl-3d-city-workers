@@ -1,0 +1,67 @@
+{
+  "id": "L104",
+  "title": "Biblioteca Iberoamericana Octavio Paz Cupula",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L104_biblioteca_iberoamericana_octavio_paz_cupula.glb",
+  "builderScript": "build_L104.mjs",
+  "lat": 20.6754,
+  "lon": -103.3482,
+  "catedralOffsetM": [
+    -72.8,
+    0,
+    146.1
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 38,
+    "heightY": 24,
+    "depthZ": 42
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L104_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Plaza Universidad",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 12.5,
+      "widthM": 4,
+      "heightM": 4.6,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3436284,
+    "kb": 3355.75,
+    "vertices": 83373,
+    "triangles": 67558,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -19.0787,
+      0,
+      -21.75
+    ],
+    "bboxMax": [
+      19.01,
+      24.14,
+      21.01
+    ]
+  }
+}

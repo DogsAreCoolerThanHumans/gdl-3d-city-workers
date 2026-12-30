@@ -1,0 +1,68 @@
+{
+  "id": "C92",
+  "title": "Vallarta Universidad Bloque Naciones Unidas Oriente",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C92_vallarta_universidad_bloque_naciones_unidas_or.glb",
+  "builderScript": "build_C92.mjs",
+  "lat": 20.6832,
+  "lon": -103.4148,
+  "catedralOffsetM": [
+    -6996.8,
+    0,
+    -717.4
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 17.95,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C92_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Naciones Unidas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 30,
+      "widthM": 3.6,
+      "heightM": 4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 5091332,
+    "kb": 4972,
+    "vertices": 129026,
+    "triangles": 69720,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.95,
+      46
+    ]
+  }
+}

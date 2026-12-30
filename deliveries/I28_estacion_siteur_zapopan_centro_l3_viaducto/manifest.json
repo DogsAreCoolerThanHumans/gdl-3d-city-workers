@@ -1,0 +1,67 @@
+{
+  "id": "I28",
+  "title": "Estacion SITEUR Zapopan Centro L3 Viaducto",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I28_estacion_siteur_zapopan_centro_l3_viaducto.glb",
+  "builderScript": "build_I28.mjs",
+  "lat": 20.7206,
+  "lon": -103.3886,
+  "catedralOffsetM": [
+    -4273,
+    0,
+    -4858.2
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 13.99,
+    "depthZ": 39.254
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "I28_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Hidalgo",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 15,
+      "widthM": 6.4,
+      "heightM": 4.6,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 2845480,
+    "kb": 2778.79,
+    "vertices": 71002,
+    "triangles": 42620,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.99,
+      20.2544
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "I40",
+  "title": "Hospicio Cabanas Capilla Mayor Murales",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I40_hospicio_cabanas_capilla_mayor_murales.glb",
+  "builderScript": "build_I40.mjs",
+  "lat": 20.6769,
+  "lon": -103.3378,
+  "catedralOffsetM": [
+    1008.5,
+    0,
+    -19.9
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38.1181
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "I40_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Cabanas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 15,
+      "widthM": 4.6,
+      "heightM": 5.4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3009560,
+    "kb": 2939.02,
+    "vertices": 72601,
+    "triangles": 59674,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -22,
+      0,
+      -19.1181
+    ],
+    "bboxMax": [
+      22,
+      14,
+      19
+    ]
+  }
+}

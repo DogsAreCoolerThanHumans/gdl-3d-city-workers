@@ -1,0 +1,68 @@
+{
+  "id": "C132",
+  "title": "Providencia Corredor Av Manuel Acuna Poniente",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C132_providencia_corredor_av_manuel_acuna_poniente.glb",
+  "builderScript": "build_C132.mjs",
+  "lat": 20.6848,
+  "lon": -103.3886,
+  "catedralOffsetM": [
+    -4273,
+    0,
+    -894.6
+  ],
+  "yawDeg": 88,
+  "streetFrontAzimuthDeg": 88,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 19.84,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C132_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "entrance_main",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Manuel Acuna",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 36,
+      "widthM": 3.6,
+      "heightM": 4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 4870044,
+    "kb": 4755.9,
+    "vertices": 121670,
+    "triangles": 76118,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 7,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      19.84,
+      46
+    ]
+  }
+}

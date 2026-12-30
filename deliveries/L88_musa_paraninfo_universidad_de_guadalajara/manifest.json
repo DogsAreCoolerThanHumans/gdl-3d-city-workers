@@ -1,0 +1,67 @@
+{
+  "id": "L88",
+  "title": "MUSA Paraninfo Universidad de Guadalajara",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L88_musa_paraninfo_universidad_de_guadalajara.glb",
+  "builderScript": "build_L88.mjs",
+  "lat": 20.6752,
+  "lon": -103.3589,
+  "catedralOffsetM": [
+    -1185.2,
+    0,
+    168.3
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 58,
+    "heightY": 24,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L88_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Juarez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 16,
+      "widthM": 4,
+      "heightM": 4.8,
+      "hollowDepthM": 6.6
+    }
+  ],
+  "stats": {
+    "bytes": 3503532,
+    "kb": 3421.42,
+    "vertices": 85319,
+    "triangles": 67514,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 9,
+    "bboxMin": [
+      -31.5764,
+      0,
+      -24
+    ],
+    "bboxMax": [
+      30.7814,
+      24,
+      24
+    ]
+  }
+}

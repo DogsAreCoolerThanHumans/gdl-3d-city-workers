@@ -1,0 +1,68 @@
+{
+  "id": "C142",
+  "title": "Centro Historico Paseo Alcalde Tramo Catedral Sur",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C142_centro_historico_paseo_alcalde_tramo_catedral.glb",
+  "builderScript": "build_C142.mjs",
+  "lat": 20.6744,
+  "lon": -103.3474,
+  "catedralOffsetM": [
+    10.4,
+    0,
+    256.9
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18.56,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C142_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Paseo Fray Antonio Alcalde",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 34,
+      "widthM": 4.2,
+      "heightM": 4.6,
+      "hollowDepthM": 6.4
+    }
+  ],
+  "stats": {
+    "bytes": 5345652,
+    "kb": 5220.36,
+    "vertices": 134718,
+    "triangles": 77942,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.56,
+      46
+    ]
+  }
+}

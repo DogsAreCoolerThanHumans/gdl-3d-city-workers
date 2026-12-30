@@ -1,0 +1,68 @@
+{
+  "id": "C82",
+  "title": "Parque Metropolitano Acceso Independencia Norte",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C82_parque_metropolitano_acceso_independencia_nort.glb",
+  "builderScript": "build_C82.mjs",
+  "lat": 20.6754,
+  "lon": -103.4395,
+  "catedralOffsetM": [
+    -9564.8,
+    0,
+    146.1
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C82_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Independencia",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 28,
+      "widthM": 6.4,
+      "heightM": 5.2,
+      "hollowDepthM": 12
+    }
+  ],
+  "stats": {
+    "bytes": 5142748,
+    "kb": 5022.21,
+    "vertices": 127556,
+    "triangles": 86660,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 9,
+    "bboxMin": [
+      -34.3531,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34.3539,
+      17.78,
+      46
+    ]
+  }
+}

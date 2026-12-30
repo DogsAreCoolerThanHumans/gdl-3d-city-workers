@@ -1,0 +1,67 @@
+{
+  "id": "L70",
+  "title": "Universidad Panamericana Campus Zapopan Portal",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L70_universidad_panamericana_campus_zapopan_portal.glb",
+  "builderScript": "build_L70.mjs",
+  "lat": 20.6808,
+  "lon": -103.4426,
+  "catedralOffsetM": [
+    -9887.1,
+    0,
+    -451.7
+  ],
+  "yawDeg": 8,
+  "streetFrontAzimuthDeg": 8,
+  "dimensionsM": {
+    "widthX": 58,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L70_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calzada Circunvalacion Poniente",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.5,
+      "widthM": 5.4,
+      "heightM": 5.2,
+      "hollowDepthM": 9.5
+    }
+  ],
+  "stats": {
+    "bytes": 2621196,
+    "kb": 2559.76,
+    "vertices": 63590,
+    "triangles": 50114,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 10,
+    "bboxMin": [
+      -29,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      30.2046,
+      17.98,
+      22
+    ]
+  }
+}

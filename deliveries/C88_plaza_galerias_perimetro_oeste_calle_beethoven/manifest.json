@@ -1,0 +1,68 @@
+{
+  "id": "C88",
+  "title": "Plaza Galerias Perimetro Oeste Calle Beethoven",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C88_plaza_galerias_perimetro_oeste_calle_beethoven.glb",
+  "builderScript": "build_C88.mjs",
+  "lat": 20.6771,
+  "lon": -103.4342,
+  "catedralOffsetM": [
+    -9013.8,
+    0,
+    -42.1
+  ],
+  "yawDeg": 4,
+  "streetFrontAzimuthDeg": 4,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "C88_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "entrance_main",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Beethoven",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 31,
+      "widthM": 5.2,
+      "heightM": 4.4,
+      "hollowDepthM": 7.5
+    }
+  ],
+  "stats": {
+    "bytes": 5341192,
+    "kb": 5216.01,
+    "vertices": 133868,
+    "triangles": 80472,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -38.825,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.62,
+      46
+    ]
+  }
+}

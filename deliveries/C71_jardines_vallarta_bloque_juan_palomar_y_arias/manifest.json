@@ -1,0 +1,68 @@
+{
+  "id": "C71",
+  "title": "Jardines Vallarta Bloque Juan Palomar y Arias Sur",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C71_jardines_vallarta_bloque_juan_palomar_y_arias.glb",
+  "builderScript": "build_C71.mjs",
+  "lat": 20.6758,
+  "lon": -103.4212,
+  "catedralOffsetM": [
+    -7662.2,
+    0,
+    101.9
+  ],
+  "yawDeg": 2,
+  "streetFrontAzimuthDeg": 2,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "C71_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Juan Palomar y Arias",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 30,
+      "widthM": 3.8,
+      "heightM": 4,
+      "hollowDepthM": 5.8
+    }
+  ],
+  "stats": {
+    "bytes": 5437312,
+    "kb": 5309.88,
+    "vertices": 136664,
+    "triangles": 81400,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.8,
+      46
+    ]
+  }
+}

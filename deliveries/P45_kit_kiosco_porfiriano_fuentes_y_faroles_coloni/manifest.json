@@ -1,0 +1,53 @@
+{
+  "id": "P45",
+  "title": "Kit Kiosco Porfiriano Fuentes y Faroles Coloniales",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P45_kit_kiosco_porfiriano_fuentes_y_faroles_coloni.glb",
+  "builderScript": "build_P45.mjs",
+  "lat": 20.6745,
+  "lon": -103.425,
+  "catedralOffsetM": [
+    -8057.3,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 20,
+    "heightY": 7.5,
+    "depthZ": 20
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "P45_Root",
+    "Module_A_Primary_Asset",
+    "Module_B_Corner_Or_Variant",
+    "Module_C_Secondary_Fixture",
+    "Module_D_Canopy_Or_Cover",
+    "Module_E_Signage_Or_Details",
+    "Module_F_Curb_Or_Base_Plinth",
+    "Module_G_Accent_Hardware"
+  ],
+  "stats": {
+    "bytes": 1715732,
+    "kb": 1675.52,
+    "vertices": 40768,
+    "triangles": 36916,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -9.8,
+      0,
+      -9.8
+    ],
+    "bboxMax": [
+      9.8,
+      7.8,
+      9.8
+    ]
+  }
+}

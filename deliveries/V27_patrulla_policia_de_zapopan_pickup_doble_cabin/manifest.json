@@ -1,0 +1,54 @@
+{
+  "id": "V27",
+  "title": "Patrulla Policia de Zapopan Pickup Doble Cabina",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V27_patrulla_policia_de_zapopan_pickup_doble_cabin.glb",
+  "builderScript": "build_V27.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 1.98,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V27_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 1354068,
+    "kb": 1322.33,
+    "vertices": 32359,
+    "triangles": 27624,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -1.0225,
+      -0.001,
+      -2.725
+    ],
+    "bboxMax": [
+      1.0225,
+      1.98,
+      2.7248
+    ]
+  }
+}

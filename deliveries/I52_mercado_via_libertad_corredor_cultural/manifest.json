@@ -1,0 +1,67 @@
+{
+  "id": "I52",
+  "title": "Mercado Via Libertad Corredor Cultural",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I52_mercado_via_libertad_corredor_cultural.glb",
+  "builderScript": "build_I52.mjs",
+  "lat": 20.6718,
+  "lon": -103.3662,
+  "catedralOffsetM": [
+    -1944.1,
+    0,
+    544.7
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 39.87
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "I52_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Colonias",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 14.5,
+      "widthM": 5.4,
+      "heightM": 4.6,
+      "hollowDepthM": 5.6
+    }
+  ],
+  "stats": {
+    "bytes": 4273544,
+    "kb": 4173.38,
+    "vertices": 104414,
+    "triangles": 79234,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 11,
+    "bboxMin": [
+      -22,
+      0,
+      -20.4484
+    ],
+    "bboxMax": [
+      22,
+      14,
+      19.426
+    ]
+  }
+}

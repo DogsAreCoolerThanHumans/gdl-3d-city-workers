@@ -1,0 +1,54 @@
+{
+  "id": "V34",
+  "title": "Camion Escalera Bomberos Guadalajara",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V34_camion_escalera_bomberos_guadalajara.glb",
+  "builderScript": "build_V34.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.55,
+    "depthZ": 10.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V34_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 1581996,
+    "kb": 1544.92,
+    "vertices": 38022,
+    "triangles": 30072,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 10,
+    "bboxMin": [
+      -1.275,
+      0.0007,
+      -5.3125
+    ],
+    "bboxMax": [
+      1.275,
+      3.5475,
+      5.35
+    ]
+  }
+}

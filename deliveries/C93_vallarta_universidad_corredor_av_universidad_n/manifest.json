@@ -1,0 +1,68 @@
+{
+  "id": "C93",
+  "title": "Vallarta Universidad Corredor Av Universidad Norte",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C93_vallarta_universidad_corredor_av_universidad_n.glb",
+  "builderScript": "build_C93.mjs",
+  "lat": 20.6854,
+  "lon": -103.4192,
+  "catedralOffsetM": [
+    -7454.3,
+    0,
+    -961
+  ],
+  "yawDeg": 6,
+  "streetFrontAzimuthDeg": 6,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "C93_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Universidad",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": -12.5,
+      "widthM": 3.7,
+      "heightM": 4,
+      "hollowDepthM": 6.2
+    }
+  ],
+  "stats": {
+    "bytes": 3975432,
+    "kb": 3882.26,
+    "vertices": 98320,
+    "triangles": 67686,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      16.519,
+      46
+    ]
+  }
+}

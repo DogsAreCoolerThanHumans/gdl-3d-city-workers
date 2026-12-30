@@ -1,0 +1,68 @@
+{
+  "id": "C134",
+  "title": "Colomos Providencia Acceso Av Patria y Acueducto",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C134_colomos_providencia_acceso_av_patria_y_acueduc.glb",
+  "builderScript": "build_C134.mjs",
+  "lat": 20.7072,
+  "lon": -103.4018,
+  "catedralOffsetM": [
+    -5645.3,
+    0,
+    -3374.6
+  ],
+  "yawDeg": 24,
+  "streetFrontAzimuthDeg": 24,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18.08,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "C134_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 36,
+      "widthM": 4.2,
+      "heightM": 4.4,
+      "hollowDepthM": 6.4
+    }
+  ],
+  "stats": {
+    "bytes": 4950120,
+    "kb": 4834.1,
+    "vertices": 123994,
+    "triangles": 76340,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 9,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.08,
+      46
+    ]
+  }
+}

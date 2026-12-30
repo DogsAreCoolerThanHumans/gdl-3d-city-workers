@@ -1,0 +1,68 @@
+{
+  "id": "C108",
+  "title": "La Minerva Corredor Av Agustin Yanez Oriente",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C108_la_minerva_corredor_av_agustin_yanez_oriente.glb",
+  "builderScript": "build_C108.mjs",
+  "lat": 20.6728,
+  "lon": -103.3822,
+  "catedralOffsetM": [
+    -3607.6,
+    0,
+    434
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18.34,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C108_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "entrance_main",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Agustin Yanez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": -16,
+      "widthM": 4,
+      "heightM": 4.2,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3166240,
+    "kb": 3092.03,
+    "vertices": 78022,
+    "triangles": 54038,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 9,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.34,
+      46
+    ]
+  }
+}

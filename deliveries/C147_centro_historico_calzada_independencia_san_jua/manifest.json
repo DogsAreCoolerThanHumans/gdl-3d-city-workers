@@ -1,0 +1,68 @@
+{
+  "id": "C147",
+  "title": "Centro Historico Calzada Independencia San Juan de Dios",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C147_centro_historico_calzada_independencia_san_jua.glb",
+  "builderScript": "build_C147.mjs",
+  "lat": 20.6754,
+  "lon": -103.3402,
+  "catedralOffsetM": [
+    758.9,
+    0,
+    146.1
+  ],
+  "yawDeg": 4,
+  "streetFrontAzimuthDeg": 4,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "C147_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calzada Independencia",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": -14,
+      "widthM": 4.8,
+      "heightM": 5.4,
+      "hollowDepthM": 6.4
+    }
+  ],
+  "stats": {
+    "bytes": 4175436,
+    "kb": 4077.57,
+    "vertices": 103577,
+    "triangles": 69170,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 10,
+    "bboxMin": [
+      -36.302,
+      0,
+      -46.24
+    ],
+    "bboxMax": [
+      34.24,
+      18.15,
+      46.24
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "P48",
+  "title": "Kit Fachadas Comerciales Cortinas Metalicas y Toldos",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P48_kit_fachadas_comerciales_cortinas_metalicas_y.glb",
+  "builderScript": "build_P48.mjs",
+  "lat": 20.6745,
+  "lon": -103.425,
+  "catedralOffsetM": [
+    -8057.3,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 26,
+    "heightY": 6.2,
+    "depthZ": 12
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "P48_Root",
+    "Module_A_Primary_Asset",
+    "Module_B_Corner_Or_Variant",
+    "Module_C_Secondary_Fixture",
+    "Module_D_Canopy_Or_Cover",
+    "Module_E_Signage_Or_Details",
+    "Module_F_Curb_Or_Base_Plinth",
+    "Module_G_Accent_Hardware"
+  ],
+  "stats": {
+    "bytes": 1582672,
+    "kb": 1545.58,
+    "vertices": 37139,
+    "triangles": 33942,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 11,
+    "bboxMin": [
+      -12.8,
+      0,
+      -5.8
+    ],
+    "bboxMax": [
+      12.8,
+      6.32,
+      5.63
+    ]
+  }
+}

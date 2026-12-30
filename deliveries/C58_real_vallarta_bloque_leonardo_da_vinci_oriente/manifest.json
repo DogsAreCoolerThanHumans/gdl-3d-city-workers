@@ -1,0 +1,68 @@
+{
+  "id": "C58",
+  "title": "Real Vallarta Bloque Leonardo da Vinci Oriente",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C58_real_vallarta_bloque_leonardo_da_vinci_oriente.glb",
+  "builderScript": "build_C58.mjs",
+  "lat": 20.6748,
+  "lon": -103.4234,
+  "catedralOffsetM": [
+    -7890.9,
+    0,
+    212.6
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 17.68,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C58_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Leonardo da Vinci",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 34,
+      "widthM": 4.2,
+      "heightM": 3.6,
+      "hollowDepthM": 6.2
+    }
+  ],
+  "stats": {
+    "bytes": 5248564,
+    "kb": 5125.55,
+    "vertices": 132338,
+    "triangles": 75782,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.68,
+      46
+    ]
+  }
+}

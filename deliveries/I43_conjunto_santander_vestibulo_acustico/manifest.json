@@ -1,0 +1,67 @@
+{
+  "id": "I43",
+  "title": "Conjunto Santander Vestibulo Acustico",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I43_conjunto_santander_vestibulo_acustico.glb",
+  "builderScript": "build_I43.mjs",
+  "lat": 20.7396,
+  "lon": -103.3806,
+  "catedralOffsetM": [
+    -3441.2,
+    0,
+    -6961.8
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 45.79,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "I43_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Periferico Norte Belenes",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 13,
+      "widthM": 6.4,
+      "heightM": 4.8,
+      "hollowDepthM": 10
+    }
+  ],
+  "stats": {
+    "bytes": 2622648,
+    "kb": 2561.18,
+    "vertices": 63607,
+    "triangles": 49710,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -22.7444,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      23.0482,
+      14,
+      19
+    ]
+  }
+}

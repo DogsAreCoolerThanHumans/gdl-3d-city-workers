@@ -1,0 +1,67 @@
+{
+  "id": "L83",
+  "title": "Hotel Westin Guadalajara Fachada Expo",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L83_hotel_westin_guadalajara_fachada_expo.glb",
+  "builderScript": "build_L83.mjs",
+  "lat": 20.6548,
+  "lon": -103.3924,
+  "catedralOffsetM": [
+    -4668,
+    0,
+    2426.9
+  ],
+  "yawDeg": 22,
+  "streetFrontAzimuthDeg": 22,
+  "dimensionsM": {
+    "widthX": 47.92,
+    "heightY": 34,
+    "depthZ": 36
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L83_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. de las Rosas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.4,
+      "widthM": 4.8,
+      "heightM": 4.4,
+      "hollowDepthM": 6.4
+    }
+  ],
+  "stats": {
+    "bytes": 3277476,
+    "kb": 3200.66,
+    "vertices": 81798,
+    "triangles": 51008,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -23.96,
+      0,
+      -18
+    ],
+    "bboxMax": [
+      23.96,
+      34,
+      18
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "L141",
+  "title": "Parque Morelos Kiosco y Fuente Central",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L141_parque_morelos_kiosco_y_fuente_central.glb",
+  "builderScript": "build_L141.mjs",
+  "lat": 20.6806,
+  "lon": -103.3418,
+  "catedralOffsetM": [
+    592.6,
+    0,
+    -429.6
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 56,
+    "heightY": 13.75,
+    "depthZ": 52
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L141_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calzada Independencia Norte",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 20,
+      "widthM": 4.4,
+      "heightM": 4.04,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 2504796,
+    "kb": 2446.09,
+    "vertices": 60594,
+    "triangles": 48820,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 9,
+    "bboxMin": [
+      -28,
+      0,
+      -26
+    ],
+    "bboxMax": [
+      28,
+      13.75,
+      26
+    ]
+  }
+}

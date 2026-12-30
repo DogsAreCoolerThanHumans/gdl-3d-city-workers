@@ -1,0 +1,54 @@
+{
+  "id": "C137",
+  "title": "Puerta de Hierro Av Empresarios y Real Acueducto",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C137_puerta_de_hierro_av_empresarios_y_real_acueduc.glb",
+  "builderScript": "build_C137.mjs",
+  "lat": 20.7086,
+  "lon": -103.4152,
+  "catedralOffsetM": [
+    -7038.4,
+    0,
+    -3529.6
+  ],
+  "yawDeg": 88,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C137_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 2493860,
+    "kb": 2435.41,
+    "vertices": 56532,
+    "triangles": 73130,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.51,
+      46
+    ]
+  }
+}

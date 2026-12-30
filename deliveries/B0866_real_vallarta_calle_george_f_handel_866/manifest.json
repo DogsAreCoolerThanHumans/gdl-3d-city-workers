@@ -1,0 +1,53 @@
+{
+  "id": "B0866",
+  "title": "Bloque Real Vallarta Calle George F. Handel #866",
+  "category": "block",
+  "wave": 10,
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "B0866_real_vallarta_calle_george_f_handel_866.glb",
+  "builderScript": "build_B0866.mjs",
+  "lat": 20.67489,
+  "lon": -103.420617,
+  "catedralOffsetM": [
+    -7601.6,
+    0,
+    202.6
+  ],
+  "yawDeg": 142.5,
+  "streetFrontAzimuthDeg": 142.5,
+  "dimensionsM": {
+    "widthX": 11.8,
+    "heightY": 7.6,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0866_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "stats": {
+    "bytes": 283644,
+    "kb": 277,
+    "vertices": 6297,
+    "triangles": 6854,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 7,
+    "bboxMin": [
+      -6.8463,
+      0,
+      -7
+    ],
+    "bboxMax": [
+      5.92,
+      9.14,
+      8.4003
+    ]
+  }
+}

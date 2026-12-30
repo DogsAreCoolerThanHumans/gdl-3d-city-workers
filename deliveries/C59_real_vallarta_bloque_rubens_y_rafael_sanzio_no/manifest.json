@@ -1,0 +1,54 @@
+{
+  "id": "C59",
+  "title": "Real Vallarta Bloque Rubens y Rafael Sanzio Norte",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C59_real_vallarta_bloque_rubens_y_rafael_sanzio_no.glb",
+  "builderScript": "build_C59.mjs",
+  "lat": 20.6761,
+  "lon": -103.4275,
+  "catedralOffsetM": [
+    -8317.2,
+    0,
+    68.6
+  ],
+  "yawDeg": 15,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C59_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3396604,
+    "kb": 3317,
+    "vertices": 78900,
+    "triangles": 89386,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.427,
+      46
+    ]
+  }
+}

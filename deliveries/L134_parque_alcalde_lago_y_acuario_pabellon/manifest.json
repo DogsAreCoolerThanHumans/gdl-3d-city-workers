@@ -1,0 +1,53 @@
+{
+  "id": "L134",
+  "title": "Parque Alcalde Lago y Acuario Pabellon",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L134_parque_alcalde_lago_y_acuario_pabellon.glb",
+  "builderScript": "build_L134.mjs",
+  "lat": 20.6924,
+  "lon": -103.3568,
+  "catedralOffsetM": [
+    -966.9,
+    0,
+    -1736
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 16,
+    "depthZ": 54
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L134_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2649324,
+    "kb": 2587.23,
+    "vertices": 58808,
+    "triangles": 86970,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 7,
+    "bboxMin": [
+      -34.1538,
+      0,
+      -29.7225
+    ],
+    "bboxMax": [
+      34.8257,
+      16.2,
+      29.2632
+    ]
+  }
+}

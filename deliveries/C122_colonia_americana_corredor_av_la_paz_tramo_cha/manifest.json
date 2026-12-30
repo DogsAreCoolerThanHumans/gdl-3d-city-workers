@@ -1,0 +1,54 @@
+{
+  "id": "C122",
+  "title": "Colonia Americana Corredor Av La Paz Tramo Chapu",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C122_colonia_americana_corredor_av_la_paz_tramo_cha.glb",
+  "builderScript": "build_C122.mjs",
+  "lat": 20.6698,
+  "lon": -103.3684,
+  "catedralOffsetM": [
+    -2172.9,
+    0,
+    766.1
+  ],
+  "yawDeg": 90,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C122_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3806444,
+    "kb": 3717.23,
+    "vertices": 89472,
+    "triangles": 94542,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      16.619,
+      46
+    ]
+  }
+}

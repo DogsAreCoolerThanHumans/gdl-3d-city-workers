@@ -1,0 +1,53 @@
+{
+  "id": "L110",
+  "title": "Plaza de Toros Nuevo Progreso Exterior",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L110_plaza_de_toros_nuevo_progreso_exterior.glb",
+  "builderScript": "build_L110.mjs",
+  "lat": 20.7034,
+  "lon": -103.3292,
+  "catedralOffsetM": [
+    1902.6,
+    0,
+    -2953.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 22,
+    "depthZ": 68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L110_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 1713416,
+    "kb": 1673.26,
+    "vertices": 38762,
+    "triangles": 51148,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -36.3885,
+      0,
+      -36.2168
+    ],
+    "bboxMax": [
+      36.227,
+      22.425,
+      36.1976
+    ]
+  }
+}

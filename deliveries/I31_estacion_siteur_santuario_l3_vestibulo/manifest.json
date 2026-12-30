@@ -1,0 +1,53 @@
+{
+  "id": "I31",
+  "title": "Estacion SITEUR Santuario L3 Vestibulo",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "I31_estacion_siteur_santuario_l3_vestibulo.glb",
+  "builderScript": "build_I31.mjs",
+  "lat": 20.6844,
+  "lon": -103.3484,
+  "catedralOffsetM": [
+    -93.6,
+    0,
+    -850.3
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "I31_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves"
+  ],
+  "stats": {
+    "bytes": 3074536,
+    "kb": 3002.48,
+    "vertices": 70933,
+    "triangles": 84284,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.79,
+      19
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "B0201",
+  "title": "Bloque Real Vallarta Calle Velázquez #201",
+  "category": "block",
+  "wave": 10,
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "B0201_real_vallarta_calle_velazquez_201.glb",
+  "builderScript": "build_B0201.mjs",
+  "lat": 20.672394,
+  "lon": -103.427109,
+  "catedralOffsetM": [
+    -8276.5,
+    0,
+    479
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 27.8,
+    "heightY": 7.6,
+    "depthZ": 21
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0201_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "stats": {
+    "bytes": 467460,
+    "kb": 456.5,
+    "vertices": 10512,
+    "triangles": 12194,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 7,
+    "bboxMin": [
+      -14.662,
+      0,
+      -10.5
+    ],
+    "bboxMax": [
+      15.3411,
+      9.14,
+      12.6853
+    ]
+  }
+}

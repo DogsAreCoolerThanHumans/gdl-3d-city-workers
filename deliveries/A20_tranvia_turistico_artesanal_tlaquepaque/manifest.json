@@ -1,0 +1,53 @@
+{
+  "id": "A20",
+  "title": "Tranvia Turistico Artesanal Tlaquepaque",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "A20_tranvia_turistico_artesanal_tlaquepaque.glb",
+  "builderScript": "build_A20.mjs",
+  "lat": 20.6767,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    2.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.35,
+    "heightY": 3.15,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "A20_Root",
+    "Lead_Module_Chassis",
+    "Articulated_Bellows_Or_Fuselage",
+    "Trailing_Module_Or_Tail",
+    "Bogies_Wheels_Or_Skids",
+    "Cabin_Glazing_And_Doors",
+    "Roof_Pantograph_Rotors_Or_HVAC",
+    "LED_Destination_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 1210200,
+    "kb": 1181.84,
+    "vertices": 26904,
+    "triangles": 38136,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.3096,
+      0.0005,
+      -4.9185
+    ],
+    "bboxMax": [
+      1.3096,
+      3.146,
+      4.9388
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0011",
+  "title": "Bloque Real Vallarta Calle Durero #11",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0011_real_vallarta_calle_durero_11.glb",
+  "builderScript": "build_B0011.mjs",
+  "lat": 20.673458,
+  "lon": -103.424647,
+  "catedralOffsetM": [
+    -8020.6,
+    0,
+    361.2
+  ],
+  "yawDeg": 106.9,
+  "streetFrontAzimuthDeg": 106.9,
+  "dimensionsM": {
+    "widthX": 26.7,
+    "heightY": 7.6,
+    "depthZ": 17.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0011_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.95,
+      "widthM": 3.4,
+      "heightM": 3.274,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 904396,
+    "kb": 883.2,
+    "vertices": 22248,
+    "triangles": 13836,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -14.04,
+      0,
+      -9.4
+    ],
+    "bboxMax": [
+      14.04,
+      12.61,
+      12.159
+    ]
+  }
+}

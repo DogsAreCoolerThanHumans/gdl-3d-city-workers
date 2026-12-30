@@ -1,0 +1,64 @@
+{
+  "id": "B0288",
+  "title": "Bloque Real Vallarta Calle Goya #288",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0288_real_vallarta_calle_goya_288.glb",
+  "builderScript": "build_B0288.mjs",
+  "lat": 20.675343,
+  "lon": -103.423505,
+  "catedralOffsetM": [
+    -7901.9,
+    0,
+    152.5
+  ],
+  "yawDeg": 7.8,
+  "streetFrontAzimuthDeg": 7.8,
+  "dimensionsM": {
+    "widthX": 28.3,
+    "heightY": 7.6,
+    "depthZ": 30.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0288_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 13.3,
+      "widthM": 3.3,
+      "heightM": 3.3,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1131580,
+    "kb": 1105.06,
+    "vertices": 28147,
+    "triangles": 16312,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -14.7637,
+      0,
+      -15.1435
+    ],
+    "bboxMax": [
+      14.57,
+      9.3952,
+      27.115
+    ]
+  }
+}

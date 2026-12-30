@@ -1,0 +1,64 @@
+{
+  "id": "B0362",
+  "title": "Bloque Real Vallarta Calle Goya #362",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0362_real_vallarta_calle_goya_362.glb",
+  "builderScript": "build_B0362.mjs",
+  "lat": 20.675718,
+  "lon": -103.423417,
+  "catedralOffsetM": [
+    -7892.7,
+    0,
+    110.9
+  ],
+  "yawDeg": 7.2,
+  "streetFrontAzimuthDeg": 7.2,
+  "dimensionsM": {
+    "widthX": 29,
+    "heightY": 7.6,
+    "depthZ": 20
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0362_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8,
+      "widthM": 3.3,
+      "heightM": 3.3,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1031352,
+    "kb": 1007.18,
+    "vertices": 25579,
+    "triangles": 15028,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -15.1137,
+      0,
+      -9.8435
+    ],
+    "bboxMax": [
+      14.92,
+      9.3639,
+      16.515
+    ]
+  }
+}

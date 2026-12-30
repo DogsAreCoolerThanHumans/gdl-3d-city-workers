@@ -1,0 +1,64 @@
+{
+  "id": "B0169",
+  "title": "Bloque Real Vallarta Calle Rembrandt #169",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0169_real_vallarta_calle_rembrandt_169.glb",
+  "builderScript": "build_B0169.mjs",
+  "lat": 20.675132,
+  "lon": -103.424173,
+  "catedralOffsetM": [
+    -7971.3,
+    0,
+    175.8
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 7.3,
+    "heightY": 7.6,
+    "depthZ": 16.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0169_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rembrandt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.25,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 554252,
+    "kb": 541.26,
+    "vertices": 13099,
+    "triangles": 8666,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 13,
+    "bboxMin": [
+      -7.54,
+      0,
+      -8.5252
+    ],
+    "bboxMax": [
+      3.985,
+      9.16,
+      11.2724
+    ]
+  }
+}

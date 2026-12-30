@@ -1,0 +1,64 @@
+{
+  "id": "B0145",
+  "title": "Bloque Real Vallarta Calle Goya #145",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0145_real_vallarta_calle_goya_145.glb",
+  "builderScript": "build_B0145.mjs",
+  "lat": 20.672383,
+  "lon": -103.42396,
+  "catedralOffsetM": [
+    -7949.2,
+    0,
+    480.2
+  ],
+  "yawDeg": 16.8,
+  "streetFrontAzimuthDeg": 16.8,
+  "dimensionsM": {
+    "widthX": 10.9,
+    "heightY": 7.6,
+    "depthZ": 13.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0145_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.8,
+      "widthM": 2.943,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 649832,
+    "kb": 634.6,
+    "vertices": 15434,
+    "triangles": 10294,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 13,
+    "bboxMin": [
+      -11.14,
+      0,
+      -7.0752
+    ],
+    "bboxMax": [
+      5.785,
+      9.165,
+      9.8537
+    ]
+  }
+}

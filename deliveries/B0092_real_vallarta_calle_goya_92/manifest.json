@@ -1,0 +1,64 @@
+{
+  "id": "B0092",
+  "title": "Bloque Real Vallarta Calle Goya #92",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0092_real_vallarta_calle_goya_92.glb",
+  "builderScript": "build_B0092.mjs",
+  "lat": 20.673114,
+  "lon": -103.423951,
+  "catedralOffsetM": [
+    -7948.2,
+    0,
+    399.2
+  ],
+  "yawDeg": 8.2,
+  "streetFrontAzimuthDeg": 8.2,
+  "dimensionsM": {
+    "widthX": 13.1,
+    "heightY": 7.6,
+    "depthZ": 16
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0092_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8,
+      "widthM": 2.88,
+      "heightM": 3.38,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 482072,
+    "kb": 470.77,
+    "vertices": 11549,
+    "triangles": 7352,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 12,
+    "bboxMin": [
+      -7.27,
+      0,
+      -8.35
+    ],
+    "bboxMax": [
+      7.27,
+      10.37,
+      11.2629
+    ]
+  }
+}

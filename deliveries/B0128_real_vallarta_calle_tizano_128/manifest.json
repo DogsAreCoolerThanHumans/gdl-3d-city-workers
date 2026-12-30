@@ -1,0 +1,64 @@
+{
+  "id": "B0128",
+  "title": "Bloque Real Vallarta Calle Tizano #128",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0128_real_vallarta_calle_tizano_128.glb",
+  "builderScript": "build_B0128.mjs",
+  "lat": 20.674309,
+  "lon": -103.423744,
+  "catedralOffsetM": [
+    -7926.7,
+    0,
+    266.9
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 10.5,
+    "heightY": 7.6,
+    "depthZ": 16.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0128_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Tizano",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.45,
+      "widthM": 2.7,
+      "heightM": 3.38,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 456808,
+    "kb": 446.1,
+    "vertices": 10901,
+    "triangles": 7028,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 12,
+    "bboxMin": [
+      -6.0126,
+      0,
+      -8.8
+    ],
+    "bboxMax": [
+      5.97,
+      10.37,
+      12.1709
+    ]
+  }
+}

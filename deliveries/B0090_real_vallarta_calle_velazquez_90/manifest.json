@@ -1,0 +1,64 @@
+{
+  "id": "B0090",
+  "title": "Bloque Real Vallarta Calle Velázquez #90",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0090_real_vallarta_calle_velazquez_90.glb",
+  "builderScript": "build_B0090.mjs",
+  "lat": 20.674459,
+  "lon": -103.426545,
+  "catedralOffsetM": [
+    -8217.9,
+    0,
+    250.3
+  ],
+  "yawDeg": 8.9,
+  "streetFrontAzimuthDeg": 8.9,
+  "dimensionsM": {
+    "widthX": 12.1,
+    "heightY": 7.6,
+    "depthZ": 12.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0090_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.05,
+      "widthM": 2.78,
+      "heightM": 3.38,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 453996,
+    "kb": 443.36,
+    "vertices": 10829,
+    "triangles": 6992,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 12,
+    "bboxMin": [
+      -7.422,
+      0,
+      -6.4
+    ],
+    "bboxMax": [
+      6.77,
+      10.37,
+      10.498
+    ]
+  }
+}

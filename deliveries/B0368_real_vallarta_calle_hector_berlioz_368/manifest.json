@@ -1,0 +1,64 @@
+{
+  "id": "B0368",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #368",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0368_real_vallarta_calle_hector_berlioz_368.glb",
+  "builderScript": "build_B0368.mjs",
+  "lat": 20.671151,
+  "lon": -103.426763,
+  "catedralOffsetM": [
+    -8240.6,
+    0,
+    616.6
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 25.6,
+    "heightY": 7.6,
+    "depthZ": 26.1
+  },
+  "uiAccentHex": "#ff6b00",
+  "parts": [
+    "B0368_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.45,
+      "widthM": 3.4,
+      "heightM": 3.267,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 968844,
+    "kb": 946.14,
+    "vertices": 23953,
+    "triangles": 14532,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -12.8,
+      0,
+      -13.05
+    ],
+    "bboxMax": [
+      12.8,
+      9.42,
+      14.5173
+    ]
+  }
+}

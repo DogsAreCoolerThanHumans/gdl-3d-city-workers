@@ -1,0 +1,64 @@
+{
+  "id": "B0007",
+  "title": "Bloque Real Vallarta Calle Service #7",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0007_real_vallarta_calle_service_7.glb",
+  "builderScript": "build_B0007.mjs",
+  "lat": 20.673634,
+  "lon": -103.426003,
+  "catedralOffsetM": [
+    -8161.6,
+    0,
+    341.7
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 7.8,
+    "heightY": 7.6,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#2d6a4f",
+  "parts": [
+    "B0007_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Service",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.652,
+      "widthM": 2.6,
+      "heightM": 3.267,
+      "hollowDepthM": 2.813
+    }
+  ],
+  "stats": {
+    "bytes": 407340,
+    "kb": 397.79,
+    "vertices": 9612,
+    "triangles": 7004,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.9735,
+      0,
+      -3.9
+    ],
+    "bboxMax": [
+      5.5363,
+      9.4681,
+      6.3956
+    ]
+  }
+}

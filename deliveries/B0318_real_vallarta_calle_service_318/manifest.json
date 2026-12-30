@@ -1,0 +1,64 @@
+{
+  "id": "B0318",
+  "title": "plaza Bach (Calle Service)",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0318_real_vallarta_calle_service_318.glb",
+  "builderScript": "build_B0318.mjs",
+  "lat": 20.671485,
+  "lon": -103.423739,
+  "catedralOffsetM": [
+    -7926.2,
+    0,
+    579.6
+  ],
+  "yawDeg": 29,
+  "streetFrontAzimuthDeg": 29,
+  "dimensionsM": {
+    "widthX": 95.8,
+    "heightY": 7.6,
+    "depthZ": 27.4
+  },
+  "uiAccentHex": "#ffb74d",
+  "parts": [
+    "B0318_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Service",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.1,
+      "widthM": 3.4,
+      "heightM": 3.267,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 1216080,
+    "kb": 1187.58,
+    "vertices": 30259,
+    "triangles": 17740,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -47.9,
+      0,
+      -13.7
+    ],
+    "bboxMax": [
+      47.9,
+      9.42,
+      15.0972
+    ]
+  }
+}

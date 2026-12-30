@@ -1,0 +1,64 @@
+{
+  "id": "B0229",
+  "title": "Bloque Real Vallarta Calle Boticelli #229",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0229_real_vallarta_calle_boticelli_229.glb",
+  "builderScript": "build_B0229.mjs",
+  "lat": 20.67572,
+  "lon": -103.425947,
+  "catedralOffsetM": [
+    -8155.7,
+    0,
+    110.7
+  ],
+  "yawDeg": 102,
+  "streetFrontAzimuthDeg": 102,
+  "dimensionsM": {
+    "widthX": 16.1,
+    "heightY": 7.6,
+    "depthZ": 7.6
+  },
+  "uiAccentHex": "#d8914e",
+  "parts": [
+    "B0229_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Boticelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.584,
+      "widthM": 2.6,
+      "heightM": 3.267,
+      "hollowDepthM": 2.738
+    }
+  ],
+  "stats": {
+    "bytes": 554268,
+    "kb": 541.28,
+    "vertices": 13391,
+    "triangles": 8812,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.05,
+      0,
+      -3.8
+    ],
+    "bboxMax": [
+      8.05,
+      9.42,
+      5.3514
+    ]
+  }
+}

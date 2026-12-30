@@ -1,0 +1,54 @@
+{
+  "id": "C67",
+  "title": "Real Vallarta Corredor Av Vallarta Tramo Galerias Este",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C67_real_vallarta_corredor_av_vallarta_tramo_galer.glb",
+  "builderScript": "build_C67.mjs",
+  "lat": 20.6788,
+  "lon": -103.4274,
+  "catedralOffsetM": [
+    -8306.8,
+    0,
+    -230.3
+  ],
+  "yawDeg": 88,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C67_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 2503752,
+    "kb": 2445.07,
+    "vertices": 56788,
+    "triangles": 73258,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.26,
+      46
+    ]
+  }
+}

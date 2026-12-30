@@ -1,0 +1,53 @@
+{
+  "id": "L112",
+  "title": "Arco de Ingreso de Zapopan Cantera",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L112_arco_de_ingreso_de_zapopan_cantera.glb",
+  "builderScript": "build_L112.mjs",
+  "lat": 20.7204,
+  "lon": -103.3872,
+  "catedralOffsetM": [
+    -4127.4,
+    0,
+    -4836
+  ],
+  "yawDeg": 88,
+  "dimensionsM": {
+    "widthX": 28,
+    "heightY": 22,
+    "depthZ": 16
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L112_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 1728208,
+    "kb": 1687.7,
+    "vertices": 38842,
+    "triangles": 53428,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -14.9276,
+      0,
+      -9.9171
+    ],
+    "bboxMax": [
+      15.1695,
+      21.85,
+      9.0516
+    ]
+  }
+}

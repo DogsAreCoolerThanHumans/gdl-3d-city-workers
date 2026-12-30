@@ -1,0 +1,54 @@
+{
+  "id": "C55",
+  "title": "Real Vallarta Bloque Av Miguel Angel y Botticelli Norte",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C55_real_vallarta_bloque_av_miguel_angel_y_bottice.glb",
+  "builderScript": "build_C55.mjs",
+  "lat": 20.6752,
+  "lon": -103.4246,
+  "catedralOffsetM": [
+    -8015.7,
+    0,
+    168.3
+  ],
+  "yawDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C55_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 3411616,
+    "kb": 3331.66,
+    "vertices": 79284,
+    "triangles": 89578,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.427,
+      46
+    ]
+  }
+}

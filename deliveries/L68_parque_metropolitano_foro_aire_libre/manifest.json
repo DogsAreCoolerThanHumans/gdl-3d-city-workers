@@ -1,0 +1,53 @@
+{
+  "id": "L68",
+  "title": "Parque Metropolitano Foro Aire Libre",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L68_parque_metropolitano_foro_aire_libre.glb",
+  "builderScript": "build_L68.mjs",
+  "lat": 20.6698,
+  "lon": -103.4368,
+  "catedralOffsetM": [
+    -9284.1,
+    0,
+    766.1
+  ],
+  "yawDeg": 15,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 12,
+    "depthZ": 42
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L68_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2335160,
+    "kb": 2280.43,
+    "vertices": 51717,
+    "triangles": 77184,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -28.2406,
+      0,
+      -23.2336
+    ],
+    "bboxMax": [
+      26.7915,
+      12.07,
+      23.7646
+    ]
+  }
+}

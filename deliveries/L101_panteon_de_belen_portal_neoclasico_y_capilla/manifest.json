@@ -1,0 +1,53 @@
+{
+  "id": "L101",
+  "title": "Panteon de Belen Portal Neoclasico y Capilla",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L101_panteon_de_belen_portal_neoclasico_y_capilla.glb",
+  "builderScript": "build_L101.mjs",
+  "lat": 20.6884,
+  "lon": -103.3446,
+  "catedralOffsetM": [
+    301.5,
+    0,
+    -1293.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 46,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L101_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2100712,
+    "kb": 2051.48,
+    "vertices": 48154,
+    "triangles": 59354,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -26.4595,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      26.9284,
+      18.2,
+      23.2184
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "L126",
+  "title": "Parroquia San Pedro Apostol Tlaquepaque",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L126_parroquia_san_pedro_apostol_tlaquepaque.glb",
+  "builderScript": "build_L126.mjs",
+  "lat": 20.6408,
+  "lon": -103.3118,
+  "catedralOffsetM": [
+    3711.6,
+    0,
+    3976.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 42,
+    "heightY": 34,
+    "depthZ": 48
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L126_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2052884,
+    "kb": 2004.77,
+    "vertices": 45682,
+    "triangles": 66228,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -22.2122,
+      0,
+      -25.9298
+    ],
+    "bboxMax": [
+      21.9482,
+      33.8,
+      24
+    ]
+  }
+}

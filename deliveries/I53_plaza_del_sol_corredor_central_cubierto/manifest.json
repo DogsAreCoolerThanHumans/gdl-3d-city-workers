@@ -1,0 +1,53 @@
+{
+  "id": "I53",
+  "title": "Plaza del Sol Corredor Central Cubierto",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "I53_plaza_del_sol_corredor_central_cubierto.glb",
+  "builderScript": "build_I53.mjs",
+  "lat": 20.6508,
+  "lon": -103.4018,
+  "catedralOffsetM": [
+    -5645.3,
+    0,
+    2869.7
+  ],
+  "yawDeg": 18,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "I53_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves"
+  ],
+  "stats": {
+    "bytes": 1588888,
+    "kb": 1551.65,
+    "vertices": 35176,
+    "triangles": 51336,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -22,
+      0,
+      -19.0788
+    ],
+    "bboxMax": [
+      22,
+      13.65,
+      19
+    ]
+  }
+}

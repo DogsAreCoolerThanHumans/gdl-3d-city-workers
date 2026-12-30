@@ -1,0 +1,53 @@
+{
+  "id": "L136",
+  "title": "Glorieta Colon Escultura y Fuente Providencia",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L136_glorieta_colon_escultura_y_fuente_providencia.glb",
+  "builderScript": "build_L136.mjs",
+  "lat": 20.6946,
+  "lon": -103.3746,
+  "catedralOffsetM": [
+    -2817.5,
+    0,
+    -1979.6
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 42,
+    "heightY": 18,
+    "depthZ": 42
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L136_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2137644,
+    "kb": 2087.54,
+    "vertices": 47651,
+    "triangles": 68520,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -21.7411,
+      0,
+      -20.8959
+    ],
+    "bboxMax": [
+      21.7945,
+      17.85,
+      22.278
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4340",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Toreros #4340",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4340_real_vallart.glb",
+  "builderScript": "build_B4340.mjs",
+  "lat": 20.668872,
+  "lon": -103.430033,
+  "catedralOffsetM": [
+    -8580.5,
+    0,
+    868.9
+  ],
+  "yawDeg": 172.5,
+  "streetFrontAzimuthDeg": 172.5,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7776,
+  "vertices": 11614,
+  "kb": 473.63
+}

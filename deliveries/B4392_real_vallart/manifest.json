@@ -1,0 +1,36 @@
+{
+  "id": "B4392",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Félix Mendelssohn #4392",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4392_real_vallart.glb",
+  "builderScript": "build_B4392.mjs",
+  "lat": 20.668666,
+  "lon": -103.429864,
+  "catedralOffsetM": [
+    -8563,
+    0,
+    891.7
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 10.2,
+    "heightY": 7.6,
+    "depthZ": 7.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9270,
+  "vertices": 12628,
+  "kb": 515.48
+}

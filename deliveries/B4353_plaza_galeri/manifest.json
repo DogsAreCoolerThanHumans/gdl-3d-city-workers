@@ -1,0 +1,36 @@
+{
+  "id": "B4353",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Wolfgang Amadeus Mozart #4353",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4353_plaza_galeri.glb",
+  "builderScript": "build_B4353.mjs",
+  "lat": 20.673264,
+  "lon": -103.432241,
+  "catedralOffsetM": [
+    -8810.1,
+    0,
+    382.6
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 14,
+    "heightY": 11.2,
+    "depthZ": 13.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10016,
+  "vertices": 18146,
+  "kb": 719.75
+}

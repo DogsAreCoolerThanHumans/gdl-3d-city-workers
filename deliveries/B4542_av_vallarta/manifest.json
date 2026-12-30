@@ -1,0 +1,36 @@
+{
+  "id": "B4542",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Carlos Dickens #4542",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4542_av_vallarta.glb",
+  "builderScript": "build_B4542.mjs",
+  "lat": 20.680298,
+  "lon": -103.425553,
+  "catedralOffsetM": [
+    -8114.8,
+    0,
+    -396.1
+  ],
+  "yawDeg": 13.9,
+  "streetFrontAzimuthDeg": 13.9,
+  "dimensionsM": {
+    "widthX": 52.6,
+    "heightY": 11.2,
+    "depthZ": 53.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12816,
+  "vertices": 25262,
+  "kb": 984.72
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4482",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #4482",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4482_real_vallart.glb",
+  "builderScript": "build_B4482.mjs",
+  "lat": 20.671179,
+  "lon": -103.431904,
+  "catedralOffsetM": [
+    -8775.1,
+    0,
+    613.5
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 5.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8320,
+  "vertices": 16486,
+  "kb": 647.99
+}

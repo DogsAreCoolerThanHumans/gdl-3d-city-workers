@@ -1,0 +1,36 @@
+{
+  "id": "B4544",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #4544",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4544_real_vallart.glb",
+  "builderScript": "build_B4544.mjs",
+  "lat": 20.667147,
+  "lon": -103.423539,
+  "catedralOffsetM": [
+    -7905.4,
+    0,
+    1059.9
+  ],
+  "yawDeg": 174.1,
+  "streetFrontAzimuthDeg": 174.1,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 11.2,
+    "depthZ": 12.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11380,
+  "vertices": 18414,
+  "kb": 734.68
+}

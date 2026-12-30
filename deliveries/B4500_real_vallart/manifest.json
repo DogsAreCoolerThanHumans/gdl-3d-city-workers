@@ -1,0 +1,36 @@
+{
+  "id": "B4500",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #4500",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4500_real_vallart.glb",
+  "builderScript": "build_B4500.mjs",
+  "lat": 20.670231,
+  "lon": -103.419273,
+  "catedralOffsetM": [
+    -7461.9,
+    0,
+    718.4
+  ],
+  "yawDeg": 0.6,
+  "streetFrontAzimuthDeg": 0.6,
+  "dimensionsM": {
+    "widthX": 26,
+    "heightY": 7.6,
+    "depthZ": 13
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10824,
+  "vertices": 16916,
+  "kb": 674.54
+}

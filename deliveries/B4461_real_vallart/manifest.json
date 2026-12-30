@@ -1,0 +1,36 @@
+{
+  "id": "B4461",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #4461",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4461_real_vallart.glb",
+  "builderScript": "build_B4461.mjs",
+  "lat": 20.669273,
+  "lon": -103.420079,
+  "catedralOffsetM": [
+    -7545.7,
+    0,
+    824.5
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 42.7,
+    "heightY": 7.6,
+    "depthZ": 46.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10968,
+  "vertices": 19124,
+  "kb": 759.94
+}

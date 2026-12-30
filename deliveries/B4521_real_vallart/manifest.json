@@ -1,0 +1,36 @@
+{
+  "id": "B4521",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #4521",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4521_real_vallart.glb",
+  "builderScript": "build_B4521.mjs",
+  "lat": 20.667369,
+  "lon": -103.422878,
+  "catedralOffsetM": [
+    -7836.7,
+    0,
+    1035.3
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 11,
+    "heightY": 7.6,
+    "depthZ": 8.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8528,
+  "vertices": 15482,
+  "kb": 617.43
+}

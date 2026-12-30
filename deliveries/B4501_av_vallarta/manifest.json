@@ -1,0 +1,36 @@
+{
+  "id": "B4501",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Praderas #4501",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4501_av_vallarta.glb",
+  "builderScript": "build_B4501.mjs",
+  "lat": 20.677677,
+  "lon": -103.419763,
+  "catedralOffsetM": [
+    -7512.8,
+    0,
+    -106
+  ],
+  "yawDeg": 102.4,
+  "streetFrontAzimuthDeg": 102.4,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 7.6,
+    "depthZ": 8.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8852,
+  "vertices": 13680,
+  "kb": 559.36
+}

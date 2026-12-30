@@ -1,0 +1,36 @@
+{
+  "id": "B4424",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #4424",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4424_real_vallart.glb",
+  "builderScript": "build_B4424.mjs",
+  "lat": 20.670384,
+  "lon": -103.419285,
+  "catedralOffsetM": [
+    -7463.1,
+    0,
+    701.5
+  ],
+  "yawDeg": 0.6,
+  "streetFrontAzimuthDeg": 0.6,
+  "dimensionsM": {
+    "widthX": 10.2,
+    "heightY": 7.6,
+    "depthZ": 9.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9436,
+  "vertices": 15936,
+  "kb": 636.16
+}

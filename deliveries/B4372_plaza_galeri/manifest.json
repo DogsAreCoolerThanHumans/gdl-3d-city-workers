@@ -1,0 +1,36 @@
+{
+  "id": "B4372",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Johannes Brahms #4372",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4372_plaza_galeri.glb",
+  "builderScript": "build_B4372.mjs",
+  "lat": 20.675099,
+  "lon": -103.432086,
+  "catedralOffsetM": [
+    -8794,
+    0,
+    179.5
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 13.2,
+    "heightY": 7.6,
+    "depthZ": 9.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9284,
+  "vertices": 13554,
+  "kb": 551.57
+}

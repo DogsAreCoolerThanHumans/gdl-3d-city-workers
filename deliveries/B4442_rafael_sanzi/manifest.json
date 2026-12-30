@@ -1,0 +1,36 @@
+{
+  "id": "B4442",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Johannes Brahms #4442",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4442_rafael_sanzi.glb",
+  "builderScript": "build_B4442.mjs",
+  "lat": 20.674043,
+  "lon": -103.432327,
+  "catedralOffsetM": [
+    -8819,
+    0,
+    296.4
+  ],
+  "yawDeg": 13.5,
+  "streetFrontAzimuthDeg": 13.5,
+  "dimensionsM": {
+    "widthX": 10.6,
+    "heightY": 7.6,
+    "depthZ": 10.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10076,
+  "vertices": 17463,
+  "kb": 696.07
+}

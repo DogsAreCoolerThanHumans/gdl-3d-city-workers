@@ -1,0 +1,36 @@
+{
+  "id": "B4524",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cimas #4524",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4524_real_vallart.glb",
+  "builderScript": "build_B4524.mjs",
+  "lat": 20.675297,
+  "lon": -103.418485,
+  "catedralOffsetM": [
+    -7380,
+    0,
+    157.5
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 16.6,
+    "heightY": 11.2,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11012,
+  "vertices": 18596,
+  "kb": 734.64
+}

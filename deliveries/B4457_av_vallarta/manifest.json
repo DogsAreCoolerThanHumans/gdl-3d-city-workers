@@ -1,0 +1,36 @@
+{
+  "id": "B4457",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Praderas #4457",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4457_av_vallarta.glb",
+  "builderScript": "build_B4457.mjs",
+  "lat": 20.677694,
+  "lon": -103.419851,
+  "catedralOffsetM": [
+    -7522,
+    0,
+    -107.8
+  ],
+  "yawDeg": 102.4,
+  "streetFrontAzimuthDeg": 102.4,
+  "dimensionsM": {
+    "widthX": 10,
+    "heightY": 7.6,
+    "depthZ": 7.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8690,
+  "vertices": 14937,
+  "kb": 599.88
+}

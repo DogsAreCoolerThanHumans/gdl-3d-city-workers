@@ -1,0 +1,36 @@
+{
+  "id": "B4435",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #4435",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4435_real_vallart.glb",
+  "builderScript": "build_B4435.mjs",
+  "lat": 20.67156,
+  "lon": -103.431985,
+  "catedralOffsetM": [
+    -8783.5,
+    0,
+    571.3
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 18.7,
+    "heightY": 7.6,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9010,
+  "vertices": 13683,
+  "kb": 558.91
+}

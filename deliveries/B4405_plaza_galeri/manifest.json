@@ -1,0 +1,36 @@
+{
+  "id": "B4405",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #4405",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4405_plaza_galeri.glb",
+  "builderScript": "build_B4405.mjs",
+  "lat": 20.675879,
+  "lon": -103.431868,
+  "catedralOffsetM": [
+    -8771.3,
+    0,
+    93.1
+  ],
+  "yawDeg": 12.3,
+  "streetFrontAzimuthDeg": 12.3,
+  "dimensionsM": {
+    "widthX": 13.2,
+    "heightY": 11.2,
+    "depthZ": 13
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10360,
+  "vertices": 17836,
+  "kb": 714.31
+}

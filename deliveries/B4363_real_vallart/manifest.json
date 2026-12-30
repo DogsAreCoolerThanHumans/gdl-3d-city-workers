@@ -1,0 +1,36 @@
+{
+  "id": "B4363",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #4363",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4363_real_vallart.glb",
+  "builderScript": "build_B4363.mjs",
+  "lat": 20.667411,
+  "lon": -103.427378,
+  "catedralOffsetM": [
+    -8304.5,
+    0,
+    1030.6
+  ],
+  "yawDeg": 171.5,
+  "streetFrontAzimuthDeg": 171.5,
+  "dimensionsM": {
+    "widthX": 17.7,
+    "heightY": 19.4,
+    "depthZ": 13.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12554,
+  "vertices": 19853,
+  "kb": 796.66
+}

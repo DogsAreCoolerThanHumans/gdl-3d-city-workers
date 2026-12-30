@@ -1,0 +1,36 @@
+{
+  "id": "B4327",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle George F. Handel #4327",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4327_real_vallart.glb",
+  "builderScript": "build_B4327.mjs",
+  "lat": 20.669242,
+  "lon": -103.420292,
+  "catedralOffsetM": [
+    -7567.8,
+    0,
+    827.9
+  ],
+  "yawDeg": 0.5,
+  "streetFrontAzimuthDeg": 0.5,
+  "dimensionsM": {
+    "widthX": 4.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8388,
+  "vertices": 10720,
+  "kb": 451.95
+}

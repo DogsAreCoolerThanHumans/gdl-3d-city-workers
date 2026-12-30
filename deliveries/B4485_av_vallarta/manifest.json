@@ -1,0 +1,36 @@
+{
+  "id": "B4485",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #4485",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4485_av_vallarta.glb",
+  "builderScript": "build_B4485.mjs",
+  "lat": 20.678338,
+  "lon": -103.42041,
+  "catedralOffsetM": [
+    -7580.1,
+    0,
+    -179.1
+  ],
+  "yawDeg": 11,
+  "streetFrontAzimuthDeg": 11,
+  "dimensionsM": {
+    "widthX": 23,
+    "heightY": 7.6,
+    "depthZ": 21.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9588,
+  "vertices": 16470,
+  "kb": 656.71
+}

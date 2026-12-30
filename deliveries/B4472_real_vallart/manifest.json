@@ -1,0 +1,36 @@
+{
+  "id": "B4472",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #4472",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4472_real_vallart.glb",
+  "builderScript": "build_B4472.mjs",
+  "lat": 20.669313,
+  "lon": -103.43069,
+  "catedralOffsetM": [
+    -8648.8,
+    0,
+    820.1
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 7.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8804,
+  "vertices": 13602,
+  "kb": 549.55
+}

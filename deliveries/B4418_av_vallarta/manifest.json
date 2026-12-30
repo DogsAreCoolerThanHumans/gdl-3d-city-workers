@@ -1,0 +1,36 @@
+{
+  "id": "B4418",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a la Meseta #4418",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4418_av_vallarta.glb",
+  "builderScript": "build_B4418.mjs",
+  "lat": 20.676033,
+  "lon": -103.418876,
+  "catedralOffsetM": [
+    -7420.6,
+    0,
+    76.1
+  ],
+  "yawDeg": 49,
+  "streetFrontAzimuthDeg": 49,
+  "dimensionsM": {
+    "widthX": 15.8,
+    "heightY": 7.6,
+    "depthZ": 14.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10304,
+  "vertices": 17719,
+  "kb": 706.41
+}

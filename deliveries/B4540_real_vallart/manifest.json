@@ -1,0 +1,36 @@
+{
+  "id": "B4540",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Contadores #4540",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4540_real_vallart.glb",
+  "builderScript": "build_B4540.mjs",
+  "lat": 20.668671,
+  "lon": -103.420562,
+  "catedralOffsetM": [
+    -7595.9,
+    0,
+    891.1
+  ],
+  "yawDeg": 28.1,
+  "streetFrontAzimuthDeg": 28.1,
+  "dimensionsM": {
+    "widthX": 10.2,
+    "heightY": 7.6,
+    "depthZ": 7.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9086,
+  "vertices": 12452,
+  "kb": 510.86
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4415",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #4415",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4415_real_vallart.glb",
+  "builderScript": "build_B4415.mjs",
+  "lat": 20.671906,
+  "lon": -103.432074,
+  "catedralOffsetM": [
+    -8792.7,
+    0,
+    533
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 14.3,
+    "heightY": 7.6,
+    "depthZ": 13.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8360,
+  "vertices": 12797,
+  "kb": 519.58
+}

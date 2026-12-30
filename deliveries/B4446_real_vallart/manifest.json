@@ -1,0 +1,36 @@
+{
+  "id": "B4446",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Contadores #4446",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4446_real_vallart.glb",
+  "builderScript": "build_B4446.mjs",
+  "lat": 20.668526,
+  "lon": -103.420928,
+  "catedralOffsetM": [
+    -7633.9,
+    0,
+    907.2
+  ],
+  "yawDeg": 21.7,
+  "streetFrontAzimuthDeg": 21.7,
+  "dimensionsM": {
+    "widthX": 7.2,
+    "heightY": 7.6,
+    "depthZ": 6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8368,
+  "vertices": 16582,
+  "kb": 652.47
+}

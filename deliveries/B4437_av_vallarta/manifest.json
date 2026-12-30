@@ -1,0 +1,36 @@
+{
+  "id": "B4437",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle al Cantil #4437",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4437_av_vallarta.glb",
+  "builderScript": "build_B4437.mjs",
+  "lat": 20.676675,
+  "lon": -103.419172,
+  "catedralOffsetM": [
+    -7451.4,
+    0,
+    5
+  ],
+  "yawDeg": 45.1,
+  "streetFrontAzimuthDeg": 45.1,
+  "dimensionsM": {
+    "widthX": 8.4,
+    "heightY": 7.6,
+    "depthZ": 4.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8308,
+  "vertices": 15432,
+  "kb": 613.54
+}

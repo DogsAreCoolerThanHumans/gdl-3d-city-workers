@@ -1,0 +1,36 @@
+{
+  "id": "B4314",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #4314",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4314_real_vallart.glb",
+  "builderScript": "build_B4314.mjs",
+  "lat": 20.671021,
+  "lon": -103.431631,
+  "catedralOffsetM": [
+    -8746.7,
+    0,
+    631
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 8.7,
+    "heightY": 7.6,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8448,
+  "vertices": 16526,
+  "kb": 651.85
+}

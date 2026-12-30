@@ -1,0 +1,36 @@
+{
+  "id": "B4453",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Manuel Buendía #4453",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4453_real_vallart.glb",
+  "builderScript": "build_B4453.mjs",
+  "lat": 20.669781,
+  "lon": -103.419659,
+  "catedralOffsetM": [
+    -7502,
+    0,
+    768.3
+  ],
+  "yawDeg": 171.8,
+  "streetFrontAzimuthDeg": 171.8,
+  "dimensionsM": {
+    "widthX": 23.1,
+    "heightY": 7.6,
+    "depthZ": 6.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9010,
+  "vertices": 15270,
+  "kb": 616.29
+}

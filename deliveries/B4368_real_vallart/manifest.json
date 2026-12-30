@@ -1,0 +1,36 @@
+{
+  "id": "B4368",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #4368",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4368_real_vallart.glb",
+  "builderScript": "build_B4368.mjs",
+  "lat": 20.674789,
+  "lon": -103.41855,
+  "catedralOffsetM": [
+    -7386.7,
+    0,
+    213.8
+  ],
+  "yawDeg": 141.8,
+  "streetFrontAzimuthDeg": 141.8,
+  "dimensionsM": {
+    "widthX": 15.6,
+    "heightY": 7.6,
+    "depthZ": 14.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10568,
+  "vertices": 16444,
+  "kb": 656.42
+}

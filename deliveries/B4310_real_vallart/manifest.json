@@ -1,0 +1,36 @@
+{
+  "id": "B4310",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #4310",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4310_real_vallart.glb",
+  "builderScript": "build_B4310.mjs",
+  "lat": 20.674249,
+  "lon": -103.418531,
+  "catedralOffsetM": [
+    -7384.7,
+    0,
+    273.6
+  ],
+  "yawDeg": 141.8,
+  "streetFrontAzimuthDeg": 141.8,
+  "dimensionsM": {
+    "widthX": 16.4,
+    "heightY": 7.6,
+    "depthZ": 12.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10744,
+  "vertices": 18431,
+  "kb": 734.83
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4502",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Johannes Brahms #4502",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4502_rafael_sanzi.glb",
+  "builderScript": "build_B4502.mjs",
+  "lat": 20.67395,
+  "lon": -103.432412,
+  "catedralOffsetM": [
+    -8827.9,
+    0,
+    306.7
+  ],
+  "yawDeg": 13.5,
+  "streetFrontAzimuthDeg": 13.5,
+  "dimensionsM": {
+    "widthX": 18.4,
+    "heightY": 11.2,
+    "depthZ": 12.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11184,
+  "vertices": 19479,
+  "kb": 773.45
+}

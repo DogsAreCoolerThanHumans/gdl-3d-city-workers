@@ -1,0 +1,36 @@
+{
+  "id": "B4525",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #4525",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4525_real_vallart.glb",
+  "builderScript": "build_B4525.mjs",
+  "lat": 20.670324,
+  "lon": -103.431523,
+  "catedralOffsetM": [
+    -8735.5,
+    0,
+    708.1
+  ],
+  "yawDeg": 12.7,
+  "streetFrontAzimuthDeg": 12.7,
+  "dimensionsM": {
+    "widthX": 8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8690,
+  "vertices": 13268,
+  "kb": 541.38
+}

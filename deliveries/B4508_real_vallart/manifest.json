@@ -1,0 +1,36 @@
+{
+  "id": "B4508",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Félix Mendelssohn #4508",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4508_real_vallart.glb",
+  "builderScript": "build_B4508.mjs",
+  "lat": 20.668896,
+  "lon": -103.430335,
+  "catedralOffsetM": [
+    -8611.9,
+    0,
+    866.2
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 5.9,
+    "heightY": 7.6,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9164,
+  "vertices": 13670,
+  "kb": 555.71
+}

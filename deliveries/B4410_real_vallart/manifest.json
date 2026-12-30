@@ -1,0 +1,36 @@
+{
+  "id": "B4410",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Contadores #4410",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4410_real_vallart.glb",
+  "builderScript": "build_B4410.mjs",
+  "lat": 20.668587,
+  "lon": -103.420917,
+  "catedralOffsetM": [
+    -7632.8,
+    0,
+    900.4
+  ],
+  "yawDeg": 28.2,
+  "streetFrontAzimuthDeg": 28.2,
+  "dimensionsM": {
+    "widthX": 9.6,
+    "heightY": 7.6,
+    "depthZ": 5.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8440,
+  "vertices": 16726,
+  "kb": 657.14
+}

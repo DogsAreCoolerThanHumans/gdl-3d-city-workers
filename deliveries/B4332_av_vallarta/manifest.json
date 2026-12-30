@@ -1,0 +1,36 @@
+{
+  "id": "B4332",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Llanuras #4332",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4332_av_vallarta.glb",
+  "builderScript": "build_B4332.mjs",
+  "lat": 20.676899,
+  "lon": -103.419429,
+  "catedralOffsetM": [
+    -7478.1,
+    0,
+    -19.8
+  ],
+  "yawDeg": 103.6,
+  "streetFrontAzimuthDeg": 103.6,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9932,
+  "vertices": 13480,
+  "kb": 549.32
+}

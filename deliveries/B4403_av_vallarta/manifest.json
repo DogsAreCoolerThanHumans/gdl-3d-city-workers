@@ -1,0 +1,36 @@
+{
+  "id": "B4403",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Carlos Dickens #4403",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4403_av_vallarta.glb",
+  "builderScript": "build_B4403.mjs",
+  "lat": 20.680132,
+  "lon": -103.425027,
+  "catedralOffsetM": [
+    -8060.1,
+    0,
+    -377.8
+  ],
+  "yawDeg": 13.9,
+  "streetFrontAzimuthDeg": 13.9,
+  "dimensionsM": {
+    "widthX": 27.1,
+    "heightY": 7.6,
+    "depthZ": 22.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9096,
+  "vertices": 14505,
+  "kb": 584.02
+}

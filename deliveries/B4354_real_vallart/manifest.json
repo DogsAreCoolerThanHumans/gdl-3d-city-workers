@@ -1,0 +1,36 @@
+{
+  "id": "B4354",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Toreros #4354",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4354_real_vallart.glb",
+  "builderScript": "build_B4354.mjs",
+  "lat": 20.668651,
+  "lon": -103.429788,
+  "catedralOffsetM": [
+    -8555.1,
+    0,
+    893.4
+  ],
+  "yawDeg": 172.5,
+  "streetFrontAzimuthDeg": 172.5,
+  "dimensionsM": {
+    "widthX": 12.6,
+    "heightY": 7.6,
+    "depthZ": 9.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9118,
+  "vertices": 15344,
+  "kb": 611.75
+}

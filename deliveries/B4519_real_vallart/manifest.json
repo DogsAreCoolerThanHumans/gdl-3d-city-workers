@@ -1,0 +1,36 @@
+{
+  "id": "B4519",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Domenico Scarlatti #4519",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4519_real_vallart.glb",
+  "builderScript": "build_B4519.mjs",
+  "lat": 20.673253,
+  "lon": -103.418268,
+  "catedralOffsetM": [
+    -7357.4,
+    0,
+    383.8
+  ],
+  "yawDeg": 141.2,
+  "streetFrontAzimuthDeg": 141.2,
+  "dimensionsM": {
+    "widthX": 19.4,
+    "heightY": 7.6,
+    "depthZ": 14.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9054,
+  "vertices": 14163,
+  "kb": 576.07
+}

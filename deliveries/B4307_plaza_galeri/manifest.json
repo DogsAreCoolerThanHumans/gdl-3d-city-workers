@@ -1,0 +1,36 @@
+{
+  "id": "B4307",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Claude Debussy #4307",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4307_plaza_galeri.glb",
+  "builderScript": "build_B4307.mjs",
+  "lat": 20.675314,
+  "lon": -103.431957,
+  "catedralOffsetM": [
+    -8780.6,
+    0,
+    155.7
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 12,
+    "heightY": 7.6,
+    "depthZ": 8.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8746,
+  "vertices": 12165,
+  "kb": 501.29
+}

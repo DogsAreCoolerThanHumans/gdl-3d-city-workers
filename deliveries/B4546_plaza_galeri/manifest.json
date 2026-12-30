@@ -1,0 +1,36 @@
+{
+  "id": "B4546",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #4546",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4546_plaza_galeri.glb",
+  "builderScript": "build_B4546.mjs",
+  "lat": 20.677658,
+  "lon": -103.431029,
+  "catedralOffsetM": [
+    -8684.1,
+    0,
+    -103.9
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 16.7,
+    "heightY": 11.2,
+    "depthZ": 13.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10646,
+  "vertices": 18536,
+  "kb": 732.92
+}

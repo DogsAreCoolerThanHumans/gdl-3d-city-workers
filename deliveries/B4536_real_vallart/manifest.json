@@ -1,0 +1,36 @@
+{
+  "id": "B4536",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Manuel Buendía #4536",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4536_real_vallart.glb",
+  "builderScript": "build_B4536.mjs",
+  "lat": 20.669607,
+  "lon": -103.419665,
+  "catedralOffsetM": [
+    -7502.6,
+    0,
+    787.5
+  ],
+  "yawDeg": 171.8,
+  "streetFrontAzimuthDeg": 171.8,
+  "dimensionsM": {
+    "widthX": 9.2,
+    "heightY": 7.6,
+    "depthZ": 8.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10068,
+  "vertices": 13892,
+  "kb": 564.61
+}

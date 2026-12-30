@@ -1,0 +1,36 @@
+{
+  "id": "B4334",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Montañas #4334",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4334_av_vallarta.glb",
+  "builderScript": "build_B4334.mjs",
+  "lat": 20.677354,
+  "lon": -103.41974,
+  "catedralOffsetM": [
+    -7510.4,
+    0,
+    -70.2
+  ],
+  "yawDeg": 30.7,
+  "streetFrontAzimuthDeg": 30.7,
+  "dimensionsM": {
+    "widthX": 17.1,
+    "heightY": 7.6,
+    "depthZ": 9.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10160,
+  "vertices": 17431,
+  "kb": 695.5
+}

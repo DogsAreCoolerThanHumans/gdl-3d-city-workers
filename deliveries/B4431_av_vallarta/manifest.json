@@ -1,0 +1,36 @@
+{
+  "id": "B4431",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Montañas #4431",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4431_av_vallarta.glb",
+  "builderScript": "build_B4431.mjs",
+  "lat": 20.6775,
+  "lon": -103.419726,
+  "catedralOffsetM": [
+    -7509,
+    0,
+    -86.4
+  ],
+  "yawDeg": 30.7,
+  "streetFrontAzimuthDeg": 30.7,
+  "dimensionsM": {
+    "widthX": 7,
+    "heightY": 7.6,
+    "depthZ": 4.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8142,
+  "vertices": 15948,
+  "kb": 628.03
+}

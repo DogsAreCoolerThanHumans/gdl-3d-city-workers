@@ -1,0 +1,36 @@
+{
+  "id": "B4386",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #4386",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4386_real_vallart.glb",
+  "builderScript": "build_B4386.mjs",
+  "lat": 20.670936,
+  "lon": -103.419034,
+  "catedralOffsetM": [
+    -7437,
+    0,
+    640.4
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 6.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8308,
+  "vertices": 16462,
+  "kb": 647.09
+}

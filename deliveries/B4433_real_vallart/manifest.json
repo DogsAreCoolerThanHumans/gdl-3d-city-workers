@@ -1,0 +1,36 @@
+{
+  "id": "B4433",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #4433",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4433_real_vallart.glb",
+  "builderScript": "build_B4433.mjs",
+  "lat": 20.669862,
+  "lon": -103.431077,
+  "catedralOffsetM": [
+    -8689.1,
+    0,
+    759.3
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 9.1,
+    "heightY": 7.6,
+    "depthZ": 6.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8638,
+  "vertices": 14687,
+  "kb": 593.3
+}

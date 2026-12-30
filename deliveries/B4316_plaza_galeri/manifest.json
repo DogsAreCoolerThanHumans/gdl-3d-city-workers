@@ -1,0 +1,36 @@
+{
+  "id": "B4316",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #4316",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4316_plaza_galeri.glb",
+  "builderScript": "build_B4316.mjs",
+  "lat": 20.679223,
+  "lon": -103.428734,
+  "catedralOffsetM": [
+    -8445.5,
+    0,
+    -277.1
+  ],
+  "yawDeg": 12.1,
+  "streetFrontAzimuthDeg": 12.1,
+  "dimensionsM": {
+    "widthX": 16.4,
+    "heightY": 11.2,
+    "depthZ": 13.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11320,
+  "vertices": 19542,
+  "kb": 773.97
+}

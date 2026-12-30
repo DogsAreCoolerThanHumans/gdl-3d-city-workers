@@ -1,0 +1,36 @@
+{
+  "id": "B4328",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #4328",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4328_real_vallart.glb",
+  "builderScript": "build_B4328.mjs",
+  "lat": 20.67489,
+  "lon": -103.418611,
+  "catedralOffsetM": [
+    -7393.1,
+    0,
+    202.6
+  ],
+  "yawDeg": 141.8,
+  "streetFrontAzimuthDeg": 141.8,
+  "dimensionsM": {
+    "widthX": 10.1,
+    "heightY": 7.6,
+    "depthZ": 6.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9292,
+  "vertices": 15648,
+  "kb": 626.03
+}

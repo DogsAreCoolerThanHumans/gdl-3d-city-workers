@@ -1,0 +1,36 @@
+{
+  "id": "B4351",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #4351",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4351_real_vallart.glb",
+  "builderScript": "build_B4351.mjs",
+  "lat": 20.669071,
+  "lon": -103.430269,
+  "catedralOffsetM": [
+    -8605.1,
+    0,
+    846.9
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 34.6,
+    "heightY": 7.6,
+    "depthZ": 8.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9594,
+  "vertices": 13829,
+  "kb": 569.26
+}

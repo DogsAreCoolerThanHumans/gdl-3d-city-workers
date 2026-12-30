@@ -1,0 +1,36 @@
+{
+  "id": "B4339",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Toreros #4339",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4339_real_vallart.glb",
+  "builderScript": "build_B4339.mjs",
+  "lat": 20.668811,
+  "lon": -103.429956,
+  "catedralOffsetM": [
+    -8572.5,
+    0,
+    875.6
+  ],
+  "yawDeg": 172.5,
+  "streetFrontAzimuthDeg": 172.5,
+  "dimensionsM": {
+    "widthX": 8.6,
+    "heightY": 7.6,
+    "depthZ": 7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8426,
+  "vertices": 11819,
+  "kb": 491.65
+}

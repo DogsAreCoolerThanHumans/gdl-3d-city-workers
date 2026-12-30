@@ -1,0 +1,36 @@
+{
+  "id": "B4429",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Montañas #4429",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4429_av_vallarta.glb",
+  "builderScript": "build_B4429.mjs",
+  "lat": 20.677409,
+  "lon": -103.419658,
+  "catedralOffsetM": [
+    -7501.9,
+    0,
+    -76.3
+  ],
+  "yawDeg": 30.7,
+  "streetFrontAzimuthDeg": 30.7,
+  "dimensionsM": {
+    "widthX": 8.8,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8586,
+  "vertices": 12814,
+  "kb": 525.61
+}

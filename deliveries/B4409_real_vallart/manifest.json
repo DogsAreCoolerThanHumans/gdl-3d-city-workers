@@ -1,0 +1,36 @@
+{
+  "id": "B4409",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #4409",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4409_real_vallart.glb",
+  "builderScript": "build_B4409.mjs",
+  "lat": 20.667895,
+  "lon": -103.428701,
+  "catedralOffsetM": [
+    -8442.1,
+    0,
+    977.1
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 19.3,
+    "heightY": 7.6,
+    "depthZ": 16
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9316,
+  "vertices": 16292,
+  "kb": 653.65
+}

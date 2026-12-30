@@ -1,0 +1,36 @@
+{
+  "id": "B4313",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #4313",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4313_real_vallart.glb",
+  "builderScript": "build_B4313.mjs",
+  "lat": 20.672808,
+  "lon": -103.418547,
+  "catedralOffsetM": [
+    -7386.4,
+    0,
+    433.1
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 20.2,
+    "heightY": 7.6,
+    "depthZ": 9.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9136,
+  "vertices": 17031,
+  "kb": 678.61
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4541",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #4541",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4541_real_vallart.glb",
+  "builderScript": "build_B4541.mjs",
+  "lat": 20.67264,
+  "lon": -103.432394,
+  "catedralOffsetM": [
+    -8826,
+    0,
+    451.7
+  ],
+  "yawDeg": 103.6,
+  "streetFrontAzimuthDeg": 103.6,
+  "dimensionsM": {
+    "widthX": 17.3,
+    "heightY": 7.6,
+    "depthZ": 15.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9236,
+  "vertices": 16772,
+  "kb": 670.07
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4427",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #4427",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4427_real_vallart.glb",
+  "builderScript": "build_B4427.mjs",
+  "lat": 20.667172,
+  "lon": -103.424085,
+  "catedralOffsetM": [
+    -7962.2,
+    0,
+    1057.1
+  ],
+  "yawDeg": 173.5,
+  "streetFrontAzimuthDeg": 173.5,
+  "dimensionsM": {
+    "widthX": 19.1,
+    "heightY": 11.2,
+    "depthZ": 13
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9908,
+  "vertices": 17087,
+  "kb": 678.64
+}

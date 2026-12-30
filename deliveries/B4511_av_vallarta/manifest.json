@@ -1,0 +1,36 @@
+{
+  "id": "B4511",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Gabriele D'Annunzio #4511",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4511_av_vallarta.glb",
+  "builderScript": "build_B4511.mjs",
+  "lat": 20.679907,
+  "lon": -103.423047,
+  "catedralOffsetM": [
+    -7854.2,
+    0,
+    -352.8
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 19.4,
+    "heightY": 7.6,
+    "depthZ": 10.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8424,
+  "vertices": 13513,
+  "kb": 546.8
+}

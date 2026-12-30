@@ -1,0 +1,36 @@
+{
+  "id": "B4317",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #4317",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4317_real_vallart.glb",
+  "builderScript": "build_B4317.mjs",
+  "lat": 20.667419,
+  "lon": -103.423461,
+  "catedralOffsetM": [
+    -7897.3,
+    0,
+    1029.8
+  ],
+  "yawDeg": 144.3,
+  "streetFrontAzimuthDeg": 144.3,
+  "dimensionsM": {
+    "widthX": 16.6,
+    "heightY": 17.8,
+    "depthZ": 12.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12832,
+  "vertices": 23778,
+  "kb": 932.65
+}

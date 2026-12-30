@@ -1,0 +1,36 @@
+{
+  "id": "B4311",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle al Cantil #4311",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4311_av_vallarta.glb",
+  "builderScript": "build_B4311.mjs",
+  "lat": 20.676443,
+  "lon": -103.419192,
+  "catedralOffsetM": [
+    -7453.5,
+    0,
+    30.7
+  ],
+  "yawDeg": 49.9,
+  "streetFrontAzimuthDeg": 49.9,
+  "dimensionsM": {
+    "widthX": 18.7,
+    "heightY": 7.6,
+    "depthZ": 14.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10138,
+  "vertices": 19612,
+  "kb": 771.03
+}

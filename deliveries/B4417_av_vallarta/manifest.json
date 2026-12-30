@@ -1,0 +1,36 @@
+{
+  "id": "B4417",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #4417",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4417_av_vallarta.glb",
+  "builderScript": "build_B4417.mjs",
+  "lat": 20.679503,
+  "lon": -103.422316,
+  "catedralOffsetM": [
+    -7778.2,
+    0,
+    -308.1
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 12.4,
+    "heightY": 7.6,
+    "depthZ": 6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8774,
+  "vertices": 13064,
+  "kb": 538.85
+}

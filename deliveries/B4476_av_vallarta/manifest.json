@@ -1,0 +1,36 @@
+{
+  "id": "B4476",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Montañas #4476",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4476_av_vallarta.glb",
+  "builderScript": "build_B4476.mjs",
+  "lat": 20.677571,
+  "lon": -103.419706,
+  "catedralOffsetM": [
+    -7506.9,
+    0,
+    -94.2
+  ],
+  "yawDeg": 24.3,
+  "streetFrontAzimuthDeg": 24.3,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8900,
+  "vertices": 11910,
+  "kb": 488.1
+}

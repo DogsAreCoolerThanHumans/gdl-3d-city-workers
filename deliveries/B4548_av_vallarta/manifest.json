@@ -1,0 +1,36 @@
+{
+  "id": "B4548",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Montañas #4548",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4548_av_vallarta.glb",
+  "builderScript": "build_B4548.mjs",
+  "lat": 20.677585,
+  "lon": -103.419613,
+  "catedralOffsetM": [
+    -7497.2,
+    0,
+    -95.8
+  ],
+  "yawDeg": 24.3,
+  "streetFrontAzimuthDeg": 24.3,
+  "dimensionsM": {
+    "widthX": 16.1,
+    "heightY": 7.6,
+    "depthZ": 20.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10196,
+  "vertices": 15804,
+  "kb": 631.78
+}

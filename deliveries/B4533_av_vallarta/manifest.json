@@ -1,0 +1,36 @@
+{
+  "id": "B4533",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Llanuras #4533",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4533_av_vallarta.glb",
+  "builderScript": "build_B4533.mjs",
+  "lat": 20.67727,
+  "lon": -103.419407,
+  "catedralOffsetM": [
+    -7475.8,
+    0,
+    -60.9
+  ],
+  "yawDeg": 103.5,
+  "streetFrontAzimuthDeg": 103.5,
+  "dimensionsM": {
+    "widthX": 15.9,
+    "heightY": 7.6,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8884,
+  "vertices": 15882,
+  "kb": 631.87
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4514",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Contadores #4514",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4514_real_vallart.glb",
+  "builderScript": "build_B4514.mjs",
+  "lat": 20.668766,
+  "lon": -103.420491,
+  "catedralOffsetM": [
+    -7588.5,
+    0,
+    880.6
+  ],
+  "yawDeg": 28.1,
+  "streetFrontAzimuthDeg": 28.1,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 7.6,
+    "depthZ": 4.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9635,
+  "vertices": 16190,
+  "kb": 649.67
+}

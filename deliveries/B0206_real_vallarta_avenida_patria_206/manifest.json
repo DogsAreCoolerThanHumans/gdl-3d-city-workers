@@ -1,0 +1,36 @@
+{
+  "id": "B0206",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Avenida Patria #206",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0206_real_vallarta_avenida_patria_206.glb",
+  "builderScript": "build_B0206.mjs",
+  "lat": 20.673105,
+  "lon": -103.423207,
+  "catedralOffsetM": [
+    -7870.9,
+    0,
+    400.2
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 42.1,
+    "heightY": 7.6,
+    "depthZ": 12.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 10468,
+  "vertices": 18645,
+  "kb": 740.28
+}

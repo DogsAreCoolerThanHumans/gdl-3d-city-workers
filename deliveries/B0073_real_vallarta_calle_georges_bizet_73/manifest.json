@@ -1,0 +1,36 @@
+{
+  "id": "B0073",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Georges Bizet #73",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0073_real_vallarta_calle_georges_bizet_73.glb",
+  "builderScript": "build_B0073.mjs",
+  "lat": 20.672804,
+  "lon": -103.426403,
+  "catedralOffsetM": [
+    -8203.2,
+    0,
+    433.6
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 9.5,
+    "heightY": 7.6,
+    "depthZ": 6.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 8376,
+  "vertices": 13473,
+  "kb": 545.34
+}

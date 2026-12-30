@@ -1,0 +1,36 @@
+{
+  "id": "B0107",
+  "wave": 10,
+  "title": "Bloque Real Vallarta Calle Georges Bizet #107",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B0107_real_vallarta_calle_georges_bizet_107.glb",
+  "builderScript": "build_B0107.mjs",
+  "lat": 20.672876,
+  "lon": -103.426784,
+  "catedralOffsetM": [
+    -8242.8,
+    0,
+    425.6
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 11.7,
+    "heightY": 7.6,
+    "depthZ": 7.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "triangles": 7356,
+  "vertices": 12549,
+  "kb": 506.9
+}

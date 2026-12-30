@@ -1,0 +1,36 @@
+{
+  "id": "B2470",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Avenida Rafael Sanzio #2470",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2470_rafael_sanzi.glb",
+  "builderScript": "build_B2470.mjs",
+  "lat": 20.672436,
+  "lon": -103.43032,
+  "catedralOffsetM": [
+    -8610.4,
+    0,
+    474.3
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 13.9,
+    "heightY": 9.1,
+    "depthZ": 13.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9118,
+  "vertices": 13737,
+  "kb": 556.82
+}

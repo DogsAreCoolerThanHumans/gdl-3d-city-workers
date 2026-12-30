@@ -1,0 +1,36 @@
+{
+  "id": "B2090",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Velázquez #2090",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2090_av_vallarta.glb",
+  "builderScript": "build_B2090.mjs",
+  "lat": 20.67791,
+  "lon": -103.425973,
+  "catedralOffsetM": [
+    -8158.4,
+    0,
+    -131.8
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 18.4,
+    "heightY": 7.6,
+    "depthZ": 13.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9660,
+  "vertices": 16565,
+  "kb": 661.95
+}

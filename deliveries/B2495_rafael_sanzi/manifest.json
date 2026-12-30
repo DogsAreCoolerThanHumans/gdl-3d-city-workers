@@ -1,0 +1,36 @@
+{
+  "id": "B2495",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Avenida Rafael Sanzio #2495",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2495_rafael_sanzi.glb",
+  "builderScript": "build_B2495.mjs",
+  "lat": 20.673868,
+  "lon": -103.430501,
+  "catedralOffsetM": [
+    -8629.2,
+    0,
+    315.8
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 25.5,
+    "heightY": 7.6,
+    "depthZ": 14.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10636,
+  "vertices": 19206,
+  "kb": 759.64
+}

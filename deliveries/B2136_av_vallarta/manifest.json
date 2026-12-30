@@ -1,0 +1,36 @@
+{
+  "id": "B2136",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Rubens #2136",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2136_av_vallarta.glb",
+  "builderScript": "build_B2136.mjs",
+  "lat": 20.678,
+  "lon": -103.425016,
+  "catedralOffsetM": [
+    -8059,
+    0,
+    -141.7
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 17.6,
+    "heightY": 25.3,
+    "depthZ": 16.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 15878,
+  "vertices": 26050,
+  "kb": 1029.38
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1975",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #1975",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1975_real_vallart.glb",
+  "builderScript": "build_B1975.mjs",
+  "lat": 20.672073,
+  "lon": -103.421209,
+  "catedralOffsetM": [
+    -7663.2,
+    0,
+    514.5
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 8.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9564,
+  "vertices": 16238,
+  "kb": 649.13
+}

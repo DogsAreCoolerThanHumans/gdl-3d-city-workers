@@ -1,0 +1,36 @@
+{
+  "id": "B2183",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Velázquez #2183",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2183_av_vallarta.glb",
+  "builderScript": "build_B2183.mjs",
+  "lat": 20.678027,
+  "lon": -103.426011,
+  "catedralOffsetM": [
+    -8162.4,
+    0,
+    -144.7
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 5.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9236,
+  "vertices": 13875,
+  "kb": 564.04
+}

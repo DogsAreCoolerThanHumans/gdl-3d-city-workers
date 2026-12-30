@@ -1,0 +1,36 @@
+{
+  "id": "B2316",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle George F. Handel #2316",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2316_real_vallart.glb",
+  "builderScript": "build_B2316.mjs",
+  "lat": 20.67579,
+  "lon": -103.421009,
+  "catedralOffsetM": [
+    -7642.4,
+    0,
+    103
+  ],
+  "yawDeg": 140.3,
+  "streetFrontAzimuthDeg": 140.3,
+  "dimensionsM": {
+    "widthX": 11.5,
+    "heightY": 7.6,
+    "depthZ": 5.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8036,
+  "vertices": 12765,
+  "kb": 518.95
+}

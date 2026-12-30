@@ -1,0 +1,36 @@
+{
+  "id": "B1938",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Avenida de la Patria Sur #1938",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1938_real_vallart.glb",
+  "builderScript": "build_B1938.mjs",
+  "lat": 20.676143,
+  "lon": -103.421888,
+  "catedralOffsetM": [
+    -7733.7,
+    0,
+    63.9
+  ],
+  "yawDeg": 19.6,
+  "streetFrontAzimuthDeg": 19.6,
+  "dimensionsM": {
+    "widthX": 15.6,
+    "heightY": 7.6,
+    "depthZ": 11
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10074,
+  "vertices": 16325,
+  "kb": 654.3
+}

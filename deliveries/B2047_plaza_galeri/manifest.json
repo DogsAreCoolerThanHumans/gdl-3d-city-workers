@@ -1,0 +1,36 @@
+{
+  "id": "B2047",
+  "wave": 17,
+  "title": "Bloque Plaza Galerias Av. Vallarta #2047",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2047_plaza_galeri.glb",
+  "builderScript": "build_B2047.mjs",
+  "lat": 20.67675,
+  "lon": -103.428448,
+  "catedralOffsetM": [
+    -8415.8,
+    0,
+    -3.3
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 15.9,
+    "heightY": 19.2,
+    "depthZ": 15.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12656,
+  "vertices": 19742,
+  "kb": 788.75
+}

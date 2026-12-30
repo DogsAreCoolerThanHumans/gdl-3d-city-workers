@@ -1,0 +1,36 @@
+{
+  "id": "B1965",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Doctores #1965",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1965_real_vallart.glb",
+  "builderScript": "build_B1965.mjs",
+  "lat": 20.670027,
+  "lon": -103.423082,
+  "catedralOffsetM": [
+    -7857.9,
+    0,
+    741
+  ],
+  "yawDeg": 22.3,
+  "streetFrontAzimuthDeg": 22.3,
+  "dimensionsM": {
+    "widthX": 19.6,
+    "heightY": 14.2,
+    "depthZ": 17.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 13570,
+  "vertices": 23407,
+  "kb": 923.93
+}

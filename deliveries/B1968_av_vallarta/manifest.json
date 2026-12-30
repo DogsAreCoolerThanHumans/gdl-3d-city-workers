@@ -1,0 +1,36 @@
+{
+  "id": "B1968",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Miguel Ángel #1968",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1968_av_vallarta.glb",
+  "builderScript": "build_B1968.mjs",
+  "lat": 20.677748,
+  "lon": -103.424714,
+  "catedralOffsetM": [
+    -8027.6,
+    0,
+    -113.8
+  ],
+  "yawDeg": 10.6,
+  "streetFrontAzimuthDeg": 10.6,
+  "dimensionsM": {
+    "widthX": 22.2,
+    "heightY": 7.6,
+    "depthZ": 15.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9838,
+  "vertices": 14921,
+  "kb": 601.85
+}

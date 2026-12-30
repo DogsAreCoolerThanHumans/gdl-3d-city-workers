@@ -1,0 +1,36 @@
+{
+  "id": "B2263",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #2263",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2263_real_vallart.glb",
+  "builderScript": "build_B2263.mjs",
+  "lat": 20.672198,
+  "lon": -103.429962,
+  "catedralOffsetM": [
+    -8573.2,
+    0,
+    500.7
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 15.7,
+    "heightY": 7.6,
+    "depthZ": 7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8214,
+  "vertices": 13031,
+  "kb": 529.34
+}

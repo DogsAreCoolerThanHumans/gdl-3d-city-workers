@@ -1,0 +1,36 @@
+{
+  "id": "B2182",
+  "wave": 17,
+  "title": "Bloque Plaza Galerias Av. Vallarta #2182",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2182_plaza_galeri.glb",
+  "builderScript": "build_B2182.mjs",
+  "lat": 20.677179,
+  "lon": -103.428197,
+  "catedralOffsetM": [
+    -8389.7,
+    0,
+    -50.8
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 7.8,
+    "heightY": 7.6,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9036,
+  "vertices": 14322,
+  "kb": 579.45
+}

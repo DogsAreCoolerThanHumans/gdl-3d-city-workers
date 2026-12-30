@@ -1,0 +1,36 @@
+{
+  "id": "B2410",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2410",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2410_real_vallart.glb",
+  "builderScript": "build_B2410.mjs",
+  "lat": 20.670183,
+  "lon": -103.428836,
+  "catedralOffsetM": [
+    -8456.1,
+    0,
+    723.7
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 15,
+    "heightY": 7.6,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9676,
+  "vertices": 16694,
+  "kb": 666.58
+}

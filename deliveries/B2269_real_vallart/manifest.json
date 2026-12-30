@@ -1,0 +1,36 @@
+{
+  "id": "B2269",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #2269",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2269_real_vallart.glb",
+  "builderScript": "build_B2269.mjs",
+  "lat": 20.670813,
+  "lon": -103.429189,
+  "catedralOffsetM": [
+    -8492.8,
+    0,
+    654
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 20.3,
+    "heightY": 7.6,
+    "depthZ": 10.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9624,
+  "vertices": 16493,
+  "kb": 659.25
+}

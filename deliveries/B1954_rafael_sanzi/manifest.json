@@ -1,0 +1,36 @@
+{
+  "id": "B1954",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Avenida Rafael Sanzio #1954",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1954_rafael_sanzi.glb",
+  "builderScript": "build_B1954.mjs",
+  "lat": 20.674725,
+  "lon": -103.429612,
+  "catedralOffsetM": [
+    -8536.8,
+    0,
+    220.9
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9436,
+  "vertices": 16596,
+  "kb": 660.11
+}

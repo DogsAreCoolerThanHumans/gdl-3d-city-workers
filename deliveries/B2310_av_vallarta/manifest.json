@@ -1,0 +1,36 @@
+{
+  "id": "B2310",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Rubens #2310",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2310_av_vallarta.glb",
+  "builderScript": "build_B2310.mjs",
+  "lat": 20.678043,
+  "lon": -103.426737,
+  "catedralOffsetM": [
+    -8237.9,
+    0,
+    -146.5
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 9.5,
+    "heightY": 7.6,
+    "depthZ": 5.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7936,
+  "vertices": 12947,
+  "kb": 526.41
+}

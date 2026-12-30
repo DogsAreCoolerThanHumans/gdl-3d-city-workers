@@ -1,0 +1,36 @@
+{
+  "id": "B2294",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Rubens #2294",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2294_av_vallarta.glb",
+  "builderScript": "build_B2294.mjs",
+  "lat": 20.678205,
+  "lon": -103.42502,
+  "catedralOffsetM": [
+    -8059.4,
+    0,
+    -164.4
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 17.5,
+    "heightY": 7.6,
+    "depthZ": 7.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9420,
+  "vertices": 16085,
+  "kb": 642.07
+}

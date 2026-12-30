@@ -1,0 +1,36 @@
+{
+  "id": "B1768",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle M. Torelli #1768",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1768_real_vallart.glb",
+  "builderScript": "build_B1768.mjs",
+  "lat": 20.67472,
+  "lon": -103.421502,
+  "catedralOffsetM": [
+    -7693.6,
+    0,
+    221.4
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 17.8,
+    "heightY": 11.2,
+    "depthZ": 15.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11596,
+  "vertices": 21409,
+  "kb": 842.72
+}

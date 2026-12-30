@@ -1,0 +1,38 @@
+{
+  "id": "V145",
+  "wave": 11,
+  "title": "Triciclo de Elotes y Esquites GDL — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V145_triciclo_de_elotes_y_esquites_gdl_versio.glb",
+  "builderScript": "build_V145.mjs",
+  "lat": 20.675494,
+  "lon": -103.382027,
+  "catedralOffsetM": [
+    -3589.6,
+    0,
+    135.7
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.18,
+    "heightY": 1.82,
+    "depthZ": 2.35
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11248,
+  "vertices": 16709,
+  "kb": 670.6
+}

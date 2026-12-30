@@ -1,0 +1,36 @@
+{
+  "id": "B2475",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Van Gogh #2475",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2475_av_vallarta.glb",
+  "builderScript": "build_B2475.mjs",
+  "lat": 20.678076,
+  "lon": -103.427287,
+  "catedralOffsetM": [
+    -8295.1,
+    0,
+    -150.1
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 10.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8276,
+  "vertices": 13217,
+  "kb": 533.62
+}

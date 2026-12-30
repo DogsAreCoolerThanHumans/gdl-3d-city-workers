@@ -1,0 +1,36 @@
+{
+  "id": "B1814",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Van Gogh #1814",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1814_av_vallarta.glb",
+  "builderScript": "build_B1814.mjs",
+  "lat": 20.677492,
+  "lon": -103.424972,
+  "catedralOffsetM": [
+    -8054.4,
+    0,
+    -85.5
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 7.6,
+    "depthZ": 5.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9380,
+  "vertices": 15161,
+  "kb": 609.29
+}

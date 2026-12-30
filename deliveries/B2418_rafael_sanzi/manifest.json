@@ -1,0 +1,36 @@
+{
+  "id": "B2418",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Avenida Rafael Sanzio #2418",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2418_rafael_sanzi.glb",
+  "builderScript": "build_B2418.mjs",
+  "lat": 20.674724,
+  "lon": -103.43027,
+  "catedralOffsetM": [
+    -8605.2,
+    0,
+    221
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 4.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7766,
+  "vertices": 12647,
+  "kb": 515.69
+}

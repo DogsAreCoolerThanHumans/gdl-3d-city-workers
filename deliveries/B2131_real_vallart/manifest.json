@@ -1,0 +1,36 @@
+{
+  "id": "B2131",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #2131",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2131_real_vallart.glb",
+  "builderScript": "build_B2131.mjs",
+  "lat": 20.672022,
+  "lon": -103.42971,
+  "catedralOffsetM": [
+    -8547,
+    0,
+    520.1
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 19.6,
+    "heightY": 7.6,
+    "depthZ": 19.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9912,
+  "vertices": 17069,
+  "kb": 681.18
+}

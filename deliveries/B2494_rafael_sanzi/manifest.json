@@ -1,0 +1,36 @@
+{
+  "id": "B2494",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #2494",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2494_rafael_sanzi.glb",
+  "builderScript": "build_B2494.mjs",
+  "lat": 20.675311,
+  "lon": -103.430177,
+  "catedralOffsetM": [
+    -8595.5,
+    0,
+    156
+  ],
+  "yawDeg": 102.2,
+  "streetFrontAzimuthDeg": 102.2,
+  "dimensionsM": {
+    "widthX": 14.9,
+    "heightY": 11.2,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9942,
+  "vertices": 16263,
+  "kb": 651.5
+}

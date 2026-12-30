@@ -1,0 +1,36 @@
+{
+  "id": "B2451",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle a las Montañas #2451",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2451_real_vallart.glb",
+  "builderScript": "build_B2451.mjs",
+  "lat": 20.675982,
+  "lon": -103.420921,
+  "catedralOffsetM": [
+    -7633.2,
+    0,
+    81.7
+  ],
+  "yawDeg": 51,
+  "streetFrontAzimuthDeg": 51,
+  "dimensionsM": {
+    "widthX": 10.9,
+    "heightY": 7.6,
+    "depthZ": 9.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9284,
+  "vertices": 14873,
+  "kb": 598.69
+}

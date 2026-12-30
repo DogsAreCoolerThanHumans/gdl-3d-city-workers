@@ -1,0 +1,36 @@
+{
+  "id": "B1822",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #1822",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1822_real_vallart.glb",
+  "builderScript": "build_B1822.mjs",
+  "lat": 20.674472,
+  "lon": -103.421289,
+  "catedralOffsetM": [
+    -7671.5,
+    0,
+    248.9
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7754,
+  "vertices": 12613,
+  "kb": 513.59
+}

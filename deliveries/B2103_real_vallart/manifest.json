@@ -1,0 +1,36 @@
+{
+  "id": "B2103",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #2103",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2103_real_vallart.glb",
+  "builderScript": "build_B2103.mjs",
+  "lat": 20.674046,
+  "lon": -103.420744,
+  "catedralOffsetM": [
+    -7614.8,
+    0,
+    296.1
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 20.3,
+    "heightY": 7.6,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8726,
+  "vertices": 13751,
+  "kb": 555.07
+}

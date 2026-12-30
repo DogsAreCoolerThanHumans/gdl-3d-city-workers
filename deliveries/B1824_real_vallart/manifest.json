@@ -1,0 +1,36 @@
+{
+  "id": "B1824",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle del Greco #1824",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1824_real_vallart.glb",
+  "builderScript": "build_B1824.mjs",
+  "lat": 20.676991,
+  "lon": -103.427453,
+  "catedralOffsetM": [
+    -8312.3,
+    0,
+    -30
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 7.7,
+    "heightY": 7.6,
+    "depthZ": 6.2
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9036,
+  "vertices": 14276,
+  "kb": 577.03
+}

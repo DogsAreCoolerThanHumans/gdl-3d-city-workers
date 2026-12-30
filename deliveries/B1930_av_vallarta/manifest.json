@@ -1,0 +1,36 @@
+{
+  "id": "B1930",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Rubens #1930",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1930_av_vallarta.glb",
+  "builderScript": "build_B1930.mjs",
+  "lat": 20.67742,
+  "lon": -103.423695,
+  "catedralOffsetM": [
+    -7921.6,
+    0,
+    -77.5
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 9.4,
+    "heightY": 7.6,
+    "depthZ": 8.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9748,
+  "vertices": 16227,
+  "kb": 649.84
+}

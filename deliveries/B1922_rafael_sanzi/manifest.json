@@ -1,0 +1,36 @@
+{
+  "id": "B1922",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Matisse #1922",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1922_rafael_sanzi.glb",
+  "builderScript": "build_B1922.mjs",
+  "lat": 20.674558,
+  "lon": -103.429602,
+  "catedralOffsetM": [
+    -8535.7,
+    0,
+    239.4
+  ],
+  "yawDeg": 14,
+  "streetFrontAzimuthDeg": 14,
+  "dimensionsM": {
+    "widthX": 7.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9254,
+  "vertices": 15467,
+  "kb": 619.3
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1803",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Millet #1803",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1803_rafael_sanzi.glb",
+  "builderScript": "build_B1803.mjs",
+  "lat": 20.676399,
+  "lon": -103.428209,
+  "catedralOffsetM": [
+    -8390.9,
+    0,
+    35.5
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 18.2,
+    "heightY": 7.6,
+    "depthZ": 15.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9708,
+  "vertices": 16661,
+  "kb": 663.98
+}

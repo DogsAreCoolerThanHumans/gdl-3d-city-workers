@@ -1,0 +1,36 @@
+{
+  "id": "B2042",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Doctores #2042",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2042_real_vallart.glb",
+  "builderScript": "build_B2042.mjs",
+  "lat": 20.669702,
+  "lon": -103.423541,
+  "catedralOffsetM": [
+    -7905.6,
+    0,
+    777
+  ],
+  "yawDeg": 22.3,
+  "streetFrontAzimuthDeg": 22.3,
+  "dimensionsM": {
+    "widthX": 39.2,
+    "heightY": 7.6,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11968,
+  "vertices": 20539,
+  "kb": 815.47
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1909",
+  "wave": 17,
+  "title": "Bloque Plaza Galerias Calle Boticelli #1909",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1909_plaza_galeri.glb",
+  "builderScript": "build_B1909.mjs",
+  "lat": 20.676643,
+  "lon": -103.42824,
+  "catedralOffsetM": [
+    -8394.1,
+    0,
+    8.5
+  ],
+  "yawDeg": 103.6,
+  "streetFrontAzimuthDeg": 103.6,
+  "dimensionsM": {
+    "widthX": 5.1,
+    "heightY": 7.6,
+    "depthZ": 4.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8872,
+  "vertices": 13755,
+  "kb": 556.84
+}

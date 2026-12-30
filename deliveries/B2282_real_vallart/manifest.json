@@ -1,0 +1,36 @@
+{
+  "id": "B2282",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Millet #2282",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2282_real_vallart.glb",
+  "builderScript": "build_B2282.mjs",
+  "lat": 20.677571,
+  "lon": -103.427827,
+  "catedralOffsetM": [
+    -8351.2,
+    0,
+    -94.2
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 12,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9688,
+  "vertices": 15770,
+  "kb": 633.39
+}

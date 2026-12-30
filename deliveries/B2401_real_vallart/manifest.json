@@ -1,0 +1,36 @@
+{
+  "id": "B2401",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #2401",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2401_real_vallart.glb",
+  "builderScript": "build_B2401.mjs",
+  "lat": 20.669349,
+  "lon": -103.427528,
+  "catedralOffsetM": [
+    -8320.1,
+    0,
+    816.1
+  ],
+  "yawDeg": 175.1,
+  "streetFrontAzimuthDeg": 175.1,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 7.6,
+    "depthZ": 13.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10082,
+  "vertices": 16381,
+  "kb": 657.09
+}

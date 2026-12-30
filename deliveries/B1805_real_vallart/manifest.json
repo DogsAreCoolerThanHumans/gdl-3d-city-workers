@@ -1,0 +1,36 @@
+{
+  "id": "B1805",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle del Greco #1805",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1805_real_vallart.glb",
+  "builderScript": "build_B1805.mjs",
+  "lat": 20.677263,
+  "lon": -103.426741,
+  "catedralOffsetM": [
+    -8238.3,
+    0,
+    -60.1
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 6.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7818,
+  "vertices": 12721,
+  "kb": 518.61
+}

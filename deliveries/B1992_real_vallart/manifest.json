@@ -1,0 +1,36 @@
+{
+  "id": "B1992",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle M. Torelli #1992",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1992_real_vallart.glb",
+  "builderScript": "build_B1992.mjs",
+  "lat": 20.674492,
+  "lon": -103.420965,
+  "catedralOffsetM": [
+    -7637.8,
+    0,
+    246.7
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7858,
+  "vertices": 13240,
+  "kb": 529.6
+}

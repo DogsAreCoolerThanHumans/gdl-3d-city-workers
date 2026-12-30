@@ -1,0 +1,36 @@
+{
+  "id": "B1967",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #1967",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1967_real_vallart.glb",
+  "builderScript": "build_B1967.mjs",
+  "lat": 20.670861,
+  "lon": -103.42201,
+  "catedralOffsetM": [
+    -7746.4,
+    0,
+    648.7
+  ],
+  "yawDeg": 63.1,
+  "streetFrontAzimuthDeg": 63.1,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7864,
+  "vertices": 13252,
+  "kb": 531.68
+}

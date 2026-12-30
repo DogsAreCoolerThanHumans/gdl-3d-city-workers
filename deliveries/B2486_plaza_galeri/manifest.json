@@ -1,0 +1,36 @@
+{
+  "id": "B2486",
+  "wave": 17,
+  "title": "Bloque Plaza Galerias Av. Vallarta #2486",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2486_plaza_galeri.glb",
+  "builderScript": "build_B2486.mjs",
+  "lat": 20.677633,
+  "lon": -103.428206,
+  "catedralOffsetM": [
+    -8390.6,
+    0,
+    -101.1
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 18.1,
+    "heightY": 7.6,
+    "depthZ": 14.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9496,
+  "vertices": 15595,
+  "kb": 627
+}

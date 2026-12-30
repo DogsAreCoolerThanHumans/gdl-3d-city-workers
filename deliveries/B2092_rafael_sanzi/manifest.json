@@ -1,0 +1,36 @@
+{
+  "id": "B2092",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Avenida Rafael Sanzio #2092",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2092_rafael_sanzi.glb",
+  "builderScript": "build_B2092.mjs",
+  "lat": 20.674771,
+  "lon": -103.429802,
+  "catedralOffsetM": [
+    -8556.5,
+    0,
+    215.8
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 11.4,
+    "heightY": 7.6,
+    "depthZ": 7.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8108,
+  "vertices": 12909,
+  "kb": 524.42
+}

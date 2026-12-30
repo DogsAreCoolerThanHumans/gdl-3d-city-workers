@@ -1,0 +1,36 @@
+{
+  "id": "B2405",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #2405",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2405_real_vallart.glb",
+  "builderScript": "build_B2405.mjs",
+  "lat": 20.671142,
+  "lon": -103.429657,
+  "catedralOffsetM": [
+    -8541.5,
+    0,
+    617.6
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 7.6,
+    "depthZ": 7.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9800,
+  "vertices": 16008,
+  "kb": 642.46
+}

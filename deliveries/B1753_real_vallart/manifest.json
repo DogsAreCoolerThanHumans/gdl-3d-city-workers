@@ -1,0 +1,36 @@
+{
+  "id": "B1753",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle a las Montañas #1753",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1753_real_vallart.glb",
+  "builderScript": "build_B1753.mjs",
+  "lat": 20.674528,
+  "lon": -103.421474,
+  "catedralOffsetM": [
+    -7690.7,
+    0,
+    242.7
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 6.4,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8138,
+  "vertices": 13245,
+  "kb": 535.43
+}

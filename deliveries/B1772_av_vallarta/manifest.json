@@ -1,0 +1,36 @@
+{
+  "id": "B1772",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Van Gogh #1772",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1772_av_vallarta.glb",
+  "builderScript": "build_B1772.mjs",
+  "lat": 20.677388,
+  "lon": -103.424912,
+  "catedralOffsetM": [
+    -8048.1,
+    0,
+    -74
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7744,
+  "vertices": 12603,
+  "kb": 513.2
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1773",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Avenida Patria #1773",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1773_real_vallart.glb",
+  "builderScript": "build_B1773.mjs",
+  "lat": 20.675655,
+  "lon": -103.421943,
+  "catedralOffsetM": [
+    -7739.5,
+    0,
+    117.9
+  ],
+  "yawDeg": 6.3,
+  "streetFrontAzimuthDeg": 6.3,
+  "dimensionsM": {
+    "widthX": 8.6,
+    "heightY": 7.6,
+    "depthZ": 7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9648,
+  "vertices": 16450,
+  "kb": 657.07
+}

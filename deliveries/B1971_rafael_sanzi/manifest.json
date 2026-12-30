@@ -1,0 +1,36 @@
+{
+  "id": "B1971",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #1971",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1971_rafael_sanzi.glb",
+  "builderScript": "build_B1971.mjs",
+  "lat": 20.674358,
+  "lon": -103.429728,
+  "catedralOffsetM": [
+    -8548.8,
+    0,
+    261.5
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 7.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9524,
+  "vertices": 15918,
+  "kb": 637.62
+}

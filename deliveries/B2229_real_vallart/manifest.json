@@ -1,0 +1,36 @@
+{
+  "id": "B2229",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #2229",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2229_real_vallart.glb",
+  "builderScript": "build_B2229.mjs",
+  "lat": 20.669207,
+  "lon": -103.42638,
+  "catedralOffsetM": [
+    -8200.8,
+    0,
+    831.8
+  ],
+  "yawDeg": 10.2,
+  "streetFrontAzimuthDeg": 10.2,
+  "dimensionsM": {
+    "widthX": 22.2,
+    "heightY": 7.6,
+    "depthZ": 26.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10236,
+  "vertices": 17717,
+  "kb": 705.95
+}

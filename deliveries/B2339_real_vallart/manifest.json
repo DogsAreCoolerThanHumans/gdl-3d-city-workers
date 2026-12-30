@@ -1,0 +1,36 @@
+{
+  "id": "B2339",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #2339",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2339_real_vallart.glb",
+  "builderScript": "build_B2339.mjs",
+  "lat": 20.671774,
+  "lon": -103.420806,
+  "catedralOffsetM": [
+    -7621.3,
+    0,
+    547.6
+  ],
+  "yawDeg": 89.8,
+  "streetFrontAzimuthDeg": 89.8,
+  "dimensionsM": {
+    "widthX": 4.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8864,
+  "vertices": 13267,
+  "kb": 539.64
+}

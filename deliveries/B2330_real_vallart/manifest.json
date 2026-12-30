@@ -1,0 +1,36 @@
+{
+  "id": "B2330",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #2330",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2330_real_vallart.glb",
+  "builderScript": "build_B2330.mjs",
+  "lat": 20.672304,
+  "lon": -103.43009,
+  "catedralOffsetM": [
+    -8586.5,
+    0,
+    488.9
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 6.9,
+    "heightY": 7.6,
+    "depthZ": 5.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7988,
+  "vertices": 12334,
+  "kb": 501
+}

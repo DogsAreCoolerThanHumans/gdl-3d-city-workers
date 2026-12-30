@@ -1,0 +1,36 @@
+{
+  "id": "B2322",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #2322",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2322_real_vallart.glb",
+  "builderScript": "build_B2322.mjs",
+  "lat": 20.672235,
+  "lon": -103.430056,
+  "catedralOffsetM": [
+    -8582.9,
+    0,
+    496.6
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 16.5,
+    "heightY": 7.6,
+    "depthZ": 15.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8998,
+  "vertices": 13159,
+  "kb": 534.95
+}

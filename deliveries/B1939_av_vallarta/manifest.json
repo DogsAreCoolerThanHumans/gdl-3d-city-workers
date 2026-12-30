@@ -1,0 +1,36 @@
+{
+  "id": "B1939",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Goya #1939",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1939_av_vallarta.glb",
+  "builderScript": "build_B1939.mjs",
+  "lat": 20.67707,
+  "lon": -103.422956,
+  "catedralOffsetM": [
+    -7844.8,
+    0,
+    -38.8
+  ],
+  "yawDeg": 7.4,
+  "streetFrontAzimuthDeg": 7.4,
+  "dimensionsM": {
+    "widthX": 7.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8212,
+  "vertices": 13276,
+  "kb": 535.39
+}

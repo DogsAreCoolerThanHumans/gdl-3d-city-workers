@@ -1,0 +1,36 @@
+{
+  "id": "B2299",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Doctores #2299",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2299_real_vallart.glb",
+  "builderScript": "build_B2299.mjs",
+  "lat": 20.669422,
+  "lon": -103.423312,
+  "catedralOffsetM": [
+    -7881.8,
+    0,
+    808
+  ],
+  "yawDeg": 22.3,
+  "streetFrontAzimuthDeg": 22.3,
+  "dimensionsM": {
+    "widthX": 14.9,
+    "heightY": 11.2,
+    "depthZ": 14.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10780,
+  "vertices": 18902,
+  "kb": 750.68
+}

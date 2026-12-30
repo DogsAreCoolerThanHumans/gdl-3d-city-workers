@@ -1,0 +1,36 @@
+{
+  "id": "B1758",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #1758",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1758_real_vallart.glb",
+  "builderScript": "build_B1758.mjs",
+  "lat": 20.669965,
+  "lon": -103.426312,
+  "catedralOffsetM": [
+    -8193.7,
+    0,
+    747.9
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 14.8,
+    "heightY": 7.6,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8636,
+  "vertices": 13091,
+  "kb": 531.32
+}

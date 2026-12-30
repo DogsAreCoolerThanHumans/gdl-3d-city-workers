@@ -1,0 +1,36 @@
+{
+  "id": "B1776",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle del Greco #1776",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1776_real_vallart.glb",
+  "builderScript": "build_B1776.mjs",
+  "lat": 20.676838,
+  "lon": -103.427498,
+  "catedralOffsetM": [
+    -8317,
+    0,
+    -13.1
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 9.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8554,
+  "vertices": 14021,
+  "kb": 564.36
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2116",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Millet #2116",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2116_real_vallart.glb",
+  "builderScript": "build_B2116.mjs",
+  "lat": 20.677495,
+  "lon": -103.427494,
+  "catedralOffsetM": [
+    -8316.6,
+    0,
+    -85.8
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 11.2,
+    "heightY": 7.6,
+    "depthZ": 9.6
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9284,
+  "vertices": 15575,
+  "kb": 623.35
+}

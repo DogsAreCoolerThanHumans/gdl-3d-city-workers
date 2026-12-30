@@ -1,0 +1,36 @@
+{
+  "id": "B2327",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #2327",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2327_real_vallart.glb",
+  "builderScript": "build_B2327.mjs",
+  "lat": 20.673973,
+  "lon": -103.420433,
+  "catedralOffsetM": [
+    -7582.5,
+    0,
+    304.1
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7960,
+  "vertices": 12995,
+  "kb": 527.38
+}

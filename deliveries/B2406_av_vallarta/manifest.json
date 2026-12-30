@@ -1,0 +1,36 @@
+{
+  "id": "B2406",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #2406",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2406_av_vallarta.glb",
+  "builderScript": "build_B2406.mjs",
+  "lat": 20.678183,
+  "lon": -103.424003,
+  "catedralOffsetM": [
+    -7953.6,
+    0,
+    -162
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 26.1,
+    "heightY": 7.6,
+    "depthZ": 21.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10200,
+  "vertices": 17645,
+  "kb": 701.57
+}

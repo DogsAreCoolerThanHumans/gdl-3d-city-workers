@@ -1,0 +1,36 @@
+{
+  "id": "B2128",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #2128",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2128_real_vallart.glb",
+  "builderScript": "build_B2128.mjs",
+  "lat": 20.673892,
+  "lon": -103.420687,
+  "catedralOffsetM": [
+    -7608.9,
+    0,
+    313.1
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 31.3,
+    "heightY": 7.6,
+    "depthZ": 24.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9704,
+  "vertices": 15361,
+  "kb": 616.59
+}

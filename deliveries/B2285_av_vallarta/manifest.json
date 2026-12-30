@@ -1,0 +1,36 @@
+{
+  "id": "B2285",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Rubens #2285",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2285_av_vallarta.glb",
+  "builderScript": "build_B2285.mjs",
+  "lat": 20.678199,
+  "lon": -103.425123,
+  "catedralOffsetM": [
+    -8070.1,
+    0,
+    -163.7
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 18.6,
+    "heightY": 7.6,
+    "depthZ": 11.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9112,
+  "vertices": 14827,
+  "kb": 597.75
+}

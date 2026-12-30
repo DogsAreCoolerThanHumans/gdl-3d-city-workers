@@ -1,0 +1,36 @@
+{
+  "id": "B2079",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #2079",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2079_real_vallart.glb",
+  "builderScript": "build_B2079.mjs",
+  "lat": 20.671779,
+  "lon": -103.429508,
+  "catedralOffsetM": [
+    -8526,
+    0,
+    547
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 14.8,
+    "heightY": 7.6,
+    "depthZ": 6.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8174,
+  "vertices": 12951,
+  "kb": 526.32
+}

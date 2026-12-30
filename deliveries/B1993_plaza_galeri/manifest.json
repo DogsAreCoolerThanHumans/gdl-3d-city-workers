@@ -1,0 +1,36 @@
+{
+  "id": "B1993",
+  "wave": 17,
+  "title": "Bloque Plaza Galerias Calle Millet #1993",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1993_plaza_galeri.glb",
+  "builderScript": "build_B1993.mjs",
+  "lat": 20.676949,
+  "lon": -103.428091,
+  "catedralOffsetM": [
+    -8378.6,
+    0,
+    -25.4
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 6.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8130,
+  "vertices": 12903,
+  "kb": 522.57
+}

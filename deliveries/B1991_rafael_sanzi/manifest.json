@@ -1,0 +1,36 @@
+{
+  "id": "B1991",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #1991",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1991_rafael_sanzi.glb",
+  "builderScript": "build_B1991.mjs",
+  "lat": 20.672997,
+  "lon": -103.429787,
+  "catedralOffsetM": [
+    -8555,
+    0,
+    412.2
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 24.4,
+    "heightY": 7.6,
+    "depthZ": 15.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10502,
+  "vertices": 20007,
+  "kb": 785.39
+}

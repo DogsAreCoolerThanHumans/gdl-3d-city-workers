@@ -1,0 +1,36 @@
+{
+  "id": "B2146",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #2146",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2146_real_vallart.glb",
+  "builderScript": "build_B2146.mjs",
+  "lat": 20.673821,
+  "lon": -103.42066,
+  "catedralOffsetM": [
+    -7606.1,
+    0,
+    321
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 16.3,
+    "heightY": 7.6,
+    "depthZ": 6.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9912,
+  "vertices": 16073,
+  "kb": 645.37
+}

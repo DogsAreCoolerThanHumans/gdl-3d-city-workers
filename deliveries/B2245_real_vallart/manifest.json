@@ -1,0 +1,36 @@
+{
+  "id": "B2245",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle M. Torelli #2245",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2245_real_vallart.glb",
+  "builderScript": "build_B2245.mjs",
+  "lat": 20.674674,
+  "lon": -103.420653,
+  "catedralOffsetM": [
+    -7605.4,
+    0,
+    226.5
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9434,
+  "vertices": 15695,
+  "kb": 627.54
+}

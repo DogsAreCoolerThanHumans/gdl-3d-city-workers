@@ -1,0 +1,36 @@
+{
+  "id": "B1872",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1872",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1872_real_vallart.glb",
+  "builderScript": "build_B1872.mjs",
+  "lat": 20.669684,
+  "lon": -103.426142,
+  "catedralOffsetM": [
+    -8176,
+    0,
+    779
+  ],
+  "yawDeg": 10.7,
+  "streetFrontAzimuthDeg": 10.7,
+  "dimensionsM": {
+    "widthX": 13.9,
+    "heightY": 8.2,
+    "depthZ": 11.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9472,
+  "vertices": 14237,
+  "kb": 577.28
+}

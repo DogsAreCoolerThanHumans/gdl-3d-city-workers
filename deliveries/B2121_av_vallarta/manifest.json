@@ -1,0 +1,36 @@
+{
+  "id": "B2121",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Avenida de la Patria Sur #2121",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2121_av_vallarta.glb",
+  "builderScript": "build_B2121.mjs",
+  "lat": 20.676859,
+  "lon": -103.422226,
+  "catedralOffsetM": [
+    -7768.9,
+    0,
+    -15.4
+  ],
+  "yawDeg": 12.1,
+  "streetFrontAzimuthDeg": 12.1,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9470,
+  "vertices": 16400,
+  "kb": 653.41
+}

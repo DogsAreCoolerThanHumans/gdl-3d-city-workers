@@ -1,0 +1,36 @@
+{
+  "id": "B2094",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Wolfgang Amadeus Mozart #2094",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2094_rafael_sanzi.glb",
+  "builderScript": "build_B2094.mjs",
+  "lat": 20.672792,
+  "lon": -103.429888,
+  "catedralOffsetM": [
+    -8565.5,
+    0,
+    434.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 19.1,
+    "heightY": 7.6,
+    "depthZ": 7.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9456,
+  "vertices": 16157,
+  "kb": 644.86
+}

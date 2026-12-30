@@ -1,0 +1,36 @@
+{
+  "id": "B1919",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle del Greco #1919",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1919_real_vallart.glb",
+  "builderScript": "build_B1919.mjs",
+  "lat": 20.677039,
+  "lon": -103.427729,
+  "catedralOffsetM": [
+    -8341,
+    0,
+    -35.3
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 13.6,
+    "heightY": 7.6,
+    "depthZ": 8.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9916,
+  "vertices": 15877,
+  "kb": 637.7
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2481",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #2481",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2481_av_vallarta.glb",
+  "builderScript": "build_B2481.mjs",
+  "lat": 20.678158,
+  "lon": -103.423607,
+  "catedralOffsetM": [
+    -7912.5,
+    0,
+    -159.2
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 7.6,
+    "heightY": 7.6,
+    "depthZ": 4.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9528,
+  "vertices": 16096,
+  "kb": 643.93
+}

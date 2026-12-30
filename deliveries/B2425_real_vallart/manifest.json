@@ -1,0 +1,36 @@
+{
+  "id": "B2425",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #2425",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2425_real_vallart.glb",
+  "builderScript": "build_B2425.mjs",
+  "lat": 20.672671,
+  "lon": -103.420385,
+  "catedralOffsetM": [
+    -7577.5,
+    0,
+    448.3
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 15.4,
+    "heightY": 7.6,
+    "depthZ": 7.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8574,
+  "vertices": 13347,
+  "kb": 540
+}

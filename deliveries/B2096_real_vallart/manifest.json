@@ -1,0 +1,36 @@
+{
+  "id": "B2096",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #2096",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2096_real_vallart.glb",
+  "builderScript": "build_B2096.mjs",
+  "lat": 20.674287,
+  "lon": -103.420783,
+  "catedralOffsetM": [
+    -7618.9,
+    0,
+    269.4
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 5.4,
+    "heightY": 7.6,
+    "depthZ": 5.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9024,
+  "vertices": 13829,
+  "kb": 561.18
+}

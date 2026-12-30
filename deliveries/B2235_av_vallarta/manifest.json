@@ -1,0 +1,36 @@
+{
+  "id": "B2235",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Rubens #2235",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2235_av_vallarta.glb",
+  "builderScript": "build_B2235.mjs",
+  "lat": 20.678107,
+  "lon": -103.425952,
+  "catedralOffsetM": [
+    -8156.3,
+    0,
+    -153.6
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 13.5,
+    "heightY": 7.6,
+    "depthZ": 5.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8094,
+  "vertices": 12881,
+  "kb": 523.39
+}

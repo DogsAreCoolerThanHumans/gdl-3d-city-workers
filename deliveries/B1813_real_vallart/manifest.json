@@ -1,0 +1,36 @@
+{
+  "id": "B1813",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #1813",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1813_real_vallart.glb",
+  "builderScript": "build_B1813.mjs",
+  "lat": 20.671296,
+  "lon": -103.422022,
+  "catedralOffsetM": [
+    -7747.7,
+    0,
+    600.5
+  ],
+  "yawDeg": 178.9,
+  "streetFrontAzimuthDeg": 178.9,
+  "dimensionsM": {
+    "widthX": 5.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7906,
+  "vertices": 13102,
+  "kb": 526.65
+}

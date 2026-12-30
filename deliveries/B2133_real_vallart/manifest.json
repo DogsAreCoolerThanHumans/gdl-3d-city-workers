@@ -1,0 +1,36 @@
+{
+  "id": "B2133",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Van Gogh #2133",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2133_real_vallart.glb",
+  "builderScript": "build_B2133.mjs",
+  "lat": 20.677591,
+  "lon": -103.42734,
+  "catedralOffsetM": [
+    -8300.6,
+    0,
+    -96.4
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 20.7,
+    "heightY": 7.6,
+    "depthZ": 9.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10472,
+  "vertices": 17547,
+  "kb": 703.04
+}

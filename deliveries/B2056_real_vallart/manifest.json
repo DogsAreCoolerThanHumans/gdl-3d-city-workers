@@ -1,0 +1,36 @@
+{
+  "id": "B2056",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #2056",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2056_real_vallart.glb",
+  "builderScript": "build_B2056.mjs",
+  "lat": 20.669883,
+  "lon": -103.427596,
+  "catedralOffsetM": [
+    -8327.2,
+    0,
+    757
+  ],
+  "yawDeg": 176.4,
+  "streetFrontAzimuthDeg": 176.4,
+  "dimensionsM": {
+    "widthX": 14.6,
+    "heightY": 7.6,
+    "depthZ": 18.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9014,
+  "vertices": 13457,
+  "kb": 546.34
+}

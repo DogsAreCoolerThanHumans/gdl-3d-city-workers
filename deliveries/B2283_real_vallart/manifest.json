@@ -1,0 +1,36 @@
+{
+  "id": "B2283",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Avenida Patria #2283",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2283_real_vallart.glb",
+  "builderScript": "build_B2283.mjs",
+  "lat": 20.669222,
+  "lon": -103.423937,
+  "catedralOffsetM": [
+    -7946.8,
+    0,
+    830.1
+  ],
+  "yawDeg": 14.9,
+  "streetFrontAzimuthDeg": 14.9,
+  "dimensionsM": {
+    "widthX": 73.4,
+    "heightY": 7.6,
+    "depthZ": 63.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 13320,
+  "vertices": 23885,
+  "kb": 941.06
+}

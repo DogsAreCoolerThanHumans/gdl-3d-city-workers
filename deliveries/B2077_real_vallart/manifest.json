@@ -1,0 +1,36 @@
+{
+  "id": "B2077",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #2077",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2077_real_vallart.glb",
+  "builderScript": "build_B2077.mjs",
+  "lat": 20.672683,
+  "lon": -103.420868,
+  "catedralOffsetM": [
+    -7627.7,
+    0,
+    447
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 16.8,
+    "heightY": 7.6,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9502,
+  "vertices": 14185,
+  "kb": 575.64
+}

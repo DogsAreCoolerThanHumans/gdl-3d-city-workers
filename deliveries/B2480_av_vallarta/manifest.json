@@ -1,0 +1,36 @@
+{
+  "id": "B2480",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Domenico Scarlatti #2480",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2480_av_vallarta.glb",
+  "builderScript": "build_B2480.mjs",
+  "lat": 20.676848,
+  "lon": -103.421538,
+  "catedralOffsetM": [
+    -7697.4,
+    0,
+    -14.2
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 16.4,
+    "heightY": 7.6,
+    "depthZ": 7.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8268,
+  "vertices": 13139,
+  "kb": 533.47
+}

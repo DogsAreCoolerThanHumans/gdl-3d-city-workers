@@ -1,0 +1,38 @@
+{
+  "id": "V199",
+  "wave": 11,
+  "title": "Honda Civic Sedan Deportivo — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V199_honda_civic_sedan_deportivo_serie_zapopa.glb",
+  "builderScript": "build_V199.mjs",
+  "lat": 20.667981,
+  "lon": -103.435024,
+  "catedralOffsetM": [
+    -9099.4,
+    0,
+    967.5
+  ],
+  "yawDeg": 89.9,
+  "streetFrontAzimuthDeg": 89.9,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.42,
+    "depthZ": 4.65
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12336,
+  "vertices": 20716,
+  "kb": 818.8
+}

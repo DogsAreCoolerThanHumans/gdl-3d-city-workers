@@ -1,0 +1,36 @@
+{
+  "id": "B2449",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #2449",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2449_av_vallarta.glb",
+  "builderScript": "build_B2449.mjs",
+  "lat": 20.677369,
+  "lon": -103.42219,
+  "catedralOffsetM": [
+    -7765.1,
+    0,
+    -71.9
+  ],
+  "yawDeg": 100.4,
+  "streetFrontAzimuthDeg": 100.4,
+  "dimensionsM": {
+    "widthX": 5.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7772,
+  "vertices": 12649,
+  "kb": 514.97
+}

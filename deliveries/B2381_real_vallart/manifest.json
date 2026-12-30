@@ -1,0 +1,36 @@
+{
+  "id": "B2381",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle a las Montañas #2381",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2381_real_vallart.glb",
+  "builderScript": "build_B2381.mjs",
+  "lat": 20.676148,
+  "lon": -103.421129,
+  "catedralOffsetM": [
+    -7654.8,
+    0,
+    63.3
+  ],
+  "yawDeg": 51,
+  "streetFrontAzimuthDeg": 51,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7744,
+  "vertices": 12603,
+  "kb": 513.19
+}

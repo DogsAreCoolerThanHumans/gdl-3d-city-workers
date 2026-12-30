@@ -1,0 +1,36 @@
+{
+  "id": "B1793",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #1793",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1793_rafael_sanzi.glb",
+  "builderScript": "build_B1793.mjs",
+  "lat": 20.676224,
+  "lon": -103.428363,
+  "catedralOffsetM": [
+    -8406.9,
+    0,
+    54.9
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 7.5,
+    "heightY": 7.6,
+    "depthZ": 6.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9048,
+  "vertices": 14246,
+  "kb": 576.88
+}

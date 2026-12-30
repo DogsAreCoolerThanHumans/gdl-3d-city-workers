@@ -1,0 +1,36 @@
+{
+  "id": "B2413",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #2413",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2413_real_vallart.glb",
+  "builderScript": "build_B2413.mjs",
+  "lat": 20.669164,
+  "lon": -103.427103,
+  "catedralOffsetM": [
+    -8275.9,
+    0,
+    836.6
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 20,
+    "heightY": 7.6,
+    "depthZ": 17
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10522,
+  "vertices": 18980,
+  "kb": 751.02
+}

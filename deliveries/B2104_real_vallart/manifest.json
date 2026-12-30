@@ -1,0 +1,36 @@
+{
+  "id": "B2104",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #2104",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2104_real_vallart.glb",
+  "builderScript": "build_B2104.mjs",
+  "lat": 20.672065,
+  "lon": -103.421023,
+  "catedralOffsetM": [
+    -7643.8,
+    0,
+    515.4
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 7.6,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7866,
+  "vertices": 12807,
+  "kb": 521.91
+}

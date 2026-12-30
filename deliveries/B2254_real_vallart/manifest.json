@@ -1,0 +1,36 @@
+{
+  "id": "B2254",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #2254",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2254_real_vallart.glb",
+  "builderScript": "build_B2254.mjs",
+  "lat": 20.669939,
+  "lon": -103.422501,
+  "catedralOffsetM": [
+    -7797.5,
+    0,
+    750.8
+  ],
+  "yawDeg": 90.5,
+  "streetFrontAzimuthDeg": 90.5,
+  "dimensionsM": {
+    "widthX": 7.3,
+    "heightY": 7.6,
+    "depthZ": 6.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9342,
+  "vertices": 15663,
+  "kb": 625.9
+}

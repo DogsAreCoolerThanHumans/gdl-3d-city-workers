@@ -1,0 +1,36 @@
+{
+  "id": "B1794",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #1794",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1794_av_vallarta.glb",
+  "builderScript": "build_B1794.mjs",
+  "lat": 20.677303,
+  "lon": -103.424179,
+  "catedralOffsetM": [
+    -7971.9,
+    0,
+    -64.5
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 26.3,
+    "heightY": 7.6,
+    "depthZ": 21.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9728,
+  "vertices": 15167,
+  "kb": 609.89
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2302",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #2302",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2302_av_vallarta.glb",
+  "builderScript": "build_B2302.mjs",
+  "lat": 20.677394,
+  "lon": -103.422539,
+  "catedralOffsetM": [
+    -7801.4,
+    0,
+    -74.6
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 34,
+    "heightY": 7.6,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10704,
+  "vertices": 20371,
+  "kb": 798.62
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1818",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Doctores #1818",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1818_real_vallart.glb",
+  "builderScript": "build_B1818.mjs",
+  "lat": 20.670373,
+  "lon": -103.423034,
+  "catedralOffsetM": [
+    -7852.9,
+    0,
+    702.7
+  ],
+  "yawDeg": 20.2,
+  "streetFrontAzimuthDeg": 20.2,
+  "dimensionsM": {
+    "widthX": 20.5,
+    "heightY": 8.8,
+    "depthZ": 19.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9948,
+  "vertices": 17141,
+  "kb": 683.89
+}

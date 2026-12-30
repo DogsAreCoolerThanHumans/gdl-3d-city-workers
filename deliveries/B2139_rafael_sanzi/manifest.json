@@ -1,0 +1,36 @@
+{
+  "id": "B2139",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Wolfgang Amadeus Mozart #2139",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2139_rafael_sanzi.glb",
+  "builderScript": "build_B2139.mjs",
+  "lat": 20.672491,
+  "lon": -103.429881,
+  "catedralOffsetM": [
+    -8564.7,
+    0,
+    468.2
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 6.6,
+    "heightY": 7.6,
+    "depthZ": 6.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9556,
+  "vertices": 16522,
+  "kb": 658.25
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1887",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #1887",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1887_real_vallart.glb",
+  "builderScript": "build_B1887.mjs",
+  "lat": 20.669601,
+  "lon": -103.425761,
+  "catedralOffsetM": [
+    -8136.4,
+    0,
+    788.2
+  ],
+  "yawDeg": 88.8,
+  "streetFrontAzimuthDeg": 88.8,
+  "dimensionsM": {
+    "widthX": 14.4,
+    "heightY": 8,
+    "depthZ": 12.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8696,
+  "vertices": 13209,
+  "kb": 535.77
+}

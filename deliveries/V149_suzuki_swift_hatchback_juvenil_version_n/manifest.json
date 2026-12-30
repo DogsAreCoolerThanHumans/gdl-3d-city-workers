@@ -1,0 +1,38 @@
+{
+  "id": "V149",
+  "wave": 11,
+  "title": "Suzuki Swift Hatchback Juvenil — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V149_suzuki_swift_hatchback_juvenil_version_n.glb",
+  "builderScript": "build_V149.mjs",
+  "lat": 20.676466,
+  "lon": -103.387259,
+  "catedralOffsetM": [
+    -4133.5,
+    0,
+    28.1
+  ],
+  "yawDeg": 179.2,
+  "streetFrontAzimuthDeg": 179.2,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.5,
+    "depthZ": 3.84
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11508,
+  "vertices": 18622,
+  "kb": 740.3
+}

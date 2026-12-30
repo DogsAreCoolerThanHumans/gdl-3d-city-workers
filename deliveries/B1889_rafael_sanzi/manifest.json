@@ -1,0 +1,36 @@
+{
+  "id": "B1889",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #1889",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1889_rafael_sanzi.glb",
+  "builderScript": "build_B1889.mjs",
+  "lat": 20.676332,
+  "lon": -103.428526,
+  "catedralOffsetM": [
+    -8423.9,
+    0,
+    43
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 22.3,
+    "heightY": 7.6,
+    "depthZ": 20.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10936,
+  "vertices": 18475,
+  "kb": 736.75
+}

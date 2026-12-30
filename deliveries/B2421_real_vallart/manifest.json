@@ -1,0 +1,36 @@
+{
+  "id": "B2421",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #2421",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2421_real_vallart.glb",
+  "builderScript": "build_B2421.mjs",
+  "lat": 20.672273,
+  "lon": -103.430205,
+  "catedralOffsetM": [
+    -8598.4,
+    0,
+    492.3
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 17.8,
+    "heightY": 7.6,
+    "depthZ": 15.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9916,
+  "vertices": 15583,
+  "kb": 626.42
+}

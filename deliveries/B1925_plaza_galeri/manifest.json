@@ -1,0 +1,36 @@
+{
+  "id": "B1925",
+  "wave": 17,
+  "title": "Bloque Plaza Galerias Calle Millet #1925",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1925_plaza_galeri.glb",
+  "builderScript": "build_B1925.mjs",
+  "lat": 20.676723,
+  "lon": -103.42821,
+  "catedralOffsetM": [
+    -8391,
+    0,
+    -0.3
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 12.9,
+    "heightY": 7.6,
+    "depthZ": 7.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9800,
+  "vertices": 16008,
+  "kb": 642.47
+}

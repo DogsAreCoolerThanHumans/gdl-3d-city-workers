@@ -1,0 +1,36 @@
+{
+  "id": "B1956",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Van Gogh #1956",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1956_real_vallart.glb",
+  "builderScript": "build_B1956.mjs",
+  "lat": 20.677428,
+  "lon": -103.427111,
+  "catedralOffsetM": [
+    -8276.8,
+    0,
+    -78.4
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 4.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7868,
+  "vertices": 13224,
+  "kb": 529.93
+}

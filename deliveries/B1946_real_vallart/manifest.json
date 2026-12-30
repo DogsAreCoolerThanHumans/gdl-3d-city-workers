@@ -1,0 +1,36 @@
+{
+  "id": "B1946",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #1946",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1946_real_vallart.glb",
+  "builderScript": "build_B1946.mjs",
+  "lat": 20.669857,
+  "lon": -103.42718,
+  "catedralOffsetM": [
+    -8283.9,
+    0,
+    759.8
+  ],
+  "yawDeg": 98,
+  "streetFrontAzimuthDeg": 98,
+  "dimensionsM": {
+    "widthX": 17.5,
+    "heightY": 7.6,
+    "depthZ": 7.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9420,
+  "vertices": 15797,
+  "kb": 632.01
+}

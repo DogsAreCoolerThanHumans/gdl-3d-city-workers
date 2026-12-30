@@ -1,0 +1,38 @@
+{
+  "id": "V201",
+  "wave": 11,
+  "title": "VW Jetta Clasico MK4 Guadalajara — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V201_vw_jetta_clasico_mk4_guadalajara_serie_z.glb",
+  "builderScript": "build_V201.mjs",
+  "lat": 20.669605,
+  "lon": -103.424853,
+  "catedralOffsetM": [
+    -8042,
+    0,
+    787.7
+  ],
+  "yawDeg": 88.8,
+  "streetFrontAzimuthDeg": 88.8,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.44,
+    "depthZ": 4.38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12072,
+  "vertices": 20092,
+  "kb": 795.34
+}

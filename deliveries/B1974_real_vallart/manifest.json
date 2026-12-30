@@ -1,0 +1,36 @@
+{
+  "id": "B1974",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #1974",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1974_real_vallart.glb",
+  "builderScript": "build_B1974.mjs",
+  "lat": 20.669835,
+  "lon": -103.427258,
+  "catedralOffsetM": [
+    -8292,
+    0,
+    762.3
+  ],
+  "yawDeg": 98,
+  "streetFrontAzimuthDeg": 98,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 7.6,
+    "depthZ": 7.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8066,
+  "vertices": 12825,
+  "kb": 522.85
+}

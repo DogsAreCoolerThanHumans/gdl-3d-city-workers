@@ -1,0 +1,36 @@
+{
+  "id": "B2194",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #2194",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2194_real_vallart.glb",
+  "builderScript": "build_B2194.mjs",
+  "lat": 20.674366,
+  "lon": -103.420659,
+  "catedralOffsetM": [
+    -7606,
+    0,
+    260.6
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 13.9,
+    "heightY": 7.6,
+    "depthZ": 6.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8458,
+  "vertices": 12759,
+  "kb": 518.59
+}

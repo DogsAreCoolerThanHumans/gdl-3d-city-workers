@@ -1,0 +1,36 @@
+{
+  "id": "B2236",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #2236",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2236_real_vallart.glb",
+  "builderScript": "build_B2236.mjs",
+  "lat": 20.671799,
+  "lon": -103.429773,
+  "catedralOffsetM": [
+    -8553.5,
+    0,
+    544.8
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 19.7,
+    "heightY": 7.6,
+    "depthZ": 14.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10334,
+  "vertices": 19334,
+  "kb": 762.37
+}

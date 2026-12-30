@@ -1,0 +1,36 @@
+{
+  "id": "B2008",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Avenida Patria #2008",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2008_real_vallart.glb",
+  "builderScript": "build_B2008.mjs",
+  "lat": 20.669453,
+  "lon": -103.424582,
+  "catedralOffsetM": [
+    -8013.8,
+    0,
+    804.6
+  ],
+  "yawDeg": 14.9,
+  "streetFrontAzimuthDeg": 14.9,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7856,
+  "vertices": 13236,
+  "kb": 530.27
+}

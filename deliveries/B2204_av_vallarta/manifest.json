@@ -1,0 +1,36 @@
+{
+  "id": "B2204",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Velázquez #2204",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2204_av_vallarta.glb",
+  "builderScript": "build_B2204.mjs",
+  "lat": 20.677992,
+  "lon": -103.426376,
+  "catedralOffsetM": [
+    -8200.3,
+    0,
+    -140.8
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 13.7,
+    "heightY": 7.6,
+    "depthZ": 11.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8308,
+  "vertices": 13309,
+  "kb": 540.44
+}

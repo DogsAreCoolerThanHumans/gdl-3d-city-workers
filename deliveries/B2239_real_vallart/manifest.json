@@ -1,0 +1,36 @@
+{
+  "id": "B2239",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Millet #2239",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2239_real_vallart.glb",
+  "builderScript": "build_B2239.mjs",
+  "lat": 20.677632,
+  "lon": -103.427586,
+  "catedralOffsetM": [
+    -8326.1,
+    0,
+    -101
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 13.9,
+    "heightY": 7.6,
+    "depthZ": 9.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8620,
+  "vertices": 13933,
+  "kb": 564.21
+}

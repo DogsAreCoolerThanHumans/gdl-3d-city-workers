@@ -1,0 +1,36 @@
+{
+  "id": "B2005",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle George F. Handel #2005",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2005_real_vallart.glb",
+  "builderScript": "build_B2005.mjs",
+  "lat": 20.676004,
+  "lon": -103.421643,
+  "catedralOffsetM": [
+    -7708.3,
+    0,
+    79.3
+  ],
+  "yawDeg": 140.2,
+  "streetFrontAzimuthDeg": 140.2,
+  "dimensionsM": {
+    "widthX": 14.9,
+    "heightY": 7.6,
+    "depthZ": 5.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8150,
+  "vertices": 12903,
+  "kb": 524.51
+}

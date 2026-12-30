@@ -1,0 +1,36 @@
+{
+  "id": "B2111",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Doctores #2111",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2111_real_vallart.glb",
+  "builderScript": "build_B2111.mjs",
+  "lat": 20.669559,
+  "lon": -103.423639,
+  "catedralOffsetM": [
+    -7915.8,
+    0,
+    792.8
+  ],
+  "yawDeg": 22.3,
+  "streetFrontAzimuthDeg": 22.3,
+  "dimensionsM": {
+    "widthX": 7.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7872,
+  "vertices": 12819,
+  "kb": 521.54
+}

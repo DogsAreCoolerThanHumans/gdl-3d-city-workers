@@ -1,0 +1,36 @@
+{
+  "id": "B2050",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Van Gogh #2050",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2050_real_vallart.glb",
+  "builderScript": "build_B2050.mjs",
+  "lat": 20.677559,
+  "lon": -103.427123,
+  "catedralOffsetM": [
+    -8278,
+    0,
+    -92.9
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 25.3,
+    "heightY": 7.6,
+    "depthZ": 16.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10568,
+  "vertices": 19904,
+  "kb": 783.79
+}

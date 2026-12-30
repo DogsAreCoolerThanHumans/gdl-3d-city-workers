@@ -1,0 +1,36 @@
+{
+  "id": "B1897",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Avenida de la Patria Sur #1897",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1897_real_vallart.glb",
+  "builderScript": "build_B1897.mjs",
+  "lat": 20.676599,
+  "lon": -103.42244,
+  "catedralOffsetM": [
+    -7791.1,
+    0,
+    13.4
+  ],
+  "yawDeg": 12.1,
+  "streetFrontAzimuthDeg": 12.1,
+  "dimensionsM": {
+    "widthX": 4.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7754,
+  "vertices": 12623,
+  "kb": 514.78
+}

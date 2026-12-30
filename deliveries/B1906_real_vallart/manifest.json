@@ -1,0 +1,36 @@
+{
+  "id": "B1906",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #1906",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1906_real_vallart.glb",
+  "builderScript": "build_B1906.mjs",
+  "lat": 20.670589,
+  "lon": -103.422465,
+  "catedralOffsetM": [
+    -7793.7,
+    0,
+    678.8
+  ],
+  "yawDeg": 27.6,
+  "streetFrontAzimuthDeg": 27.6,
+  "dimensionsM": {
+    "widthX": 28,
+    "heightY": 7.6,
+    "depthZ": 11.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10408,
+  "vertices": 17419,
+  "kb": 697.33
+}

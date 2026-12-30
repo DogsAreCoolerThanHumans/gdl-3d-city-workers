@@ -1,0 +1,36 @@
+{
+  "id": "B2315",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #2315",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2315_real_vallart.glb",
+  "builderScript": "build_B2315.mjs",
+  "lat": 20.6735,
+  "lon": -103.420432,
+  "catedralOffsetM": [
+    -7582.4,
+    0,
+    356.5
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 15.3,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9084,
+  "vertices": 13637,
+  "kb": 553.11
+}

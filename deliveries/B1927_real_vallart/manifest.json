@@ -1,0 +1,36 @@
+{
+  "id": "B1927",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #1927",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1927_real_vallart.glb",
+  "builderScript": "build_B1927.mjs",
+  "lat": 20.669704,
+  "lon": -103.426692,
+  "catedralOffsetM": [
+    -8233.2,
+    0,
+    776.8
+  ],
+  "yawDeg": 98,
+  "streetFrontAzimuthDeg": 98,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7856,
+  "vertices": 13236,
+  "kb": 530.27
+}

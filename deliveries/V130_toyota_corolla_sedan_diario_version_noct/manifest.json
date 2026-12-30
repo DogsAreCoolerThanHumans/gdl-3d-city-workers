@@ -1,0 +1,38 @@
+{
+  "id": "V130",
+  "wave": 11,
+  "title": "Toyota Corolla Sedan Diario — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V130_toyota_corolla_sedan_diario_version_noct.glb",
+  "builderScript": "build_V130.mjs",
+  "lat": 20.669146,
+  "lon": -103.418879,
+  "catedralOffsetM": [
+    -7420.9,
+    0,
+    838.6
+  ],
+  "yawDeg": 92.2,
+  "streetFrontAzimuthDeg": 92.2,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12600,
+  "vertices": 21172,
+  "kb": 836.41
+}

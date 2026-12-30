@@ -1,0 +1,36 @@
+{
+  "id": "B1838",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #1838",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1838_real_vallart.glb",
+  "builderScript": "build_B1838.mjs",
+  "lat": 20.669965,
+  "lon": -103.426921,
+  "catedralOffsetM": [
+    -8257,
+    0,
+    747.9
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 7.7,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7870,
+  "vertices": 12815,
+  "kb": 522.24
+}

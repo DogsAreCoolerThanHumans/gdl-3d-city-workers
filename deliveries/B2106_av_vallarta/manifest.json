@@ -1,0 +1,36 @@
+{
+  "id": "B2106",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Goya #2106",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2106_av_vallarta.glb",
+  "builderScript": "build_B2106.mjs",
+  "lat": 20.677254,
+  "lon": -103.422801,
+  "catedralOffsetM": [
+    -7828.7,
+    0,
+    -59.1
+  ],
+  "yawDeg": 7.4,
+  "streetFrontAzimuthDeg": 7.4,
+  "dimensionsM": {
+    "widthX": 19.8,
+    "heightY": 7.6,
+    "depthZ": 8.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10226,
+  "vertices": 17015,
+  "kb": 679.49
+}

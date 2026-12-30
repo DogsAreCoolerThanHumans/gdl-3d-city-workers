@@ -1,0 +1,36 @@
+{
+  "id": "B1901",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #1901",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1901_real_vallart.glb",
+  "builderScript": "build_B1901.mjs",
+  "lat": 20.671693,
+  "lon": -103.421552,
+  "catedralOffsetM": [
+    -7698.8,
+    0,
+    556.6
+  ],
+  "yawDeg": 89.8,
+  "streetFrontAzimuthDeg": 89.8,
+  "dimensionsM": {
+    "widthX": 21.8,
+    "heightY": 24.9,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 18588,
+  "vertices": 32995,
+  "kb": 1291.32
+}

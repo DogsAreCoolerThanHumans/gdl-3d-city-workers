@@ -1,0 +1,36 @@
+{
+  "id": "B2238",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #2238",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2238_av_vallarta.glb",
+  "builderScript": "build_B2238.mjs",
+  "lat": 20.677942,
+  "lon": -103.42392,
+  "catedralOffsetM": [
+    -7945,
+    0,
+    -135.3
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 16.2,
+    "heightY": 7.6,
+    "depthZ": 7.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9418,
+  "vertices": 14185,
+  "kb": 574.35
+}

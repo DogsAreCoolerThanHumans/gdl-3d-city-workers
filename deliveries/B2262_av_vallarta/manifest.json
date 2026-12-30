@@ -1,0 +1,36 @@
+{
+  "id": "B2262",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Van Gogh #2262",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2262_av_vallarta.glb",
+  "builderScript": "build_B2262.mjs",
+  "lat": 20.677873,
+  "lon": -103.427074,
+  "catedralOffsetM": [
+    -8272.9,
+    0,
+    -127.7
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 9.3,
+    "heightY": 7.6,
+    "depthZ": 8.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8530,
+  "vertices": 13421,
+  "kb": 542.3
+}

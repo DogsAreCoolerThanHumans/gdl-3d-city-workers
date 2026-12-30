@@ -1,0 +1,36 @@
+{
+  "id": "B2165",
+  "wave": 17,
+  "title": "Bloque Plaza Galerias Av. Vallarta #2165",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2165_plaza_galeri.glb",
+  "builderScript": "build_B2165.mjs",
+  "lat": 20.677026,
+  "lon": -103.42837,
+  "catedralOffsetM": [
+    -8407.6,
+    0,
+    -33.9
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 19.2,
+    "heightY": 7.6,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9416,
+  "vertices": 13949,
+  "kb": 565.17
+}

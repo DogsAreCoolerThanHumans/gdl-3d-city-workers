@@ -1,0 +1,36 @@
+{
+  "id": "B2326",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2326",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2326_real_vallart.glb",
+  "builderScript": "build_B2326.mjs",
+  "lat": 20.669484,
+  "lon": -103.423121,
+  "catedralOffsetM": [
+    -7861.9,
+    0,
+    801.1
+  ],
+  "yawDeg": 91.1,
+  "streetFrontAzimuthDeg": 91.1,
+  "dimensionsM": {
+    "widthX": 22.6,
+    "heightY": 7.6,
+    "depthZ": 21.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10474,
+  "vertices": 16133,
+  "kb": 649.06
+}

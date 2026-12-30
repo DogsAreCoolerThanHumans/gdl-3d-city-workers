@@ -1,0 +1,36 @@
+{
+  "id": "B2041",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #2041",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2041_rafael_sanzi.glb",
+  "builderScript": "build_B2041.mjs",
+  "lat": 20.673506,
+  "lon": -103.429892,
+  "catedralOffsetM": [
+    -8565.9,
+    0,
+    355.8
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 5.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8708,
+  "vertices": 13159,
+  "kb": 534.95
+}

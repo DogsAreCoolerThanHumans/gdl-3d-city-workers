@@ -1,0 +1,36 @@
+{
+  "id": "B1866",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Millet #1866",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1866_real_vallart.glb",
+  "builderScript": "build_B1866.mjs",
+  "lat": 20.676922,
+  "lon": -103.427725,
+  "catedralOffsetM": [
+    -8340.6,
+    0,
+    -22.4
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 5.3,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7898,
+  "vertices": 13140,
+  "kb": 528.8
+}

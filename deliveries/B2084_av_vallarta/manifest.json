@@ -1,0 +1,36 @@
+{
+  "id": "B2084",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Rubens #2084",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2084_av_vallarta.glb",
+  "builderScript": "build_B2084.mjs",
+  "lat": 20.677938,
+  "lon": -103.425446,
+  "catedralOffsetM": [
+    -8103.7,
+    0,
+    -134.9
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 7.2,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8702,
+  "vertices": 14085,
+  "kb": 568.29
+}

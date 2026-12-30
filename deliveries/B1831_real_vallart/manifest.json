@@ -1,0 +1,36 @@
+{
+  "id": "B1831",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #1831",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1831_real_vallart.glb",
+  "builderScript": "build_B1831.mjs",
+  "lat": 20.672901,
+  "lon": -103.42124,
+  "catedralOffsetM": [
+    -7666.4,
+    0,
+    422.8
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 9.7,
+    "heightY": 7.6,
+    "depthZ": 7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9448,
+  "vertices": 15333,
+  "kb": 614.88
+}

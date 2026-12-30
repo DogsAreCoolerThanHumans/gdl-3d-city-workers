@@ -1,0 +1,36 @@
+{
+  "id": "B2473",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #2473",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2473_av_vallarta.glb",
+  "builderScript": "build_B2473.mjs",
+  "lat": 20.677624,
+  "lon": -103.422511,
+  "catedralOffsetM": [
+    -7798.5,
+    0,
+    -100.1
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 23.5,
+    "heightY": 7.6,
+    "depthZ": 11.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10342,
+  "vertices": 18450,
+  "kb": 730.6
+}

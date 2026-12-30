@@ -1,0 +1,36 @@
+{
+  "id": "B2403",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Rubens #2403",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2403_av_vallarta.glb",
+  "builderScript": "build_B2403.mjs",
+  "lat": 20.678353,
+  "lon": -103.425347,
+  "catedralOffsetM": [
+    -8093.4,
+    0,
+    -180.8
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 5.9,
+    "heightY": 7.6,
+    "depthZ": 5.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8516,
+  "vertices": 13147,
+  "kb": 533.41
+}

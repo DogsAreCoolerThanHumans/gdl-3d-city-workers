@@ -1,0 +1,36 @@
+{
+  "id": "B2164",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Avenida Patria #2164",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2164_real_vallart.glb",
+  "builderScript": "build_B2164.mjs",
+  "lat": 20.669208,
+  "lon": -103.424806,
+  "catedralOffsetM": [
+    -8037.1,
+    0,
+    831.7
+  ],
+  "yawDeg": 8.2,
+  "streetFrontAzimuthDeg": 8.2,
+  "dimensionsM": {
+    "widthX": 35.2,
+    "heightY": 7.6,
+    "depthZ": 16.5
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10764,
+  "vertices": 19421,
+  "kb": 768.95
+}

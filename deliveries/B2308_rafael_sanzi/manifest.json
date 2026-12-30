@@ -1,0 +1,36 @@
+{
+  "id": "B2308",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #2308",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2308_rafael_sanzi.glb",
+  "builderScript": "build_B2308.mjs",
+  "lat": 20.676132,
+  "lon": -103.42947,
+  "catedralOffsetM": [
+    -8522,
+    0,
+    65.1
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 17.5,
+    "heightY": 9.1,
+    "depthZ": 12.2
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9588,
+  "vertices": 16421,
+  "kb": 654.82
+}

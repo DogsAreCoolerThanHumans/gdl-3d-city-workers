@@ -1,0 +1,36 @@
+{
+  "id": "B1742",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #1742",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1742_rafael_sanzi.glb",
+  "builderScript": "build_B1742.mjs",
+  "lat": 20.673245,
+  "lon": -103.429294,
+  "catedralOffsetM": [
+    -8503.7,
+    0,
+    384.7
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 7.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7984,
+  "vertices": 13043,
+  "kb": 530.02
+}

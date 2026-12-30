@@ -1,0 +1,36 @@
+{
+  "id": "B2409",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #2409",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2409_av_vallarta.glb",
+  "builderScript": "build_B2409.mjs",
+  "lat": 20.678104,
+  "lon": -103.423725,
+  "catedralOffsetM": [
+    -7924.7,
+    0,
+    -153.2
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 5.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9458,
+  "vertices": 16266,
+  "kb": 648.67
+}

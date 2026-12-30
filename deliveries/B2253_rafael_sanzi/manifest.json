@@ -1,0 +1,36 @@
+{
+  "id": "B2253",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Wolfgang Amadeus Mozart #2253",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2253_rafael_sanzi.glb",
+  "builderScript": "build_B2253.mjs",
+  "lat": 20.672854,
+  "lon": -103.430124,
+  "catedralOffsetM": [
+    -8590,
+    0,
+    428
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 20.8,
+    "heightY": 7.6,
+    "depthZ": 12.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9708,
+  "vertices": 16661,
+  "kb": 665.64
+}

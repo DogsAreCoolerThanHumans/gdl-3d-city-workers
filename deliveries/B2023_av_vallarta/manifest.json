@@ -1,0 +1,36 @@
+{
+  "id": "B2023",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Rubens #2023",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2023_av_vallarta.glb",
+  "builderScript": "build_B2023.mjs",
+  "lat": 20.677466,
+  "lon": -103.423467,
+  "catedralOffsetM": [
+    -7897.9,
+    0,
+    -82.6
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 28.6,
+    "heightY": 7.6,
+    "depthZ": 13.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12176,
+  "vertices": 20955,
+  "kb": 832.84
+}

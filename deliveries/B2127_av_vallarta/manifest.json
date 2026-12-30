@@ -1,0 +1,36 @@
+{
+  "id": "B2127",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Rubens #2127",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2127_av_vallarta.glb",
+  "builderScript": "build_B2127.mjs",
+  "lat": 20.678001,
+  "lon": -103.425339,
+  "catedralOffsetM": [
+    -8092.5,
+    0,
+    -141.8
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 6.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7920,
+  "vertices": 12980,
+  "kb": 522.45
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2266",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Van Gogh #2266",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2266_av_vallarta.glb",
+  "builderScript": "build_B2266.mjs",
+  "lat": 20.677944,
+  "lon": -103.426886,
+  "catedralOffsetM": [
+    -8253.4,
+    0,
+    -135.5
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 5.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8712,
+  "vertices": 13559,
+  "kb": 549.05
+}

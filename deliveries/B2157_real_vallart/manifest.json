@@ -1,0 +1,36 @@
+{
+  "id": "B2157",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #2157",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2157_real_vallart.glb",
+  "builderScript": "build_B2157.mjs",
+  "lat": 20.670306,
+  "lon": -103.428487,
+  "catedralOffsetM": [
+    -8419.8,
+    0,
+    710.1
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 16.2,
+    "heightY": 7.6,
+    "depthZ": 15.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10328,
+  "vertices": 17125,
+  "kb": 684.69
+}

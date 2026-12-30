@@ -1,0 +1,36 @@
+{
+  "id": "B2388",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Miguel Ángel #2388",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2388_av_vallarta.glb",
+  "builderScript": "build_B2388.mjs",
+  "lat": 20.678181,
+  "lon": -103.424121,
+  "catedralOffsetM": [
+    -7965.9,
+    0,
+    -161.8
+  ],
+  "yawDeg": 10.2,
+  "streetFrontAzimuthDeg": 10.2,
+  "dimensionsM": {
+    "widthX": 18.3,
+    "heightY": 8.5,
+    "depthZ": 17.3
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9780,
+  "vertices": 16805,
+  "kb": 671.06
+}

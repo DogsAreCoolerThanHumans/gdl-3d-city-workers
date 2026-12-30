@@ -1,0 +1,38 @@
+{
+  "id": "V140",
+  "wave": 11,
+  "title": "Moto Repartidor Rappi Mochila Naranja — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V140_moto_repartidor_rappi_mochila_naranja_ve.glb",
+  "builderScript": "build_V140.mjs",
+  "lat": 20.672674,
+  "lon": -103.400121,
+  "catedralOffsetM": [
+    -5470.7,
+    0,
+    448
+  ],
+  "yawDeg": 176.9,
+  "streetFrontAzimuthDeg": 176.9,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.28,
+    "depthZ": 2.08
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10180,
+  "vertices": 17008,
+  "kb": 674.89
+}

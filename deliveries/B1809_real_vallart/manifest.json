@@ -1,0 +1,36 @@
+{
+  "id": "B1809",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Van Gogh #1809",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1809_real_vallart.glb",
+  "builderScript": "build_B1809.mjs",
+  "lat": 20.676585,
+  "lon": -103.422684,
+  "catedralOffsetM": [
+    -7816.5,
+    0,
+    14.9
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 10.3,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9242,
+  "vertices": 15213,
+  "kb": 610.28
+}

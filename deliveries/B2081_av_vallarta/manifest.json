@@ -1,0 +1,36 @@
+{
+  "id": "B2081",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Goya #2081",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2081_av_vallarta.glb",
+  "builderScript": "build_B2081.mjs",
+  "lat": 20.677433,
+  "lon": -103.423208,
+  "catedralOffsetM": [
+    -7871,
+    0,
+    -78.9
+  ],
+  "yawDeg": 6.8,
+  "streetFrontAzimuthDeg": 6.8,
+  "dimensionsM": {
+    "widthX": 19.4,
+    "heightY": 7.6,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10054,
+  "vertices": 16854,
+  "kb": 673.65
+}

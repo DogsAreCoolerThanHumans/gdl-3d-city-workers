@@ -1,0 +1,36 @@
+{
+  "id": "B1890",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Doctores #1890",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1890_real_vallart.glb",
+  "builderScript": "build_B1890.mjs",
+  "lat": 20.670159,
+  "lon": -103.423134,
+  "catedralOffsetM": [
+    -7863.3,
+    0,
+    726.4
+  ],
+  "yawDeg": 20.2,
+  "streetFrontAzimuthDeg": 20.2,
+  "dimensionsM": {
+    "widthX": 7.9,
+    "heightY": 7.6,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9596,
+  "vertices": 16166,
+  "kb": 646.79
+}

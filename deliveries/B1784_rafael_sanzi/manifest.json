@@ -1,0 +1,36 @@
+{
+  "id": "B1784",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Millet #1784",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1784_rafael_sanzi.glb",
+  "builderScript": "build_B1784.mjs",
+  "lat": 20.676248,
+  "lon": -103.428294,
+  "catedralOffsetM": [
+    -8399.7,
+    0,
+    52.3
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 8.8,
+    "heightY": 7.6,
+    "depthZ": 6.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7950,
+  "vertices": 12975,
+  "kb": 526.63
+}

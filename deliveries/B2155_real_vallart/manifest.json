@@ -1,0 +1,36 @@
+{
+  "id": "B2155",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Doctores #2155",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2155_real_vallart.glb",
+  "builderScript": "build_B2155.mjs",
+  "lat": 20.669548,
+  "lon": -103.423494,
+  "catedralOffsetM": [
+    -7900.7,
+    0,
+    794
+  ],
+  "yawDeg": 22.3,
+  "streetFrontAzimuthDeg": 22.3,
+  "dimensionsM": {
+    "widthX": 16,
+    "heightY": 7.6,
+    "depthZ": 8.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9718,
+  "vertices": 14761,
+  "kb": 596.35
+}

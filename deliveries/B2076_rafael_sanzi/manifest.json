@@ -1,0 +1,36 @@
+{
+  "id": "B2076",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #2076",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2076_rafael_sanzi.glb",
+  "builderScript": "build_B2076.mjs",
+  "lat": 20.676547,
+  "lon": -103.428717,
+  "catedralOffsetM": [
+    -8443.7,
+    0,
+    19.2
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 17.7,
+    "heightY": 11.2,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10848,
+  "vertices": 19535,
+  "kb": 773.38
+}

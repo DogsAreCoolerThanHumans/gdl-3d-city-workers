@@ -1,0 +1,36 @@
+{
+  "id": "B2273",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Avenida de la Patria Sur #2273",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2273_av_vallarta.glb",
+  "builderScript": "build_B2273.mjs",
+  "lat": 20.676769,
+  "lon": -103.421827,
+  "catedralOffsetM": [
+    -7727.4,
+    0,
+    -5.4
+  ],
+  "yawDeg": 12.1,
+  "streetFrontAzimuthDeg": 12.1,
+  "dimensionsM": {
+    "widthX": 17.7,
+    "heightY": 7.7,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10240,
+  "vertices": 16614,
+  "kb": 666.2
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2295",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Rubens #2295",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2295_av_vallarta.glb",
+  "builderScript": "build_B2295.mjs",
+  "lat": 20.678199,
+  "lon": -103.424916,
+  "catedralOffsetM": [
+    -8048.6,
+    0,
+    -163.7
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 16.4,
+    "heightY": 7.6,
+    "depthZ": 9.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8734,
+  "vertices": 12817,
+  "kb": 521.42
+}

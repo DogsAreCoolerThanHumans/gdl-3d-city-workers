@@ -1,0 +1,36 @@
+{
+  "id": "B2452",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Rubens #2452",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2452_av_vallarta.glb",
+  "builderScript": "build_B2452.mjs",
+  "lat": 20.678401,
+  "lon": -103.425452,
+  "catedralOffsetM": [
+    -8104.3,
+    0,
+    -186.1
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 11.7,
+    "heightY": 7.6,
+    "depthZ": 8.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8538,
+  "vertices": 13113,
+  "kb": 531.5
+}

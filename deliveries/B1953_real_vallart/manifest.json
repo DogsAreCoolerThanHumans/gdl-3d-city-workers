@@ -1,0 +1,36 @@
+{
+  "id": "B1953",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #1953",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1953_real_vallart.glb",
+  "builderScript": "build_B1953.mjs",
+  "lat": 20.669895,
+  "lon": -103.427305,
+  "catedralOffsetM": [
+    -8296.9,
+    0,
+    755.6
+  ],
+  "yawDeg": 98,
+  "streetFrontAzimuthDeg": 98,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7756,
+  "vertices": 12627,
+  "kb": 514.92
+}

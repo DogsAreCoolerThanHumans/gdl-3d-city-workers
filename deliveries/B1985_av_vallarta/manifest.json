@@ -1,0 +1,36 @@
+{
+  "id": "B1985",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Rubens #1985",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1985_av_vallarta.glb",
+  "builderScript": "build_B1985.mjs",
+  "lat": 20.677809,
+  "lon": -103.425561,
+  "catedralOffsetM": [
+    -8115.6,
+    0,
+    -120.6
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 12.9,
+    "heightY": 7.6,
+    "depthZ": 9.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9892,
+  "vertices": 16192,
+  "kb": 649.45
+}

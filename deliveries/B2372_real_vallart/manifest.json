@@ -1,0 +1,36 @@
+{
+  "id": "B2372",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Van Gogh #2372",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2372_real_vallart.glb",
+  "builderScript": "build_B2372.mjs",
+  "lat": 20.677887,
+  "lon": -103.427411,
+  "catedralOffsetM": [
+    -8307.9,
+    0,
+    -129.2
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7856,
+  "vertices": 13236,
+  "kb": 531.9
+}

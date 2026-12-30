@@ -1,0 +1,36 @@
+{
+  "id": "B1904",
+  "wave": 17,
+  "title": "Bloque Plaza Galerias Calle Millet #1904",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1904_plaza_galeri.glb",
+  "builderScript": "build_B1904.mjs",
+  "lat": 20.676814,
+  "lon": -103.428016,
+  "catedralOffsetM": [
+    -8370.8,
+    0,
+    -10.4
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 7.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8154,
+  "vertices": 13583,
+  "kb": 545.79
+}

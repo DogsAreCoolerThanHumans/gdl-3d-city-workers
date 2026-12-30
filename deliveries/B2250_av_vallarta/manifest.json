@@ -1,0 +1,36 @@
+{
+  "id": "B2250",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Avenida de la Patria Sur #2250",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2250_av_vallarta.glb",
+  "builderScript": "build_B2250.mjs",
+  "lat": 20.677115,
+  "lon": -103.422273,
+  "catedralOffsetM": [
+    -7773.8,
+    0,
+    -43.7
+  ],
+  "yawDeg": 12.1,
+  "streetFrontAzimuthDeg": 12.1,
+  "dimensionsM": {
+    "widthX": 5.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9094,
+  "vertices": 14173,
+  "kb": 572.06
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2027",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Johann Sebastián Bach #2027",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2027_rafael_sanzi.glb",
+  "builderScript": "build_B2027.mjs",
+  "lat": 20.673875,
+  "lon": -103.429861,
+  "catedralOffsetM": [
+    -8562.7,
+    0,
+    315
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 6.7,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8542,
+  "vertices": 13568,
+  "kb": 549.23
+}

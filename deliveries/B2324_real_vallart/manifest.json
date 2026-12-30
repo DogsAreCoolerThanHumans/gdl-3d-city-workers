@@ -1,0 +1,36 @@
+{
+  "id": "B2324",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #2324",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2324_real_vallart.glb",
+  "builderScript": "build_B2324.mjs",
+  "lat": 20.672821,
+  "lon": -103.420494,
+  "catedralOffsetM": [
+    -7588.8,
+    0,
+    431.7
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9418,
+  "vertices": 16640,
+  "kb": 661.55
+}

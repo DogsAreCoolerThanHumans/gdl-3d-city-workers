@@ -1,0 +1,36 @@
+{
+  "id": "B1786",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Goya #1786",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1786_real_vallart.glb",
+  "builderScript": "build_B1786.mjs",
+  "lat": 20.676762,
+  "lon": -103.423045,
+  "catedralOffsetM": [
+    -7854,
+    0,
+    -4.7
+  ],
+  "yawDeg": 7.4,
+  "streetFrontAzimuthDeg": 7.4,
+  "dimensionsM": {
+    "widthX": 19.6,
+    "heightY": 16.3,
+    "depthZ": 15.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12156,
+  "vertices": 21719,
+  "kb": 856.97
+}

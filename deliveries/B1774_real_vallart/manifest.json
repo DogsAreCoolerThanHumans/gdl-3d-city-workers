@@ -1,0 +1,36 @@
+{
+  "id": "B1774",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #1774",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1774_real_vallart.glb",
+  "builderScript": "build_B1774.mjs",
+  "lat": 20.672219,
+  "lon": -103.421589,
+  "catedralOffsetM": [
+    -7702.7,
+    0,
+    498.3
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 18.9,
+    "heightY": 7.6,
+    "depthZ": 9.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9528,
+  "vertices": 16301,
+  "kb": 651.93
+}

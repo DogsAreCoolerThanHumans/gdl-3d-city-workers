@@ -1,0 +1,36 @@
+{
+  "id": "B2334",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #2334",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2334_real_vallart.glb",
+  "builderScript": "build_B2334.mjs",
+  "lat": 20.673803,
+  "lon": -103.420411,
+  "catedralOffsetM": [
+    -7580.2,
+    0,
+    323
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 12.3,
+    "heightY": 7.6,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8138,
+  "vertices": 12969,
+  "kb": 527.5
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2404",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #2404",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2404_real_vallart.glb",
+  "builderScript": "build_B2404.mjs",
+  "lat": 20.671867,
+  "lon": -103.430042,
+  "catedralOffsetM": [
+    -8581.5,
+    0,
+    537.3
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 16.6,
+    "heightY": 7.6,
+    "depthZ": 7.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8268,
+  "vertices": 13139,
+  "kb": 534.27
+}

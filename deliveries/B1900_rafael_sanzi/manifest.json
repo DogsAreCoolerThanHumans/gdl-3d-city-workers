@@ -1,0 +1,36 @@
+{
+  "id": "B1900",
+  "wave": 17,
+  "title": "Bloque Rafael Sanzio Calle Matisse #1900",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1900_rafael_sanzi.glb",
+  "builderScript": "build_B1900.mjs",
+  "lat": 20.674429,
+  "lon": -103.429577,
+  "catedralOffsetM": [
+    -8533.1,
+    0,
+    253.6
+  ],
+  "yawDeg": 14,
+  "streetFrontAzimuthDeg": 14,
+  "dimensionsM": {
+    "widthX": 9.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8812,
+  "vertices": 14433,
+  "kb": 580.33
+}

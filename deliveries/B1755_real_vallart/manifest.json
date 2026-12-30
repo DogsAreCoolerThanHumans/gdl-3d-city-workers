@@ -1,0 +1,36 @@
+{
+  "id": "B1755",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #1755",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1755_real_vallart.glb",
+  "builderScript": "build_B1755.mjs",
+  "lat": 20.673442,
+  "lon": -103.421356,
+  "catedralOffsetM": [
+    -7678.4,
+    0,
+    362.9
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 7.3,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7866,
+  "vertices": 12807,
+  "kb": 521.06
+}

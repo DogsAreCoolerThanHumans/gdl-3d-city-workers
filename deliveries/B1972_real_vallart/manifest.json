@@ -1,0 +1,36 @@
+{
+  "id": "B1972",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Avenida de la Patria Sur #1972",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1972_real_vallart.glb",
+  "builderScript": "build_B1972.mjs",
+  "lat": 20.676248,
+  "lon": -103.421897,
+  "catedralOffsetM": [
+    -7734.7,
+    0,
+    52.3
+  ],
+  "yawDeg": 19.6,
+  "streetFrontAzimuthDeg": 19.6,
+  "dimensionsM": {
+    "widthX": 6.7,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8542,
+  "vertices": 13568,
+  "kb": 549.23
+}

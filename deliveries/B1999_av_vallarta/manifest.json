@@ -1,0 +1,36 @@
+{
+  "id": "B1999",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Velázquez #1999",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1999_av_vallarta.glb",
+  "builderScript": "build_B1999.mjs",
+  "lat": 20.67779,
+  "lon": -103.425965,
+  "catedralOffsetM": [
+    -8157.6,
+    0,
+    -118.5
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 14.8,
+    "heightY": 7.6,
+    "depthZ": 11.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8726,
+  "vertices": 12613,
+  "kb": 514.16
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2347",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #2347",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2347_real_vallart.glb",
+  "builderScript": "build_B2347.mjs",
+  "lat": 20.671657,
+  "lon": -103.429853,
+  "catedralOffsetM": [
+    -8561.8,
+    0,
+    560.6
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 10.2,
+    "heightY": 7.6,
+    "depthZ": 7.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9726,
+  "vertices": 16223,
+  "kb": 649.57
+}

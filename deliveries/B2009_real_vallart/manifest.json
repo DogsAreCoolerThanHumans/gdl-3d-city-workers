@@ -1,0 +1,36 @@
+{
+  "id": "B2009",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Millet #2009",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2009_real_vallart.glb",
+  "builderScript": "build_B2009.mjs",
+  "lat": 20.67167,
+  "lon": -103.429344,
+  "catedralOffsetM": [
+    -8508.9,
+    0,
+    559.1
+  ],
+  "yawDeg": 13.1,
+  "streetFrontAzimuthDeg": 13.1,
+  "dimensionsM": {
+    "widthX": 9.3,
+    "heightY": 7.6,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9178,
+  "vertices": 15005,
+  "kb": 601.82
+}

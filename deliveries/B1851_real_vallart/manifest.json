@@ -1,0 +1,36 @@
+{
+  "id": "B1851",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #1851",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1851_real_vallart.glb",
+  "builderScript": "build_B1851.mjs",
+  "lat": 20.670112,
+  "lon": -103.427305,
+  "catedralOffsetM": [
+    -8296.9,
+    0,
+    731.6
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 14.3,
+    "heightY": 7.6,
+    "depthZ": 7.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8532,
+  "vertices": 13667,
+  "kb": 554.41
+}

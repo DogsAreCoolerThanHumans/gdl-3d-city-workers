@@ -1,0 +1,36 @@
+{
+  "id": "B1986",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #1986",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1986_real_vallart.glb",
+  "builderScript": "build_B1986.mjs",
+  "lat": 20.671062,
+  "lon": -103.421801,
+  "catedralOffsetM": [
+    -7724.7,
+    0,
+    626.4
+  ],
+  "yawDeg": 63.2,
+  "streetFrontAzimuthDeg": 63.2,
+  "dimensionsM": {
+    "widthX": 21.1,
+    "heightY": 7.8,
+    "depthZ": 15.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9816,
+  "vertices": 16877,
+  "kb": 673.85
+}

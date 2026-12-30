@@ -1,0 +1,36 @@
+{
+  "id": "B2251",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #2251",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2251_real_vallart.glb",
+  "builderScript": "build_B2251.mjs",
+  "lat": 20.669076,
+  "lon": -103.425413,
+  "catedralOffsetM": [
+    -8100.2,
+    0,
+    846.3
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 5.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7784,
+  "vertices": 12673,
+  "kb": 516.7
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1937",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Millet #1937",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1937_real_vallart.glb",
+  "builderScript": "build_B1937.mjs",
+  "lat": 20.671703,
+  "lon": -103.429236,
+  "catedralOffsetM": [
+    -8497.7,
+    0,
+    555.5
+  ],
+  "yawDeg": 13.1,
+  "streetFrontAzimuthDeg": 13.1,
+  "dimensionsM": {
+    "widthX": 5.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7778,
+  "vertices": 12661,
+  "kb": 516.27
+}

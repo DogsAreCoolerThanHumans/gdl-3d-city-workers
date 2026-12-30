@@ -1,0 +1,36 @@
+{
+  "id": "B1964",
+  "wave": 17,
+  "title": "Bloque Plaza Galerias Av. Vallarta #1964",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1964_plaza_galeri.glb",
+  "builderScript": "build_B1964.mjs",
+  "lat": 20.676753,
+  "lon": -103.428279,
+  "catedralOffsetM": [
+    -8398.2,
+    0,
+    -3.7
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 17.2,
+    "heightY": 7.6,
+    "depthZ": 7.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8868,
+  "vertices": 13009,
+  "kb": 529.77
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2321",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #2321",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2321_real_vallart.glb",
+  "builderScript": "build_B2321.mjs",
+  "lat": 20.67026,
+  "lon": -103.421954,
+  "catedralOffsetM": [
+    -7740.6,
+    0,
+    715.2
+  ],
+  "yawDeg": 90.5,
+  "streetFrontAzimuthDeg": 90.5,
+  "dimensionsM": {
+    "widthX": 24,
+    "heightY": 7.6,
+    "depthZ": 8.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9696,
+  "vertices": 16637,
+  "kb": 663.13
+}

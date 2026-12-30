@@ -1,0 +1,36 @@
+{
+  "id": "B1757",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Miguel Ángel #1757",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1757_av_vallarta.glb",
+  "builderScript": "build_B1757.mjs",
+  "lat": 20.677312,
+  "lon": -103.424632,
+  "catedralOffsetM": [
+    -8019,
+    0,
+    -65.5
+  ],
+  "yawDeg": 10.6,
+  "streetFrontAzimuthDeg": 10.6,
+  "dimensionsM": {
+    "widthX": 7.1,
+    "heightY": 7.6,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9048,
+  "vertices": 14264,
+  "kb": 576.68
+}

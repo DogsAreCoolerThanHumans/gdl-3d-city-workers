@@ -1,0 +1,36 @@
+{
+  "id": "B2039",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle George F. Handel #2039",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2039_real_vallart.glb",
+  "builderScript": "build_B2039.mjs",
+  "lat": 20.676363,
+  "lon": -103.421883,
+  "catedralOffsetM": [
+    -7733.2,
+    0,
+    39.5
+  ],
+  "yawDeg": 140.2,
+  "streetFrontAzimuthDeg": 140.2,
+  "dimensionsM": {
+    "widthX": 17.5,
+    "heightY": 7.6,
+    "depthZ": 8.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10024,
+  "vertices": 16110,
+  "kb": 646.49
+}

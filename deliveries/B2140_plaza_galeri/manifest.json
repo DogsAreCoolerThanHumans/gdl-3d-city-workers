@@ -1,0 +1,36 @@
+{
+  "id": "B2140",
+  "wave": 17,
+  "title": "Bloque Plaza Galerias Calle Millet #2140",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2140_plaza_galeri.glb",
+  "builderScript": "build_B2140.mjs",
+  "lat": 20.677213,
+  "lon": -103.42805,
+  "catedralOffsetM": [
+    -8374.4,
+    0,
+    -54.6
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 10.1,
+    "heightY": 7.6,
+    "depthZ": 5.6
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9092,
+  "vertices": 14715,
+  "kb": 593.61
+}

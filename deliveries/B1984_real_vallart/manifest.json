@@ -1,0 +1,36 @@
+{
+  "id": "B1984",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #1984",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1984_real_vallart.glb",
+  "builderScript": "build_B1984.mjs",
+  "lat": 20.669598,
+  "lon": -103.424051,
+  "catedralOffsetM": [
+    -7958.6,
+    0,
+    788.5
+  ],
+  "yawDeg": 21.2,
+  "streetFrontAzimuthDeg": 21.2,
+  "dimensionsM": {
+    "widthX": 16.1,
+    "heightY": 8.6,
+    "depthZ": 13.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10156,
+  "vertices": 16803,
+  "kb": 674.97
+}

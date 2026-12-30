@@ -1,0 +1,36 @@
+{
+  "id": "B2208",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #2208",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2208_real_vallart.glb",
+  "builderScript": "build_B2208.mjs",
+  "lat": 20.669794,
+  "lon": -103.422852,
+  "catedralOffsetM": [
+    -7834,
+    0,
+    766.8
+  ],
+  "yawDeg": 90.5,
+  "streetFrontAzimuthDeg": 90.5,
+  "dimensionsM": {
+    "widthX": 7.2,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9526,
+  "vertices": 15952,
+  "kb": 638.86
+}

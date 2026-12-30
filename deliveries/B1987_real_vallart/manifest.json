@@ -1,0 +1,36 @@
+{
+  "id": "B1987",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #1987",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1987_real_vallart.glb",
+  "builderScript": "build_B1987.mjs",
+  "lat": 20.672935,
+  "lon": -103.420937,
+  "catedralOffsetM": [
+    -7634.9,
+    0,
+    419.1
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 18.6,
+    "heightY": 7.6,
+    "depthZ": 6.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8908,
+  "vertices": 13945,
+  "kb": 562.93
+}

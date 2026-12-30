@@ -1,0 +1,36 @@
+{
+  "id": "B2091",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #2091",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2091_real_vallart.glb",
+  "builderScript": "build_B2091.mjs",
+  "lat": 20.670391,
+  "lon": -103.428437,
+  "catedralOffsetM": [
+    -8414.6,
+    0,
+    700.7
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 4.7,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9010,
+  "vertices": 13389,
+  "kb": 545.6
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B1829",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle a las Montañas #1829",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1829_real_vallart.glb",
+  "builderScript": "build_B1829.mjs",
+  "lat": 20.67542,
+  "lon": -103.421641,
+  "catedralOffsetM": [
+    -7708.1,
+    0,
+    143.9
+  ],
+  "yawDeg": 9.5,
+  "streetFrontAzimuthDeg": 9.5,
+  "dimensionsM": {
+    "widthX": 135.1,
+    "heightY": 7.6,
+    "depthZ": 24
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 14676,
+  "vertices": 28175,
+  "kb": 1097.16
+}

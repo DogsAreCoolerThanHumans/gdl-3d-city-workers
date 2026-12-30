@@ -1,0 +1,36 @@
+{
+  "id": "B2252",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Calle Velázquez #2252",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2252_av_vallarta.glb",
+  "builderScript": "build_B2252.mjs",
+  "lat": 20.678076,
+  "lon": -103.426277,
+  "catedralOffsetM": [
+    -8190.1,
+    0,
+    -150.1
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 8.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9552,
+  "vertices": 16054,
+  "kb": 642.59
+}

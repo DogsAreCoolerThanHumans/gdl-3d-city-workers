@@ -1,0 +1,36 @@
+{
+  "id": "B2424",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Domenico Scarlatti #2424",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2424_real_vallart.glb",
+  "builderScript": "build_B2424.mjs",
+  "lat": 20.676374,
+  "lon": -103.421224,
+  "catedralOffsetM": [
+    -7664.7,
+    0,
+    38.3
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 38.6,
+    "heightY": 7.6,
+    "depthZ": 12.3
+  },
+  "uiAccentHex": "#466A34",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10344,
+  "vertices": 18023,
+  "kb": 715.69
+}

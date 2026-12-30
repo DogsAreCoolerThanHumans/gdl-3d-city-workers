@@ -1,0 +1,36 @@
+{
+  "id": "B1918",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #1918",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1918_av_vallarta.glb",
+  "builderScript": "build_B1918.mjs",
+  "lat": 20.677435,
+  "lon": -103.423817,
+  "catedralOffsetM": [
+    -7934.3,
+    0,
+    -79.2
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 6.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7826,
+  "vertices": 12737,
+  "kb": 519.19
+}

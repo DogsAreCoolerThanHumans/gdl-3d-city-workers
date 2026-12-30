@@ -1,0 +1,36 @@
+{
+  "id": "B2290",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle a las Montañas #2290",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2290_real_vallart.glb",
+  "builderScript": "build_B2290.mjs",
+  "lat": 20.676139,
+  "lon": -103.421262,
+  "catedralOffsetM": [
+    -7668.7,
+    0,
+    64.3
+  ],
+  "yawDeg": 51,
+  "streetFrontAzimuthDeg": 51,
+  "dimensionsM": {
+    "widthX": 22.2,
+    "heightY": 7.6,
+    "depthZ": 22.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9328,
+  "vertices": 15755,
+  "kb": 629.07
+}

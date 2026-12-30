@@ -1,0 +1,36 @@
+{
+  "id": "B2218",
+  "wave": 17,
+  "title": "Bloque Plaza Galerias Av. Vallarta #2218",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2218_plaza_galeri.glb",
+  "builderScript": "build_B2218.mjs",
+  "lat": 20.677248,
+  "lon": -103.428174,
+  "catedralOffsetM": [
+    -8387.3,
+    0,
+    -58.5
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 8.2,
+    "heightY": 7.6,
+    "depthZ": 6.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9072,
+  "vertices": 14384,
+  "kb": 581.87
+}

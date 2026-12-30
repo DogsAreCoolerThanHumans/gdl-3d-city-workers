@@ -1,0 +1,36 @@
+{
+  "id": "B2365",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #2365",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2365_real_vallart.glb",
+  "builderScript": "build_B2365.mjs",
+  "lat": 20.672823,
+  "lon": -103.420436,
+  "catedralOffsetM": [
+    -7582.8,
+    0,
+    431.5
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 8.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9184,
+  "vertices": 15025,
+  "kb": 603.36
+}

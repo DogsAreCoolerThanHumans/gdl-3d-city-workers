@@ -1,0 +1,36 @@
+{
+  "id": "B2123",
+  "wave": 17,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #2123",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2123_av_vallarta.glb",
+  "builderScript": "build_B2123.mjs",
+  "lat": 20.677116,
+  "lon": -103.422551,
+  "catedralOffsetM": [
+    -7802.7,
+    0,
+    -43.8
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 19.5,
+    "heightY": 7.6,
+    "depthZ": 14.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8924,
+  "vertices": 13397,
+  "kb": 542.92
+}

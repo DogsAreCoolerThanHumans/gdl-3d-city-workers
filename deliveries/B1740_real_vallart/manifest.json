@@ -1,0 +1,36 @@
+{
+  "id": "B1740",
+  "wave": 17,
+  "title": "Bloque Real Vallarta Calle Velázquez #1740",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B1740_real_vallart.glb",
+  "builderScript": "build_B1740.mjs",
+  "lat": 20.677147,
+  "lon": -103.426588,
+  "catedralOffsetM": [
+    -8222.4,
+    0,
+    -47.3
+  ],
+  "yawDeg": 10.2,
+  "streetFrontAzimuthDeg": 10.2,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8972,
+  "vertices": 13243,
+  "kb": 539.42
+}

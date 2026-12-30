@@ -1,0 +1,36 @@
+{
+  "id": "B4050",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #4050",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4050_plaza_galeri.glb",
+  "builderScript": "build_B4050.mjs",
+  "lat": 20.677417,
+  "lon": -103.430567,
+  "catedralOffsetM": [
+    -8636.1,
+    0,
+    -77.2
+  ],
+  "yawDeg": 29.1,
+  "streetFrontAzimuthDeg": 29.1,
+  "dimensionsM": {
+    "widthX": 20.7,
+    "heightY": 7.6,
+    "depthZ": 14.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9136,
+  "vertices": 17902,
+  "kb": 704.25
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4102",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Domenico Scarlatti #4102",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4102_real_vallart.glb",
+  "builderScript": "build_B4102.mjs",
+  "lat": 20.674019,
+  "lon": -103.418714,
+  "catedralOffsetM": [
+    -7403.8,
+    0,
+    299
+  ],
+  "yawDeg": 141.3,
+  "streetFrontAzimuthDeg": 141.3,
+  "dimensionsM": {
+    "widthX": 6.6,
+    "heightY": 7.6,
+    "depthZ": 5.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7870,
+  "vertices": 15377,
+  "kb": 606.43
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4134",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #4134",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4134_real_vallart.glb",
+  "builderScript": "build_B4134.mjs",
+  "lat": 20.672372,
+  "lon": -103.431895,
+  "catedralOffsetM": [
+    -8774.1,
+    0,
+    481.4
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 7.8,
+    "heightY": 7.6,
+    "depthZ": 5.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8380,
+  "vertices": 16606,
+  "kb": 652.59
+}

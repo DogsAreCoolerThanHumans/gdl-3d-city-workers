@@ -1,0 +1,36 @@
+{
+  "id": "B4222",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cimas #4222",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4222_real_vallart.glb",
+  "builderScript": "build_B4222.mjs",
+  "lat": 20.67558,
+  "lon": -103.418914,
+  "catedralOffsetM": [
+    -7424.6,
+    0,
+    126.2
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 31.5,
+    "heightY": 7.6,
+    "depthZ": 17.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9554,
+  "vertices": 17724,
+  "kb": 698.01
+}

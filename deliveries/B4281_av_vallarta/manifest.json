@@ -1,0 +1,36 @@
+{
+  "id": "B4281",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #4281",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4281_av_vallarta.glb",
+  "builderScript": "build_B4281.mjs",
+  "lat": 20.678503,
+  "lon": -103.420928,
+  "catedralOffsetM": [
+    -7633.9,
+    0,
+    -197.4
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 16.6,
+    "heightY": 24.9,
+    "depthZ": 13.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 17992,
+  "vertices": 33992,
+  "kb": 1322.88
+}

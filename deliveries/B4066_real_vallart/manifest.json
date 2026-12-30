@@ -1,0 +1,36 @@
+{
+  "id": "B4066",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #4066",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4066_real_vallart.glb",
+  "builderScript": "build_B4066.mjs",
+  "lat": 20.667961,
+  "lon": -103.42261,
+  "catedralOffsetM": [
+    -7808.8,
+    0,
+    969.8
+  ],
+  "yawDeg": 91.2,
+  "streetFrontAzimuthDeg": 91.2,
+  "dimensionsM": {
+    "widthX": 19.1,
+    "heightY": 7.6,
+    "depthZ": 18.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9028,
+  "vertices": 16046,
+  "kb": 635.89
+}

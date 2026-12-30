@@ -1,0 +1,36 @@
+{
+  "id": "B4302",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #4302",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4302_real_vallart.glb",
+  "builderScript": "build_B4302.mjs",
+  "lat": 20.66768,
+  "lon": -103.422722,
+  "catedralOffsetM": [
+    -7820.5,
+    0,
+    1000.9
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 16.4,
+    "heightY": 7.6,
+    "depthZ": 8.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8788,
+  "vertices": 17206,
+  "kb": 677.73
+}

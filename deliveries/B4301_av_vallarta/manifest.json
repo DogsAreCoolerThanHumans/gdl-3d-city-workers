@@ -1,0 +1,36 @@
+{
+  "id": "B4301",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Llanuras #4301",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4301_av_vallarta.glb",
+  "builderScript": "build_B4301.mjs",
+  "lat": 20.67701,
+  "lon": -103.41954,
+  "catedralOffsetM": [
+    -7489.6,
+    0,
+    -32.1
+  ],
+  "yawDeg": 103.6,
+  "streetFrontAzimuthDeg": 103.6,
+  "dimensionsM": {
+    "widthX": 10.7,
+    "heightY": 7.6,
+    "depthZ": 6.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8696,
+  "vertices": 15093,
+  "kb": 605.47
+}

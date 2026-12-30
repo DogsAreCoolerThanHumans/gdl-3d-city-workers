@@ -1,0 +1,36 @@
+{
+  "id": "B4140",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #4140",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4140_real_vallart.glb",
+  "builderScript": "build_B4140.mjs",
+  "lat": 20.667718,
+  "lon": -103.423073,
+  "catedralOffsetM": [
+    -7856.9,
+    0,
+    996.7
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 23.9,
+    "heightY": 7.6,
+    "depthZ": 8.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10534,
+  "vertices": 16120,
+  "kb": 645.7
+}

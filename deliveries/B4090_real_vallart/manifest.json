@@ -1,0 +1,36 @@
+{
+  "id": "B4090",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #4090",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4090_real_vallart.glb",
+  "builderScript": "build_B4090.mjs",
+  "lat": 20.667675,
+  "lon": -103.42333,
+  "catedralOffsetM": [
+    -7883.7,
+    0,
+    1001.4
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 13.6,
+    "heightY": 7.6,
+    "depthZ": 8.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8596,
+  "vertices": 16220,
+  "kb": 640.34
+}

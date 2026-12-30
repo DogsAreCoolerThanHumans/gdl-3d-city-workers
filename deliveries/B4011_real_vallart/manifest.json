@@ -1,0 +1,36 @@
+{
+  "id": "B4011",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #4011",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4011_real_vallart.glb",
+  "builderScript": "build_B4011.mjs",
+  "lat": 20.667642,
+  "lon": -103.426988,
+  "catedralOffsetM": [
+    -8264,
+    0,
+    1005.1
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 4.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8054,
+  "vertices": 15806,
+  "kb": 621.71
+}

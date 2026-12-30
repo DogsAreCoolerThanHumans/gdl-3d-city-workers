@@ -1,0 +1,36 @@
+{
+  "id": "B4093",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #4093",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4093_rafael_sanzi.glb",
+  "builderScript": "build_B4093.mjs",
+  "lat": 20.673856,
+  "lon": -103.43199,
+  "catedralOffsetM": [
+    -8784,
+    0,
+    317.1
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 48.1,
+    "heightY": 11.2,
+    "depthZ": 22.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 14330,
+  "vertices": 26038,
+  "kb": 1026.13
+}

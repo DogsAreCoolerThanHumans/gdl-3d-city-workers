@@ -1,0 +1,36 @@
+{
+  "id": "B4084",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #4084",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4084_real_vallart.glb",
+  "builderScript": "build_B4084.mjs",
+  "lat": 20.670764,
+  "lon": -103.431244,
+  "catedralOffsetM": [
+    -8706.4,
+    0,
+    659.4
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8975,
+  "vertices": 11933,
+  "kb": 494.51
+}

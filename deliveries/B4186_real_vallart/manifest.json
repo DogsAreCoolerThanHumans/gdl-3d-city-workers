@@ -1,0 +1,36 @@
+{
+  "id": "B4186",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #4186",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4186_real_vallart.glb",
+  "builderScript": "build_B4186.mjs",
+  "lat": 20.66858,
+  "lon": -103.421291,
+  "catedralOffsetM": [
+    -7671.7,
+    0,
+    901.2
+  ],
+  "yawDeg": 79.3,
+  "streetFrontAzimuthDeg": 79.3,
+  "dimensionsM": {
+    "widthX": 18.7,
+    "heightY": 7.6,
+    "depthZ": 10.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8962,
+  "vertices": 15324,
+  "kb": 610.13
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4287",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Praderas #4287",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4287_av_vallarta.glb",
+  "builderScript": "build_B4287.mjs",
+  "lat": 20.678098,
+  "lon": -103.420462,
+  "catedralOffsetM": [
+    -7585.5,
+    0,
+    -152.6
+  ],
+  "yawDeg": 102.3,
+  "streetFrontAzimuthDeg": 102.3,
+  "dimensionsM": {
+    "widthX": 12.8,
+    "heightY": 7.6,
+    "depthZ": 6.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8630,
+  "vertices": 16596,
+  "kb": 655.36
+}

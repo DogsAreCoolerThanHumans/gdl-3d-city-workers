@@ -1,0 +1,36 @@
+{
+  "id": "B4038",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #4038",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4038_real_vallart.glb",
+  "builderScript": "build_B4038.mjs",
+  "lat": 20.674641,
+  "lon": -103.418849,
+  "catedralOffsetM": [
+    -7417.8,
+    0,
+    230.2
+  ],
+  "yawDeg": 141.8,
+  "streetFrontAzimuthDeg": 141.8,
+  "dimensionsM": {
+    "widthX": 18,
+    "heightY": 7.6,
+    "depthZ": 15.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9088,
+  "vertices": 17806,
+  "kb": 699.69
+}

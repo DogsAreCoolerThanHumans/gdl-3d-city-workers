@@ -1,0 +1,36 @@
+{
+  "id": "B4105",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #4105",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4105_real_vallart.glb",
+  "builderScript": "build_B4105.mjs",
+  "lat": 20.667566,
+  "lon": -103.423687,
+  "catedralOffsetM": [
+    -7920.8,
+    0,
+    1013.5
+  ],
+  "yawDeg": 148.8,
+  "streetFrontAzimuthDeg": 148.8,
+  "dimensionsM": {
+    "widthX": 5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8388,
+  "vertices": 11900,
+  "kb": 493.16
+}

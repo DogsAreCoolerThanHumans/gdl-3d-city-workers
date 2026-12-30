@@ -1,0 +1,36 @@
+{
+  "id": "B4026",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #4026",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4026_rafael_sanzi.glb",
+  "builderScript": "build_B4026.mjs",
+  "lat": 20.673539,
+  "lon": -103.431932,
+  "catedralOffsetM": [
+    -8778,
+    0,
+    352.2
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8224,
+  "vertices": 16294,
+  "kb": 640.68
+}

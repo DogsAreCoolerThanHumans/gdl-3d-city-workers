@@ -1,0 +1,36 @@
+{
+  "id": "B4033",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #4033",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4033_av_vallarta.glb",
+  "builderScript": "build_B4033.mjs",
+  "lat": 20.678151,
+  "lon": -103.420868,
+  "catedralOffsetM": [
+    -7627.7,
+    0,
+    -158.4
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 6.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8804,
+  "vertices": 12404,
+  "kb": 511.7
+}

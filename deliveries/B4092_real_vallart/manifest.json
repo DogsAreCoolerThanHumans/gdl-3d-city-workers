@@ -1,0 +1,36 @@
+{
+  "id": "B4092",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #4092",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4092_real_vallart.glb",
+  "builderScript": "build_B4092.mjs",
+  "lat": 20.673289,
+  "lon": -103.418716,
+  "catedralOffsetM": [
+    -7404,
+    0,
+    379.9
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 24,
+    "heightY": 7.6,
+    "depthZ": 21
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11170,
+  "vertices": 17824,
+  "kb": 709.33
+}

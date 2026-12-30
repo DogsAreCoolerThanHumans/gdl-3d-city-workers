@@ -1,0 +1,36 @@
+{
+  "id": "B4296",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #4296",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4296_av_vallarta.glb",
+  "builderScript": "build_B4296.mjs",
+  "lat": 20.680032,
+  "lon": -103.425599,
+  "catedralOffsetM": [
+    -8119.6,
+    0,
+    -366.7
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 17.3,
+    "heightY": 7.6,
+    "depthZ": 13.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10120,
+  "vertices": 15462,
+  "kb": 620.13
+}

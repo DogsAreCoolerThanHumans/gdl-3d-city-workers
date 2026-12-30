@@ -1,0 +1,36 @@
+{
+  "id": "B4276",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #4276",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4276_real_vallart.glb",
+  "builderScript": "build_B4276.mjs",
+  "lat": 20.671849,
+  "lon": -103.431915,
+  "catedralOffsetM": [
+    -8776.2,
+    0,
+    539.3
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 17.1,
+    "heightY": 8.1,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9586,
+  "vertices": 14804,
+  "kb": 597.32
+}

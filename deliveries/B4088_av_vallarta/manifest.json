@@ -1,0 +1,36 @@
+{
+  "id": "B4088",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cimas #4088",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4088_av_vallarta.glb",
+  "builderScript": "build_B4088.mjs",
+  "lat": 20.676172,
+  "lon": -103.419303,
+  "catedralOffsetM": [
+    -7465,
+    0,
+    60.7
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 6.3,
+    "heightY": 7.6,
+    "depthZ": 5.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9152,
+  "vertices": 13726,
+  "kb": 557.61
+}

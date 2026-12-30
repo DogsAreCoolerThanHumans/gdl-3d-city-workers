@@ -1,0 +1,36 @@
+{
+  "id": "B4203",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Johannes Brahms #4203",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4203_rafael_sanzi.glb",
+  "builderScript": "build_B4203.mjs",
+  "lat": 20.674892,
+  "lon": -103.431955,
+  "catedralOffsetM": [
+    -8780.4,
+    0,
+    202.4
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8042,
+  "vertices": 15782,
+  "kb": 620.78
+}

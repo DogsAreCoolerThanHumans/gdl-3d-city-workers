@@ -1,0 +1,36 @@
+{
+  "id": "B4155",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #4155",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4155_real_vallart.glb",
+  "builderScript": "build_B4155.mjs",
+  "lat": 20.667712,
+  "lon": -103.427665,
+  "catedralOffsetM": [
+    -8334.4,
+    0,
+    997.3
+  ],
+  "yawDeg": 168.1,
+  "streetFrontAzimuthDeg": 168.1,
+  "dimensionsM": {
+    "widthX": 7.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8134,
+  "vertices": 15932,
+  "kb": 626.62
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4210",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #4210",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4210_real_vallart.glb",
+  "builderScript": "build_B4210.mjs",
+  "lat": 20.67102,
+  "lon": -103.43151,
+  "catedralOffsetM": [
+    -8734.1,
+    0,
+    631.1
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 21.6,
+    "heightY": 7.6,
+    "depthZ": 16.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9572,
+  "vertices": 17510,
+  "kb": 690.6
+}

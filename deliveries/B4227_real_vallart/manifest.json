@@ -1,0 +1,36 @@
+{
+  "id": "B4227",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #4227",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4227_real_vallart.glb",
+  "builderScript": "build_B4227.mjs",
+  "lat": 20.667257,
+  "lon": -103.425342,
+  "catedralOffsetM": [
+    -8092.8,
+    0,
+    1047.7
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 15.6,
+    "heightY": 18.2,
+    "depthZ": 12.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12742,
+  "vertices": 24820,
+  "kb": 968.55
+}

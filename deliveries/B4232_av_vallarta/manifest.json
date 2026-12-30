@@ -1,0 +1,36 @@
+{
+  "id": "B4232",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Praderas #4232",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4232_av_vallarta.glb",
+  "builderScript": "build_B4232.mjs",
+  "lat": 20.6777,
+  "lon": -103.420155,
+  "catedralOffsetM": [
+    -7553.6,
+    0,
+    -108.5
+  ],
+  "yawDeg": 102.4,
+  "streetFrontAzimuthDeg": 102.4,
+  "dimensionsM": {
+    "widthX": 23.5,
+    "heightY": 7.6,
+    "depthZ": 16.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10156,
+  "vertices": 16538,
+  "kb": 661.5
+}

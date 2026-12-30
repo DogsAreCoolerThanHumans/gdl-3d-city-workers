@@ -1,0 +1,36 @@
+{
+  "id": "B4173",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #4173",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4173_plaza_galeri.glb",
+  "builderScript": "build_B4173.mjs",
+  "lat": 20.678379,
+  "lon": -103.429742,
+  "catedralOffsetM": [
+    -8550.3,
+    0,
+    -183.7
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 19.4,
+    "heightY": 7.6,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9092,
+  "vertices": 16192,
+  "kb": 644.81
+}

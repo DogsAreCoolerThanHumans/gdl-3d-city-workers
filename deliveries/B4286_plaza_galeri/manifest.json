@@ -1,0 +1,36 @@
+{
+  "id": "B4286",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias — Vips #4286",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4286_plaza_galeri.glb",
+  "builderScript": "build_B4286.mjs",
+  "lat": 20.67876,
+  "lon": -103.429435,
+  "catedralOffsetM": [
+    -8518.4,
+    0,
+    -225.9
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 26,
+    "heightY": 7.6,
+    "depthZ": 24.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11136,
+  "vertices": 20179,
+  "kb": 798.57
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4083",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Colinas #4083",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4083_real_vallart.glb",
+  "builderScript": "build_B4083.mjs",
+  "lat": 20.67526,
+  "lon": -103.418959,
+  "catedralOffsetM": [
+    -7429.2,
+    0,
+    161.6
+  ],
+  "yawDeg": 51.8,
+  "streetFrontAzimuthDeg": 51.8,
+  "dimensionsM": {
+    "widthX": 21.8,
+    "heightY": 7.6,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10414,
+  "vertices": 20164,
+  "kb": 792.07
+}

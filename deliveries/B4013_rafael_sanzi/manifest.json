@@ -1,0 +1,36 @@
+{
+  "id": "B4013",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Wolfgang Amadeus Mozart #4013",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4013_rafael_sanzi.glb",
+  "builderScript": "build_B4013.mjs",
+  "lat": 20.673252,
+  "lon": -103.431908,
+  "catedralOffsetM": [
+    -8775.5,
+    0,
+    384
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 10.5,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8718,
+  "vertices": 15127,
+  "kb": 608.4
+}

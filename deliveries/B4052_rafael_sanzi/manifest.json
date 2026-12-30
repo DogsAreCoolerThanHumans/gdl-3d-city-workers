@@ -1,0 +1,36 @@
+{
+  "id": "B4052",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #4052",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4052_rafael_sanzi.glb",
+  "builderScript": "build_B4052.mjs",
+  "lat": 20.673582,
+  "lon": -103.431957,
+  "catedralOffsetM": [
+    -8780.6,
+    0,
+    347.4
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9304,
+  "vertices": 14846,
+  "kb": 597.91
+}

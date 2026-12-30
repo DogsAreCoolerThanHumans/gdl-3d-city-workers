@@ -1,0 +1,36 @@
+{
+  "id": "B4261",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cimas #4261",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4261_av_vallarta.glb",
+  "builderScript": "build_B4261.mjs",
+  "lat": 20.676873,
+  "lon": -103.419487,
+  "catedralOffsetM": [
+    -7484.1,
+    0,
+    -16.9
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8156,
+  "vertices": 11910,
+  "kb": 492.17
+}

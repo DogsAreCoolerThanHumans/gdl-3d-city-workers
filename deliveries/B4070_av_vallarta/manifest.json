@@ -1,0 +1,36 @@
+{
+  "id": "B4070",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #4070",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4070_av_vallarta.glb",
+  "builderScript": "build_B4070.mjs",
+  "lat": 20.679482,
+  "lon": -103.427535,
+  "catedralOffsetM": [
+    -8320.8,
+    0,
+    -305.8
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 32.3,
+    "heightY": 7.6,
+    "depthZ": 27
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11090,
+  "vertices": 18311,
+  "kb": 731.92
+}

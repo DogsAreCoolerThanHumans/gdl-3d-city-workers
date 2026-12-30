@@ -1,0 +1,36 @@
+{
+  "id": "B4065",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #4065",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4065_real_vallart.glb",
+  "builderScript": "build_B4065.mjs",
+  "lat": 20.667613,
+  "lon": -103.427051,
+  "catedralOffsetM": [
+    -8270.5,
+    0,
+    1008.3
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 18.1,
+    "heightY": 7.6,
+    "depthZ": 7.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8740,
+  "vertices": 15594,
+  "kb": 622.58
+}

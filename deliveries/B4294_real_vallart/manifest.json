@@ -1,0 +1,36 @@
+{
+  "id": "B4294",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Domenico Scarlatti #4294",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4294_real_vallart.glb",
+  "builderScript": "build_B4294.mjs",
+  "lat": 20.673638,
+  "lon": -103.418514,
+  "catedralOffsetM": [
+    -7383,
+    0,
+    341.2
+  ],
+  "yawDeg": 141.3,
+  "streetFrontAzimuthDeg": 141.3,
+  "dimensionsM": {
+    "widthX": 18.2,
+    "heightY": 11.2,
+    "depthZ": 17.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10352,
+  "vertices": 19104,
+  "kb": 751.18
+}

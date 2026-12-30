@@ -1,0 +1,36 @@
+{
+  "id": "B4242",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cimas #4242",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4242_av_vallarta.glb",
+  "builderScript": "build_B4242.mjs",
+  "lat": 20.676689,
+  "lon": -103.419405,
+  "catedralOffsetM": [
+    -7475.6,
+    0,
+    3.4
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 22.9,
+    "heightY": 7.6,
+    "depthZ": 28.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9696,
+  "vertices": 19022,
+  "kb": 746.95
+}

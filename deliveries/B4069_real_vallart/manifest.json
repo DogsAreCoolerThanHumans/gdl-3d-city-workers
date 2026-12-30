@@ -1,0 +1,36 @@
+{
+  "id": "B4069",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #4069",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4069_real_vallart.glb",
+  "builderScript": "build_B4069.mjs",
+  "lat": 20.669648,
+  "lon": -103.430444,
+  "catedralOffsetM": [
+    -8623.3,
+    0,
+    783
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 16.2,
+    "heightY": 8.6,
+    "depthZ": 11.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8812,
+  "vertices": 14040,
+  "kb": 570.92
+}

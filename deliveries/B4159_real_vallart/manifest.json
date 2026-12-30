@@ -1,0 +1,36 @@
+{
+  "id": "B4159",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #4159",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4159_real_vallart.glb",
+  "builderScript": "build_B4159.mjs",
+  "lat": 20.670639,
+  "lon": -103.431254,
+  "catedralOffsetM": [
+    -8707.5,
+    0,
+    673.3
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 4.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8288,
+  "vertices": 10841,
+  "kb": 454.8
+}

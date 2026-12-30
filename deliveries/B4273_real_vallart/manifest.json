@@ -1,0 +1,36 @@
+{
+  "id": "B4273",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #4273",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4273_real_vallart.glb",
+  "builderScript": "build_B4273.mjs",
+  "lat": 20.674971,
+  "lon": -103.418679,
+  "catedralOffsetM": [
+    -7400.1,
+    0,
+    193.6
+  ],
+  "yawDeg": 141.8,
+  "streetFrontAzimuthDeg": 141.8,
+  "dimensionsM": {
+    "widthX": 18.7,
+    "heightY": 7.6,
+    "depthZ": 13.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9350,
+  "vertices": 16390,
+  "kb": 657.55
+}

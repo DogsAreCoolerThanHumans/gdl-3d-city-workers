@@ -1,0 +1,36 @@
+{
+  "id": "B4023",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #4023",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4023_real_vallart.glb",
+  "builderScript": "build_B4023.mjs",
+  "lat": 20.669883,
+  "lon": -103.420106,
+  "catedralOffsetM": [
+    -7548.5,
+    0,
+    757
+  ],
+  "yawDeg": 90.6,
+  "streetFrontAzimuthDeg": 90.6,
+  "dimensionsM": {
+    "widthX": 6.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8106,
+  "vertices": 15910,
+  "kb": 624.86
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4053",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #4053",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4053_real_vallart.glb",
+  "builderScript": "build_B4053.mjs",
+  "lat": 20.670293,
+  "lon": -103.430933,
+  "catedralOffsetM": [
+    -8674.1,
+    0,
+    711.6
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 12.9,
+    "heightY": 7.6,
+    "depthZ": 10.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8668,
+  "vertices": 15450,
+  "kb": 617.09
+}

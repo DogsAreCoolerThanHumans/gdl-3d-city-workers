@@ -1,0 +1,36 @@
+{
+  "id": "B4162",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Johannes Brahms #4162",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4162_rafael_sanzi.glb",
+  "builderScript": "build_B4162.mjs",
+  "lat": 20.674791,
+  "lon": -103.431936,
+  "catedralOffsetM": [
+    -8778.4,
+    0,
+    213.6
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 18.7,
+    "heightY": 7.6,
+    "depthZ": 10
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9240,
+  "vertices": 17352,
+  "kb": 683.88
+}

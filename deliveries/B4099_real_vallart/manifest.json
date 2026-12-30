@@ -1,0 +1,36 @@
+{
+  "id": "B4099",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #4099",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4099_real_vallart.glb",
+  "builderScript": "build_B4099.mjs",
+  "lat": 20.667731,
+  "lon": -103.427572,
+  "catedralOffsetM": [
+    -8324.7,
+    0,
+    995.2
+  ],
+  "yawDeg": 168.1,
+  "streetFrontAzimuthDeg": 168.1,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 7.6,
+    "depthZ": 8.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8676,
+  "vertices": 13048,
+  "kb": 533.88
+}

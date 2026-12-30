@@ -1,0 +1,36 @@
+{
+  "id": "B4051",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #4051",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4051_real_vallart.glb",
+  "builderScript": "build_B4051.mjs",
+  "lat": 20.672742,
+  "lon": -103.431889,
+  "catedralOffsetM": [
+    -8773.5,
+    0,
+    440.4
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 5.7,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8280,
+  "vertices": 10851,
+  "kb": 455.13
+}

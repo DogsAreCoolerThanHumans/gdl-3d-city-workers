@@ -1,0 +1,36 @@
+{
+  "id": "B4191",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Claude Debussy #4191",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4191_plaza_galeri.glb",
+  "builderScript": "build_B4191.mjs",
+  "lat": 20.675289,
+  "lon": -103.431842,
+  "catedralOffsetM": [
+    -8768.6,
+    0,
+    158.4
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 5.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8114,
+  "vertices": 15926,
+  "kb": 626.26
+}

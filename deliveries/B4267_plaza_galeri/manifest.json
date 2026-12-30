@@ -1,0 +1,36 @@
+{
+  "id": "B4267",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #4267",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4267_plaza_galeri.glb",
+  "builderScript": "build_B4267.mjs",
+  "lat": 20.678128,
+  "lon": -103.43019,
+  "catedralOffsetM": [
+    -8596.9,
+    0,
+    -155.9
+  ],
+  "yawDeg": 12.7,
+  "streetFrontAzimuthDeg": 12.7,
+  "dimensionsM": {
+    "widthX": 19.5,
+    "heightY": 11.2,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10208,
+  "vertices": 15584,
+  "kb": 632
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4165",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta — PEMEX #4165",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4165_av_vallarta.glb",
+  "builderScript": "build_B4165.mjs",
+  "lat": 20.67979,
+  "lon": -103.424037,
+  "catedralOffsetM": [
+    -7957.2,
+    0,
+    -339.9
+  ],
+  "yawDeg": 101.2,
+  "streetFrontAzimuthDeg": 101.2,
+  "dimensionsM": {
+    "widthX": 32.9,
+    "heightY": 7.6,
+    "depthZ": 9.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12176,
+  "vertices": 21886,
+  "kb": 868.27
+}

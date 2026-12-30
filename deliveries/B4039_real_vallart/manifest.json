@@ -1,0 +1,36 @@
+{
+  "id": "B4039",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #4039",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4039_real_vallart.glb",
+  "builderScript": "build_B4039.mjs",
+  "lat": 20.672213,
+  "lon": -103.418927,
+  "catedralOffsetM": [
+    -7425.9,
+    0,
+    499
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 16.7,
+    "heightY": 7.6,
+    "depthZ": 8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8950,
+  "vertices": 13336,
+  "kb": 548.89
+}

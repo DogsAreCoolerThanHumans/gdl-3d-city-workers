@@ -1,0 +1,36 @@
+{
+  "id": "B4109",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #4109",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4109_av_vallarta.glb",
+  "builderScript": "build_B4109.mjs",
+  "lat": 20.679747,
+  "lon": -103.426635,
+  "catedralOffsetM": [
+    -8227.3,
+    0,
+    -335.1
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 6.4,
+    "heightY": 7.6,
+    "depthZ": 5.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8512,
+  "vertices": 13579,
+  "kb": 551.16
+}

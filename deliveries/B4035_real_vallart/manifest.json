@@ -1,0 +1,36 @@
+{
+  "id": "B4035",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #4035",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4035_real_vallart.glb",
+  "builderScript": "build_B4035.mjs",
+  "lat": 20.66786,
+  "lon": -103.42778,
+  "catedralOffsetM": [
+    -8346.3,
+    0,
+    980.9
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 19.5,
+    "heightY": 7.6,
+    "depthZ": 15.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10426,
+  "vertices": 20188,
+  "kb": 792.96
+}

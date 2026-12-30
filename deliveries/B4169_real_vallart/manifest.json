@@ -1,0 +1,36 @@
+{
+  "id": "B4169",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #4169",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4169_real_vallart.glb",
+  "builderScript": "build_B4169.mjs",
+  "lat": 20.667358,
+  "lon": -103.424566,
+  "catedralOffsetM": [
+    -8012.2,
+    0,
+    1036.5
+  ],
+  "yawDeg": 173.8,
+  "streetFrontAzimuthDeg": 173.8,
+  "dimensionsM": {
+    "widthX": 17,
+    "heightY": 16.4,
+    "depthZ": 15
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11602,
+  "vertices": 20086,
+  "kb": 800.47
+}

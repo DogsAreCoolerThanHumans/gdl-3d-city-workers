@@ -1,0 +1,36 @@
+{
+  "id": "B4274",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Millet #4274",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4274_av_vallarta.glb",
+  "builderScript": "build_B4274.mjs",
+  "lat": 20.679816,
+  "lon": -103.427085,
+  "catedralOffsetM": [
+    -8274.1,
+    0,
+    -342.8
+  ],
+  "yawDeg": 14,
+  "streetFrontAzimuthDeg": 14,
+  "dimensionsM": {
+    "widthX": 16.3,
+    "heightY": 16.1,
+    "depthZ": 16.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 13066,
+  "vertices": 23369,
+  "kb": 921.19
+}

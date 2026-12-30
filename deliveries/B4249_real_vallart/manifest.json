@@ -1,0 +1,36 @@
+{
+  "id": "B4249",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #4249",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4249_real_vallart.glb",
+  "builderScript": "build_B4249.mjs",
+  "lat": 20.669926,
+  "lon": -103.419802,
+  "catedralOffsetM": [
+    -7516.9,
+    0,
+    752.2
+  ],
+  "yawDeg": 90.6,
+  "streetFrontAzimuthDeg": 90.6,
+  "dimensionsM": {
+    "widthX": 5.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8120,
+  "vertices": 11556,
+  "kb": 479.52
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4201",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Montañas #4201",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4201_av_vallarta.glb",
+  "builderScript": "build_B4201.mjs",
+  "lat": 20.677,
+  "lon": -103.419655,
+  "catedralOffsetM": [
+    -7501.6,
+    0,
+    -31
+  ],
+  "yawDeg": 42.4,
+  "streetFrontAzimuthDeg": 42.4,
+  "dimensionsM": {
+    "widthX": 20.8,
+    "heightY": 7.6,
+    "depthZ": 9.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9464,
+  "vertices": 16618,
+  "kb": 666.27
+}

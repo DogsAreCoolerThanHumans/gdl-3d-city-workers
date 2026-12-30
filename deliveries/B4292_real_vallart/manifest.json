@@ -1,0 +1,36 @@
+{
+  "id": "B4292",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #4292",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4292_real_vallart.glb",
+  "builderScript": "build_B4292.mjs",
+  "lat": 20.66738,
+  "lon": -103.423725,
+  "catedralOffsetM": [
+    -7924.7,
+    0,
+    1034.1
+  ],
+  "yawDeg": 144.2,
+  "streetFrontAzimuthDeg": 144.2,
+  "dimensionsM": {
+    "widthX": 27,
+    "heightY": 7.6,
+    "depthZ": 16.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10524,
+  "vertices": 17722,
+  "kb": 704.49
+}

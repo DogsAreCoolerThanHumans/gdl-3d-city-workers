@@ -1,0 +1,36 @@
+{
+  "id": "B4054",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Toreros #4054",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4054_real_vallart.glb",
+  "builderScript": "build_B4054.mjs",
+  "lat": 20.66863,
+  "lon": -103.429287,
+  "catedralOffsetM": [
+    -8503,
+    0,
+    895.7
+  ],
+  "yawDeg": 172.5,
+  "streetFrontAzimuthDeg": 172.5,
+  "dimensionsM": {
+    "widthX": 10,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8314,
+  "vertices": 15406,
+  "kb": 609.25
+}

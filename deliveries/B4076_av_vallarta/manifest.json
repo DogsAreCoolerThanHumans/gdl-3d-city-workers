@@ -1,0 +1,36 @@
+{
+  "id": "B4076",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #4076",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4076_av_vallarta.glb",
+  "builderScript": "build_B4076.mjs",
+  "lat": 20.678522,
+  "lon": -103.421281,
+  "catedralOffsetM": [
+    -7670.6,
+    0,
+    -199.5
+  ],
+  "yawDeg": 84.6,
+  "streetFrontAzimuthDeg": 84.6,
+  "dimensionsM": {
+    "widthX": 18.8,
+    "heightY": 7.6,
+    "depthZ": 15.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10024,
+  "vertices": 15742,
+  "kb": 632.7
+}

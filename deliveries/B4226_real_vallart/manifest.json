@@ -1,0 +1,36 @@
+{
+  "id": "B4226",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Toreros #4226",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4226_real_vallart.glb",
+  "builderScript": "build_B4226.mjs",
+  "lat": 20.668859,
+  "lon": -103.429844,
+  "catedralOffsetM": [
+    -8560.9,
+    0,
+    870.3
+  ],
+  "yawDeg": 172.5,
+  "streetFrontAzimuthDeg": 172.5,
+  "dimensionsM": {
+    "widthX": 16.6,
+    "heightY": 7.6,
+    "depthZ": 7.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10006,
+  "vertices": 16969,
+  "kb": 679.19
+}

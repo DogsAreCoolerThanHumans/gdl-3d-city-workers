@@ -1,0 +1,36 @@
+{
+  "id": "B4061",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cimas #4061",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4061_av_vallarta.glb",
+  "builderScript": "build_B4061.mjs",
+  "lat": 20.676573,
+  "lon": -103.419539,
+  "catedralOffsetM": [
+    -7489.5,
+    0,
+    16.3
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 21.5,
+    "heightY": 7.6,
+    "depthZ": 15.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9384,
+  "vertices": 15860,
+  "kb": 638.89
+}

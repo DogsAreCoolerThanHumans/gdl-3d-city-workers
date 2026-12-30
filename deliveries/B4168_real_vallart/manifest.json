@@ -1,0 +1,36 @@
+{
+  "id": "B4168",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #4168",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4168_real_vallart.glb",
+  "builderScript": "build_B4168.mjs",
+  "lat": 20.667516,
+  "lon": -103.423669,
+  "catedralOffsetM": [
+    -7918.9,
+    0,
+    1019
+  ],
+  "yawDeg": 148.8,
+  "streetFrontAzimuthDeg": 148.8,
+  "dimensionsM": {
+    "widthX": 8.8,
+    "heightY": 7.6,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8954,
+  "vertices": 11642,
+  "kb": 483.31
+}

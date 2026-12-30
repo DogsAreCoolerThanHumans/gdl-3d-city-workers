@@ -1,0 +1,36 @@
+{
+  "id": "B4164",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #4164",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4164_real_vallart.glb",
+  "builderScript": "build_B4164.mjs",
+  "lat": 20.672937,
+  "lon": -103.418684,
+  "catedralOffsetM": [
+    -7400.6,
+    0,
+    418.8
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 11.5,
+    "heightY": 7.6,
+    "depthZ": 7.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9210,
+  "vertices": 12988,
+  "kb": 528.63
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4042",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #4042",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4042_real_vallart.glb",
+  "builderScript": "build_B4042.mjs",
+  "lat": 20.673485,
+  "lon": -103.418755,
+  "catedralOffsetM": [
+    -7408,
+    0,
+    358.2
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 16.2,
+    "heightY": 7.6,
+    "depthZ": 16.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9014,
+  "vertices": 15530,
+  "kb": 617.66
+}

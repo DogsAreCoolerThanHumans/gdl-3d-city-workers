@@ -1,0 +1,36 @@
+{
+  "id": "B4266",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cimas #4266",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4266_av_vallarta.glb",
+  "builderScript": "build_B4266.mjs",
+  "lat": 20.676554,
+  "lon": -103.419294,
+  "catedralOffsetM": [
+    -7464.1,
+    0,
+    18.4
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 17,
+    "heightY": 7.6,
+    "depthZ": 14.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9012,
+  "vertices": 17654,
+  "kb": 694.75
+}

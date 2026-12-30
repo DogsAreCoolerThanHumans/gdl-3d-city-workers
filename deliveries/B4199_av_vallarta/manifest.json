@@ -1,0 +1,36 @@
+{
+  "id": "B4199",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cimas #4199",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4199_av_vallarta.glb",
+  "builderScript": "build_B4199.mjs",
+  "lat": 20.677412,
+  "lon": -103.419959,
+  "catedralOffsetM": [
+    -7533.2,
+    0,
+    -76.6
+  ],
+  "yawDeg": 141.9,
+  "streetFrontAzimuthDeg": 141.9,
+  "dimensionsM": {
+    "widthX": 26,
+    "heightY": 7.6,
+    "depthZ": 16
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8854,
+  "vertices": 14529,
+  "kb": 583.38
+}

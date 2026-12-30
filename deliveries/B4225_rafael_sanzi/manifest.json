@@ -1,0 +1,36 @@
+{
+  "id": "B4225",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #4225",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4225_rafael_sanzi.glb",
+  "builderScript": "build_B4225.mjs",
+  "lat": 20.6736,
+  "lon": -103.432121,
+  "catedralOffsetM": [
+    -8797.6,
+    0,
+    345.4
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 18.1,
+    "heightY": 8.4,
+    "depthZ": 17.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9384,
+  "vertices": 16458,
+  "kb": 659.26
+}

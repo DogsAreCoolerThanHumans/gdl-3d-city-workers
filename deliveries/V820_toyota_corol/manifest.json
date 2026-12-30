@@ -1,0 +1,38 @@
+{
+  "id": "V820",
+  "wave": 19,
+  "title": "Toyota Corolla Fastback Urbano — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V820_toyota_corol.glb",
+  "builderScript": "build_V820.mjs",
+  "lat": 20.695008,
+  "lon": -103.387899,
+  "catedralOffsetM": [
+    -4200.1,
+    0,
+    -2024.8
+  ],
+  "yawDeg": 22,
+  "streetFrontAzimuthDeg": 22,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.64
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10100,
+  "vertices": 13222,
+  "kb": 547.44
+}

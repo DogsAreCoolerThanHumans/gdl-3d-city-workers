@@ -1,0 +1,38 @@
+{
+  "id": "V366",
+  "wave": 11,
+  "title": "Chevrolet Aveo Sedan Urbano — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V366_chevrolet_aveo_sedan_urbano_version_tall.glb",
+  "builderScript": "build_V366.mjs",
+  "lat": 20.706919,
+  "lon": -103.346701,
+  "catedralOffsetM": [
+    83.1,
+    0,
+    -3343.5
+  ],
+  "yawDeg": 5.8,
+  "streetFrontAzimuthDeg": 5.8,
+  "dimensionsM": {
+    "widthX": 1.71,
+    "heightY": 1.5,
+    "depthZ": 4.31
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12120,
+  "vertices": 20068,
+  "kb": 794.79
+}

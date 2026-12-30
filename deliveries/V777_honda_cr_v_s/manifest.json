@@ -1,0 +1,38 @@
+{
+  "id": "V777",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Tuned",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V777_honda_cr_v_s.glb",
+  "builderScript": "build_V777.mjs",
+  "lat": 20.709415,
+  "lon": -103.409583,
+  "catedralOffsetM": [
+    -6454.5,
+    0,
+    -3619.8
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9652,
+  "vertices": 12626,
+  "kb": 522.96
+}

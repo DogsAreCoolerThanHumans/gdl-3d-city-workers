@@ -1,0 +1,38 @@
+{
+  "id": "V719",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Vintage",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V719_policia_vial.glb",
+  "builderScript": "build_V719.mjs",
+  "lat": 20.680413,
+  "lon": -103.430896,
+  "catedralOffsetM": [
+    -8670.3,
+    0,
+    -408.9
+  ],
+  "yawDeg": 104.5,
+  "streetFrontAzimuthDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10348,
+  "vertices": 13526,
+  "kb": 560.29
+}

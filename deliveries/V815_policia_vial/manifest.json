@@ -1,0 +1,38 @@
+{
+  "id": "V815",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V815_policia_vial.glb",
+  "builderScript": "build_V815.mjs",
+  "lat": 20.673744,
+  "lon": -103.429781,
+  "catedralOffsetM": [
+    -8554.3,
+    0,
+    329.5
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9896,
+  "vertices": 13030,
+  "kb": 540.24
+}

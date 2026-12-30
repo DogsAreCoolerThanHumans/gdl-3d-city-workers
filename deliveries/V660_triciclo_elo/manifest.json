@@ -1,0 +1,36 @@
+{
+  "id": "V660",
+  "wave": 19,
+  "title": "Triciclo Elotes y Tejuino GDL — Av. Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V660_triciclo_elo.glb",
+  "builderScript": "build_V660.mjs",
+  "lat": 20.676372,
+  "lon": -103.463351,
+  "catedralOffsetM": [
+    -12044.4,
+    0,
+    38.5
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.05,
+    "heightY": 1.62,
+    "depthZ": 2.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10220,
+  "vertices": 9974,
+  "kb": 426.14
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V575",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Galerias",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V575_policia_vial.glb",
+  "builderScript": "build_V575.mjs",
+  "lat": 20.674312,
+  "lon": -103.437551,
+  "catedralOffsetM": [
+    -9362.2,
+    0,
+    266.6
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12380,
+  "vertices": 20952,
+  "kb": 827.36
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V743",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Servicio Express",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V743_policia_vial.glb",
+  "builderScript": "build_V743.mjs",
+  "lat": 20.671066,
+  "lon": -103.436854,
+  "catedralOffsetM": [
+    -9289.7,
+    0,
+    626
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9820,
+  "vertices": 12984,
+  "kb": 538.18
+}

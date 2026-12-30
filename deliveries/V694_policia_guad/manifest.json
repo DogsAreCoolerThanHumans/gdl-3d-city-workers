@@ -1,0 +1,38 @@
+{
+  "id": "V694",
+  "wave": 19,
+  "title": "Policia Guadalajara Patrulla Sedan — Nocturno",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V694_policia_guad.glb",
+  "builderScript": "build_V694.mjs",
+  "lat": 20.696239,
+  "lon": -103.3849,
+  "catedralOffsetM": [
+    -3888.3,
+    0,
+    -2161
+  ],
+  "yawDeg": 22,
+  "streetFrontAzimuthDeg": 22,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.54,
+    "depthZ": 4.92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12732,
+  "vertices": 21672,
+  "kb": 854.75
+}

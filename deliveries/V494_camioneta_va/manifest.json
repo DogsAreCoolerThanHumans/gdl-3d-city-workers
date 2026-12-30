@@ -1,0 +1,38 @@
+{
+  "id": "V494",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Andares",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V494_camioneta_va.glb",
+  "builderScript": "build_V494.mjs",
+  "lat": 20.679196,
+  "lon": -103.426512,
+  "catedralOffsetM": [
+    -8214.5,
+    0,
+    -274.1
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11148,
+  "vertices": 17410,
+  "kb": 695.62
+}

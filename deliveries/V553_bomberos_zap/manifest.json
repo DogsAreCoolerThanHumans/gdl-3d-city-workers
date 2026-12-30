@@ -1,0 +1,38 @@
+{
+  "id": "V553",
+  "wave": 19,
+  "title": "Bomberos Zapopan Camion Escalera — Centro Historico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V553_bomberos_zap.glb",
+  "builderScript": "build_V553.mjs",
+  "lat": 20.706856,
+  "lon": -103.41567,
+  "catedralOffsetM": [
+    -7087.3,
+    0,
+    -3336.5
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.35,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13196,
+  "vertices": 21750,
+  "kb": 864.24
+}

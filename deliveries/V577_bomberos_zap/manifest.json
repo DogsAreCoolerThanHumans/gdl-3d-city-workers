@@ -1,0 +1,38 @@
+{
+  "id": "V577",
+  "wave": 19,
+  "title": "Bomberos Zapopan Camion Escalera — Galerias",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V577_bomberos_zap.glb",
+  "builderScript": "build_V577.mjs",
+  "lat": 20.67599,
+  "lon": -103.429675,
+  "catedralOffsetM": [
+    -8543.3,
+    0,
+    80.8
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.35,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13196,
+  "vertices": 21750,
+  "kb": 864.24
+}

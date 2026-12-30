@@ -1,0 +1,38 @@
+{
+  "id": "V513",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Providencia",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V513_honda_cr_v_s.glb",
+  "builderScript": "build_V513.mjs",
+  "lat": 20.672632,
+  "lon": -103.366859,
+  "catedralOffsetM": [
+    -2012.7,
+    0,
+    452.6
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11952,
+  "vertices": 19528,
+  "kb": 774.79
+}

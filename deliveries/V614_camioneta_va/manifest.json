@@ -1,0 +1,38 @@
+{
+  "id": "V614",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Tlaquepaque",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V614_camioneta_va.glb",
+  "builderScript": "build_V614.mjs",
+  "lat": 20.644554,
+  "lon": -103.313262,
+  "catedralOffsetM": [
+    3559.6,
+    0,
+    3561.3
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11148,
+  "vertices": 17410,
+  "kb": 695.62
+}

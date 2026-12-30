@@ -1,0 +1,38 @@
+{
+  "id": "V824",
+  "wave": 19,
+  "title": "Mazda 3 Sedan Deportivo — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V824_mazda_3_seda.glb",
+  "builderScript": "build_V824.mjs",
+  "lat": 20.641948,
+  "lon": -103.308405,
+  "catedralOffsetM": [
+    4064.5,
+    0,
+    3849.8
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10156,
+  "vertices": 13340,
+  "kb": 551.06
+}

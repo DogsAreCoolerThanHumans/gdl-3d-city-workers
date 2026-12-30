@@ -1,0 +1,38 @@
+{
+  "id": "V622",
+  "wave": 19,
+  "title": "Policia Guadalajara Patrulla Sedan — Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V622_policia_guad.glb",
+  "builderScript": "build_V622.mjs",
+  "lat": 20.68971,
+  "lon": -103.42083,
+  "catedralOffsetM": [
+    -7623.8,
+    0,
+    -1438.2
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.54,
+    "depthZ": 4.92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12908,
+  "vertices": 22032,
+  "kb": 868.44
+}

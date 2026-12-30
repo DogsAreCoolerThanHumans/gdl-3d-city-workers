@@ -1,0 +1,38 @@
+{
+  "id": "V654",
+  "wave": 19,
+  "title": "Nissan NP300 Estacas Reparto — Av. Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V654_nissan_np300.glb",
+  "builderScript": "build_V654.mjs",
+  "lat": 20.674947,
+  "lon": -103.381571,
+  "catedralOffsetM": [
+    -3542.2,
+    0,
+    196.3
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 2.18,
+    "depthZ": 5.25
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11816,
+  "vertices": 19644,
+  "kb": 778.05
+}

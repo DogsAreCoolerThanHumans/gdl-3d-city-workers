@@ -1,0 +1,38 @@
+{
+  "id": "V782",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Tuned",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V782_camioneta_va.glb",
+  "builderScript": "build_V782.mjs",
+  "lat": 20.64214,
+  "lon": -103.309706,
+  "catedralOffsetM": [
+    3929.3,
+    0,
+    3828.5
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9732,
+  "vertices": 13092,
+  "kb": 539.8
+}

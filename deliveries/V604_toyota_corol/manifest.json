@@ -1,0 +1,38 @@
+{
+  "id": "V604",
+  "wave": 19,
+  "title": "Toyota Corolla Fastback Urbano — Tlaquepaque",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V604_toyota_corol.glb",
+  "builderScript": "build_V604.mjs",
+  "lat": 20.684656,
+  "lon": -103.458913,
+  "catedralOffsetM": [
+    -11583.1,
+    0,
+    -878.6
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.64
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12072,
+  "vertices": 20092,
+  "kb": 795.33
+}

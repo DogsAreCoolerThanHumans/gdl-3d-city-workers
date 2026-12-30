@@ -1,0 +1,38 @@
+{
+  "id": "V801",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Callejero",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V801_honda_cr_v_s.glb",
+  "builderScript": "build_V801.mjs",
+  "lat": 20.671618,
+  "lon": -103.423319,
+  "catedralOffsetM": [
+    -7882.5,
+    0,
+    564.9
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9768,
+  "vertices": 12834,
+  "kb": 530.95
+}

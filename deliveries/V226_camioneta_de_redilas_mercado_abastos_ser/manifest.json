@@ -1,0 +1,38 @@
+{
+  "id": "V226",
+  "wave": 11,
+  "title": "Camioneta de Redilas Mercado Abastos — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V226_camioneta_de_redilas_mercado_abastos_ser.glb",
+  "builderScript": "build_V226.mjs",
+  "lat": 20.676512,
+  "lon": -103.428264,
+  "catedralOffsetM": [
+    -8396.6,
+    0,
+    23
+  ],
+  "yawDeg": 103.5,
+  "streetFrontAzimuthDeg": 103.5,
+  "dimensionsM": {
+    "widthX": 2.15,
+    "heightY": 2.55,
+    "depthZ": 5.85
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11816,
+  "vertices": 19644,
+  "kb": 778.03
+}

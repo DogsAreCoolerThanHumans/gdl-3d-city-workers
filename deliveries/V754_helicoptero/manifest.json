@@ -1,0 +1,36 @@
+{
+  "id": "V754",
+  "wave": 19,
+  "title": "Helicoptero Halcon Zapopan — Servicio Express",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V754_helicoptero.glb",
+  "builderScript": "build_V754.mjs",
+  "lat": 20.637995,
+  "lon": -103.310858,
+  "catedralOffsetM": [
+    3809.5,
+    0,
+    4287.4
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 3.2,
+    "heightY": 3.45,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "aircraft_fuselage",
+    "main_rotor",
+    "tail_rotor",
+    "landing_skids",
+    "cockpit_glass"
+  ],
+  "triangles": 12592,
+  "vertices": 12724,
+  "kb": 533.41
+}

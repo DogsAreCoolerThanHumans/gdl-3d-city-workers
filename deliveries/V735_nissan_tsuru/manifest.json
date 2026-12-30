@@ -1,0 +1,38 @@
+{
+  "id": "V735",
+  "wave": 19,
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Servicio Express",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V735_nissan_tsuru.glb",
+  "builderScript": "build_V735.mjs",
+  "lat": 20.709741,
+  "lon": -103.410682,
+  "catedralOffsetM": [
+    -6568.7,
+    0,
+    -3655.9
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9784,
+  "vertices": 13370,
+  "kb": 549.97
+}

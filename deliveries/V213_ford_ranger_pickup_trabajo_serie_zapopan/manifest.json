@@ -1,0 +1,38 @@
+{
+  "id": "V213",
+  "wave": 11,
+  "title": "Ford Ranger Pickup Trabajo — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V213_ford_ranger_pickup_trabajo_serie_zapopan.glb",
+  "builderScript": "build_V213.mjs",
+  "lat": 20.675281,
+  "lon": -103.424526,
+  "catedralOffsetM": [
+    -8008,
+    0,
+    159.3
+  ],
+  "yawDeg": 30.4,
+  "streetFrontAzimuthDeg": 30.4,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.84,
+    "depthZ": 5.36
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11672,
+  "vertices": 19030,
+  "kb": 755.63
+}

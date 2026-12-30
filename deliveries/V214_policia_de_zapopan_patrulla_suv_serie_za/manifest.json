@@ -1,0 +1,38 @@
+{
+  "id": "V214",
+  "wave": 11,
+  "title": "Policia de Zapopan Patrulla SUV — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V214_policia_de_zapopan_patrulla_suv_serie_za.glb",
+  "builderScript": "build_V214.mjs",
+  "lat": 20.670361,
+  "lon": -103.42602,
+  "catedralOffsetM": [
+    -8163.3,
+    0,
+    704
+  ],
+  "yawDeg": 9.9,
+  "streetFrontAzimuthDeg": 9.9,
+  "dimensionsM": {
+    "widthX": 1.98,
+    "heightY": 1.88,
+    "depthZ": 5.15
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11872,
+  "vertices": 19624,
+  "kb": 777.68
+}

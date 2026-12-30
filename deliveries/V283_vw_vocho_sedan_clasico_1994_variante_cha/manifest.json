@@ -1,0 +1,38 @@
+{
+  "id": "V283",
+  "wave": 11,
+  "title": "VW Vocho Sedan Clasico 1994 — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V283_vw_vocho_sedan_clasico_1994_variante_cha.glb",
+  "builderScript": "build_V283.mjs",
+  "lat": 20.662922,
+  "lon": -103.389987,
+  "catedralOffsetM": [
+    -4417.2,
+    0,
+    1527.6
+  ],
+  "yawDeg": 119.8,
+  "streetFrontAzimuthDeg": 119.8,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12464,
+  "vertices": 18212,
+  "kb": 731.49
+}

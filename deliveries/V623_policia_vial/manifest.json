@@ -1,0 +1,38 @@
+{
+  "id": "V623",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V623_policia_vial.glb",
+  "builderScript": "build_V623.mjs",
+  "lat": 20.704945,
+  "lon": -103.40934,
+  "catedralOffsetM": [
+    -6429.2,
+    0,
+    -3124.9
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12908,
+  "vertices": 22032,
+  "kb": 868.43
+}

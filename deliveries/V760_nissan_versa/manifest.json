@@ -1,0 +1,38 @@
+{
+  "id": "V760",
+  "wave": 19,
+  "title": "Nissan Versa Sedan Urbano — Tuned",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V760_nissan_versa.glb",
+  "builderScript": "build_V760.mjs",
+  "lat": 20.677052,
+  "lon": -103.430939,
+  "catedralOffsetM": [
+    -8674.7,
+    0,
+    -36.8
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9608,
+  "vertices": 12450,
+  "kb": 516.59
+}

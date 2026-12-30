@@ -1,0 +1,38 @@
+{
+  "id": "V648",
+  "wave": 19,
+  "title": "Cruz Roja Ambulancia GDL — Av. Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V648_cruz_roja_am.glb",
+  "builderScript": "build_V648.mjs",
+  "lat": 20.682644,
+  "lon": -103.430276,
+  "catedralOffsetM": [
+    -8605.8,
+    0,
+    -655.9
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.18,
+    "heightY": 2.55,
+    "depthZ": 6.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11324,
+  "vertices": 17938,
+  "kb": 714.39
+}

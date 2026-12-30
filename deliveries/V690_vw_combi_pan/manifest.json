@@ -1,0 +1,38 @@
+{
+  "id": "V690",
+  "wave": 19,
+  "title": "VW Combi Panel Retro GDL — Nocturno",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V690_vw_combi_pan.glb",
+  "builderScript": "build_V690.mjs",
+  "lat": 20.67866,
+  "lon": -103.428317,
+  "catedralOffsetM": [
+    -8402.1,
+    0,
+    -214.8
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.76,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11780,
+  "vertices": 17058,
+  "kb": 686.97
+}

@@ -1,0 +1,36 @@
+{
+  "id": "V650",
+  "wave": 19,
+  "title": "Moto Repartidor Delivery GDL — Av. Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V650_moto_reparti.glb",
+  "builderScript": "build_V650.mjs",
+  "lat": 20.683308,
+  "lon": -103.426838,
+  "catedralOffsetM": [
+    -8248.4,
+    0,
+    -729.4
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.24,
+    "depthZ": 2.08
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 12036,
+  "vertices": 11298,
+  "kb": 485.06
+}

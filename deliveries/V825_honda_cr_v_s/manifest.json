@@ -1,0 +1,38 @@
+{
+  "id": "V825",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V825_honda_cr_v_s.glb",
+  "builderScript": "build_V825.mjs",
+  "lat": 20.71742,
+  "lon": -103.392247,
+  "catedralOffsetM": [
+    -4652.1,
+    0,
+    -4506.1
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9712,
+  "vertices": 12658,
+  "kb": 524.44
+}

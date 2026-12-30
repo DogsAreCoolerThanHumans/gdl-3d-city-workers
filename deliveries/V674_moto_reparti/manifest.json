@@ -1,0 +1,36 @@
+{
+  "id": "V674",
+  "wave": 19,
+  "title": "Moto Repartidor Delivery GDL — Lopez Mateos",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V674_moto_reparti.glb",
+  "builderScript": "build_V674.mjs",
+  "lat": 20.682211,
+  "lon": -103.462846,
+  "catedralOffsetM": [
+    -11991.9,
+    0,
+    -607.9
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.24,
+    "depthZ": 2.08
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 12036,
+  "vertices": 11298,
+  "kb": 485.06
+}

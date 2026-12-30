@@ -1,0 +1,38 @@
+{
+  "id": "V788",
+  "wave": 19,
+  "title": "Mi Macro Periferico Bus Articulado — Callejero",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V788_mi_macro_per.glb",
+  "builderScript": "build_V788.mjs",
+  "lat": 20.67473,
+  "lon": -103.426519,
+  "catedralOffsetM": [
+    -8215.2,
+    0,
+    220.3
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12792,
+  "vertices": 17380,
+  "kb": 709.23
+}

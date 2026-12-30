@@ -1,0 +1,38 @@
+{
+  "id": "V561",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Centro Historico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V561_honda_cr_v_s.glb",
+  "builderScript": "build_V561.mjs",
+  "lat": 20.669963,
+  "lon": -103.442594,
+  "catedralOffsetM": [
+    -9886.4,
+    0,
+    748.1
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11600,
+  "vertices": 18808,
+  "kb": 747.41
+}

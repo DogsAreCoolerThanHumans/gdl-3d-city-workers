@@ -1,0 +1,38 @@
+{
+  "id": "V688",
+  "wave": 19,
+  "title": "Nissan Versa Sedan Urbano — Nocturno",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V688_nissan_versa.glb",
+  "builderScript": "build_V688.mjs",
+  "lat": 20.681959,
+  "lon": -103.461482,
+  "catedralOffsetM": [
+    -11850.1,
+    0,
+    -580
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12072,
+  "vertices": 20092,
+  "kb": 795.35
+}

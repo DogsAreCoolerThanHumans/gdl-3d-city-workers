@@ -1,0 +1,38 @@
+{
+  "id": "V548",
+  "wave": 19,
+  "title": "Mi Macro Periferico Bus Articulado — Centro Historico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V548_mi_macro_per.glb",
+  "builderScript": "build_V548.mjs",
+  "lat": 20.681715,
+  "lon": -103.465794,
+  "catedralOffsetM": [
+    -12298.4,
+    0,
+    -553
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13584,
+  "vertices": 23028,
+  "kb": 911.57
+}

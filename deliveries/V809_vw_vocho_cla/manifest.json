@@ -1,0 +1,38 @@
+{
+  "id": "V809",
+  "wave": 19,
+  "title": "VW Vocho Clasico Tapatio — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V809_vw_vocho_cla.glb",
+  "builderScript": "build_V809.mjs",
+  "lat": 20.673676,
+  "lon": -103.345813,
+  "catedralOffsetM": [
+    175.4,
+    0,
+    337
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10424,
+  "vertices": 13656,
+  "kb": 562.86
+}

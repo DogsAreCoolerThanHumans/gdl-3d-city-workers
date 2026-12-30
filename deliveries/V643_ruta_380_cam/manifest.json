@@ -1,0 +1,38 @@
+{
+  "id": "V643",
+  "wave": 19,
+  "title": "Ruta 380 Camion Urbano GDL — Av. Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V643_ruta_380_cam.glb",
+  "builderScript": "build_V643.mjs",
+  "lat": 20.726103,
+  "lon": -103.389874,
+  "catedralOffsetM": [
+    -4405.4,
+    0,
+    -5467.4
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.15,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12288,
+  "vertices": 19316,
+  "kb": 773.49
+}

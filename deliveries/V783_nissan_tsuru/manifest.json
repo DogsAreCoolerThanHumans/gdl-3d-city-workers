@@ -1,0 +1,38 @@
+{
+  "id": "V783",
+  "wave": 19,
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Callejero",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V783_nissan_tsuru.glb",
+  "builderScript": "build_V783.mjs",
+  "lat": 20.718104,
+  "lon": -103.391151,
+  "catedralOffsetM": [
+    -4538.2,
+    0,
+    -4581.8
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9724,
+  "vertices": 13280,
+  "kb": 546.45
+}

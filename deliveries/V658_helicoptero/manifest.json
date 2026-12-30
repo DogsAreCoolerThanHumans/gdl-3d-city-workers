@@ -1,0 +1,36 @@
+{
+  "id": "V658",
+  "wave": 19,
+  "title": "Helicoptero Halcon Zapopan — Av. Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V658_helicoptero.glb",
+  "builderScript": "build_V658.mjs",
+  "lat": 20.666015,
+  "lon": -103.400341,
+  "catedralOffsetM": [
+    -5493.6,
+    0,
+    1185.2
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 3.2,
+    "heightY": 3.45,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "aircraft_fuselage",
+    "main_rotor",
+    "tail_rotor",
+    "landing_skids",
+    "cockpit_glass"
+  ],
+  "triangles": 12592,
+  "vertices": 12724,
+  "kb": 533.42
+}

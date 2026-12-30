@@ -1,0 +1,38 @@
+{
+  "id": "V685",
+  "wave": 19,
+  "title": "Food Truck Tacos y Burritos — Lopez Mateos",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V685_food_truck_t.glb",
+  "builderScript": "build_V685.mjs",
+  "lat": 20.72178,
+  "lon": -103.390576,
+  "catedralOffsetM": [
+    -4478.4,
+    0,
+    -4988.8
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 2.25,
+    "heightY": 2.75,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11188,
+  "vertices": 17486,
+  "kb": 697.67
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V774",
+  "wave": 19,
+  "title": "Nissan NP300 Estacas Reparto — Tuned",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V774_nissan_np300.glb",
+  "builderScript": "build_V774.mjs",
+  "lat": 20.680123,
+  "lon": -103.426884,
+  "catedralOffsetM": [
+    -8253.2,
+    0,
+    -376.8
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 2.18,
+    "depthZ": 5.25
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10296,
+  "vertices": 13416,
+  "kb": 554.52
+}

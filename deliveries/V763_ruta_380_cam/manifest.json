@@ -1,0 +1,38 @@
+{
+  "id": "V763",
+  "wave": 19,
+  "title": "Ruta 380 Camion Urbano GDL — Tuned",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V763_ruta_380_cam.glb",
+  "builderScript": "build_V763.mjs",
+  "lat": 20.710568,
+  "lon": -103.414645,
+  "catedralOffsetM": [
+    -6980.7,
+    0,
+    -3747.5
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.15,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11268,
+  "vertices": 15272,
+  "kb": 626.31
+}

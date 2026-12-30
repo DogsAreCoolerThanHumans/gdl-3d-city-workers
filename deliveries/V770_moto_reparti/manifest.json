@@ -1,0 +1,36 @@
+{
+  "id": "V770",
+  "wave": 19,
+  "title": "Moto Repartidor Delivery GDL — Tuned",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V770_moto_reparti.glb",
+  "builderScript": "build_V770.mjs",
+  "lat": 20.663081,
+  "lon": -103.395229,
+  "catedralOffsetM": [
+    -4962.1,
+    0,
+    1510
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.24,
+    "depthZ": 2.08
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 12012,
+  "vertices": 11250,
+  "kb": 482.42
+}

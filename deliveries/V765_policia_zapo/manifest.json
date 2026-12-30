@@ -1,0 +1,38 @@
+{
+  "id": "V765",
+  "wave": 19,
+  "title": "Policia Zapopan Patrulla Pickup — Tuned",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V765_policia_zapo.glb",
+  "builderScript": "build_V765.mjs",
+  "lat": 20.672742,
+  "lon": -103.370855,
+  "catedralOffsetM": [
+    -2428.1,
+    0,
+    440.4
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 1.92,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10080,
+  "vertices": 13474,
+  "kb": 556.96
+}

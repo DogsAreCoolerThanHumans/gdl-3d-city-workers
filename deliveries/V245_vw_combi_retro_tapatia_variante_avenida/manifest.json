@@ -1,0 +1,38 @@
+{
+  "id": "V245",
+  "wave": 11,
+  "title": "VW Combi Retro Tapatia — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V245_vw_combi_retro_tapatia_variante_avenida.glb",
+  "builderScript": "build_V245.mjs",
+  "lat": 20.66985,
+  "lon": -103.431469,
+  "catedralOffsetM": [
+    -8729.8,
+    0,
+    760.6
+  ],
+  "yawDeg": 13.3,
+  "streetFrontAzimuthDeg": 13.3,
+  "dimensionsM": {
+    "widthX": 1.75,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11924,
+  "vertices": 17490,
+  "kb": 703
+}

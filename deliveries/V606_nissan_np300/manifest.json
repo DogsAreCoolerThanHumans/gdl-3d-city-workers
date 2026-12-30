@@ -1,0 +1,38 @@
+{
+  "id": "V606",
+  "wave": 19,
+  "title": "Nissan NP300 Estacas Reparto — Tlaquepaque",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V606_nissan_np300.glb",
+  "builderScript": "build_V606.mjs",
+  "lat": 20.681245,
+  "lon": -103.431106,
+  "catedralOffsetM": [
+    -8692.1,
+    0,
+    -501
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 2.18,
+    "depthZ": 5.25
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11816,
+  "vertices": 19644,
+  "kb": 778.05
+}

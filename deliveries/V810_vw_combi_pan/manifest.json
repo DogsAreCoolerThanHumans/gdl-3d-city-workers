@@ -1,0 +1,38 @@
+{
+  "id": "V810",
+  "wave": 19,
+  "title": "VW Combi Panel Retro GDL — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V810_vw_combi_pan.glb",
+  "builderScript": "build_V810.mjs",
+  "lat": 20.641597,
+  "lon": -103.315242,
+  "catedralOffsetM": [
+    3353.7,
+    0,
+    3888.6
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 1.76,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10356,
+  "vertices": 13686,
+  "kb": 564.34
+}

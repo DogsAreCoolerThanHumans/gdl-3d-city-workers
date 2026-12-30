@@ -1,0 +1,38 @@
+{
+  "id": "V821",
+  "wave": 19,
+  "title": "Ford Lobo Pickup Doble Cabina — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V821_ford_lobo_pi.glb",
+  "builderScript": "build_V821.mjs",
+  "lat": 20.678229,
+  "lon": -103.368236,
+  "catedralOffsetM": [
+    -2155.8,
+    0,
+    -167.1
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 2.08,
+    "heightY": 1.95,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10060,
+  "vertices": 13448,
+  "kb": 554.24
+}

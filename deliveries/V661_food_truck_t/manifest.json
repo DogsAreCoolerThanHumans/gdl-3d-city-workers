@@ -1,0 +1,38 @@
+{
+  "id": "V661",
+  "wave": 19,
+  "title": "Food Truck Tacos y Burritos — Av. Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V661_food_truck_t.glb",
+  "builderScript": "build_V661.mjs",
+  "lat": 20.674692,
+  "lon": -103.426142,
+  "catedralOffsetM": [
+    -8176,
+    0,
+    224.5
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.25,
+    "heightY": 2.75,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11188,
+  "vertices": 17486,
+  "kb": 697.67
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V796",
+  "wave": 19,
+  "title": "Toyota Corolla Fastback Urbano — Callejero",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V796_toyota_corol.glb",
+  "builderScript": "build_V796.mjs",
+  "lat": 20.636956,
+  "lon": -103.311333,
+  "catedralOffsetM": [
+    3760.1,
+    0,
+    4402.5
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.64
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9964,
+  "vertices": 13086,
+  "kb": 541.86
+}

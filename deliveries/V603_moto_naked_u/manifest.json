@@ -1,0 +1,36 @@
+{
+  "id": "V603",
+  "wave": 19,
+  "title": "Moto Naked Urbana Chapultepec — Tlaquepaque",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V603_moto_naked_u.glb",
+  "builderScript": "build_V603.mjs",
+  "lat": 20.670906,
+  "lon": -103.443625,
+  "catedralOffsetM": [
+    -9993.6,
+    0,
+    643.7
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 0.84,
+    "heightY": 1.18,
+    "depthZ": 2.12
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10312,
+  "vertices": 10292,
+  "kb": 439.59
+}

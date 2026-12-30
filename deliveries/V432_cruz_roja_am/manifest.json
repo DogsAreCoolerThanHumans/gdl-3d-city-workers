@@ -1,0 +1,38 @@
+{
+  "id": "V432",
+  "wave": 19,
+  "title": "Cruz Roja Ambulancia GDL — Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V432_cruz_roja_am.glb",
+  "builderScript": "build_V432.mjs",
+  "lat": 20.63929,
+  "lon": -103.311544,
+  "catedralOffsetM": [
+    3738.2,
+    0,
+    4144.1
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 2.18,
+    "heightY": 2.55,
+    "depthZ": 6.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11324,
+  "vertices": 17938,
+  "kb": 714.39
+}

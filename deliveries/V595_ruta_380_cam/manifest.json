@@ -1,0 +1,38 @@
+{
+  "id": "V595",
+  "wave": 19,
+  "title": "Ruta 380 Camion Urbano GDL — Tlaquepaque",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V595_ruta_380_cam.glb",
+  "builderScript": "build_V595.mjs",
+  "lat": 20.70741,
+  "lon": -103.416983,
+  "catedralOffsetM": [
+    -7223.8,
+    0,
+    -3397.8
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.15,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12288,
+  "vertices": 19316,
+  "kb": 773.49
+}

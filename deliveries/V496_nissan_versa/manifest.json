@@ -1,0 +1,38 @@
+{
+  "id": "V496",
+  "wave": 19,
+  "title": "Nissan Versa Sedan Urbano — Providencia",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V496_nissan_versa.glb",
+  "builderScript": "build_V496.mjs",
+  "lat": 20.686527,
+  "lon": -103.422852,
+  "catedralOffsetM": [
+    -7834,
+    0,
+    -1085.8
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12600,
+  "vertices": 21172,
+  "kb": 836.41
+}

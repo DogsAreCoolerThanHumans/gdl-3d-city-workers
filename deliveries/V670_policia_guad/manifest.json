@@ -1,0 +1,38 @@
+{
+  "id": "V670",
+  "wave": 19,
+  "title": "Policia Guadalajara Patrulla Sedan — Lopez Mateos",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V670_policia_guad.glb",
+  "builderScript": "build_V670.mjs",
+  "lat": 20.639768,
+  "lon": -103.311384,
+  "catedralOffsetM": [
+    3754.8,
+    0,
+    4091.1
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.54,
+    "depthZ": 4.92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12732,
+  "vertices": 21672,
+  "kb": 854.75
+}

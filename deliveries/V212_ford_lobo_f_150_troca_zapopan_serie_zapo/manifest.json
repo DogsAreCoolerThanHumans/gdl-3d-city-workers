@@ -1,0 +1,38 @@
+{
+  "id": "V212",
+  "wave": 11,
+  "title": "Ford Lobo F-150 Troca Zapopan — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V212_ford_lobo_f_150_troca_zapopan_serie_zapo.glb",
+  "builderScript": "build_V212.mjs",
+  "lat": 20.676664,
+  "lon": -103.424939,
+  "catedralOffsetM": [
+    -8050.9,
+    0,
+    6.2
+  ],
+  "yawDeg": 28.9,
+  "streetFrontAzimuthDeg": 28.9,
+  "dimensionsM": {
+    "widthX": 2.03,
+    "heightY": 1.96,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11660,
+  "vertices": 18994,
+  "kb": 754.28
+}

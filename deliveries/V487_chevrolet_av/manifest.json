@@ -1,0 +1,38 @@
+{
+  "id": "V487",
+  "wave": 19,
+  "title": "Chevrolet Aveo Hatchback GDL — Andares",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V487_chevrolet_av.glb",
+  "builderScript": "build_V487.mjs",
+  "lat": 20.674984,
+  "lon": -103.346477,
+  "catedralOffsetM": [
+    106.4,
+    0,
+    192.2
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.72,
+    "heightY": 1.49,
+    "depthZ": 4.18
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12036,
+  "vertices": 19702,
+  "kb": 781.41
+}

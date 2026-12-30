@@ -1,0 +1,36 @@
+{
+  "id": "V578",
+  "wave": 19,
+  "title": "Moto Repartidor Delivery GDL — Galerias",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V578_moto_reparti.glb",
+  "builderScript": "build_V578.mjs",
+  "lat": 20.678638,
+  "lon": -103.424055,
+  "catedralOffsetM": [
+    -7959,
+    0,
+    -212.4
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.24,
+    "depthZ": 2.08
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 12036,
+  "vertices": 11298,
+  "kb": 485.06
+}

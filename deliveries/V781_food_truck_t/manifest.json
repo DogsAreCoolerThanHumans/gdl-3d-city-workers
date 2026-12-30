@@ -1,0 +1,38 @@
+{
+  "id": "V781",
+  "wave": 19,
+  "title": "Food Truck Tacos y Burritos — Tuned",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V781_food_truck_t.glb",
+  "builderScript": "build_V781.mjs",
+  "lat": 20.676788,
+  "lon": -103.350285,
+  "catedralOffsetM": [
+    -289.5,
+    0,
+    -7.5
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 2.25,
+    "heightY": 2.75,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10196,
+  "vertices": 13512,
+  "kb": 558.19
+}

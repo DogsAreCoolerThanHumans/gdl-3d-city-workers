@@ -1,0 +1,36 @@
+{
+  "id": "V627",
+  "wave": 19,
+  "title": "Moto Naked Urbana Chapultepec — Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V627_moto_naked_u.glb",
+  "builderScript": "build_V627.mjs",
+  "lat": 20.681229,
+  "lon": -103.349695,
+  "catedralOffsetM": [
+    -228.2,
+    0,
+    -499.2
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 0.84,
+    "heightY": 1.18,
+    "depthZ": 2.12
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10312,
+  "vertices": 10292,
+  "kb": 439.59
+}

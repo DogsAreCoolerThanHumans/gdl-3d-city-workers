@@ -1,0 +1,38 @@
+{
+  "id": "V591",
+  "wave": 19,
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Tlaquepaque",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V591_nissan_tsuru.glb",
+  "builderScript": "build_V591.mjs",
+  "lat": 20.676286,
+  "lon": -103.421742,
+  "catedralOffsetM": [
+    -7718.6,
+    0,
+    48.1
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12780,
+  "vertices": 21712,
+  "kb": 856.42
+}

@@ -1,0 +1,36 @@
+{
+  "id": "V802",
+  "wave": 19,
+  "title": "Helicoptero Halcon Zapopan — Callejero",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V802_helicoptero.glb",
+  "builderScript": "build_V802.mjs",
+  "lat": 20.67783,
+  "lon": -103.431886,
+  "catedralOffsetM": [
+    -8773.2,
+    0,
+    -122.9
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 3.2,
+    "heightY": 3.45,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "aircraft_fuselage",
+    "main_rotor",
+    "tail_rotor",
+    "landing_skids",
+    "cockpit_glass"
+  ],
+  "triangles": 12592,
+  "vertices": 12724,
+  "kb": 533.42
+}

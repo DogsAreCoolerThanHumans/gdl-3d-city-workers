@@ -1,0 +1,38 @@
+{
+  "id": "V477",
+  "wave": 19,
+  "title": "Policia Zapopan Patrulla Pickup — Andares",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V477_policia_zapo.glb",
+  "builderScript": "build_V477.mjs",
+  "lat": 20.669576,
+  "lon": -103.440322,
+  "catedralOffsetM": [
+    -9650.2,
+    0,
+    790.9
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 1.92,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12056,
+  "vertices": 20044,
+  "kb": 793.54
+}

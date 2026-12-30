@@ -1,0 +1,38 @@
+{
+  "id": "V625",
+  "wave": 19,
+  "title": "Bomberos Zapopan Camion Escalera — Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V625_bomberos_zap.glb",
+  "builderScript": "build_V625.mjs",
+  "lat": 20.677212,
+  "lon": -103.364425,
+  "catedralOffsetM": [
+    -1759.6,
+    0,
+    -54.5
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.35,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13196,
+  "vertices": 21750,
+  "kb": 864.24
+}

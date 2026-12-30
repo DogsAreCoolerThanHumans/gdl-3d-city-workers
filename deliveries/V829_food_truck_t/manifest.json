@@ -1,0 +1,38 @@
+{
+  "id": "V829",
+  "wave": 19,
+  "title": "Food Truck Tacos y Burritos — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V829_food_truck_t.glb",
+  "builderScript": "build_V829.mjs",
+  "lat": 20.677776,
+  "lon": -103.423762,
+  "catedralOffsetM": [
+    -7928.6,
+    0,
+    -116.9
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.25,
+    "heightY": 2.75,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10196,
+  "vertices": 13512,
+  "kb": 558.19
+}

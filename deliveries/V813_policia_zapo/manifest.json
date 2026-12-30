@@ -1,0 +1,38 @@
+{
+  "id": "V813",
+  "wave": 19,
+  "title": "Policia Zapopan Patrulla Pickup — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V813_policia_zapo.glb",
+  "builderScript": "build_V813.mjs",
+  "lat": 20.674202,
+  "lon": -103.439768,
+  "catedralOffsetM": [
+    -9592.6,
+    0,
+    278.8
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 1.92,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10140,
+  "vertices": 13506,
+  "kb": 558.43
+}

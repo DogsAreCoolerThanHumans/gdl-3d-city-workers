@@ -1,0 +1,38 @@
+{
+  "id": "V671",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Lopez Mateos",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V671_policia_vial.glb",
+  "builderScript": "build_V671.mjs",
+  "lat": 20.720918,
+  "lon": -103.391619,
+  "catedralOffsetM": [
+    -4586.8,
+    0,
+    -4893.4
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12380,
+  "vertices": 20952,
+  "kb": 827.36
+}

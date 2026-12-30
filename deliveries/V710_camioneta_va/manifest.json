@@ -1,0 +1,38 @@
+{
+  "id": "V710",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Nocturno",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V710_camioneta_va.glb",
+  "builderScript": "build_V710.mjs",
+  "lat": 20.673367,
+  "lon": -103.38849,
+  "catedralOffsetM": [
+    -4261.5,
+    0,
+    371.2
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9668,
+  "vertices": 13012,
+  "kb": 536.61
+}

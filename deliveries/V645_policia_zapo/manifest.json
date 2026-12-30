@@ -1,0 +1,38 @@
+{
+  "id": "V645",
+  "wave": 19,
+  "title": "Policia Zapopan Patrulla Pickup — Av. Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V645_policia_zapo.glb",
+  "builderScript": "build_V645.mjs",
+  "lat": 20.6723,
+  "lon": -103.444315,
+  "catedralOffsetM": [
+    -10065.4,
+    0,
+    489.4
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 1.92,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12408,
+  "vertices": 20764,
+  "kb": 820.91
+}

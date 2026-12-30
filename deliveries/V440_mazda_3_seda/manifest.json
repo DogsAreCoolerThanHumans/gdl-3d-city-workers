@@ -1,0 +1,38 @@
+{
+  "id": "V440",
+  "wave": 19,
+  "title": "Mazda 3 Sedan Deportivo — Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V440_mazda_3_seda.glb",
+  "builderScript": "build_V440.mjs",
+  "lat": 20.683636,
+  "lon": -103.421149,
+  "catedralOffsetM": [
+    -7656.9,
+    0,
+    -765.7
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12700,
+  "vertices": 21472,
+  "kb": 847.51
+}

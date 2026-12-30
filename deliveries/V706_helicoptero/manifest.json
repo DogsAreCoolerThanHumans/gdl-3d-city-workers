@@ -1,0 +1,36 @@
+{
+  "id": "V706",
+  "wave": 19,
+  "title": "Helicoptero Halcon Zapopan — Nocturno",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V706_helicoptero.glb",
+  "builderScript": "build_V706.mjs",
+  "lat": 20.685996,
+  "lon": -103.420318,
+  "catedralOffsetM": [
+    -7570.5,
+    0,
+    -1027
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 3.2,
+    "heightY": 3.45,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "aircraft_fuselage",
+    "main_rotor",
+    "tail_rotor",
+    "landing_skids",
+    "cockpit_glass"
+  ],
+  "triangles": 12592,
+  "vertices": 12724,
+  "kb": 533.42
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V686",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Lopez Mateos",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V686_camioneta_va.glb",
+  "builderScript": "build_V686.mjs",
+  "lat": 20.664756,
+  "lon": -103.394251,
+  "catedralOffsetM": [
+    -4860.5,
+    0,
+    1324.6
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11148,
+  "vertices": 17410,
+  "kb": 695.62
+}

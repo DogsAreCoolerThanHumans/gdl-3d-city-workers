@@ -1,0 +1,36 @@
+{
+  "id": "V708",
+  "wave": 19,
+  "title": "Triciclo Elotes y Tejuino GDL — Nocturno",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V708_triciclo_elo.glb",
+  "builderScript": "build_V708.mjs",
+  "lat": 20.698329,
+  "lon": -103.385991,
+  "catedralOffsetM": [
+    -4001.7,
+    0,
+    -2392.4
+  ],
+  "yawDeg": 22,
+  "streetFrontAzimuthDeg": 22,
+  "dimensionsM": {
+    "widthX": 1.05,
+    "heightY": 1.62,
+    "depthZ": 2.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10220,
+  "vertices": 9974,
+  "kb": 426.14
+}

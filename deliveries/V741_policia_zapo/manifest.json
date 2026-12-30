@@ -1,0 +1,38 @@
+{
+  "id": "V741",
+  "wave": 19,
+  "title": "Policia Zapopan Patrulla Pickup — Servicio Express",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V741_policia_zapo.glb",
+  "builderScript": "build_V741.mjs",
+  "lat": 20.719016,
+  "lon": -103.39053,
+  "catedralOffsetM": [
+    -4473.6,
+    0,
+    -4682.8
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 1.92,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10064,
+  "vertices": 13460,
+  "kb": 556.38
+}

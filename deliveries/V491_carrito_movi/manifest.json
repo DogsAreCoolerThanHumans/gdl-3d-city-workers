@@ -1,0 +1,36 @@
+{
+  "id": "V491",
+  "wave": 19,
+  "title": "Carrito Movil Tamales y Atole — Andares",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V491_carrito_movi.glb",
+  "builderScript": "build_V491.mjs",
+  "lat": 20.672805,
+  "lon": -103.439356,
+  "catedralOffsetM": [
+    -9549.8,
+    0,
+    433.4
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 0.95,
+    "heightY": 1.55,
+    "depthZ": 1.85
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10692,
+  "vertices": 10673,
+  "kb": 452.55
+}

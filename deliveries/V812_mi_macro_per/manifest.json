@@ -1,0 +1,38 @@
+{
+  "id": "V812",
+  "wave": 19,
+  "title": "Mi Macro Periferico Bus Articulado — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V812_mi_macro_per.glb",
+  "builderScript": "build_V812.mjs",
+  "lat": 20.662604,
+  "lon": -103.396381,
+  "catedralOffsetM": [
+    -5081.9,
+    0,
+    1562.9
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12792,
+  "vertices": 17380,
+  "kb": 709.23
+}

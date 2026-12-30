@@ -1,0 +1,38 @@
+{
+  "id": "V695",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Nocturno",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V695_policia_vial.glb",
+  "builderScript": "build_V695.mjs",
+  "lat": 20.67542,
+  "lon": -103.369562,
+  "catedralOffsetM": [
+    -2293.7,
+    0,
+    143.9
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12732,
+  "vertices": 21672,
+  "kb": 854.74
+}

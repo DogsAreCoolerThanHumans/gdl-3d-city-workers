@@ -1,0 +1,38 @@
+{
+  "id": "V499",
+  "wave": 19,
+  "title": "Ruta 380 Camion Urbano GDL — Providencia",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V499_ruta_380_cam.glb",
+  "builderScript": "build_V499.mjs",
+  "lat": 20.676782,
+  "lon": -103.368346,
+  "catedralOffsetM": [
+    -2167.3,
+    0,
+    -6.9
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.15,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12288,
+  "vertices": 19316,
+  "kb": 773.49
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V249",
+  "wave": 11,
+  "title": "Mazda CX-5 Crossover Andares — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V249_mazda_cx_5_crossover_andares_variante_av.glb",
+  "builderScript": "build_V249.mjs",
+  "lat": 20.663554,
+  "lon": -103.421101,
+  "catedralOffsetM": [
+    -7651.9,
+    0,
+    1457.7
+  ],
+  "yawDeg": 21,
+  "streetFrontAzimuthDeg": 21,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 1.68,
+    "depthZ": 4.55
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11776,
+  "vertices": 19168,
+  "kb": 761.11
+}

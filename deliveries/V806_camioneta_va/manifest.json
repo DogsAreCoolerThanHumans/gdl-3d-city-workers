@@ -1,0 +1,38 @@
+{
+  "id": "V806",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Callejero",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V806_camioneta_va.glb",
+  "builderScript": "build_V806.mjs",
+  "lat": 20.696472,
+  "lon": -103.381231,
+  "catedralOffsetM": [
+    -3506.8,
+    0,
+    -2186.8
+  ],
+  "yawDeg": 22,
+  "streetFrontAzimuthDeg": 22,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9656,
+  "vertices": 12988,
+  "kb": 535.7
+}

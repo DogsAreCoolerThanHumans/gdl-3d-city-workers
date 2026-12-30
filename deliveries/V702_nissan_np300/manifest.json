@@ -1,0 +1,38 @@
+{
+  "id": "V702",
+  "wave": 19,
+  "title": "Nissan NP300 Estacas Reparto — Nocturno",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V702_nissan_np300.glb",
+  "builderScript": "build_V702.mjs",
+  "lat": 20.680741,
+  "lon": -103.462918,
+  "catedralOffsetM": [
+    -11999.4,
+    0,
+    -445.2
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 2.18,
+    "depthZ": 5.25
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10232,
+  "vertices": 13336,
+  "kb": 551.33
+}

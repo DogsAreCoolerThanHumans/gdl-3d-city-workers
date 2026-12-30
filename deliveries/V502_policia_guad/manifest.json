@@ -1,0 +1,38 @@
+{
+  "id": "V502",
+  "wave": 19,
+  "title": "Policia Guadalajara Patrulla Sedan — Providencia",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V502_policia_guad.glb",
+  "builderScript": "build_V502.mjs",
+  "lat": 20.64115,
+  "lon": -103.309695,
+  "catedralOffsetM": [
+    3930.4,
+    0,
+    3938.1
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.54,
+    "depthZ": 4.92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12380,
+  "vertices": 20952,
+  "kb": 827.37
+}

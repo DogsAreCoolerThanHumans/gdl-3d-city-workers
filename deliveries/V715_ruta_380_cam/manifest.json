@@ -1,0 +1,38 @@
+{
+  "id": "V715",
+  "wave": 19,
+  "title": "Ruta 380 Camion Urbano GDL — Vintage",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V715_ruta_380_cam.glb",
+  "builderScript": "build_V715.mjs",
+  "lat": 20.669379,
+  "lon": -103.439329,
+  "catedralOffsetM": [
+    -9547,
+    0,
+    812.8
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.15,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11268,
+  "vertices": 15272,
+  "kb": 626.31
+}

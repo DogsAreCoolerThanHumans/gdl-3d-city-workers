@@ -1,0 +1,38 @@
+{
+  "id": "V642",
+  "wave": 19,
+  "title": "VW Combi Panel Retro GDL — Av. Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V642_vw_combi_pan.glb",
+  "builderScript": "build_V642.mjs",
+  "lat": 20.637051,
+  "lon": -103.316401,
+  "catedralOffsetM": [
+    3233.2,
+    0,
+    4392
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 1.76,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11780,
+  "vertices": 17058,
+  "kb": 686.97
+}

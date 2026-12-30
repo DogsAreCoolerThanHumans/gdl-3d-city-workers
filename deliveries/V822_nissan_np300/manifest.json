@@ -1,0 +1,38 @@
+{
+  "id": "V822",
+  "wave": 19,
+  "title": "Nissan NP300 Estacas Reparto — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V822_nissan_np300.glb",
+  "builderScript": "build_V822.mjs",
+  "lat": 20.671292,
+  "lon": -103.385134,
+  "catedralOffsetM": [
+    -3912.6,
+    0,
+    601
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 2.18,
+    "depthZ": 5.25
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10292,
+  "vertices": 13368,
+  "kb": 552.8
+}

@@ -1,0 +1,36 @@
+{
+  "id": "V492",
+  "wave": 19,
+  "title": "Triciclo Elotes y Tejuino GDL — Andares",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V492_triciclo_elo.glb",
+  "builderScript": "build_V492.mjs",
+  "lat": 20.680548,
+  "lon": -103.460695,
+  "catedralOffsetM": [
+    -11768.3,
+    0,
+    -423.8
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.05,
+    "heightY": 1.62,
+    "depthZ": 2.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10220,
+  "vertices": 9974,
+  "kb": 426.14
+}

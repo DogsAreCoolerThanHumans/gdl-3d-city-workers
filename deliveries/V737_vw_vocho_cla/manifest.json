@@ -1,0 +1,38 @@
+{
+  "id": "V737",
+  "wave": 19,
+  "title": "VW Vocho Clasico Tapatio — Servicio Express",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V737_vw_vocho_cla.glb",
+  "builderScript": "build_V737.mjs",
+  "lat": 20.676377,
+  "lon": -103.36963,
+  "catedralOffsetM": [
+    -2300.7,
+    0,
+    38
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10348,
+  "vertices": 13610,
+  "kb": 561.63
+}

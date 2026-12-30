@@ -1,0 +1,38 @@
+{
+  "id": "V665",
+  "wave": 19,
+  "title": "VW Vocho Clasico Tapatio — Lopez Mateos",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V665_vw_vocho_cla.glb",
+  "builderScript": "build_V665.mjs",
+  "lat": 20.70826,
+  "lon": -103.412354,
+  "catedralOffsetM": [
+    -6742.5,
+    0,
+    -3492
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12464,
+  "vertices": 18212,
+  "kb": 731.49
+}

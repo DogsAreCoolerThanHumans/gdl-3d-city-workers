@@ -1,0 +1,38 @@
+{
+  "id": "V429",
+  "wave": 19,
+  "title": "Policia Zapopan Patrulla Pickup — Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V429_policia_zapo.glb",
+  "builderScript": "build_V429.mjs",
+  "lat": 20.674273,
+  "lon": -103.367899,
+  "catedralOffsetM": [
+    -2120.8,
+    0,
+    270.9
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 1.92,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12408,
+  "vertices": 20764,
+  "kb": 820.91
+}

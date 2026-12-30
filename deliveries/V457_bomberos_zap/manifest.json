@@ -1,0 +1,38 @@
+{
+  "id": "V457",
+  "wave": 19,
+  "title": "Bomberos Zapopan Camion Escalera — Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V457_bomberos_zap.glb",
+  "builderScript": "build_V457.mjs",
+  "lat": 20.675949,
+  "lon": -103.368928,
+  "catedralOffsetM": [
+    -2227.8,
+    0,
+    85.4
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.35,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13196,
+  "vertices": 21750,
+  "kb": 864.24
+}

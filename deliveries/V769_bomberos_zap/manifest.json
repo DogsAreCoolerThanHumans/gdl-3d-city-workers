@@ -1,0 +1,38 @@
+{
+  "id": "V769",
+  "wave": 19,
+  "title": "Bomberos Zapopan Camion Escalera — Tuned",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V769_bomberos_zap.glb",
+  "builderScript": "build_V769.mjs",
+  "lat": 20.722395,
+  "lon": -103.388651,
+  "catedralOffsetM": [
+    -4278.3,
+    0,
+    -5056.9
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.35,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13644,
+  "vertices": 18660,
+  "kb": 760.92
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V441",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V441_honda_cr_v_s.glb",
+  "builderScript": "build_V441.mjs",
+  "lat": 20.709626,
+  "lon": -103.413475,
+  "catedralOffsetM": [
+    -6859.1,
+    0,
+    -3643.2
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11600,
+  "vertices": 18808,
+  "kb": 747.41
+}

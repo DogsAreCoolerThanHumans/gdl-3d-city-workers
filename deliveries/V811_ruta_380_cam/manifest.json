@@ -1,0 +1,38 @@
+{
+  "id": "V811",
+  "wave": 19,
+  "title": "Ruta 380 Camion Urbano GDL — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V811_ruta_380_cam.glb",
+  "builderScript": "build_V811.mjs",
+  "lat": 20.722016,
+  "lon": -103.387458,
+  "catedralOffsetM": [
+    -4154.2,
+    0,
+    -5014.9
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.15,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11268,
+  "vertices": 15272,
+  "kb": 626.31
+}

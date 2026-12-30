@@ -1,0 +1,38 @@
+{
+  "id": "V455",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V455_policia_vial.glb",
+  "builderScript": "build_V455.mjs",
+  "lat": 20.709046,
+  "lon": -103.411074,
+  "catedralOffsetM": [
+    -6609.5,
+    0,
+    -3579
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12380,
+  "vertices": 20952,
+  "kb": 827.36
+}

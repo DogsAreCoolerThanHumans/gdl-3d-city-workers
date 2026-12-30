@@ -1,0 +1,38 @@
+{
+  "id": "V508",
+  "wave": 19,
+  "title": "Toyota Corolla Fastback Urbano — Providencia",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V508_toyota_corol.glb",
+  "builderScript": "build_V508.mjs",
+  "lat": 20.674945,
+  "lon": -103.42763,
+  "catedralOffsetM": [
+    -8330.7,
+    0,
+    196.5
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.64
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12072,
+  "vertices": 20092,
+  "kb": 795.33
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V263",
+  "wave": 11,
+  "title": "Scooter Motoneta Chapultepec — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V263_scooter_motoneta_chapultepec_variante_av.glb",
+  "builderScript": "build_V263.mjs",
+  "lat": 20.677081,
+  "lon": -103.424143,
+  "catedralOffsetM": [
+    -7968.2,
+    0,
+    -40
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 0.76,
+    "heightY": 1.14,
+    "depthZ": 1.85
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10456,
+  "vertices": 17540,
+  "kb": 695.23
+}

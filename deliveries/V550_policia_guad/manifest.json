@@ -1,0 +1,38 @@
+{
+  "id": "V550",
+  "wave": 19,
+  "title": "Policia Guadalajara Patrulla Sedan — Centro Historico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V550_policia_guad.glb",
+  "builderScript": "build_V550.mjs",
+  "lat": 20.674029,
+  "lon": -103.428425,
+  "catedralOffsetM": [
+    -8413.4,
+    0,
+    297.9
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.54,
+    "depthZ": 4.92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12380,
+  "vertices": 20952,
+  "kb": 827.37
+}

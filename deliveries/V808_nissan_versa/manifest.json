@@ -1,0 +1,38 @@
+{
+  "id": "V808",
+  "wave": 19,
+  "title": "Nissan Versa Sedan Urbano — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V808_nissan_versa.glb",
+  "builderScript": "build_V808.mjs",
+  "lat": 20.677657,
+  "lon": -103.386104,
+  "catedralOffsetM": [
+    -4013.5,
+    0,
+    -103.7
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9668,
+  "vertices": 12482,
+  "kb": 518.06
+}

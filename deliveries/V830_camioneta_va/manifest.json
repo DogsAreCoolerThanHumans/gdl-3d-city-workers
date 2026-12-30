@@ -1,0 +1,38 @@
+{
+  "id": "V830",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V830_camioneta_va.glb",
+  "builderScript": "build_V830.mjs",
+  "lat": 20.673571,
+  "lon": -103.42713,
+  "catedralOffsetM": [
+    -8278.7,
+    0,
+    348.6
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9728,
+  "vertices": 13044,
+  "kb": 538.09
+}

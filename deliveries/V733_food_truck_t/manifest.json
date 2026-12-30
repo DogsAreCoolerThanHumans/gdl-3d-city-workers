@@ -1,0 +1,38 @@
+{
+  "id": "V733",
+  "wave": 19,
+  "title": "Food Truck Tacos y Burritos — Vintage",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V733_food_truck_t.glb",
+  "builderScript": "build_V733.mjs",
+  "lat": 20.677088,
+  "lon": -103.430434,
+  "catedralOffsetM": [
+    -8622.2,
+    0,
+    -40.7
+  ],
+  "yawDeg": 104.5,
+  "streetFrontAzimuthDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 2.25,
+    "heightY": 2.75,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10196,
+  "vertices": 13512,
+  "kb": 558.19
+}

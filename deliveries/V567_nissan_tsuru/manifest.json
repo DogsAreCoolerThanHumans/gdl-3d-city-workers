@@ -1,0 +1,38 @@
+{
+  "id": "V567",
+  "wave": 19,
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Galerias",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V567_nissan_tsuru.glb",
+  "builderScript": "build_V567.mjs",
+  "lat": 20.712566,
+  "lon": -103.412522,
+  "catedralOffsetM": [
+    -6760,
+    0,
+    -3968.7
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12428,
+  "vertices": 20992,
+  "kb": 829.05
+}

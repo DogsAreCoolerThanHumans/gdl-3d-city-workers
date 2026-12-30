@@ -1,0 +1,38 @@
+{
+  "id": "V773",
+  "wave": 19,
+  "title": "Ford Lobo Pickup Doble Cabina — Tuned",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V773_ford_lobo_pi.glb",
+  "builderScript": "build_V773.mjs",
+  "lat": 20.673101,
+  "lon": -103.428657,
+  "catedralOffsetM": [
+    -8437.5,
+    0,
+    400.7
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.08,
+    "heightY": 1.95,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10000,
+  "vertices": 13416,
+  "kb": 552.77
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V790",
+  "wave": 19,
+  "title": "Policia Guadalajara Patrulla Sedan — Callejero",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V790_policia_guad.glb",
+  "builderScript": "build_V790.mjs",
+  "lat": 20.68613,
+  "lon": -103.418114,
+  "catedralOffsetM": [
+    -7341.4,
+    0,
+    -1041.8
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.54,
+    "depthZ": 4.92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9820,
+  "vertices": 12840,
+  "kb": 533.05
+}

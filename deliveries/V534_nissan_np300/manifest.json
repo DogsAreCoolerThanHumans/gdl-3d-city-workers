@@ -1,0 +1,38 @@
+{
+  "id": "V534",
+  "wave": 19,
+  "title": "Nissan NP300 Estacas Reparto — Minerva",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V534_nissan_np300.glb",
+  "builderScript": "build_V534.mjs",
+  "lat": 20.679474,
+  "lon": -103.460557,
+  "catedralOffsetM": [
+    -11754,
+    0,
+    -304.9
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 2.18,
+    "depthZ": 5.25
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11816,
+  "vertices": 19644,
+  "kb": 778.05
+}

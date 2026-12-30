@@ -1,0 +1,38 @@
+{
+  "id": "V692",
+  "wave": 19,
+  "title": "Mi Macro Periferico Bus Articulado — Nocturno",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V692_mi_macro_per.glb",
+  "builderScript": "build_V692.mjs",
+  "lat": 20.684792,
+  "lon": -103.422441,
+  "catedralOffsetM": [
+    -7791.2,
+    0,
+    -893.7
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13584,
+  "vertices": 23028,
+  "kb": 911.57
+}

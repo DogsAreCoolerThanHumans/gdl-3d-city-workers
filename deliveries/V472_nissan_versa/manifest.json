@@ -1,0 +1,38 @@
+{
+  "id": "V472",
+  "wave": 19,
+  "title": "Nissan Versa Sedan Urbano — Andares",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V472_nissan_versa.glb",
+  "builderScript": "build_V472.mjs",
+  "lat": 20.674034,
+  "lon": -103.389215,
+  "catedralOffsetM": [
+    -4336.9,
+    0,
+    297.4
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12072,
+  "vertices": 20092,
+  "kb": 795.35
+}

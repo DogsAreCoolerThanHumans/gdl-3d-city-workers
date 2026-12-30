@@ -1,0 +1,38 @@
+{
+  "id": "V630",
+  "wave": 19,
+  "title": "Nissan NP300 Estacas Reparto — Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V630_nissan_np300.glb",
+  "builderScript": "build_V630.mjs",
+  "lat": 20.670093,
+  "lon": -103.392359,
+  "catedralOffsetM": [
+    -4663.8,
+    0,
+    733.7
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 2.18,
+    "depthZ": 5.25
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11816,
+  "vertices": 19644,
+  "kb": 778.05
+}

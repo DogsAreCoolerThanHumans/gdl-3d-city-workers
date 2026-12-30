@@ -1,0 +1,38 @@
+{
+  "id": "V537",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Minerva",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V537_honda_cr_v_s.glb",
+  "builderScript": "build_V537.mjs",
+  "lat": 20.675733,
+  "lon": -103.432529,
+  "catedralOffsetM": [
+    -8840,
+    0,
+    109.3
+  ],
+  "yawDeg": 104.5,
+  "streetFrontAzimuthDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11600,
+  "vertices": 18808,
+  "kb": 747.41
+}

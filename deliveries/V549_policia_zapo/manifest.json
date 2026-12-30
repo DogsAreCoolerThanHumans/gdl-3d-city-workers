@@ -1,0 +1,38 @@
+{
+  "id": "V549",
+  "wave": 19,
+  "title": "Policia Zapopan Patrulla Pickup — Centro Historico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V549_policia_zapo.glb",
+  "builderScript": "build_V549.mjs",
+  "lat": 20.676617,
+  "lon": -103.423137,
+  "catedralOffsetM": [
+    -7863.6,
+    0,
+    11.4
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 1.92,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12056,
+  "vertices": 20044,
+  "kb": 793.54
+}

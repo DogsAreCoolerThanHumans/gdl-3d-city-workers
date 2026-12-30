@@ -1,0 +1,36 @@
+{
+  "id": "V819",
+  "wave": 19,
+  "title": "Moto Naked Urbana Chapultepec — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V819_moto_naked_u.glb",
+  "builderScript": "build_V819.mjs",
+  "lat": 20.708598,
+  "lon": -103.408595,
+  "catedralOffsetM": [
+    -6351.7,
+    0,
+    -3529.4
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 0.84,
+    "heightY": 1.18,
+    "depthZ": 2.12
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10312,
+  "vertices": 10292,
+  "kb": 439.59
+}

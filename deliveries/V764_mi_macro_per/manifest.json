@@ -1,0 +1,38 @@
+{
+  "id": "V764",
+  "wave": 19,
+  "title": "Mi Macro Periferico Bus Articulado — Tuned",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V764_mi_macro_per.glb",
+  "builderScript": "build_V764.mjs",
+  "lat": 20.697393,
+  "lon": -103.38202,
+  "catedralOffsetM": [
+    -3588.9,
+    0,
+    -2288.8
+  ],
+  "yawDeg": 22,
+  "streetFrontAzimuthDeg": 22,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12792,
+  "vertices": 17380,
+  "kb": 709.23
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V452",
+  "wave": 19,
+  "title": "Mi Macro Periferico Bus Articulado — Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V452_mi_macro_per.glb",
+  "builderScript": "build_V452.mjs",
+  "lat": 20.678787,
+  "lon": -103.42748,
+  "catedralOffsetM": [
+    -8315.1,
+    0,
+    -228.8
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13584,
+  "vertices": 23028,
+  "kb": 911.57
+}

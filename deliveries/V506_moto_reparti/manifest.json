@@ -1,0 +1,36 @@
+{
+  "id": "V506",
+  "wave": 19,
+  "title": "Moto Repartidor Delivery GDL — Providencia",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V506_moto_reparti.glb",
+  "builderScript": "build_V506.mjs",
+  "lat": 20.681127,
+  "lon": -103.464766,
+  "catedralOffsetM": [
+    -12191.6,
+    0,
+    -487.9
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.24,
+    "depthZ": 2.08
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 12036,
+  "vertices": 11298,
+  "kb": 485.06
+}

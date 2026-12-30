@@ -1,0 +1,38 @@
+{
+  "id": "V637",
+  "wave": 19,
+  "title": "Food Truck Tacos y Burritos — Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V637_food_truck_t.glb",
+  "builderScript": "build_V637.mjs",
+  "lat": 20.708496,
+  "lon": -103.418141,
+  "catedralOffsetM": [
+    -7344.2,
+    0,
+    -3518.1
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 2.25,
+    "heightY": 2.75,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11188,
+  "vertices": 17486,
+  "kb": 697.67
+}

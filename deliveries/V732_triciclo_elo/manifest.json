@@ -1,0 +1,36 @@
+{
+  "id": "V732",
+  "wave": 19,
+  "title": "Triciclo Elotes y Tejuino GDL — Vintage",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V732_triciclo_elo.glb",
+  "builderScript": "build_V732.mjs",
+  "lat": 20.679502,
+  "lon": -103.427828,
+  "catedralOffsetM": [
+    -8351.3,
+    0,
+    -308
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.05,
+    "heightY": 1.62,
+    "depthZ": 2.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10220,
+  "vertices": 9974,
+  "kb": 426.14
+}

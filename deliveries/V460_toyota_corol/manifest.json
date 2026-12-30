@@ -1,0 +1,38 @@
+{
+  "id": "V460",
+  "wave": 19,
+  "title": "Toyota Corolla Fastback Urbano — Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V460_toyota_corol.glb",
+  "builderScript": "build_V460.mjs",
+  "lat": 20.641077,
+  "lon": -103.310753,
+  "catedralOffsetM": [
+    3820.4,
+    0,
+    3946.2
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.64
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12248,
+  "vertices": 20452,
+  "kb": 809.02
+}

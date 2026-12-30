@@ -1,0 +1,38 @@
+{
+  "id": "V711",
+  "wave": 19,
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Vintage",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V711_nissan_tsuru.glb",
+  "builderScript": "build_V711.mjs",
+  "lat": 20.678353,
+  "lon": -103.34714,
+  "catedralOffsetM": [
+    37.4,
+    0,
+    -180.8
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10312,
+  "vertices": 13912,
+  "kb": 572.11
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V572",
+  "wave": 19,
+  "title": "Mi Macro Periferico Bus Articulado — Galerias",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V572_mi_macro_per.glb",
+  "builderScript": "build_V572.mjs",
+  "lat": 20.643317,
+  "lon": -103.313986,
+  "catedralOffsetM": [
+    3484.3,
+    0,
+    3698.2
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13584,
+  "vertices": 23028,
+  "kb": 911.57
+}

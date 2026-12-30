@@ -1,0 +1,38 @@
+{
+  "id": "V461",
+  "wave": 19,
+  "title": "Ford Lobo Pickup Doble Cabina — Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V461_ford_lobo_pi.glb",
+  "builderScript": "build_V461.mjs",
+  "lat": 20.719552,
+  "lon": -103.391143,
+  "catedralOffsetM": [
+    -4537.3,
+    0,
+    -4742.1
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 2.08,
+    "heightY": 1.95,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12012,
+  "vertices": 19714,
+  "kb": 781.7
+}

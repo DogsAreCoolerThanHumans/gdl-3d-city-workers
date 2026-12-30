@@ -1,0 +1,38 @@
+{
+  "id": "V543",
+  "wave": 19,
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Centro Historico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V543_nissan_tsuru.glb",
+  "builderScript": "build_V543.mjs",
+  "lat": 20.678539,
+  "lon": -103.350112,
+  "catedralOffsetM": [
+    -271.6,
+    0,
+    -201.4
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12604,
+  "vertices": 21352,
+  "kb": 842.73
+}

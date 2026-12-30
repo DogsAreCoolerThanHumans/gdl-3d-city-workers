@@ -1,0 +1,38 @@
+{
+  "id": "V605",
+  "wave": 19,
+  "title": "Ford Lobo Pickup Doble Cabina — Tlaquepaque",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V605_ford_lobo_pi.glb",
+  "builderScript": "build_V605.mjs",
+  "lat": 20.669595,
+  "lon": -103.426351,
+  "catedralOffsetM": [
+    -8197.7,
+    0,
+    788.8
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.08,
+    "heightY": 1.95,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12012,
+  "vertices": 19714,
+  "kb": 781.7
+}

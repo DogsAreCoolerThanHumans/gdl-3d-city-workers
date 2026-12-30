@@ -1,0 +1,38 @@
+{
+  "id": "V600",
+  "wave": 19,
+  "title": "Cruz Roja Ambulancia GDL — Tlaquepaque",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V600_cruz_roja_am.glb",
+  "builderScript": "build_V600.mjs",
+  "lat": 20.636718,
+  "lon": -103.314804,
+  "catedralOffsetM": [
+    3399.2,
+    0,
+    4428.8
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 2.18,
+    "heightY": 2.55,
+    "depthZ": 6.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11324,
+  "vertices": 17938,
+  "kb": 714.39
+}

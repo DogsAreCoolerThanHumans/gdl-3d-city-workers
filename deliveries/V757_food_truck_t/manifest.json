@@ -1,0 +1,38 @@
+{
+  "id": "V757",
+  "wave": 19,
+  "title": "Food Truck Tacos y Burritos — Servicio Express",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V757_food_truck_t.glb",
+  "builderScript": "build_V757.mjs",
+  "lat": 20.668743,
+  "lon": -103.440145,
+  "catedralOffsetM": [
+    -9631.8,
+    0,
+    883.2
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 2.25,
+    "heightY": 2.75,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10196,
+  "vertices": 13512,
+  "kb": 558.19
+}

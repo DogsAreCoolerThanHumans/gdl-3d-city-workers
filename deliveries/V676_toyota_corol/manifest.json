@@ -1,0 +1,38 @@
+{
+  "id": "V676",
+  "wave": 19,
+  "title": "Toyota Corolla Fastback Urbano — Lopez Mateos",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V676_toyota_corol.glb",
+  "builderScript": "build_V676.mjs",
+  "lat": 20.676931,
+  "lon": -103.428909,
+  "catedralOffsetM": [
+    -8463.7,
+    0,
+    -23.4
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.64
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12600,
+  "vertices": 21172,
+  "kb": 836.39
+}

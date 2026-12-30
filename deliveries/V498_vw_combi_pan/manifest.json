@@ -1,0 +1,38 @@
+{
+  "id": "V498",
+  "wave": 19,
+  "title": "VW Combi Panel Retro GDL — Providencia",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V498_vw_combi_pan.glb",
+  "builderScript": "build_V498.mjs",
+  "lat": 20.696006,
+  "lon": -103.386776,
+  "catedralOffsetM": [
+    -4083.3,
+    0,
+    -2135.2
+  ],
+  "yawDeg": 22,
+  "streetFrontAzimuthDeg": 22,
+  "dimensionsM": {
+    "widthX": 1.76,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11780,
+  "vertices": 17058,
+  "kb": 686.97
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V633",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V633_honda_cr_v_s.glb",
+  "builderScript": "build_V633.mjs",
+  "lat": 20.675405,
+  "lon": -103.4204,
+  "catedralOffsetM": [
+    -7579,
+    0,
+    145.6
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12480,
+  "vertices": 20608,
+  "kb": 815.86
+}

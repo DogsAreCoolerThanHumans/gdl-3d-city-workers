@@ -1,0 +1,38 @@
+{
+  "id": "V714",
+  "wave": 19,
+  "title": "VW Combi Panel Retro GDL — Vintage",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V714_vw_combi_pan.glb",
+  "builderScript": "build_V714.mjs",
+  "lat": 20.666439,
+  "lon": -103.393235,
+  "catedralOffsetM": [
+    -4754.8,
+    0,
+    1138.3
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 1.76,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10328,
+  "vertices": 13678,
+  "kb": 563.9
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V832",
+  "wave": 19,
+  "title": "Nissan Versa Sedan Urbano — Metropolitano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V832_nissan_versa.glb",
+  "builderScript": "build_V832.mjs",
+  "lat": 20.685457,
+  "lon": -103.416938,
+  "catedralOffsetM": [
+    -7219.1,
+    0,
+    -967.3
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9724,
+  "vertices": 12658,
+  "kb": 524.58
+}

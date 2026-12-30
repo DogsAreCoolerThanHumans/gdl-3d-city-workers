@@ -1,0 +1,38 @@
+{
+  "id": "V520",
+  "wave": 19,
+  "title": "Nissan Versa Sedan Urbano — Minerva",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V520_nissan_versa.glb",
+  "builderScript": "build_V520.mjs",
+  "lat": 20.684279,
+  "lon": -103.461529,
+  "catedralOffsetM": [
+    -11855,
+    0,
+    -836.9
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12424,
+  "vertices": 20812,
+  "kb": 822.73
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V839",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Metropolitano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V839_policia_vial.glb",
+  "builderScript": "build_V839.mjs",
+  "lat": 20.724249,
+  "lon": -103.393585,
+  "catedralOffsetM": [
+    -4791.2,
+    0,
+    -5262.2
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9760,
+  "vertices": 12894,
+  "kb": 534.66
+}

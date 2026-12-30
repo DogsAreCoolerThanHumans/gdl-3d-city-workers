@@ -1,0 +1,38 @@
+{
+  "id": "V512",
+  "wave": 19,
+  "title": "Mazda 3 Sedan Deportivo — Providencia",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V512_mazda_3_seda.glb",
+  "builderScript": "build_V512.mjs",
+  "lat": 20.700009,
+  "lon": -103.384888,
+  "catedralOffsetM": [
+    -3887,
+    0,
+    -2578.4
+  ],
+  "yawDeg": 22,
+  "streetFrontAzimuthDeg": 22,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12172,
+  "vertices": 20392,
+  "kb": 806.44
+}

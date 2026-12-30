@@ -1,0 +1,38 @@
+{
+  "id": "V541",
+  "wave": 19,
+  "title": "Food Truck Tacos y Burritos — Minerva",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V541_food_truck_t.glb",
+  "builderScript": "build_V541.mjs",
+  "lat": 20.677368,
+  "lon": -103.367316,
+  "catedralOffsetM": [
+    -2060.2,
+    0,
+    -71.7
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 2.25,
+    "heightY": 2.75,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11188,
+  "vertices": 17486,
+  "kb": 697.67
+}

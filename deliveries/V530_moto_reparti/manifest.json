@@ -1,0 +1,36 @@
+{
+  "id": "V530",
+  "wave": 19,
+  "title": "Moto Repartidor Delivery GDL — Minerva",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V530_moto_reparti.glb",
+  "builderScript": "build_V530.mjs",
+  "lat": 20.64209,
+  "lon": -103.314146,
+  "catedralOffsetM": [
+    3467.6,
+    0,
+    3834.1
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.24,
+    "depthZ": 2.08
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 12036,
+  "vertices": 11298,
+  "kb": 485.06
+}

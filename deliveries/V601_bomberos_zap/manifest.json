@@ -1,0 +1,38 @@
+{
+  "id": "V601",
+  "wave": 19,
+  "title": "Bomberos Zapopan Camion Escalera — Tlaquepaque",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V601_bomberos_zap.glb",
+  "builderScript": "build_V601.mjs",
+  "lat": 20.725336,
+  "lon": -103.391292,
+  "catedralOffsetM": [
+    -4552.8,
+    0,
+    -5382.5
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.35,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13196,
+  "vertices": 21750,
+  "kb": 864.24
+}

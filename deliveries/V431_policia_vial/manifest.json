@@ -1,0 +1,38 @@
+{
+  "id": "V431",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V431_policia_vial.glb",
+  "builderScript": "build_V431.mjs",
+  "lat": 20.677723,
+  "lon": -103.34688,
+  "catedralOffsetM": [
+    64.5,
+    0,
+    -111
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12556,
+  "vertices": 21312,
+  "kb": 841.05
+}

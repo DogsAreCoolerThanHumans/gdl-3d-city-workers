@@ -1,0 +1,38 @@
+{
+  "id": "V485",
+  "wave": 19,
+  "title": "Ford Lobo Pickup Doble Cabina — Andares",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V485_ford_lobo_pi.glb",
+  "builderScript": "build_V485.mjs",
+  "lat": 20.673657,
+  "lon": -103.370769,
+  "catedralOffsetM": [
+    -2419.2,
+    0,
+    339.1
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 2.08,
+    "heightY": 1.95,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11660,
+  "vertices": 18994,
+  "kb": 754.32
+}

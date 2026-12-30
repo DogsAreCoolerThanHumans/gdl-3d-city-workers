@@ -1,0 +1,38 @@
+{
+  "id": "V505",
+  "wave": 19,
+  "title": "Bomberos Zapopan Camion Escalera — Providencia",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V505_bomberos_zap.glb",
+  "builderScript": "build_V505.mjs",
+  "lat": 20.669796,
+  "lon": -103.436771,
+  "catedralOffsetM": [
+    -9281.1,
+    0,
+    766.6
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.35,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13196,
+  "vertices": 21750,
+  "kb": 864.24
+}

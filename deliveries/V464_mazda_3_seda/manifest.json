@@ -1,0 +1,38 @@
+{
+  "id": "V464",
+  "wave": 19,
+  "title": "Mazda 3 Sedan Deportivo — Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V464_mazda_3_seda.glb",
+  "builderScript": "build_V464.mjs",
+  "lat": 20.681025,
+  "lon": -103.463711,
+  "catedralOffsetM": [
+    -12081.9,
+    0,
+    -476.6
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12172,
+  "vertices": 20392,
+  "kb": 806.44
+}

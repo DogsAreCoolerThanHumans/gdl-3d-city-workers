@@ -1,0 +1,38 @@
+{
+  "id": "V668",
+  "wave": 19,
+  "title": "Mi Macro Periferico Bus Articulado — Lopez Mateos",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V668_mi_macro_per.glb",
+  "builderScript": "build_V668.mjs",
+  "lat": 20.673889,
+  "lon": -103.387707,
+  "catedralOffsetM": [
+    -4180.1,
+    0,
+    313.4
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13584,
+  "vertices": 23028,
+  "kb": 911.57
+}

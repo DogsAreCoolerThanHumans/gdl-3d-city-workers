@@ -1,0 +1,38 @@
+{
+  "id": "V807",
+  "wave": 19,
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V807_nissan_tsuru.glb",
+  "builderScript": "build_V807.mjs",
+  "lat": 20.67292,
+  "lon": -103.372099,
+  "catedralOffsetM": [
+    -2557.4,
+    0,
+    420.7
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9860,
+  "vertices": 13416,
+  "kb": 552.04
+}

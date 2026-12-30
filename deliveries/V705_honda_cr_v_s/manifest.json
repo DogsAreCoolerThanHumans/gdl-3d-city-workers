@@ -1,0 +1,38 @@
+{
+  "id": "V705",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Nocturno",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V705_honda_cr_v_s.glb",
+  "builderScript": "build_V705.mjs",
+  "lat": 20.678478,
+  "lon": -103.43311,
+  "catedralOffsetM": [
+    -8900.4,
+    0,
+    -194.6
+  ],
+  "yawDeg": 104.5,
+  "streetFrontAzimuthDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9780,
+  "vertices": 12858,
+  "kb": 531.86
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V501",
+  "wave": 19,
+  "title": "Policia Zapopan Patrulla Pickup — Providencia",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V501_policia_zapo.glb",
+  "builderScript": "build_V501.mjs",
+  "lat": 20.677524,
+  "lon": -103.349581,
+  "catedralOffsetM": [
+    -216.4,
+    0,
+    -89
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 1.92,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12056,
+  "vertices": 20044,
+  "kb": 793.54
+}

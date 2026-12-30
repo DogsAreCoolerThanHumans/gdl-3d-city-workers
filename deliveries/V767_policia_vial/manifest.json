@@ -1,0 +1,38 @@
+{
+  "id": "V767",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Tuned",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V767_policia_vial.glb",
+  "builderScript": "build_V767.mjs",
+  "lat": 20.674824,
+  "lon": -103.345514,
+  "catedralOffsetM": [
+    206.5,
+    0,
+    209.9
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9836,
+  "vertices": 12998,
+  "kb": 538.76
+}

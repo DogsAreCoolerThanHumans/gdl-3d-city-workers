@@ -1,0 +1,38 @@
+{
+  "id": "V484",
+  "wave": 19,
+  "title": "Toyota Corolla Fastback Urbano — Andares",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V484_toyota_corol.glb",
+  "builderScript": "build_V484.mjs",
+  "lat": 20.696773,
+  "lon": -103.382741,
+  "catedralOffsetM": [
+    -3663.8,
+    0,
+    -2220.2
+  ],
+  "yawDeg": 22,
+  "streetFrontAzimuthDeg": 22,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.64
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12248,
+  "vertices": 20452,
+  "kb": 809.02
+}

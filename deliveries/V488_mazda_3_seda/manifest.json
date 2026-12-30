@@ -1,0 +1,38 @@
+{
+  "id": "V488",
+  "wave": 19,
+  "title": "Mazda 3 Sedan Deportivo — Andares",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V488_mazda_3_seda.glb",
+  "builderScript": "build_V488.mjs",
+  "lat": 20.641054,
+  "lon": -103.313811,
+  "catedralOffsetM": [
+    3502.5,
+    0,
+    3948.8
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12700,
+  "vertices": 21472,
+  "kb": 847.51
+}

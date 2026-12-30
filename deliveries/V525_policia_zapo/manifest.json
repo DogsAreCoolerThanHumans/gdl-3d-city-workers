@@ -1,0 +1,38 @@
+{
+  "id": "V525",
+  "wave": 19,
+  "title": "Policia Zapopan Patrulla Pickup — Minerva",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V525_policia_zapo.glb",
+  "builderScript": "build_V525.mjs",
+  "lat": 20.711611,
+  "lon": -103.413358,
+  "catedralOffsetM": [
+    -6846.9,
+    0,
+    -3863
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 1.92,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12408,
+  "vertices": 20764,
+  "kb": 820.91
+}

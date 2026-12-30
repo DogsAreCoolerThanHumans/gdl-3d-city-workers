@@ -1,0 +1,38 @@
+{
+  "id": "V594",
+  "wave": 19,
+  "title": "VW Combi Panel Retro GDL — Tlaquepaque",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V594_vw_combi_pan.glb",
+  "builderScript": "build_V594.mjs",
+  "lat": 20.683045,
+  "lon": -103.416968,
+  "catedralOffsetM": [
+    -7222.2,
+    0,
+    -700.3
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 1.76,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11780,
+  "vertices": 17058,
+  "kb": 686.97
+}

@@ -1,0 +1,36 @@
+{
+  "id": "V579",
+  "wave": 19,
+  "title": "Moto Naked Urbana Chapultepec — Galerias",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V579_moto_naked_u.glb",
+  "builderScript": "build_V579.mjs",
+  "lat": 20.675332,
+  "lon": -103.433838,
+  "catedralOffsetM": [
+    -8976.1,
+    0,
+    153.7
+  ],
+  "yawDeg": 104.5,
+  "streetFrontAzimuthDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 0.84,
+    "heightY": 1.18,
+    "depthZ": 2.12
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10312,
+  "vertices": 10292,
+  "kb": 439.59
+}

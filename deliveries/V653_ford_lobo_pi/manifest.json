@@ -1,0 +1,38 @@
+{
+  "id": "V653",
+  "wave": 19,
+  "title": "Ford Lobo Pickup Doble Cabina — Av. Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V653_ford_lobo_pi.glb",
+  "builderScript": "build_V653.mjs",
+  "lat": 20.677794,
+  "lon": -103.373491,
+  "catedralOffsetM": [
+    -2702.2,
+    0,
+    -118.9
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 2.08,
+    "heightY": 1.95,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12012,
+  "vertices": 19714,
+  "kb": 781.7
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V791",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Callejero",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V791_policia_vial.glb",
+  "builderScript": "build_V791.mjs",
+  "lat": 20.705862,
+  "lon": -103.413919,
+  "catedralOffsetM": [
+    -6905.3,
+    0,
+    -3226.5
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9760,
+  "vertices": 12894,
+  "kb": 534.66
+}

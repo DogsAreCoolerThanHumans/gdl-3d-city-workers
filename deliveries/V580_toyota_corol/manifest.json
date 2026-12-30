@@ -1,0 +1,38 @@
+{
+  "id": "V580",
+  "wave": 19,
+  "title": "Toyota Corolla Fastback Urbano — Galerias",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V580_toyota_corol.glb",
+  "builderScript": "build_V580.mjs",
+  "lat": 20.688777,
+  "lon": -103.422045,
+  "catedralOffsetM": [
+    -7750.1,
+    0,
+    -1334.9
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.64
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12072,
+  "vertices": 20092,
+  "kb": 795.33
+}

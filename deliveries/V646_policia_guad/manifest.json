@@ -1,0 +1,38 @@
+{
+  "id": "V646",
+  "wave": 19,
+  "title": "Policia Guadalajara Patrulla Sedan — Av. Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V646_policia_guad.glb",
+  "builderScript": "build_V646.mjs",
+  "lat": 20.684066,
+  "lon": -103.457402,
+  "catedralOffsetM": [
+    -11426,
+    0,
+    -813.3
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.54,
+    "depthZ": 4.92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12556,
+  "vertices": 21312,
+  "kb": 841.06
+}

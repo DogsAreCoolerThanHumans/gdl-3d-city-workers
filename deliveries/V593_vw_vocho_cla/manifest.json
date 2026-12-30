@@ -1,0 +1,38 @@
+{
+  "id": "V593",
+  "wave": 19,
+  "title": "VW Vocho Clasico Tapatio — Tlaquepaque",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V593_vw_vocho_cla.glb",
+  "builderScript": "build_V593.mjs",
+  "lat": 20.682779,
+  "lon": -103.433458,
+  "catedralOffsetM": [
+    -8936.6,
+    0,
+    -670.8
+  ],
+  "yawDeg": 104.5,
+  "streetFrontAzimuthDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12464,
+  "vertices": 18212,
+  "kb": 731.49
+}

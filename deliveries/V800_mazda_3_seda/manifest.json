@@ -1,0 +1,38 @@
+{
+  "id": "V800",
+  "wave": 19,
+  "title": "Mazda 3 Sedan Deportivo — Callejero",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V800_mazda_3_seda.glb",
+  "builderScript": "build_V800.mjs",
+  "lat": 20.684988,
+  "lon": -103.462375,
+  "catedralOffsetM": [
+    -11943,
+    0,
+    -915.4
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10020,
+  "vertices": 13204,
+  "kb": 545.48
+}

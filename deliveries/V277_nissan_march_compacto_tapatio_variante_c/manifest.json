@@ -1,0 +1,38 @@
+{
+  "id": "V277",
+  "wave": 11,
+  "title": "Nissan March Compacto Tapatio — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V277_nissan_march_compacto_tapatio_variante_c.glb",
+  "builderScript": "build_V277.mjs",
+  "lat": 20.677765,
+  "lon": -103.415817,
+  "catedralOffsetM": [
+    -7102.6,
+    0,
+    -115.7
+  ],
+  "yawDeg": 101.5,
+  "streetFrontAzimuthDeg": 101.5,
+  "dimensionsM": {
+    "widthX": 1.67,
+    "heightY": 1.53,
+    "depthZ": 3.83
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12036,
+  "vertices": 19702,
+  "kb": 781.43
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V749",
+  "wave": 19,
+  "title": "Ford Lobo Pickup Doble Cabina — Servicio Express",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V749_ford_lobo_pi.glb",
+  "builderScript": "build_V749.mjs",
+  "lat": 20.706499,
+  "lon": -103.412924,
+  "catedralOffsetM": [
+    -6801.8,
+    0,
+    -3297
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 2.08,
+    "heightY": 1.95,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9984,
+  "vertices": 13402,
+  "kb": 552.18
+}

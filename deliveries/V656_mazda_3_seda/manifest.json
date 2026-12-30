@@ -1,0 +1,38 @@
+{
+  "id": "V656",
+  "wave": 19,
+  "title": "Mazda 3 Sedan Deportivo — Av. Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V656_mazda_3_seda.glb",
+  "builderScript": "build_V656.mjs",
+  "lat": 20.6456,
+  "lon": -103.311971,
+  "catedralOffsetM": [
+    3693.8,
+    0,
+    3445.5
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12524,
+  "vertices": 21112,
+  "kb": 833.82
+}

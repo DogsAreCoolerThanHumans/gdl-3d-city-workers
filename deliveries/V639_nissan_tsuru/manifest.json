@@ -1,0 +1,38 @@
+{
+  "id": "V639",
+  "wave": 19,
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Av. Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V639_nissan_tsuru.glb",
+  "builderScript": "build_V639.mjs",
+  "lat": 20.669291,
+  "lon": -103.368962,
+  "catedralOffsetM": [
+    -2231.3,
+    0,
+    822.5
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12252,
+  "vertices": 20632,
+  "kb": 815.36
+}

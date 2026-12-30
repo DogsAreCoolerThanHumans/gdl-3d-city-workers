@@ -1,0 +1,38 @@
+{
+  "id": "V759",
+  "wave": 19,
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Tuned",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V759_nissan_tsuru.glb",
+  "builderScript": "build_V759.mjs",
+  "lat": 20.672793,
+  "lon": -103.423458,
+  "catedralOffsetM": [
+    -7897,
+    0,
+    434.8
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9800,
+  "vertices": 13384,
+  "kb": 550.55
+}

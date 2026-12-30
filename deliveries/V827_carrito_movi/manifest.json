@@ -1,0 +1,36 @@
+{
+  "id": "V827",
+  "wave": 19,
+  "title": "Carrito Movil Tamales y Atole — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V827_carrito_movi.glb",
+  "builderScript": "build_V827.mjs",
+  "lat": 20.66932,
+  "lon": -103.435312,
+  "catedralOffsetM": [
+    -9129.4,
+    0,
+    819.3
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 0.95,
+    "heightY": 1.55,
+    "depthZ": 1.85
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10692,
+  "vertices": 10673,
+  "kb": 452.55
+}

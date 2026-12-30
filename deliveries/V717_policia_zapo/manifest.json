@@ -1,0 +1,38 @@
+{
+  "id": "V717",
+  "wave": 19,
+  "title": "Policia Zapopan Patrulla Pickup — Vintage",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V717_policia_zapo.glb",
+  "builderScript": "build_V717.mjs",
+  "lat": 20.673682,
+  "lon": -103.424027,
+  "catedralOffsetM": [
+    -7956.1,
+    0,
+    336.4
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 1.92,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10592,
+  "vertices": 14002,
+  "kb": 578.48
+}

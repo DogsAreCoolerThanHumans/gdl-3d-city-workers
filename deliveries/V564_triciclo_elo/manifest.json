@@ -1,0 +1,36 @@
+{
+  "id": "V564",
+  "wave": 19,
+  "title": "Triciclo Elotes y Tejuino GDL — Centro Historico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V564_triciclo_elo.glb",
+  "builderScript": "build_V564.mjs",
+  "lat": 20.67985,
+  "lon": -103.431335,
+  "catedralOffsetM": [
+    -8715.9,
+    0,
+    -346.5
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.05,
+    "heightY": 1.62,
+    "depthZ": 2.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10220,
+  "vertices": 9974,
+  "kb": 426.14
+}

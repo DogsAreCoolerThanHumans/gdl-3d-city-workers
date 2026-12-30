@@ -1,0 +1,38 @@
+{
+  "id": "V535",
+  "wave": 19,
+  "title": "Chevrolet Aveo Hatchback GDL — Minerva",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V535_chevrolet_av.glb",
+  "builderScript": "build_V535.mjs",
+  "lat": 20.674801,
+  "lon": -103.429134,
+  "catedralOffsetM": [
+    -8487.1,
+    0,
+    212.5
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.72,
+    "heightY": 1.49,
+    "depthZ": 4.18
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11684,
+  "vertices": 18982,
+  "kb": 754.04
+}

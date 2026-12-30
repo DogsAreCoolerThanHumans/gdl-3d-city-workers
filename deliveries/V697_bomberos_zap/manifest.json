@@ -1,0 +1,38 @@
+{
+  "id": "V697",
+  "wave": 19,
+  "title": "Bomberos Zapopan Camion Escalera — Nocturno",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V697_bomberos_zap.glb",
+  "builderScript": "build_V697.mjs",
+  "lat": 20.676268,
+  "lon": -103.348242,
+  "catedralOffsetM": [
+    -77.1,
+    0,
+    50
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.35,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13644,
+  "vertices": 18660,
+  "kb": 760.92
+}

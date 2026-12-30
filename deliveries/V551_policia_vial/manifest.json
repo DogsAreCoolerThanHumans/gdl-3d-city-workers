@@ -1,0 +1,38 @@
+{
+  "id": "V551",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Centro Historico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V551_policia_vial.glb",
+  "builderScript": "build_V551.mjs",
+  "lat": 20.681502,
+  "lon": -103.433931,
+  "catedralOffsetM": [
+    -8985.8,
+    0,
+    -529.4
+  ],
+  "yawDeg": 104.5,
+  "streetFrontAzimuthDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12380,
+  "vertices": 20952,
+  "kb": 827.36
+}

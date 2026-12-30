@@ -1,0 +1,38 @@
+{
+  "id": "V673",
+  "wave": 19,
+  "title": "Bomberos Zapopan Camion Escalera — Lopez Mateos",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V673_bomberos_zap.glb",
+  "builderScript": "build_V673.mjs",
+  "lat": 20.670214,
+  "lon": -103.438967,
+  "catedralOffsetM": [
+    -9509.4,
+    0,
+    720.3
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.35,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13196,
+  "vertices": 21750,
+  "kb": 864.24
+}

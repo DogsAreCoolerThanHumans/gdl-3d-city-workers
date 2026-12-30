@@ -1,0 +1,38 @@
+{
+  "id": "V751",
+  "wave": 19,
+  "title": "Chevrolet Aveo Hatchback GDL — Servicio Express",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V751_chevrolet_av.glb",
+  "builderScript": "build_V751.mjs",
+  "lat": 20.673996,
+  "lon": -103.366387,
+  "catedralOffsetM": [
+    -1963.6,
+    0,
+    301.6
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 1.72,
+    "heightY": 1.49,
+    "depthZ": 4.18
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9608,
+  "vertices": 12564,
+  "kb": 520.55
+}

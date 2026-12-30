@@ -1,0 +1,38 @@
+{
+  "id": "V758",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Servicio Express",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V758_camioneta_va.glb",
+  "builderScript": "build_V758.mjs",
+  "lat": 20.684043,
+  "lon": -103.463036,
+  "catedralOffsetM": [
+    -12011.7,
+    0,
+    -810.8
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9716,
+  "vertices": 13078,
+  "kb": 539.22
+}

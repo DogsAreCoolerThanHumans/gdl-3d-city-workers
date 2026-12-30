@@ -1,0 +1,38 @@
+{
+  "id": "V838",
+  "wave": 19,
+  "title": "Policia Guadalajara Patrulla Sedan — Metropolitano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V838_policia_guad.glb",
+  "builderScript": "build_V838.mjs",
+  "lat": 20.636065,
+  "lon": -103.312331,
+  "catedralOffsetM": [
+    3656.3,
+    0,
+    4501.1
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.54,
+    "depthZ": 4.92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9820,
+  "vertices": 12840,
+  "kb": 533.05
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V454",
+  "wave": 19,
+  "title": "Policia Guadalajara Patrulla Sedan — Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V454_policia_guad.glb",
+  "builderScript": "build_V454.mjs",
+  "lat": 20.685586,
+  "lon": -103.422503,
+  "catedralOffsetM": [
+    -7797.7,
+    0,
+    -981.6
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.54,
+    "depthZ": 4.92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12380,
+  "vertices": 20952,
+  "kb": 827.37
+}

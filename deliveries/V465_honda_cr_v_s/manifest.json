@@ -1,0 +1,38 @@
+{
+  "id": "V465",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V465_honda_cr_v_s.glb",
+  "builderScript": "build_V465.mjs",
+  "lat": 20.675881,
+  "lon": -103.425309,
+  "catedralOffsetM": [
+    -8089.4,
+    0,
+    92.9
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12480,
+  "vertices": 20608,
+  "kb": 815.86
+}

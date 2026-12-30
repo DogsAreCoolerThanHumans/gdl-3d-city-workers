@@ -1,0 +1,38 @@
+{
+  "id": "V489",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Andares",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V489_honda_cr_v_s.glb",
+  "builderScript": "build_V489.mjs",
+  "lat": 20.721508,
+  "lon": -103.388905,
+  "catedralOffsetM": [
+    -4304.7,
+    0,
+    -4958.7
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11776,
+  "vertices": 19168,
+  "kb": 761.11
+}

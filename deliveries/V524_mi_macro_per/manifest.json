@@ -1,0 +1,38 @@
+{
+  "id": "V524",
+  "wave": 19,
+  "title": "Mi Macro Periferico Bus Articulado — Minerva",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V524_mi_macro_per.glb",
+  "builderScript": "build_V524.mjs",
+  "lat": 20.682247,
+  "lon": -103.422663,
+  "catedralOffsetM": [
+    -7814.3,
+    0,
+    -611.9
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13584,
+  "vertices": 23028,
+  "kb": 911.57
+}

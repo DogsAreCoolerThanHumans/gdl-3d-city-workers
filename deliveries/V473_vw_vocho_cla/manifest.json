@@ -1,0 +1,38 @@
+{
+  "id": "V473",
+  "wave": 19,
+  "title": "VW Vocho Clasico Tapatio — Andares",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V473_vw_vocho_cla.glb",
+  "builderScript": "build_V473.mjs",
+  "lat": 20.678321,
+  "lon": -103.346125,
+  "catedralOffsetM": [
+    143,
+    0,
+    -177.3
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12464,
+  "vertices": 18212,
+  "kb": 731.49
+}

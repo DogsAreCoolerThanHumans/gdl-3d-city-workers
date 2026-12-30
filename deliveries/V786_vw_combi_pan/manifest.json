@@ -1,0 +1,38 @@
+{
+  "id": "V786",
+  "wave": 19,
+  "title": "VW Combi Panel Retro GDL — Callejero",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V786_vw_combi_pan.glb",
+  "builderScript": "build_V786.mjs",
+  "lat": 20.68015,
+  "lon": -103.464939,
+  "catedralOffsetM": [
+    -12209.5,
+    0,
+    -379.8
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.76,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10220,
+  "vertices": 13550,
+  "kb": 558.76
+}

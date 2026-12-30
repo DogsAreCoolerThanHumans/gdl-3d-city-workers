@@ -1,0 +1,38 @@
+{
+  "id": "V752",
+  "wave": 19,
+  "title": "Mazda 3 Sedan Deportivo — Servicio Express",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V752_mazda_3_seda.glb",
+  "builderScript": "build_V752.mjs",
+  "lat": 20.673241,
+  "lon": -103.389542,
+  "catedralOffsetM": [
+    -4370.9,
+    0,
+    385.2
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10080,
+  "vertices": 13294,
+  "kb": 549.82
+}

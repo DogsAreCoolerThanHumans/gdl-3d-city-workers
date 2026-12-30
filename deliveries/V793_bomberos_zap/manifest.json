@@ -1,0 +1,38 @@
+{
+  "id": "V793",
+  "wave": 19,
+  "title": "Bomberos Zapopan Camion Escalera — Callejero",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V793_bomberos_zap.glb",
+  "builderScript": "build_V793.mjs",
+  "lat": 20.673009,
+  "lon": -103.365799,
+  "catedralOffsetM": [
+    -1902.5,
+    0,
+    410.9
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.35,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13644,
+  "vertices": 18660,
+  "kb": 760.92
+}

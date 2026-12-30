@@ -1,0 +1,38 @@
+{
+  "id": "V463",
+  "wave": 19,
+  "title": "Chevrolet Aveo Hatchback GDL — Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V463_chevrolet_av.glb",
+  "builderScript": "build_V463.mjs",
+  "lat": 20.67054,
+  "lon": -103.437476,
+  "catedralOffsetM": [
+    -9354.4,
+    0,
+    684.2
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 1.72,
+    "heightY": 1.49,
+    "depthZ": 4.18
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11684,
+  "vertices": 18982,
+  "kb": 754.04
+}

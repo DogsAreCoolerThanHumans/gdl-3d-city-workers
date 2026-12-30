@@ -1,0 +1,36 @@
+{
+  "id": "V612",
+  "wave": 19,
+  "title": "Triciclo Elotes y Tejuino GDL — Tlaquepaque",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V612_triciclo_elo.glb",
+  "builderScript": "build_V612.mjs",
+  "lat": 20.676063,
+  "lon": -103.382794,
+  "catedralOffsetM": [
+    -3669.3,
+    0,
+    72.7
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.05,
+    "heightY": 1.62,
+    "depthZ": 2.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10220,
+  "vertices": 9974,
+  "kb": 426.14
+}

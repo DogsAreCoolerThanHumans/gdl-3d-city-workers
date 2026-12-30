@@ -1,0 +1,38 @@
+{
+  "id": "V624",
+  "wave": 19,
+  "title": "Cruz Roja Ambulancia GDL — Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V624_cruz_roja_am.glb",
+  "builderScript": "build_V624.mjs",
+  "lat": 20.698175,
+  "lon": -103.389977,
+  "catedralOffsetM": [
+    -4416.1,
+    0,
+    -2375.4
+  ],
+  "yawDeg": 22,
+  "streetFrontAzimuthDeg": 22,
+  "dimensionsM": {
+    "widthX": 2.18,
+    "heightY": 2.55,
+    "depthZ": 6.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11324,
+  "vertices": 17938,
+  "kb": 714.39
+}

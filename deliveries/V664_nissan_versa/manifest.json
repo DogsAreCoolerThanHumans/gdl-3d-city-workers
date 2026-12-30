@@ -1,0 +1,38 @@
+{
+  "id": "V664",
+  "wave": 19,
+  "title": "Nissan Versa Sedan Urbano — Lopez Mateos",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V664_nissan_versa.glb",
+  "builderScript": "build_V664.mjs",
+  "lat": 20.685354,
+  "lon": -103.420993,
+  "catedralOffsetM": [
+    -7640.7,
+    0,
+    -955.9
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12600,
+  "vertices": 21172,
+  "kb": 836.41
+}

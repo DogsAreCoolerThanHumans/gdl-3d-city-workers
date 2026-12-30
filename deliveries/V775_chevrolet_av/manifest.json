@@ -1,0 +1,38 @@
+{
+  "id": "V775",
+  "wave": 19,
+  "title": "Chevrolet Aveo Hatchback GDL — Tuned",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V775_chevrolet_av.glb",
+  "builderScript": "build_V775.mjs",
+  "lat": 20.676031,
+  "lon": -103.430683,
+  "catedralOffsetM": [
+    -8648.1,
+    0,
+    76.3
+  ],
+  "yawDeg": 104.5,
+  "streetFrontAzimuthDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 1.72,
+    "heightY": 1.49,
+    "depthZ": 4.18
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9624,
+  "vertices": 12578,
+  "kb": 521.14
+}

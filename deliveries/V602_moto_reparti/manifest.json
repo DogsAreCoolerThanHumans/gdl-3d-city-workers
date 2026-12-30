@@ -1,0 +1,36 @@
+{
+  "id": "V602",
+  "wave": 19,
+  "title": "Moto Repartidor Delivery GDL — Tlaquepaque",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V602_moto_reparti.glb",
+  "builderScript": "build_V602.mjs",
+  "lat": 20.662588,
+  "lon": -103.391166,
+  "catedralOffsetM": [
+    -4539.7,
+    0,
+    1564.6
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.24,
+    "depthZ": 2.08
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 12036,
+  "vertices": 11298,
+  "kb": 485.06
+}

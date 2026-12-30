@@ -1,0 +1,36 @@
+{
+  "id": "V636",
+  "wave": 19,
+  "title": "Triciclo Elotes y Tejuino GDL — Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V636_triciclo_elo.glb",
+  "builderScript": "build_V636.mjs",
+  "lat": 20.681509,
+  "lon": -103.416896,
+  "catedralOffsetM": [
+    -7214.8,
+    0,
+    -530.2
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 1.05,
+    "heightY": 1.62,
+    "depthZ": 2.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10220,
+  "vertices": 9974,
+  "kb": 426.14
+}

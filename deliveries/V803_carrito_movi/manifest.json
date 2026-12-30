@@ -1,0 +1,36 @@
+{
+  "id": "V803",
+  "wave": 19,
+  "title": "Carrito Movil Tamales y Atole — Callejero",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V803_carrito_movi.glb",
+  "builderScript": "build_V803.mjs",
+  "lat": 20.680895,
+  "lon": -103.428644,
+  "catedralOffsetM": [
+    -8436.1,
+    0,
+    -462.2
+  ],
+  "yawDeg": 104.5,
+  "streetFrontAzimuthDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 0.95,
+    "heightY": 1.55,
+    "depthZ": 1.85
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10692,
+  "vertices": 10673,
+  "kb": 452.55
+}

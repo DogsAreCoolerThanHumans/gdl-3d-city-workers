@@ -1,0 +1,38 @@
+{
+  "id": "V447",
+  "wave": 19,
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V447_nissan_tsuru.glb",
+  "builderScript": "build_V447.mjs",
+  "lat": 20.721579,
+  "lon": -103.389923,
+  "catedralOffsetM": [
+    -4410.5,
+    0,
+    -4966.6
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12252,
+  "vertices": 20632,
+  "kb": 815.36
+}

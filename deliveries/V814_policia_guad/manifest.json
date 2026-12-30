@@ -1,0 +1,38 @@
+{
+  "id": "V814",
+  "wave": 19,
+  "title": "Policia Guadalajara Patrulla Sedan — Fin de Semana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V814_policia_guad.glb",
+  "builderScript": "build_V814.mjs",
+  "lat": 20.679779,
+  "lon": -103.459387,
+  "catedralOffsetM": [
+    -11632.3,
+    0,
+    -338.7
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.54,
+    "depthZ": 4.92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9956,
+  "vertices": 12976,
+  "kb": 538.63
+}

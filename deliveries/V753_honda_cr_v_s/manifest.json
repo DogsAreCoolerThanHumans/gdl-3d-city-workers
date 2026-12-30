@@ -1,0 +1,38 @@
+{
+  "id": "V753",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Servicio Express",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V753_honda_cr_v_s.glb",
+  "builderScript": "build_V753.mjs",
+  "lat": 20.679113,
+  "lon": -103.346454,
+  "catedralOffsetM": [
+    108.7,
+    0,
+    -264.9
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9636,
+  "vertices": 12612,
+  "kb": 522.38
+}

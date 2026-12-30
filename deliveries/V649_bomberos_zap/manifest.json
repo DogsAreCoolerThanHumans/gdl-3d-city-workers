@@ -1,0 +1,38 @@
+{
+  "id": "V649",
+  "wave": 19,
+  "title": "Bomberos Zapopan Camion Escalera — Av. Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V649_bomberos_zap.glb",
+  "builderScript": "build_V649.mjs",
+  "lat": 20.676324,
+  "lon": -103.426369,
+  "catedralOffsetM": [
+    -8199.6,
+    0,
+    43.8
+  ],
+  "yawDeg": 104.5,
+  "streetFrontAzimuthDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.35,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13196,
+  "vertices": 21750,
+  "kb": 864.24
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V726",
+  "wave": 19,
+  "title": "Nissan NP300 Estacas Reparto — Vintage",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V726_nissan_np300.glb",
+  "builderScript": "build_V726.mjs",
+  "lat": 20.639944,
+  "lon": -103.313749,
+  "catedralOffsetM": [
+    3508.9,
+    0,
+    4071.7
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 2.18,
+    "depthZ": 5.25
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10328,
+  "vertices": 13440,
+  "kb": 555.54
+}

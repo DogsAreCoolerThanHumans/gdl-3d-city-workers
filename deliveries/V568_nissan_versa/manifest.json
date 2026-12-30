@@ -1,0 +1,38 @@
+{
+  "id": "V568",
+  "wave": 19,
+  "title": "Nissan Versa Sedan Urbano — Galerias",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V568_nissan_versa.glb",
+  "builderScript": "build_V568.mjs",
+  "lat": 20.694574,
+  "lon": -103.382149,
+  "catedralOffsetM": [
+    -3602.3,
+    0,
+    -1976.7
+  ],
+  "yawDeg": 22,
+  "streetFrontAzimuthDeg": 22,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12248,
+  "vertices": 20452,
+  "kb": 809.04
+}

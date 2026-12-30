@@ -1,0 +1,38 @@
+{
+  "id": "V566",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Centro Historico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V566_camioneta_va.glb",
+  "builderScript": "build_V566.mjs",
+  "lat": 20.682073,
+  "lon": -103.423967,
+  "catedralOffsetM": [
+    -7949.9,
+    0,
+    -592.7
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11148,
+  "vertices": 17410,
+  "kb": 695.62
+}

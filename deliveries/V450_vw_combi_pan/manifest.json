@@ -1,0 +1,38 @@
+{
+  "id": "V450",
+  "wave": 19,
+  "title": "VW Combi Panel Retro GDL — Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V450_vw_combi_pan.glb",
+  "builderScript": "build_V450.mjs",
+  "lat": 20.68135,
+  "lon": -103.461255,
+  "catedralOffsetM": [
+    -11826.5,
+    0,
+    -512.6
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.76,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11780,
+  "vertices": 17058,
+  "kb": 686.97
+}

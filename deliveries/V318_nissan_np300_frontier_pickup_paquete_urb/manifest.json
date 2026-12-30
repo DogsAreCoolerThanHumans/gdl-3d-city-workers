@@ -1,0 +1,38 @@
+{
+  "id": "V318",
+  "wave": 11,
+  "title": "Nissan NP300 Frontier Pickup — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V318_nissan_np300_frontier_pickup_paquete_urb.glb",
+  "builderScript": "build_V318.mjs",
+  "lat": 20.710621,
+  "lon": -103.392497,
+  "catedralOffsetM": [
+    -4678.1,
+    0,
+    -3753.3
+  ],
+  "yawDeg": 129.6,
+  "streetFrontAzimuthDeg": 129.6,
+  "dimensionsM": {
+    "widthX": 1.85,
+    "heightY": 1.82,
+    "depthZ": 5.26
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11672,
+  "vertices": 19030,
+  "kb": 755.63
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V672",
+  "wave": 19,
+  "title": "Cruz Roja Ambulancia GDL — Lopez Mateos",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V672_cruz_roja_am.glb",
+  "builderScript": "build_V672.mjs",
+  "lat": 20.666053,
+  "lon": -103.394103,
+  "catedralOffsetM": [
+    -4845.1,
+    0,
+    1181
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 2.18,
+    "heightY": 2.55,
+    "depthZ": 6.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11324,
+  "vertices": 17938,
+  "kb": 714.39
+}

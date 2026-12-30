@@ -1,0 +1,38 @@
+{
+  "id": "V532",
+  "wave": 19,
+  "title": "Toyota Corolla Fastback Urbano — Minerva",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V532_toyota_corol.glb",
+  "builderScript": "build_V532.mjs",
+  "lat": 20.663673,
+  "lon": -103.396807,
+  "catedralOffsetM": [
+    -5126.2,
+    0,
+    1444.5
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.64
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12600,
+  "vertices": 21172,
+  "kb": 836.39
+}

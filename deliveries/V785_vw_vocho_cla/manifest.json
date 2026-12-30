@@ -1,0 +1,38 @@
+{
+  "id": "V785",
+  "wave": 19,
+  "title": "VW Vocho Clasico Tapatio — Callejero",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V785_vw_vocho_cla.glb",
+  "builderScript": "build_V785.mjs",
+  "lat": 20.670406,
+  "lon": -103.435941,
+  "catedralOffsetM": [
+    -9194.8,
+    0,
+    699.1
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10288,
+  "vertices": 13520,
+  "kb": 557.29
+}

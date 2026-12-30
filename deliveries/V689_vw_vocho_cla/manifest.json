@@ -1,0 +1,38 @@
+{
+  "id": "V689",
+  "wave": 19,
+  "title": "VW Vocho Clasico Tapatio — Nocturno",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V689_vw_vocho_cla.glb",
+  "builderScript": "build_V689.mjs",
+  "lat": 20.67327,
+  "lon": -103.426548,
+  "catedralOffsetM": [
+    -8218.2,
+    0,
+    382
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12464,
+  "vertices": 18212,
+  "kb": 731.49
+}

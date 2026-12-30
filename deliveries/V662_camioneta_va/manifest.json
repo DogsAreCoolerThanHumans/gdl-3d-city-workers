@@ -1,0 +1,38 @@
+{
+  "id": "V662",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Av. Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V662_camioneta_va.glb",
+  "builderScript": "build_V662.mjs",
+  "lat": 20.677354,
+  "lon": -103.427594,
+  "catedralOffsetM": [
+    -8327,
+    0,
+    -70.2
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11148,
+  "vertices": 17410,
+  "kb": 695.62
+}

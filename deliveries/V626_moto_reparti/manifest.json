@@ -1,0 +1,36 @@
+{
+  "id": "V626",
+  "wave": 19,
+  "title": "Moto Repartidor Delivery GDL — Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V626_moto_reparti.glb",
+  "builderScript": "build_V626.mjs",
+  "lat": 20.669625,
+  "lon": -103.388675,
+  "catedralOffsetM": [
+    -4280.8,
+    0,
+    785.5
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.24,
+    "depthZ": 2.08
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 12036,
+  "vertices": 11298,
+  "kb": 485.06
+}

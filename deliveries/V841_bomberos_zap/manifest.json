@@ -1,0 +1,38 @@
+{
+  "id": "V841",
+  "wave": 19,
+  "title": "Bomberos Zapopan Camion Escalera — Metropolitano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V841_bomberos_zap.glb",
+  "builderScript": "build_V841.mjs",
+  "lat": 20.668666,
+  "lon": -103.442672,
+  "catedralOffsetM": [
+    -9894.6,
+    0,
+    891.7
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.35,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13644,
+  "vertices": 18660,
+  "kb": 760.92
+}

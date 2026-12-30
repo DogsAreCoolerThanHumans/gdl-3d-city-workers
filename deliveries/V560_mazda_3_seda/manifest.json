@@ -1,0 +1,38 @@
+{
+  "id": "V560",
+  "wave": 19,
+  "title": "Mazda 3 Sedan Deportivo — Centro Historico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V560_mazda_3_seda.glb",
+  "builderScript": "build_V560.mjs",
+  "lat": 20.663937,
+  "lon": -103.391248,
+  "catedralOffsetM": [
+    -4548.3,
+    0,
+    1415.3
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12348,
+  "vertices": 20752,
+  "kb": 820.13
+}

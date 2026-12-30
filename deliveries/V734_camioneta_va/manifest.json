@@ -1,0 +1,38 @@
+{
+  "id": "V734",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Vintage",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V734_camioneta_va.glb",
+  "builderScript": "build_V734.mjs",
+  "lat": 20.685323,
+  "lon": -103.423291,
+  "catedralOffsetM": [
+    -7879.6,
+    0,
+    -952.5
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9632,
+  "vertices": 12940,
+  "kb": 533.87
+}

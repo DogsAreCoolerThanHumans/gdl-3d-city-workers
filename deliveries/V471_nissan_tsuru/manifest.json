@@ -1,0 +1,38 @@
+{
+  "id": "V471",
+  "wave": 19,
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Andares",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V471_nissan_tsuru.glb",
+  "builderScript": "build_V471.mjs",
+  "lat": 20.673619,
+  "lon": -103.367198,
+  "catedralOffsetM": [
+    -2047.9,
+    0,
+    343.3
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12428,
+  "vertices": 20992,
+  "kb": 829.05
+}

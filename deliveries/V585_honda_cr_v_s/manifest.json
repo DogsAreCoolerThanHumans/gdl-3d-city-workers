@@ -1,0 +1,38 @@
+{
+  "id": "V585",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Galerias",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V585_honda_cr_v_s.glb",
+  "builderScript": "build_V585.mjs",
+  "lat": 20.67983,
+  "lon": -103.350186,
+  "catedralOffsetM": [
+    -279.2,
+    0,
+    -344.3
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11776,
+  "vertices": 19168,
+  "kb": 761.11
+}

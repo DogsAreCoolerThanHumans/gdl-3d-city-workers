@@ -1,0 +1,38 @@
+{
+  "id": "V762",
+  "wave": 19,
+  "title": "VW Combi Panel Retro GDL — Tuned",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V762_vw_combi_pan.glb",
+  "builderScript": "build_V762.mjs",
+  "lat": 20.682199,
+  "lon": -103.420964,
+  "catedralOffsetM": [
+    -7637.7,
+    0,
+    -606.6
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 1.76,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10296,
+  "vertices": 13654,
+  "kb": 562.87
+}

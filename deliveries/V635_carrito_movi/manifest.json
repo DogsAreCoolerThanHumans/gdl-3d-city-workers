@@ -1,0 +1,36 @@
+{
+  "id": "V635",
+  "wave": 19,
+  "title": "Carrito Movil Tamales y Atole — Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V635_carrito_movi.glb",
+  "builderScript": "build_V635.mjs",
+  "lat": 20.683956,
+  "lon": -103.432406,
+  "catedralOffsetM": [
+    -8827.3,
+    0,
+    -801.1
+  ],
+  "yawDeg": 104.5,
+  "streetFrontAzimuthDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 0.95,
+    "heightY": 1.55,
+    "depthZ": 1.85
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10692,
+  "vertices": 10673,
+  "kb": 452.55
+}

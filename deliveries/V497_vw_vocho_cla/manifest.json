@@ -1,0 +1,38 @@
+{
+  "id": "V497",
+  "wave": 19,
+  "title": "VW Vocho Clasico Tapatio — Providencia",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V497_vw_vocho_cla.glb",
+  "builderScript": "build_V497.mjs",
+  "lat": 20.708575,
+  "lon": -103.41014,
+  "catedralOffsetM": [
+    -6512.4,
+    0,
+    -3526.8
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12464,
+  "vertices": 18212,
+  "kb": 731.49
+}

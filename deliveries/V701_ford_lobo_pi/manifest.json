@@ -1,0 +1,38 @@
+{
+  "id": "V701",
+  "wave": 19,
+  "title": "Ford Lobo Pickup Doble Cabina — Nocturno",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V701_ford_lobo_pi.glb",
+  "builderScript": "build_V701.mjs",
+  "lat": 20.671252,
+  "lon": -103.437857,
+  "catedralOffsetM": [
+    -9394,
+    0,
+    605.4
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 2.08,
+    "heightY": 1.95,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9936,
+  "vertices": 13336,
+  "kb": 549.58
+}

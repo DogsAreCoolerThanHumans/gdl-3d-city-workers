@@ -1,0 +1,38 @@
+{
+  "id": "V592",
+  "wave": 19,
+  "title": "Nissan Versa Sedan Urbano — Tlaquepaque",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V592_nissan_versa.glb",
+  "builderScript": "build_V592.mjs",
+  "lat": 20.673388,
+  "lon": -103.429692,
+  "catedralOffsetM": [
+    -8545.1,
+    0,
+    368.9
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12600,
+  "vertices": 21172,
+  "kb": 836.41
+}

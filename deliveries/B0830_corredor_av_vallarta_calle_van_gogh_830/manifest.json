@@ -1,0 +1,64 @@
+{
+  "id": "B0830",
+  "title": "Bloque Corredor Av. Vallarta Calle Van Gogh #830",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0830_corredor_av_vallarta_calle_van_gogh_830.glb",
+  "builderScript": "build_B0830.mjs",
+  "lat": 20.67783,
+  "lon": -103.426681,
+  "catedralOffsetM": [
+    -8232.1,
+    0,
+    -122.9
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 7,
+    "heightY": 7.6,
+    "depthZ": 13.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0830_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Van Gogh",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.55,
+      "widthM": 2.94,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 575260,
+    "kb": 561.78,
+    "vertices": 14052,
+    "triangles": 7914,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.045,
+      0,
+      -7.336
+    ],
+    "bboxMax": [
+      4.045,
+      9.6,
+      8.646
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B2482",
+  "title": "Bloque Real Vallarta Calle George F. Handel #2482",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2482_real_vallart.glb",
+  "builderScript": "build_B2482.mjs",
+  "lat": 20.674774,
+  "lon": -103.420358,
+  "catedralOffsetM": [
+    -7574.7,
+    0,
+    215.5
+  ],
+  "yawDeg": 154.4,
+  "streetFrontAzimuthDeg": 154.4,
+  "dimensionsM": {
+    "widthX": 18.8,
+    "heightY": 7.6,
+    "depthZ": 17.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2482_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle George F. Handel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1442524,
+    "kb": 1408.71,
+    "vertices": 35643,
+    "triangles": 23444,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.32,
+      0,
+      -9.09
+    ],
+    "bboxMax": [
+      10.32,
+      10.3819,
+      11.9897
+    ]
+  }
+}

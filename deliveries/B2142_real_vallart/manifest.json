@@ -1,0 +1,64 @@
+{
+  "id": "B2142",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #2142",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2142_real_vallart.glb",
+  "builderScript": "build_B2142.mjs",
+  "lat": 20.671296,
+  "lon": -103.421364,
+  "catedralOffsetM": [
+    -7679.3,
+    0,
+    600.5
+  ],
+  "yawDeg": 63.2,
+  "streetFrontAzimuthDeg": 63.2,
+  "dimensionsM": {
+    "widthX": 18.2,
+    "heightY": 7.6,
+    "depthZ": 15.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2142_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.85,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1066012,
+    "kb": 1041.03,
+    "vertices": 26376,
+    "triangles": 15316,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.77,
+      0,
+      -8.31
+    ],
+    "bboxMax": [
+      9.77,
+      10.205,
+      11.359
+    ]
+  }
+}

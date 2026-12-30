@@ -1,0 +1,64 @@
+{
+  "id": "B2035",
+  "title": "Bloque Real Vallarta Calle Franz Liszt #2035",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2035_real_vallart.glb",
+  "builderScript": "build_B2035.mjs",
+  "lat": 20.67026,
+  "lon": -103.428137,
+  "catedralOffsetM": [
+    -8383.4,
+    0,
+    715.2
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 13,
+    "heightY": 7.6,
+    "depthZ": 6.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2035_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Franz Liszt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.35,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.48
+    }
+  ],
+  "stats": {
+    "bytes": 732048,
+    "kb": 714.89,
+    "vertices": 17889,
+    "triangles": 10728,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -7.2331,
+      0,
+      -3.81
+    ],
+    "bboxMax": [
+      7.17,
+      9.9,
+      6.9539
+    ]
+  }
+}

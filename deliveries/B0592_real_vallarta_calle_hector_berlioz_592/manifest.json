@@ -1,0 +1,64 @@
+{
+  "id": "B0592",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #592",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0592_real_vallarta_calle_hector_berlioz_592.glb",
+  "builderScript": "build_B0592.mjs",
+  "lat": 20.671242,
+  "lon": -103.428148,
+  "catedralOffsetM": [
+    -8384.6,
+    0,
+    606.5
+  ],
+  "yawDeg": 103.5,
+  "streetFrontAzimuthDeg": 103.5,
+  "dimensionsM": {
+    "widthX": 22,
+    "heightY": 7.6,
+    "depthZ": 20
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0592_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 645800,
+    "kb": 630.66,
+    "vertices": 15714,
+    "triangles": 9548,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -12.37,
+      0,
+      -10.95
+    ],
+    "bboxMax": [
+      12.37,
+      9.79,
+      14.0508
+    ]
+  }
+}

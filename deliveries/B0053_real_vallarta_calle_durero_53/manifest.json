@@ -1,0 +1,64 @@
+{
+  "id": "B0053",
+  "title": "Bloque Real Vallarta Calle Durero #53",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0053_real_vallarta_calle_durero_53.glb",
+  "builderScript": "build_B0053.mjs",
+  "lat": 20.673979,
+  "lon": -103.426469,
+  "catedralOffsetM": [
+    -8210,
+    0,
+    303.5
+  ],
+  "yawDeg": 107.1,
+  "streetFrontAzimuthDeg": 107.1,
+  "dimensionsM": {
+    "widthX": 10.8,
+    "heightY": 7.6,
+    "depthZ": 9.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0053_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.992
+    }
+  ],
+  "stats": {
+    "bytes": 575916,
+    "kb": 562.42,
+    "vertices": 14024,
+    "triangles": 8052,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.4029,
+      0,
+      -5.376
+    ],
+    "bboxMax": [
+      6.23,
+      9.79,
+      7.7817
+    ]
+  }
+}

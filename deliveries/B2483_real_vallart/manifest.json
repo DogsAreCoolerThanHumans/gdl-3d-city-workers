@@ -1,0 +1,64 @@
+{
+  "id": "B2483",
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #2483",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2483_real_vallart.glb",
+  "builderScript": "build_B2483.mjs",
+  "lat": 20.670286,
+  "lon": -103.421623,
+  "catedralOffsetM": [
+    -7706.2,
+    0,
+    712.3
+  ],
+  "yawDeg": 90.5,
+  "streetFrontAzimuthDeg": 90.5,
+  "dimensionsM": {
+    "widthX": 22.9,
+    "heightY": 7.6,
+    "depthZ": 9.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2483_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle San Juan de Letrán",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.784
+    }
+  ],
+  "stats": {
+    "bytes": 788128,
+    "kb": 769.66,
+    "vertices": 19259,
+    "triangles": 12278,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -12.55,
+      0,
+      -5.244
+    ],
+    "bboxMax": [
+      12.55,
+      9.4312,
+      7.7705
+    ]
+  }
+}

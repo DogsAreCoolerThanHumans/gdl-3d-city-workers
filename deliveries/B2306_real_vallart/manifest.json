@@ -1,0 +1,64 @@
+{
+  "id": "B2306",
+  "title": "Bloque Real Vallarta Av. Miguel Angel #2306",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2306_real_vallart.glb",
+  "builderScript": "build_B2306.mjs",
+  "lat": 20.67098,
+  "lon": -103.421319,
+  "catedralOffsetM": [
+    -7674.6,
+    0,
+    635.5
+  ],
+  "yawDeg": 33.7,
+  "streetFrontAzimuthDeg": 33.7,
+  "dimensionsM": {
+    "widthX": 30,
+    "heightY": 7.6,
+    "depthZ": 19.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2306_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Miguel Angel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1108972,
+    "kb": 1082.98,
+    "vertices": 27319,
+    "triangles": 16670,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -15.67,
+      0,
+      -10.23
+    ],
+    "bboxMax": [
+      15.67,
+      10.579,
+      13.4178
+    ]
+  }
+}

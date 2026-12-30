@@ -1,0 +1,64 @@
+{
+  "id": "B1483",
+  "title": "Bloque Real Vallarta Calle Velázquez #1483",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1483_real_vallart.glb",
+  "builderScript": "build_B1483.mjs",
+  "lat": 20.676582,
+  "lon": -103.4265,
+  "catedralOffsetM": [
+    -8213.2,
+    0,
+    15.3
+  ],
+  "yawDeg": 11.2,
+  "streetFrontAzimuthDeg": 11.2,
+  "dimensionsM": {
+    "widthX": 5.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1483_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.48,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 644412,
+    "kb": 629.31,
+    "vertices": 15776,
+    "triangles": 9082,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -3.56,
+      0,
+      -2.71
+    ],
+    "bboxMax": [
+      3.56,
+      9.9,
+      4.47
+    ]
+  }
+}

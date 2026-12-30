@@ -1,0 +1,64 @@
+{
+  "id": "B1727",
+  "title": "Bloque Real Vallarta Calle a las Montañas #1727",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1727_real_vallart.glb",
+  "builderScript": "build_B1727.mjs",
+  "lat": 20.673978,
+  "lon": -103.421445,
+  "catedralOffsetM": [
+    -7687.7,
+    0,
+    303.6
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 6.9,
+    "heightY": 7.6,
+    "depthZ": 5.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1727_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.8,
+      "widthM": 2.898,
+      "heightM": 3.35,
+      "hollowDepthM": 2.912
+    }
+  ],
+  "stats": {
+    "bytes": 893000,
+    "kb": 872.07,
+    "vertices": 21744,
+    "triangles": 15124,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.2276,
+      0,
+      -3.24
+    ],
+    "bboxMax": [
+      4.072,
+      9.76,
+      4.8884
+    ]
+  }
+}

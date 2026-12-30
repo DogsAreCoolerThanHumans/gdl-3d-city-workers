@@ -1,0 +1,64 @@
+{
+  "id": "B1148",
+  "title": "Bloque Real Vallarta Calle Goya #1148",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1148_real_vallart.glb",
+  "builderScript": "build_B1148.mjs",
+  "lat": 20.671977,
+  "lon": -103.42399,
+  "catedralOffsetM": [
+    -7952.3,
+    0,
+    525.1
+  ],
+  "yawDeg": 27.2,
+  "streetFrontAzimuthDeg": 27.2,
+  "dimensionsM": {
+    "widthX": 18.2,
+    "heightY": 7.6,
+    "depthZ": 14.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1148_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 806744,
+    "kb": 787.84,
+    "vertices": 19778,
+    "triangles": 11828,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -10.34,
+      0,
+      -8.29
+    ],
+    "bboxMax": [
+      10.34,
+      9.29,
+      11.4869
+    ]
+  }
+}

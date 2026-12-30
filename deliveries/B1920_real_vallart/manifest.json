@@ -1,0 +1,64 @@
+{
+  "id": "B1920",
+  "title": "Bloque Real Vallarta Calle del Greco #1920",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1920_real_vallart.glb",
+  "builderScript": "build_B1920.mjs",
+  "lat": 20.67715,
+  "lon": -103.427541,
+  "catedralOffsetM": [
+    -8321.5,
+    0,
+    -47.6
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 5.9,
+    "heightY": 7.6,
+    "depthZ": 4.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1920_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle del Greco",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.3,
+      "widthM": 2.478,
+      "heightM": 3.35,
+      "hollowDepthM": 2.392
+    }
+  ],
+  "stats": {
+    "bytes": 856596,
+    "kb": 836.52,
+    "vertices": 20859,
+    "triangles": 14508,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.492,
+      0,
+      -2.74
+    ],
+    "bboxMax": [
+      3.492,
+      10.3891,
+      3.9347
+    ]
+  }
+}

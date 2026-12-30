@@ -1,0 +1,64 @@
+{
+  "id": "B1945",
+  "title": "Bloque Real Vallarta Calle Velázquez #1945",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1945_real_vallart.glb",
+  "builderScript": "build_B1945.mjs",
+  "lat": 20.677645,
+  "lon": -103.426299,
+  "catedralOffsetM": [
+    -8192.3,
+    0,
+    -102.4
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 8.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1945_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 692120,
+    "kb": 675.9,
+    "vertices": 16848,
+    "triangles": 10892,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.988,
+      0,
+      -2.64
+    ],
+    "bboxMax": [
+      4.988,
+      8.89,
+      3.61
+    ]
+  }
+}

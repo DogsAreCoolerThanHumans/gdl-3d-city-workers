@@ -1,0 +1,64 @@
+{
+  "id": "B1302",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1302",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1302_real_vallart.glb",
+  "builderScript": "build_B1302.mjs",
+  "lat": 20.676288,
+  "lon": -103.425213,
+  "catedralOffsetM": [
+    -8079.4,
+    0,
+    47.8
+  ],
+  "yawDeg": 33.4,
+  "streetFrontAzimuthDeg": 33.4,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1302_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 3.57,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 618868,
+    "kb": 604.36,
+    "vertices": 15009,
+    "triangles": 9144,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.233,
+      0,
+      -2.71
+    ],
+    "bboxMax": [
+      5.4245,
+      9.9,
+      5.4605
+    ]
+  }
+}

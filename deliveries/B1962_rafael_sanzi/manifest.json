@@ -1,0 +1,64 @@
+{
+  "id": "B1962",
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #1962",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1962_rafael_sanzi.glb",
+  "builderScript": "build_B1962.mjs",
+  "lat": 20.673384,
+  "lon": -103.429781,
+  "catedralOffsetM": [
+    -8554.3,
+    0,
+    369.3
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 19.4,
+    "heightY": 7.6,
+    "depthZ": 14.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1962_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 809672,
+    "kb": 790.7,
+    "vertices": 19851,
+    "triangles": 12464,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.8,
+      0,
+      -7.85
+    ],
+    "bboxMax": [
+      10.8,
+      9.4312,
+      10.2017
+    ]
+  }
+}

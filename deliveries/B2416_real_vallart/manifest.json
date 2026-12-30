@@ -1,0 +1,64 @@
+{
+  "id": "B2416",
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #2416",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2416_real_vallart.glb",
+  "builderScript": "build_B2416.mjs",
+  "lat": 20.669047,
+  "lon": -103.426732,
+  "catedralOffsetM": [
+    -8237.4,
+    0,
+    849.5
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 18.9,
+    "heightY": 11.2,
+    "depthZ": 16.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2416_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Ludwig Van Beethoven",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1141632,
+    "kb": 1114.88,
+    "vertices": 28190,
+    "triangles": 17460,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.55,
+      0,
+      -8.9
+    ],
+    "bboxMax": [
+      10.55,
+      13.0312,
+      11.027
+    ]
+  }
+}

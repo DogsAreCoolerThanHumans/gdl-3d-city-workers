@@ -1,0 +1,64 @@
+{
+  "id": "B1791",
+  "title": "Bloque Real Vallarta Avenida Patria #1791",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1791_real_vallart.glb",
+  "builderScript": "build_B1791.mjs",
+  "lat": 20.675657,
+  "lon": -103.421897,
+  "catedralOffsetM": [
+    -7734.7,
+    0,
+    117.7
+  ],
+  "yawDeg": 6.3,
+  "streetFrontAzimuthDeg": 6.3,
+  "dimensionsM": {
+    "widthX": 8.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1791_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 625424,
+    "kb": 610.77,
+    "vertices": 15177,
+    "triangles": 9228,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.4338,
+      0,
+      -2.71
+    ],
+    "bboxMax": [
+      5.3559,
+      9.9,
+      5.2875
+    ]
+  }
+}

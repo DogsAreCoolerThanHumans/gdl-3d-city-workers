@@ -1,0 +1,64 @@
+{
+  "id": "B2044",
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #2044",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2044_real_vallart.glb",
+  "builderScript": "build_B2044.mjs",
+  "lat": 20.673947,
+  "lon": -103.420818,
+  "catedralOffsetM": [
+    -7622.5,
+    0,
+    307
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 43.6,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2044_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Antonio Vivaldi",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.75,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.9
+    }
+  ],
+  "stats": {
+    "bytes": 870716,
+    "kb": 850.31,
+    "vertices": 21421,
+    "triangles": 13198,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -23.8901,
+      0,
+      -4.33
+    ],
+    "bboxMax": [
+      24.038,
+      9.64,
+      6.5189
+    ]
+  }
+}

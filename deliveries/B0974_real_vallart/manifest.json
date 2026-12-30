@@ -1,0 +1,64 @@
+{
+  "id": "B0974",
+  "title": "Bloque Real Vallarta Calle Durero #974",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0974_real_vallart.glb",
+  "builderScript": "build_B0974.mjs",
+  "lat": 20.674381,
+  "lon": -103.426364,
+  "catedralOffsetM": [
+    -8199.1,
+    0,
+    259
+  ],
+  "yawDeg": 107.2,
+  "streetFrontAzimuthDeg": 107.2,
+  "dimensionsM": {
+    "widthX": 4.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0974_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 732144,
+    "kb": 714.98,
+    "vertices": 18042,
+    "triangles": 10538,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.176,
+      0,
+      -2.68
+    ],
+    "bboxMax": [
+      3.2338,
+      9.64,
+      3.9992
+    ]
+  }
+}

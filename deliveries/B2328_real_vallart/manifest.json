@@ -1,0 +1,64 @@
+{
+  "id": "B2328",
+  "title": "Bloque Real Vallarta Calle Velázquez #2328",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2328_real_vallart.glb",
+  "builderScript": "build_B2328.mjs",
+  "lat": 20.669634,
+  "lon": -103.427875,
+  "catedralOffsetM": [
+    -8356.2,
+    0,
+    784.5
+  ],
+  "yawDeg": 175,
+  "streetFrontAzimuthDeg": 175,
+  "dimensionsM": {
+    "widthX": 17.9,
+    "heightY": 7.6,
+    "depthZ": 9.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2328_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.78
+    }
+  ],
+  "stats": {
+    "bytes": 724712,
+    "kb": 707.73,
+    "vertices": 17796,
+    "triangles": 10772,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.43,
+      0,
+      -5.282
+    ],
+    "bboxMax": [
+      10.43,
+      9.75,
+      7.92
+    ]
+  }
+}

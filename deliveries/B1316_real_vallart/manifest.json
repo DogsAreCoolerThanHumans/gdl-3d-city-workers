@@ -1,0 +1,64 @@
+{
+  "id": "B1316",
+  "title": "Bloque Real Vallarta Calle Velázquez #1316",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1316_real_vallart.glb",
+  "builderScript": "build_B1316.mjs",
+  "lat": 20.671952,
+  "lon": -103.427647,
+  "catedralOffsetM": [
+    -8332.5,
+    0,
+    527.9
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 4.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1316_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 1101308,
+    "kb": 1075.5,
+    "vertices": 27402,
+    "triangles": 15176,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -2.981,
+      0,
+      -2.655
+    ],
+    "bboxMax": [
+      2.981,
+      9.145,
+      4.035
+    ]
+  }
+}

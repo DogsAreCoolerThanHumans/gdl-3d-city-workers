@@ -1,0 +1,64 @@
+{
+  "id": "B0375",
+  "title": "Bloque Real Vallarta Calle del Greco #375",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0375_real_vallarta_calle_del_greco_375.glb",
+  "builderScript": "build_B0375.mjs",
+  "lat": 20.676436,
+  "lon": -103.425576,
+  "catedralOffsetM": [
+    -8117.2,
+    0,
+    31.4
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 17.2,
+    "heightY": 7.6,
+    "depthZ": 16.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0375_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle del Greco",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.15,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 618628,
+    "kb": 604.13,
+    "vertices": 15094,
+    "triangles": 8748,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.91,
+      0,
+      -9.1
+    ],
+    "bboxMax": [
+      9.91,
+      9.79,
+      11.5988
+    ]
+  }
+}

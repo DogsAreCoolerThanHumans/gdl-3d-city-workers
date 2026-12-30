@@ -1,0 +1,64 @@
+{
+  "id": "B1357",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #1357",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1357_real_vallart.glb",
+  "builderScript": "build_B1357.mjs",
+  "lat": 20.671211,
+  "lon": -103.426969,
+  "catedralOffsetM": [
+    -8262,
+    0,
+    609.9
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 12.9,
+    "heightY": 7.6,
+    "depthZ": 12.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1357_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.15,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 767428,
+    "kb": 749.44,
+    "vertices": 18793,
+    "triangles": 11910,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.612,
+      0,
+      -7.018
+    ],
+    "bboxMax": [
+      7.612,
+      9.75,
+      9.6483
+    ]
+  }
+}

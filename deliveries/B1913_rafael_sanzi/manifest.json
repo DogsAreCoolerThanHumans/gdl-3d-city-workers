@@ -1,0 +1,64 @@
+{
+  "id": "B1913",
+  "title": "Bloque Rafael Sanzio Calle Wolfgang Amadeus Mozart #1913",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1913_rafael_sanzi.glb",
+  "builderScript": "build_B1913.mjs",
+  "lat": 20.672734,
+  "lon": -103.429584,
+  "catedralOffsetM": [
+    -8533.9,
+    0,
+    441.3
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 21.3,
+    "heightY": 7.6,
+    "depthZ": 7.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1913_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Wolfgang Amadeus Mozart",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.55,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.692
+    }
+  ],
+  "stats": {
+    "bytes": 980396,
+    "kb": 957.42,
+    "vertices": 24239,
+    "triangles": 14580,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -11.7,
+      0,
+      -3.96
+    ],
+    "bboxMax": [
+      11.7,
+      9.174,
+      5.6981
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B1360",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1360",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1360_real_vallart.glb",
+  "builderScript": "build_B1360.mjs",
+  "lat": 20.67083,
+  "lon": -103.425967,
+  "catedralOffsetM": [
+    -8157.8,
+    0,
+    652.1
+  ],
+  "yawDeg": 9.9,
+  "streetFrontAzimuthDeg": 9.9,
+  "dimensionsM": {
+    "widthX": 9.7,
+    "heightY": 7.6,
+    "depthZ": 4.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1360_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.3,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.392
+    }
+  ],
+  "stats": {
+    "bytes": 581268,
+    "kb": 567.64,
+    "vertices": 14148,
+    "triangles": 8754,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.3835,
+      0,
+      -2.71
+    ],
+    "bboxMax": [
+      5.9275,
+      9.044,
+      4.3471
+    ]
+  }
+}

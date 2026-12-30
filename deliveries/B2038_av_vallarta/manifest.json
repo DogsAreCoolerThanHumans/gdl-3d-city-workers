@@ -1,0 +1,64 @@
+{
+  "id": "B2038",
+  "title": "Bloque Av. Vallarta Calle Rubens #2038",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2038_av_vallarta.glb",
+  "builderScript": "build_B2038.mjs",
+  "lat": 20.677868,
+  "lon": -103.425571,
+  "catedralOffsetM": [
+    -8116.7,
+    0,
+    -127.1
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 8.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2038_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rubens",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 957232,
+    "kb": 934.8,
+    "vertices": 23298,
+    "triangles": 16370,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.058,
+      0,
+      -2.69
+    ],
+    "bboxMax": [
+      5.058,
+      9.76,
+      4.0133
+    ]
+  }
+}

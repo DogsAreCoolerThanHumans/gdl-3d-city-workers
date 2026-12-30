@@ -1,0 +1,64 @@
+{
+  "id": "B1214",
+  "title": "Bloque Real Vallarta Calle Goya #1214",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1214_real_vallart.glb",
+  "builderScript": "build_B1214.mjs",
+  "lat": 20.674836,
+  "lon": -103.423175,
+  "catedralOffsetM": [
+    -7867.6,
+    0,
+    208.6
+  ],
+  "yawDeg": 7.7,
+  "streetFrontAzimuthDeg": 7.7,
+  "dimensionsM": {
+    "widthX": 17.2,
+    "heightY": 7.6,
+    "depthZ": 8.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1214_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.35,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.524
+    }
+  ],
+  "stats": {
+    "bytes": 691648,
+    "kb": 675.44,
+    "vertices": 16842,
+    "triangles": 10260,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.84,
+      0,
+      -5.049
+    ],
+    "bboxMax": [
+      9.84,
+      9.29,
+      7.7056
+    ]
+  }
+}

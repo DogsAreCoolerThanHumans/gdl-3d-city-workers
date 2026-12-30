@@ -1,0 +1,64 @@
+{
+  "id": "B2454",
+  "title": "Bloque Av. Vallarta Calle Velázquez #2454",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2454_av_vallarta.glb",
+  "builderScript": "build_B2454.mjs",
+  "lat": 20.678345,
+  "lon": -103.426162,
+  "catedralOffsetM": [
+    -8178.1,
+    0,
+    -179.9
+  ],
+  "yawDeg": 9.2,
+  "streetFrontAzimuthDeg": 9.2,
+  "dimensionsM": {
+    "widthX": 6.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2454_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.646,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 870284,
+    "kb": 849.89,
+    "vertices": 21137,
+    "triangles": 14844,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.724,
+      0,
+      -2.69
+    ],
+    "bboxMax": [
+      3.724,
+      9.76,
+      3.8209
+    ]
+  }
+}

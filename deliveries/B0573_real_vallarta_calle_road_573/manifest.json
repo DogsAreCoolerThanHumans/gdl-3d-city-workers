@@ -1,0 +1,64 @@
+{
+  "id": "B0573",
+  "title": "Bloque Real Vallarta Calle Road #573",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0573_real_vallarta_calle_road_573.glb",
+  "builderScript": "build_B0573.mjs",
+  "lat": 20.676903,
+  "lon": -103.424118,
+  "catedralOffsetM": [
+    -7965.6,
+    0,
+    -20.3
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 17,
+    "heightY": 7.6,
+    "depthZ": 12.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0573_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Road",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.05,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 626108,
+    "kb": 611.43,
+    "vertices": 15288,
+    "triangles": 8834,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.795,
+      0,
+      -6.776
+    ],
+    "bboxMax": [
+      9.795,
+      10.263,
+      9.2537
+    ]
+  }
+}

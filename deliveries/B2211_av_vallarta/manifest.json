@@ -1,0 +1,64 @@
+{
+  "id": "B2211",
+  "title": "Bloque Av. Vallarta Calle Van Gogh #2211",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2211_av_vallarta.glb",
+  "builderScript": "build_B2211.mjs",
+  "lat": 20.677898,
+  "lon": -103.426788,
+  "catedralOffsetM": [
+    -8243.2,
+    0,
+    -130.4
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 15,
+    "heightY": 7.6,
+    "depthZ": 9.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2211_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Van Gogh",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.84
+    }
+  ],
+  "stats": {
+    "bytes": 733488,
+    "kb": 716.3,
+    "vertices": 17960,
+    "triangles": 11110,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.83,
+      0,
+      -5.338
+    ],
+    "bboxMax": [
+      8.83,
+      9.75,
+      8.1089
+    ]
+  }
+}

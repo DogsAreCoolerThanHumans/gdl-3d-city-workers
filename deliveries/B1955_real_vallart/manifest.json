@@ -1,0 +1,64 @@
+{
+  "id": "B1955",
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #1955",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1955_real_vallart.glb",
+  "builderScript": "build_B1955.mjs",
+  "lat": 20.674389,
+  "lon": -103.421003,
+  "catedralOffsetM": [
+    -7641.7,
+    0,
+    258.1
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 16.3,
+    "heightY": 7.6,
+    "depthZ": 9.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1955_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Antonio Vivaldi",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.95,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.148
+    }
+  ],
+  "stats": {
+    "bytes": 951976,
+    "kb": 929.66,
+    "vertices": 23515,
+    "triangles": 14044,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.0465,
+      0,
+      -5.3955
+    ],
+    "bboxMax": [
+      9.0465,
+      9.294,
+      7.7196
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0593",
+  "title": "Casino Bingo (Avenida Patria)",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0593_real_vallarta_avenida_patria_593.glb",
+  "builderScript": "build_B0593.mjs",
+  "lat": 20.675172,
+  "lon": -103.421965,
+  "catedralOffsetM": [
+    -7741.8,
+    0,
+    171.4
+  ],
+  "yawDeg": 8.2,
+  "streetFrontAzimuthDeg": 8.2,
+  "dimensionsM": {
+    "widthX": 80.7,
+    "heightY": 7.6,
+    "depthZ": 30.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0593_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 15.15,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 781692,
+    "kb": 763.37,
+    "vertices": 19182,
+    "triangles": 11640,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -41.72,
+      0,
+      -16.1
+    ],
+    "bboxMax": [
+      41.72,
+      9.79,
+      18.6111
+    ]
+  }
+}

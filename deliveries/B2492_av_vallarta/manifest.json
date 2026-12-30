@@ -1,0 +1,64 @@
+{
+  "id": "B2492",
+  "title": "Bloque Av. Vallarta Calle Domenico Scarlatti #2492",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2492_av_vallarta.glb",
+  "builderScript": "build_B2492.mjs",
+  "lat": 20.676661,
+  "lon": -103.421351,
+  "catedralOffsetM": [
+    -7677.9,
+    0,
+    6.5
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 29.9,
+    "heightY": 7.6,
+    "depthZ": 22
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2492_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Domenico Scarlatti",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1437068,
+    "kb": 1403.39,
+    "vertices": 35448,
+    "triangles": 23560,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -15.87,
+      0,
+      -11.44
+    ],
+    "bboxMax": [
+      15.87,
+      10.3819,
+      14.0616
+    ]
+  }
+}

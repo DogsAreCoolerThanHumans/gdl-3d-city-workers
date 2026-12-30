@@ -1,0 +1,64 @@
+{
+  "id": "B2414",
+  "title": "Bloque Rafael Sanzio Avenida Rafael Sanzio #2414",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2414_rafael_sanzi.glb",
+  "builderScript": "build_B2414.mjs",
+  "lat": 20.674656,
+  "lon": -103.430285,
+  "catedralOffsetM": [
+    -8606.7,
+    0,
+    228.5
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 4.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2414_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Rafael Sanzio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 988460,
+    "kb": 965.29,
+    "vertices": 24592,
+    "triangles": 13374,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -2.804,
+      0,
+      -2.655
+    ],
+    "bboxMax": [
+      2.804,
+      9.145,
+      4.035
+    ]
+  }
+}

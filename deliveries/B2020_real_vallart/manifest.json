@@ -1,0 +1,64 @@
+{
+  "id": "B2020",
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2020",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2020_real_vallart.glb",
+  "builderScript": "build_B2020.mjs",
+  "lat": 20.669865,
+  "lon": -103.427448,
+  "catedralOffsetM": [
+    -8311.8,
+    0,
+    759
+  ],
+  "yawDeg": 98,
+  "streetFrontAzimuthDeg": 98,
+  "dimensionsM": {
+    "widthX": 15.2,
+    "heightY": 7.6,
+    "depthZ": 13.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2020_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Frederick Chopin",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1223880,
+    "kb": 1195.2,
+    "vertices": 30174,
+    "triangles": 19684,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.52,
+      0,
+      -7.34
+    ],
+    "bboxMax": [
+      8.52,
+      10.24,
+      9.9409
+    ]
+  }
+}

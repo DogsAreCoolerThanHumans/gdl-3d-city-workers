@@ -1,0 +1,64 @@
+{
+  "id": "B2488",
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #2488",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2488_av_vallarta.glb",
+  "builderScript": "build_B2488.mjs",
+  "lat": 20.678026,
+  "lon": -103.423249,
+  "catedralOffsetM": [
+    -7875.2,
+    0,
+    -144.6
+  ],
+  "yawDeg": 101.9,
+  "streetFrontAzimuthDeg": 101.9,
+  "dimensionsM": {
+    "widthX": 12.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2488_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Ignacio L. Vallarta",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 709040,
+    "kb": 692.42,
+    "vertices": 17273,
+    "triangles": 10884,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.25,
+      0,
+      -2.64
+    ],
+    "bboxMax": [
+      7.25,
+      8.89,
+      4.011
+    ]
+  }
+}

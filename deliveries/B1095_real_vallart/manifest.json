@@ -1,0 +1,64 @@
+{
+  "id": "B1095",
+  "title": "Bloque Real Vallarta Calle Goya #1095",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1095_real_vallart.glb",
+  "builderScript": "build_B1095.mjs",
+  "lat": 20.674291,
+  "lon": -103.423584,
+  "catedralOffsetM": [
+    -7910.1,
+    0,
+    268.9
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 7.6,
+    "depthZ": 6.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1095_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.3,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.432
+    }
+  ],
+  "stats": {
+    "bytes": 718320,
+    "kb": 701.48,
+    "vertices": 17575,
+    "triangles": 10896,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.554,
+      0,
+      -3.762
+    ],
+    "bboxMax": [
+      6.554,
+      9.4312,
+      5.0458
+    ]
+  }
+}

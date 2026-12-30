@@ -1,0 +1,64 @@
+{
+  "id": "B2137",
+  "title": "Bloque Real Vallarta Av. Miguel Angel #2137",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2137_real_vallart.glb",
+  "builderScript": "build_B2137.mjs",
+  "lat": 20.672183,
+  "lon": -103.420923,
+  "catedralOffsetM": [
+    -7633.4,
+    0,
+    502.3
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 31.2,
+    "heightY": 7.6,
+    "depthZ": 10
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B2137_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Miguel Angel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1283192,
+    "kb": 1253.12,
+    "vertices": 31580,
+    "triangles": 21264,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -16.52,
+      0,
+      -5.44
+    ],
+    "bboxMax": [
+      16.52,
+      10.3819,
+      8.3123
+    ]
+  }
+}

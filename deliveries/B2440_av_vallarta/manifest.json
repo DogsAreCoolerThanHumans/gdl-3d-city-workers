@@ -1,0 +1,64 @@
+{
+  "id": "B2440",
+  "title": "Bloque Av. Vallarta Calle Van Gogh #2440",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2440_av_vallarta.glb",
+  "builderScript": "build_B2440.mjs",
+  "lat": 20.678051,
+  "lon": -103.427231,
+  "catedralOffsetM": [
+    -8289.2,
+    0,
+    -147.4
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 7.6,
+    "depthZ": 5.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2440_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Van Gogh",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.8,
+      "widthM": 3.57,
+      "heightM": 3.35,
+      "hollowDepthM": 2.91
+    }
+  ],
+  "stats": {
+    "bytes": 810064,
+    "kb": 791.08,
+    "vertices": 19979,
+    "triangles": 11900,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.06,
+      0,
+      -3.266
+    ],
+    "bboxMax": [
+      5.06,
+      9.64,
+      4.8808
+    ]
+  }
+}

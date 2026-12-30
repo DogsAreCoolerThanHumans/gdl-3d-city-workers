@@ -1,0 +1,64 @@
+{
+  "id": "B1924",
+  "title": "Bloque Real Vallarta Calle M. Torelli #1924",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1924_real_vallart.glb",
+  "builderScript": "build_B1924.mjs",
+  "lat": 20.674563,
+  "lon": -103.421096,
+  "catedralOffsetM": [
+    -7651.4,
+    0,
+    238.8
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 18,
+    "heightY": 7.6,
+    "depthZ": 15.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1924_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle M. Torelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 811548,
+    "kb": 792.53,
+    "vertices": 19863,
+    "triangles": 12428,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.1,
+      0,
+      -8.45
+    ],
+    "bboxMax": [
+      10.1,
+      9.4312,
+      10.7331
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0806",
+  "title": "Bloque Zona Plaza Galerias Calle Service #806",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0806_zona_plaza_galerias_calle_service_806.glb",
+  "builderScript": "build_B0806.mjs",
+  "lat": 20.676951,
+  "lon": -103.428218,
+  "catedralOffsetM": [
+    -8391.8,
+    0,
+    -25.6
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 21.3,
+    "heightY": 7.6,
+    "depthZ": 14.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0806_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Service",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 644608,
+    "kb": 629.5,
+    "vertices": 15696,
+    "triangles": 9458,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -12.02,
+      0,
+      -8.344
+    ],
+    "bboxMax": [
+      12.02,
+      10.263,
+      10.8935
+    ]
+  }
+}

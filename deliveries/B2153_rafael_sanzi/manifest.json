@@ -1,0 +1,64 @@
+{
+  "id": "B2153",
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #2153",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2153_rafael_sanzi.glb",
+  "builderScript": "build_B2153.mjs",
+  "lat": 20.67539,
+  "lon": -103.42966,
+  "catedralOffsetM": [
+    -8541.8,
+    0,
+    147.3
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 11.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B2153_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Rafael Sanzio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 697804,
+    "kb": 681.45,
+    "vertices": 17001,
+    "triangles": 10206,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -6.4989,
+      0,
+      -2.83
+    ],
+    "bboxMax": [
+      6.5747,
+      10.5757,
+      5.719
+    ]
+  }
+}

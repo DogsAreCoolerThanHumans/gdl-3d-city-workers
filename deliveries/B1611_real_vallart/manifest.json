@@ -1,0 +1,64 @@
+{
+  "id": "B1611",
+  "title": "Bloque Real Vallarta Calle Goya #1611",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1611_real_vallart.glb",
+  "builderScript": "build_B1611.mjs",
+  "lat": 20.670271,
+  "lon": -103.424574,
+  "catedralOffsetM": [
+    -8013,
+    0,
+    714
+  ],
+  "yawDeg": 23.6,
+  "streetFrontAzimuthDeg": 23.6,
+  "dimensionsM": {
+    "widthX": 14.6,
+    "heightY": 7.6,
+    "depthZ": 13.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1611_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 819220,
+    "kb": 800.02,
+    "vertices": 20024,
+    "triangles": 12164,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -7.9854,
+      0,
+      -7.23
+    ],
+    "bboxMax": [
+      8.4589,
+      10.579,
+      10.5844
+    ]
+  }
+}

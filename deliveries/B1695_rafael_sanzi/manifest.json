@@ -1,0 +1,64 @@
+{
+  "id": "B1695",
+  "title": "Bloque Rafael Sanzio Calle Millet #1695",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1695_rafael_sanzi.glb",
+  "builderScript": "build_B1695.mjs",
+  "lat": 20.676019,
+  "lon": -103.428221,
+  "catedralOffsetM": [
+    -8392.2,
+    0,
+    77.6
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 5.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1695_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 797904,
+    "kb": 779.2,
+    "vertices": 19399,
+    "triangles": 13494,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.318,
+      0,
+      -2.69
+    ],
+    "bboxMax": [
+      3.3345,
+      10.384,
+      3.9285
+    ]
+  }
+}

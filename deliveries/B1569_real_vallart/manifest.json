@@ -1,0 +1,64 @@
+{
+  "id": "B1569",
+  "title": "Bloque Real Vallarta Calle Richard Wagner #1569",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1569_real_vallart.glb",
+  "builderScript": "build_B1569.mjs",
+  "lat": 20.670677,
+  "lon": -103.427054,
+  "catedralOffsetM": [
+    -8270.8,
+    0,
+    669.1
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 5.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1569_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Richard Wagner",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 1109728,
+    "kb": 1083.72,
+    "vertices": 27618,
+    "triangles": 15284,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -3.099,
+      0,
+      -2.655
+    ],
+    "bboxMax": [
+      3.099,
+      9.145,
+      4.035
+    ]
+  }
+}

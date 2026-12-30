@@ -1,0 +1,64 @@
+{
+  "id": "B1667",
+  "title": "Bloque Rafael Sanzio Calle Tizano #1667",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1667_rafael_sanzi.glb",
+  "builderScript": "build_B1667.mjs",
+  "lat": 20.675374,
+  "lon": -103.428621,
+  "catedralOffsetM": [
+    -8433.7,
+    0,
+    149
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 19.4,
+    "heightY": 7.6,
+    "depthZ": 7.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1667_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Tizano",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.848
+    }
+  ],
+  "stats": {
+    "bytes": 728160,
+    "kb": 711.09,
+    "vertices": 17739,
+    "triangles": 11408,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.8,
+      0,
+      -4.218
+    ],
+    "bboxMax": [
+      10.8,
+      9.4312,
+      6.0909
+    ]
+  }
+}

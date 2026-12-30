@@ -1,0 +1,64 @@
+{
+  "id": "B2431",
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #2431",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2431_real_vallart.glb",
+  "builderScript": "build_B2431.mjs",
+  "lat": 20.67351,
+  "lon": -103.42028,
+  "catedralOffsetM": [
+    -7566.6,
+    0,
+    355.4
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 23,
+    "heightY": 7.6,
+    "depthZ": 15.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2431_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Arcángelo Corelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1011572,
+    "kb": 987.86,
+    "vertices": 24865,
+    "triangles": 15308,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -12.17,
+      0,
+      -8.16
+    ],
+    "bboxMax": [
+      12.17,
+      10.205,
+      11.2402
+    ]
+  }
+}

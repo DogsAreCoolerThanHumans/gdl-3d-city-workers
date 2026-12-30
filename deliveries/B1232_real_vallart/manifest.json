@@ -1,0 +1,64 @@
+{
+  "id": "B1232",
+  "title": "Bloque Real Vallarta Calle Rembrandt #1232",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1232_real_vallart.glb",
+  "builderScript": "build_B1232.mjs",
+  "lat": 20.675449,
+  "lon": -103.427042,
+  "catedralOffsetM": [
+    -8269.6,
+    0,
+    140.7
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 8.4,
+    "heightY": 7.6,
+    "depthZ": 7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1232_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rembrandt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.5,
+      "widthM": 3.528,
+      "heightM": 3.35,
+      "hollowDepthM": 3.64
+    }
+  ],
+  "stats": {
+    "bytes": 1111100,
+    "kb": 1085.06,
+    "vertices": 27106,
+    "triangles": 19022,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.0066,
+      0,
+      -3.94
+    ],
+    "bboxMax": [
+      5.1377,
+      9.767,
+      6.6058
+    ]
+  }
+}

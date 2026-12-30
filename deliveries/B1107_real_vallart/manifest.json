@@ -1,0 +1,64 @@
+{
+  "id": "B1107",
+  "title": "Bloque Real Vallarta Calle Goya #1107",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1107_real_vallart.glb",
+  "builderScript": "build_B1107.mjs",
+  "lat": 20.674287,
+  "lon": -103.423529,
+  "catedralOffsetM": [
+    -7904.4,
+    0,
+    269.4
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1107_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.52,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 688604,
+    "kb": 672.46,
+    "vertices": 16739,
+    "triangles": 10826,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.48,
+      0,
+      -2.64
+    ],
+    "bboxMax": [
+      3.48,
+      8.89,
+      3.61
+    ]
+  }
+}

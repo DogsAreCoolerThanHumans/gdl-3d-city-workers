@@ -1,0 +1,64 @@
+{
+  "id": "B1659",
+  "title": "Bloque Real Vallarta Calle a las Montañas #1659",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1659_real_vallart.glb",
+  "builderScript": "build_B1659.mjs",
+  "lat": 20.673853,
+  "lon": -103.421624,
+  "catedralOffsetM": [
+    -7706.3,
+    0,
+    317.4
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 6.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1659_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.81,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 769100,
+    "kb": 751.07,
+    "vertices": 18992,
+    "triangles": 11132,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.016,
+      0,
+      -2.68
+    ],
+    "bboxMax": [
+      4.016,
+      9.64,
+      4.1761
+    ]
+  }
+}

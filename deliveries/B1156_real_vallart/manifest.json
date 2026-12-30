@@ -1,0 +1,64 @@
+{
+  "id": "B1156",
+  "title": "Bloque Real Vallarta Avenida Patria #1156",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1156_real_vallart.glb",
+  "builderScript": "build_B1156.mjs",
+  "lat": 20.673454,
+  "lon": -103.423108,
+  "catedralOffsetM": [
+    -7860.6,
+    0,
+    361.6
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 21.5,
+    "heightY": 7.6,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1156_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.808
+    }
+  ],
+  "stats": {
+    "bytes": 796268,
+    "kb": 777.61,
+    "vertices": 19468,
+    "triangles": 11798,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -11.99,
+      0,
+      -3.168
+    ],
+    "bboxMax": [
+      11.99,
+      9.145,
+      5.7812
+    ]
+  }
+}

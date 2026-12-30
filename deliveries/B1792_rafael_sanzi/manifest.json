@@ -1,0 +1,64 @@
+{
+  "id": "B1792",
+  "title": "Bloque Rafael Sanzio Calle Johann Sebastián Bach #1792",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1792_rafael_sanzi.glb",
+  "builderScript": "build_B1792.mjs",
+  "lat": 20.673536,
+  "lon": -103.429443,
+  "catedralOffsetM": [
+    -8519.2,
+    0,
+    352.5
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 12.1,
+    "heightY": 7.6,
+    "depthZ": 9.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1792_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Johann Sebastián Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.78
+    }
+  ],
+  "stats": {
+    "bytes": 746824,
+    "kb": 729.32,
+    "vertices": 18264,
+    "triangles": 11508,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.148,
+      0,
+      -5.282
+    ],
+    "bboxMax": [
+      7.148,
+      9.64,
+      7.8018
+    ]
+  }
+}

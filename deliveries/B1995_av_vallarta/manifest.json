@@ -1,0 +1,64 @@
+{
+  "id": "B1995",
+  "title": "Bloque Av. Vallarta Calle Rubens #1995",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1995_av_vallarta.glb",
+  "builderScript": "build_B1995.mjs",
+  "lat": 20.677826,
+  "lon": -103.425198,
+  "catedralOffsetM": [
+    -8077.9,
+    0,
+    -122.5
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 28.4,
+    "heightY": 7.6,
+    "depthZ": 26.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1995_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rubens",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 13.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1166628,
+    "kb": 1139.29,
+    "vertices": 28863,
+    "triangles": 17716,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -15.25,
+      0,
+      -14.05
+    ],
+    "bboxMax": [
+      15.25,
+      9.294,
+      16.8454
+    ]
+  }
+}

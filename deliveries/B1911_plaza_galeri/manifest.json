@@ -1,0 +1,64 @@
+{
+  "id": "B1911",
+  "title": "Bloque Plaza Galerias Calle Millet #1911",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1911_plaza_galeri.glb",
+  "builderScript": "build_B1911.mjs",
+  "lat": 20.676758,
+  "lon": -103.428102,
+  "catedralOffsetM": [
+    -8379.8,
+    0,
+    -4.2
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 10.7,
+    "heightY": 7.6,
+    "depthZ": 8.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1911_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.42
+    }
+  ],
+  "stats": {
+    "bytes": 716864,
+    "kb": 700.06,
+    "vertices": 17520,
+    "triangles": 10842,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.206,
+      0,
+      -4.845
+    ],
+    "bboxMax": [
+      6.206,
+      9.4312,
+      6.7166
+    ]
+  }
+}

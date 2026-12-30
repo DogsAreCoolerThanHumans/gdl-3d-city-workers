@@ -1,0 +1,64 @@
+{
+  "id": "B1771",
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #1771",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1771_rafael_sanzi.glb",
+  "builderScript": "build_B1771.mjs",
+  "lat": 20.676016,
+  "lon": -103.428481,
+  "catedralOffsetM": [
+    -8419.2,
+    0,
+    77.9
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 4.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1771_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Rafael Sanzio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 670528,
+    "kb": 654.81,
+    "vertices": 16290,
+    "triangles": 10648,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -2.75,
+      0,
+      -2.64
+    ],
+    "bboxMax": [
+      2.75,
+      8.89,
+      3.61
+    ]
+  }
+}

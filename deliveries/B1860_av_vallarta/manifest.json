@@ -1,0 +1,64 @@
+{
+  "id": "B1860",
+  "title": "Bloque Av. Vallarta Calle Van Gogh #1860",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1860_av_vallarta.glb",
+  "builderScript": "build_B1860.mjs",
+  "lat": 20.677086,
+  "lon": -103.423283,
+  "catedralOffsetM": [
+    -7878.8,
+    0,
+    -40.5
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 12.6,
+    "heightY": 7.6,
+    "depthZ": 9.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1860_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Van Gogh",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.784
+    }
+  ],
+  "stats": {
+    "bytes": 741204,
+    "kb": 723.83,
+    "vertices": 18153,
+    "triangles": 10960,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.308,
+      0,
+      -5.244
+    ],
+    "bboxMax": [
+      7.308,
+      9.4312,
+      7.3121
+    ]
+  }
+}

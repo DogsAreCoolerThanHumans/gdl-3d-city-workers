@@ -1,0 +1,64 @@
+{
+  "id": "B2118",
+  "title": "Bloque Plaza Galerias Av. Vallarta #2118",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2118_plaza_galeri.glb",
+  "builderScript": "build_B2118.mjs",
+  "lat": 20.677098,
+  "lon": -103.428166,
+  "catedralOffsetM": [
+    -8386.4,
+    0,
+    -41.9
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 13.4,
+    "heightY": 7.6,
+    "depthZ": 8.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2118_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Vallarta",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.1,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.26
+    }
+  ],
+  "stats": {
+    "bytes": 738348,
+    "kb": 721.04,
+    "vertices": 18067,
+    "triangles": 10712,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -7.37,
+      0,
+      -4.56
+    ],
+    "bboxMax": [
+      7.37,
+      9.9,
+      7.6362
+    ]
+  }
+}

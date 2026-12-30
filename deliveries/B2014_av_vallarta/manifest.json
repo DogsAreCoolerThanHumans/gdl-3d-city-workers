@@ -1,0 +1,64 @@
+{
+  "id": "B2014",
+  "title": "Bloque Av. Vallarta Calle Goya #2014",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2014_av_vallarta.glb",
+  "builderScript": "build_B2014.mjs",
+  "lat": 20.677267,
+  "lon": -103.423082,
+  "catedralOffsetM": [
+    -7857.9,
+    0,
+    -60.6
+  ],
+  "yawDeg": 7.4,
+  "streetFrontAzimuthDeg": 7.4,
+  "dimensionsM": {
+    "widthX": 6.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2014_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.688,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 686748,
+    "kb": 670.65,
+    "vertices": 16709,
+    "triangles": 10832,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.712,
+      0,
+      -2.64
+    ],
+    "bboxMax": [
+      3.712,
+      8.89,
+      3.61
+    ]
+  }
+}

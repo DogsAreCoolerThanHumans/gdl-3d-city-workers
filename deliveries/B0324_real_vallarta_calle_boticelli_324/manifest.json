@@ -1,0 +1,64 @@
+{
+  "id": "B0324",
+  "title": "Bloque Real Vallarta Calle Boticelli #324",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0324_real_vallarta_calle_boticelli_324.glb",
+  "builderScript": "build_B0324.mjs",
+  "lat": 20.676149,
+  "lon": -103.426121,
+  "catedralOffsetM": [
+    -8173.8,
+    0,
+    63.2
+  ],
+  "yawDeg": 102,
+  "streetFrontAzimuthDeg": 102,
+  "dimensionsM": {
+    "widthX": 13.8,
+    "heightY": 7.6,
+    "depthZ": 20.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0324_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Boticelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 675016,
+    "kb": 659.2,
+    "vertices": 16566,
+    "triangles": 9310,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.955,
+      0,
+      -11.35
+    ],
+    "bboxMax": [
+      7.955,
+      10.263,
+      14.3405
+    ]
+  }
+}

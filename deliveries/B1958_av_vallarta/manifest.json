@@ -1,0 +1,64 @@
+{
+  "id": "B1958",
+  "title": "Bloque Av. Vallarta Calle Rubens #1958",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1958_av_vallarta.glb",
+  "builderScript": "build_B1958.mjs",
+  "lat": 20.677345,
+  "lon": -103.423391,
+  "catedralOffsetM": [
+    -7890,
+    0,
+    -69.2
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 4.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1958_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rubens",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.3,
+      "widthM": 2.52,
+      "heightM": 3.35,
+      "hollowDepthM": 2.39
+    }
+  ],
+  "stats": {
+    "bytes": 759776,
+    "kb": 741.97,
+    "vertices": 18740,
+    "triangles": 10958,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.7981,
+      0,
+      -2.73
+    ],
+    "bboxMax": [
+      3.61,
+      9.64,
+      4.2886
+    ]
+  }
+}

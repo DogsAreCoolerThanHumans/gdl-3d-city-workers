@@ -1,0 +1,64 @@
+{
+  "id": "B2376",
+  "title": "Bloque Av. Vallarta Avenida de la Patria Sur #2376",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2376_av_vallarta.glb",
+  "builderScript": "build_B2376.mjs",
+  "lat": 20.67683,
+  "lon": -103.421705,
+  "catedralOffsetM": [
+    -7714.7,
+    0,
+    -12.2
+  ],
+  "yawDeg": 12.1,
+  "streetFrontAzimuthDeg": 12.1,
+  "dimensionsM": {
+    "widthX": 70.4,
+    "heightY": 7.6,
+    "depthZ": 37.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2376_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida de la Patria Sur",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 18.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1015292,
+    "kb": 991.5,
+    "vertices": 25109,
+    "triangles": 15146,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -37.1625,
+      0,
+      -19.63
+    ],
+    "bboxMax": [
+      37.4434,
+      9.75,
+      22.259
+    ]
+  }
+}

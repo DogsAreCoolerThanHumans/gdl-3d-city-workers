@@ -1,0 +1,64 @@
+{
+  "id": "B1037",
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #1037",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1037_real_vallart.glb",
+  "builderScript": "build_B1037.mjs",
+  "lat": 20.672594,
+  "lon": -103.424178,
+  "catedralOffsetM": [
+    -7971.8,
+    0,
+    456.8
+  ],
+  "yawDeg": 106,
+  "streetFrontAzimuthDeg": 106,
+  "dimensionsM": {
+    "widthX": 6.5,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1037_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Johann Sebastián Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.5,
+      "widthM": 2.73,
+      "heightM": 3.35,
+      "hollowDepthM": 2.6
+    }
+  ],
+  "stats": {
+    "bytes": 694132,
+    "kb": 677.86,
+    "vertices": 16877,
+    "triangles": 10916,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.77,
+      0,
+      -2.89
+    ],
+    "bboxMax": [
+      3.77,
+      8.9676,
+      3.86
+    ]
+  }
+}

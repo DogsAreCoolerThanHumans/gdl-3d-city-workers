@@ -1,0 +1,64 @@
+{
+  "id": "B1882",
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #1882",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1882_av_vallarta.glb",
+  "builderScript": "build_B1882.mjs",
+  "lat": 20.677394,
+  "lon": -103.423879,
+  "catedralOffsetM": [
+    -7940.7,
+    0,
+    -74.6
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1882_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Ignacio L. Vallarta",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 669128,
+    "kb": 653.45,
+    "vertices": 16276,
+    "triangles": 10636,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -2.7,
+      0,
+      -2.64
+    ],
+    "bboxMax": [
+      2.7,
+      8.89,
+      3.61
+    ]
+  }
+}

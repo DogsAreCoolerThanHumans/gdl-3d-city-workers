@@ -1,0 +1,64 @@
+{
+  "id": "B1704",
+  "title": "Bloque Plaza Galerias Calle Boticelli #1704",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1704_plaza_galeri.glb",
+  "builderScript": "build_B1704.mjs",
+  "lat": 20.676353,
+  "lon": -103.427888,
+  "catedralOffsetM": [
+    -8357.5,
+    0,
+    40.6
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 15.4,
+    "heightY": 7.6,
+    "depthZ": 9.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1704_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Boticelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.55,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.732
+    }
+  ],
+  "stats": {
+    "bytes": 892952,
+    "kb": 872.02,
+    "vertices": 21999,
+    "triangles": 13308,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.547,
+      0,
+      -4.96
+    ],
+    "bboxMax": [
+      8.547,
+      9.294,
+      6.9259
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B1454",
+  "title": "Bloque Real Vallarta Calle a las Montañas #1454",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1454_real_vallart.glb",
+  "builderScript": "build_B1454.mjs",
+  "lat": 20.67275,
+  "lon": -103.422206,
+  "catedralOffsetM": [
+    -7766.8,
+    0,
+    439.5
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 5.2,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1454_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.35,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.444
+    }
+  ],
+  "stats": {
+    "bytes": 685680,
+    "kb": 669.61,
+    "vertices": 16692,
+    "triangles": 10898,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.05,
+      0,
+      -2.74
+    ],
+    "bboxMax": [
+      3.05,
+      8.89,
+      3.71
+    ]
+  }
+}

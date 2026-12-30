@@ -1,0 +1,64 @@
+{
+  "id": "B1747",
+  "title": "Bloque Real Vallarta Calle Goya #1747",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1747_real_vallart.glb",
+  "builderScript": "build_B1747.mjs",
+  "lat": 20.669889,
+  "lon": -103.425144,
+  "catedralOffsetM": [
+    -8072.3,
+    0,
+    756.3
+  ],
+  "yawDeg": 17.9,
+  "streetFrontAzimuthDeg": 17.9,
+  "dimensionsM": {
+    "widthX": 7.8,
+    "heightY": 7.6,
+    "depthZ": 4.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1747_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.45,
+      "widthM": 3.276,
+      "heightM": 3.35,
+      "hollowDepthM": 2.548
+    }
+  ],
+  "stats": {
+    "bytes": 693060,
+    "kb": 676.82,
+    "vertices": 16874,
+    "triangles": 10896,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.524,
+      0,
+      -2.84
+    ],
+    "bboxMax": [
+      4.524,
+      8.924,
+      3.81
+    ]
+  }
+}

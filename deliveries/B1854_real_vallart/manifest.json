@@ -1,0 +1,64 @@
+{
+  "id": "B1854",
+  "title": "Bloque Real Vallarta Avenida Patria #1854",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1854_real_vallart.glb",
+  "builderScript": "build_B1854.mjs",
+  "lat": 20.669728,
+  "lon": -103.424497,
+  "catedralOffsetM": [
+    -8005,
+    0,
+    774.1
+  ],
+  "yawDeg": 14.6,
+  "streetFrontAzimuthDeg": 14.6,
+  "dimensionsM": {
+    "widthX": 5.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1854_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 757880,
+    "kb": 740.12,
+    "vertices": 18412,
+    "triangles": 12880,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.2123,
+      0,
+      -2.69
+    ],
+    "bboxMax": [
+      3.1431,
+      9.76,
+      3.8542
+    ]
+  }
+}

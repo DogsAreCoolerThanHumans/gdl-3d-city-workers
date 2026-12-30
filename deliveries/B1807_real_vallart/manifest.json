@@ -1,0 +1,64 @@
+{
+  "id": "B1807",
+  "title": "Bloque Real Vallarta Calle Velázquez #1807",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1807_real_vallart.glb",
+  "builderScript": "build_B1807.mjs",
+  "lat": 20.677305,
+  "lon": -103.426625,
+  "catedralOffsetM": [
+    -8226.2,
+    0,
+    -64.8
+  ],
+  "yawDeg": 10.2,
+  "streetFrontAzimuthDeg": 10.2,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1807_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 3.57,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 947572,
+    "kb": 925.36,
+    "vertices": 23404,
+    "triangles": 13402,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.105,
+      0,
+      -2.69
+    ],
+    "bboxMax": [
+      5.105,
+      9.145,
+      4.035
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B1277",
+  "title": "Bloque Real Vallarta Calle Velázquez #1277",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1277_real_vallart.glb",
+  "builderScript": "build_B1277.mjs",
+  "lat": 20.675895,
+  "lon": -103.426633,
+  "catedralOffsetM": [
+    -8227.1,
+    0,
+    91.3
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 10,
+    "heightY": 7.6,
+    "depthZ": 9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1277_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.5,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.68
+    }
+  ],
+  "stats": {
+    "bytes": 695248,
+    "kb": 678.95,
+    "vertices": 17052,
+    "triangles": 10190,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.7296,
+      0,
+      -4.91
+    ],
+    "bboxMax": [
+      5.55,
+      9.294,
+      6.7477
+    ]
+  }
+}

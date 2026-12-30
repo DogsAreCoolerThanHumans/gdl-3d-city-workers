@@ -1,0 +1,64 @@
+{
+  "id": "B2192",
+  "title": "Bloque Av. Vallarta Calle Velázquez #2192",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2192_av_vallarta.glb",
+  "builderScript": "build_B2192.mjs",
+  "lat": 20.677997,
+  "lon": -103.426279,
+  "catedralOffsetM": [
+    -8190.3,
+    0,
+    -141.4
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 12.5,
+    "heightY": 7.6,
+    "depthZ": 7.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2192_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.744
+    }
+  ],
+  "stats": {
+    "bytes": 728596,
+    "kb": 711.52,
+    "vertices": 17898,
+    "triangles": 10806,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.9375,
+      0,
+      -4.01
+    ],
+    "bboxMax": [
+      6.9375,
+      9.174,
+      5.9285
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B1329",
+  "title": "Bloque Real Vallarta Avenida Patria #1329",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1329_real_vallart.glb",
+  "builderScript": "build_B1329.mjs",
+  "lat": 20.674963,
+  "lon": -103.422782,
+  "catedralOffsetM": [
+    -7826.7,
+    0,
+    194.5
+  ],
+  "yawDeg": 8.2,
+  "streetFrontAzimuthDeg": 8.2,
+  "dimensionsM": {
+    "widthX": 15.2,
+    "heightY": 7.6,
+    "depthZ": 13.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1329_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1260480,
+    "kb": 1230.94,
+    "vertices": 31024,
+    "triangles": 20402,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.52,
+      0,
+      -7.34
+    ],
+    "bboxMax": [
+      8.52,
+      10.3819,
+      10.2123
+    ]
+  }
+}

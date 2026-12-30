@@ -1,0 +1,64 @@
+{
+  "id": "B1617",
+  "title": "Bloque Real Vallarta Calle del Greco #1617",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1617_real_vallart.glb",
+  "builderScript": "build_B1617.mjs",
+  "lat": 20.676796,
+  "lon": -103.42673,
+  "catedralOffsetM": [
+    -8237.1,
+    0,
+    -8.4
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 5.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1617_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle del Greco",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 1047948,
+    "kb": 1023.39,
+    "vertices": 26034,
+    "triangles": 14492,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -3.099,
+      0,
+      -2.655
+    ],
+    "bboxMax": [
+      3.099,
+      9.145,
+      4.035
+    ]
+  }
+}

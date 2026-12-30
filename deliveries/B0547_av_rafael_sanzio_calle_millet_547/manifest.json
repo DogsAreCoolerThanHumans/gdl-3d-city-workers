@@ -1,0 +1,64 @@
+{
+  "id": "B0547",
+  "title": "Bloque Av. Rafael Sanzio Calle Millet #547",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0547_av_rafael_sanzio_calle_millet_547.glb",
+  "builderScript": "build_B0547.mjs",
+  "lat": 20.674284,
+  "lon": -103.428907,
+  "catedralOffsetM": [
+    -8463.5,
+    0,
+    269.7
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 16.2,
+    "heightY": 7.6,
+    "depthZ": 9.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0547_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.888
+    }
+  ],
+  "stats": {
+    "bytes": 555164,
+    "kb": 542.15,
+    "vertices": 13468,
+    "triangles": 7926,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.335,
+      0,
+      -5.264
+    ],
+    "bboxMax": [
+      9.335,
+      10.263,
+      7.6286
+    ]
+  }
+}

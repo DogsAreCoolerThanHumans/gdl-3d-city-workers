@@ -1,0 +1,64 @@
+{
+  "id": "B0731",
+  "title": "Bloque Zona Plaza Galerias Calle Millet #731",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0731_zona_plaza_galerias_calle_millet_731.glb",
+  "builderScript": "build_B0731.mjs",
+  "lat": 20.676779,
+  "lon": -103.427867,
+  "catedralOffsetM": [
+    -8355.4,
+    0,
+    -6.5
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 14.4,
+    "heightY": 7.6,
+    "depthZ": 13.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0731_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 592916,
+    "kb": 579.02,
+    "vertices": 14450,
+    "triangles": 8328,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.3,
+      0,
+      -7.616
+    ],
+    "bboxMax": [
+      8.3,
+      9.79,
+      10.1472
+    ]
+  }
+}

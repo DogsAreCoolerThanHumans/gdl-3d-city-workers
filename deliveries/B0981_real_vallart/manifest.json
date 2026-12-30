@@ -1,0 +1,64 @@
+{
+  "id": "B0981",
+  "title": "Bloque Real Vallarta Calle Velázquez #981",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0981_real_vallart.glb",
+  "builderScript": "build_B0981.mjs",
+  "lat": 20.67368,
+  "lon": -103.426692,
+  "catedralOffsetM": [
+    -8233.2,
+    0,
+    336.6
+  ],
+  "yawDeg": 12.2,
+  "streetFrontAzimuthDeg": 12.2,
+  "dimensionsM": {
+    "widthX": 5.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0981_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 689328,
+    "kb": 673.17,
+    "vertices": 16764,
+    "triangles": 10934,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.1,
+      0,
+      -2.64
+    ],
+    "bboxMax": [
+      3.1,
+      8.89,
+      3.61
+    ]
+  }
+}

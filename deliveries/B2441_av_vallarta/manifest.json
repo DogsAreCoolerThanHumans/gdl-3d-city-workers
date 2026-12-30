@@ -1,0 +1,64 @@
+{
+  "id": "B2441",
+  "title": "Bloque Av. Vallarta Calle Rubens #2441",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2441_av_vallarta.glb",
+  "builderScript": "build_B2441.mjs",
+  "lat": 20.678161,
+  "lon": -103.426908,
+  "catedralOffsetM": [
+    -8255.7,
+    0,
+    -159.5
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 19.5,
+    "heightY": 7.6,
+    "depthZ": 7.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B2441_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rubens",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.74
+    }
+  ],
+  "stats": {
+    "bytes": 806632,
+    "kb": 787.73,
+    "vertices": 19740,
+    "triangles": 12616,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -11.7929,
+      0,
+      -4.162
+    ],
+    "bboxMax": [
+      11.966,
+      9.75,
+      6.4032
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B2463",
+  "title": "Bloque Real Vallarta Av. Miguel Angel #2463",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2463_real_vallart.glb",
+  "builderScript": "build_B2463.mjs",
+  "lat": 20.670574,
+  "lon": -103.421389,
+  "catedralOffsetM": [
+    -7681.9,
+    0,
+    680.5
+  ],
+  "yawDeg": 33.7,
+  "streetFrontAzimuthDeg": 33.7,
+  "dimensionsM": {
+    "widthX": 28,
+    "heightY": 7.6,
+    "depthZ": 12.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2463_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Miguel Angel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1199296,
+    "kb": 1171.19,
+    "vertices": 29703,
+    "triangles": 18124,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -15.05,
+      0,
+      -7.0305
+    ],
+    "bboxMax": [
+      15.05,
+      9.294,
+      9.3101
+    ]
+  }
+}

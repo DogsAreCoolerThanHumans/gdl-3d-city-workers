@@ -1,0 +1,64 @@
+{
+  "id": "B2007",
+  "title": "Bloque Av. Vallarta Calle Rubens #2007",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2007_av_vallarta.glb",
+  "builderScript": "build_B2007.mjs",
+  "lat": 20.677838,
+  "lon": -103.425467,
+  "catedralOffsetM": [
+    -8105.8,
+    0,
+    -123.8
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 10.8,
+    "heightY": 7.6,
+    "depthZ": 8.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2007_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rubens",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.628
+    }
+  ],
+  "stats": {
+    "bytes": 953716,
+    "kb": 931.36,
+    "vertices": 23395,
+    "triangles": 15480,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.32,
+      0,
+      -4.89
+    ],
+    "bboxMax": [
+      6.32,
+      10.3882,
+      7.2786
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B2398",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #2398",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2398_real_vallart.glb",
+  "builderScript": "build_B2398.mjs",
+  "lat": 20.671157,
+  "lon": -103.421052,
+  "catedralOffsetM": [
+    -7646.8,
+    0,
+    615.9
+  ],
+  "yawDeg": 63.1,
+  "streetFrontAzimuthDeg": 63.1,
+  "dimensionsM": {
+    "widthX": 20,
+    "heightY": 7.6,
+    "depthZ": 6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2398_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.12
+    }
+  ],
+  "stats": {
+    "bytes": 748980,
+    "kb": 731.43,
+    "vertices": 18319,
+    "triangles": 11678,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -11.892,
+      0,
+      -3.49
+    ],
+    "bboxMax": [
+      12.1297,
+      9.64,
+      5.42
+    ]
+  }
+}

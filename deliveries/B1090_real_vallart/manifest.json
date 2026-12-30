@@ -1,0 +1,64 @@
+{
+  "id": "B1090",
+  "title": "Bloque Real Vallarta Calle Goya #1090",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1090_real_vallart.glb",
+  "builderScript": "build_B1090.mjs",
+  "lat": 20.672232,
+  "lon": -103.424167,
+  "catedralOffsetM": [
+    -7970.7,
+    0,
+    496.9
+  ],
+  "yawDeg": 27.3,
+  "streetFrontAzimuthDeg": 27.3,
+  "dimensionsM": {
+    "widthX": 8,
+    "heightY": 7.6,
+    "depthZ": 6.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1090_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.45,
+      "widthM": 3.36,
+      "heightM": 3.35,
+      "hollowDepthM": 3.588
+    }
+  ],
+  "stats": {
+    "bytes": 1091992,
+    "kb": 1066.4,
+    "vertices": 26705,
+    "triangles": 18382,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.71,
+      0,
+      -3.89
+    ],
+    "bboxMax": [
+      4.71,
+      10.3815,
+      5.9583
+    ]
+  }
+}

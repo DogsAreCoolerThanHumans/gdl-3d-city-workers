@@ -1,0 +1,64 @@
+{
+  "id": "B2395",
+  "title": "Bloque Av. Vallarta Calle Rubens #2395",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2395_av_vallarta.glb",
+  "builderScript": "build_B2395.mjs",
+  "lat": 20.678313,
+  "lon": -103.425822,
+  "catedralOffsetM": [
+    -8142.7,
+    0,
+    -176.4
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 16.3,
+    "heightY": 7.6,
+    "depthZ": 12.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2395_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rubens",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 750400,
+    "kb": 732.81,
+    "vertices": 18415,
+    "triangles": 11200,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.584,
+      0,
+      -7.074
+    ],
+    "bboxMax": [
+      9.584,
+      9.75,
+      10.112
+    ]
+  }
+}

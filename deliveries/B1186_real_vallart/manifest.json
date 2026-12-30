@@ -1,0 +1,64 @@
+{
+  "id": "B1186",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1186",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1186_real_vallart.glb",
+  "builderScript": "build_B1186.mjs",
+  "lat": 20.671399,
+  "lon": -103.425866,
+  "catedralOffsetM": [
+    -8147.3,
+    0,
+    589.1
+  ],
+  "yawDeg": 10.4,
+  "streetFrontAzimuthDeg": 10.4,
+  "dimensionsM": {
+    "widthX": 7.2,
+    "heightY": 7.6,
+    "depthZ": 5.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1186_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.8,
+      "widthM": 3.024,
+      "heightM": 3.35,
+      "hollowDepthM": 2.912
+    }
+  ],
+  "stats": {
+    "bytes": 897192,
+    "kb": 876.16,
+    "vertices": 21880,
+    "triangles": 15148,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.246,
+      0,
+      -3.24
+    ],
+    "bboxMax": [
+      4.246,
+      9.76,
+      4.9301
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B2053",
+  "title": "Bloque Real Vallarta Av. Miguel Angel #2053",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2053_real_vallart.glb",
+  "builderScript": "build_B2053.mjs",
+  "lat": 20.670412,
+  "lon": -103.422321,
+  "catedralOffsetM": [
+    -7778.8,
+    0,
+    698.4
+  ],
+  "yawDeg": 27.6,
+  "streetFrontAzimuthDeg": 27.6,
+  "dimensionsM": {
+    "widthX": 5.1,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B2053_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Miguel Angel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.35,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.44
+    }
+  ],
+  "stats": {
+    "bytes": 751560,
+    "kb": 733.95,
+    "vertices": 18560,
+    "triangles": 10802,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.5571,
+      0,
+      -2.78
+    ],
+    "bboxMax": [
+      3.2606,
+      9.64,
+      4.1077
+    ]
+  }
+}

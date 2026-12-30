@@ -1,0 +1,64 @@
+{
+  "id": "B2438",
+  "title": "Bloque Av. Vallarta Calle Rubens #2438",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2438_av_vallarta.glb",
+  "builderScript": "build_B2438.mjs",
+  "lat": 20.678255,
+  "lon": -103.426538,
+  "catedralOffsetM": [
+    -8217.2,
+    0,
+    -169.9
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 21.3,
+    "heightY": 7.6,
+    "depthZ": 14.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2438_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rubens",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.05,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 864252,
+    "kb": 844,
+    "vertices": 21298,
+    "triangles": 12870,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -12.5939,
+      0,
+      -8.026
+    ],
+    "bboxMax": [
+      12.7942,
+      9.75,
+      10.8262
+    ]
+  }
+}

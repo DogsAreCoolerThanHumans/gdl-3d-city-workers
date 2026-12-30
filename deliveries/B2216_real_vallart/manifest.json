@@ -1,0 +1,64 @@
+{
+  "id": "B2216",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #2216",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2216_real_vallart.glb",
+  "builderScript": "build_B2216.mjs",
+  "lat": 20.672165,
+  "lon": -103.429882,
+  "catedralOffsetM": [
+    -8564.8,
+    0,
+    504.3
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 8.9,
+    "heightY": 7.6,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2216_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.328
+    }
+  ],
+  "stats": {
+    "bytes": 583320,
+    "kb": 569.65,
+    "vertices": 14200,
+    "triangles": 8784,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.9395,
+      0,
+      -3.61
+    ],
+    "bboxMax": [
+      4.9395,
+      9.044,
+      5.099
+    ]
+  }
+}

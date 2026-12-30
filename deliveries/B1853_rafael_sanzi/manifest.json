@@ -1,0 +1,64 @@
+{
+  "id": "B1853",
+  "title": "Bloque Rafael Sanzio — MEGA Soriana #1853",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1853_rafael_sanzi.glb",
+  "builderScript": "build_B1853.mjs",
+  "lat": 20.675442,
+  "lon": -103.429096,
+  "catedralOffsetM": [
+    -8483.1,
+    0,
+    141.5
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 140,
+    "heightY": 7.6,
+    "depthZ": 99.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1853_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Tizano",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 49.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1357236,
+    "kb": 1325.43,
+    "vertices": 33700,
+    "triangles": 20580,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -71.6,
+      0,
+      -50.65
+    ],
+    "bboxMax": [
+      71.6,
+      9.693,
+      53.5651
+    ]
+  }
+}

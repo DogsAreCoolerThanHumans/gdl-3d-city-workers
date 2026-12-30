@@ -1,0 +1,64 @@
+{
+  "id": "B2102",
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #2102",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2102_rafael_sanzi.glb",
+  "builderScript": "build_B2102.mjs",
+  "lat": 20.673155,
+  "lon": -103.429955,
+  "catedralOffsetM": [
+    -8572.4,
+    0,
+    394.7
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 7.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2102_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 3.15,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 551588,
+    "kb": 538.66,
+    "vertices": 13336,
+    "triangles": 8678,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.5257,
+      0,
+      -2.66
+    ],
+    "bboxMax": [
+      4.1625,
+      9.044,
+      3.916
+    ]
+  }
+}

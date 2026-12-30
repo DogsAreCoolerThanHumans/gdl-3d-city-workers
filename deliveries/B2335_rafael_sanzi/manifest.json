@@ -1,0 +1,64 @@
+{
+  "id": "B2335",
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #2335",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2335_rafael_sanzi.glb",
+  "builderScript": "build_B2335.mjs",
+  "lat": 20.67657,
+  "lon": -103.429165,
+  "catedralOffsetM": [
+    -8490.3,
+    0,
+    16.6
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 16.2,
+    "heightY": 8.5,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2335_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Rafael Sanzio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.3,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 853320,
+    "kb": 833.32,
+    "vertices": 20944,
+    "triangles": 12450,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.34,
+      0,
+      -7.14
+    ],
+    "bboxMax": [
+      9.34,
+      10.1175,
+      10.2887
+    ]
+  }
+}

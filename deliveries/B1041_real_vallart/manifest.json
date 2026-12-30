@@ -1,0 +1,64 @@
+{
+  "id": "B1041",
+  "title": "Bloque Real Vallarta Calle Tizano #1041",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1041_real_vallart.glb",
+  "builderScript": "build_B1041.mjs",
+  "lat": 20.674981,
+  "lon": -103.426087,
+  "catedralOffsetM": [
+    -8170.3,
+    0,
+    192.5
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1041_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Tizano",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 764928,
+    "kb": 747,
+    "vertices": 18882,
+    "triangles": 10958,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.5601,
+      0,
+      -2.68
+    ],
+    "bboxMax": [
+      3.1257,
+      9.64,
+      4.4366
+    ]
+  }
+}

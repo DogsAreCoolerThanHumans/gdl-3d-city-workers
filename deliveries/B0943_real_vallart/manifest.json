@@ -1,0 +1,64 @@
+{
+  "id": "B0943",
+  "title": "Bloque Real Vallarta Calle Georges Bizet #943",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0943_real_vallart.glb",
+  "builderScript": "build_B0943.mjs",
+  "lat": 20.672727,
+  "lon": -103.425893,
+  "catedralOffsetM": [
+    -8150.1,
+    0,
+    442.1
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 7.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0943_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.982,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 890400,
+    "kb": 869.53,
+    "vertices": 21684,
+    "triangles": 15056,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.188,
+      0,
+      -2.69
+    ],
+    "bboxMax": [
+      4.188,
+      10.3808,
+      4.008
+    ]
+  }
+}

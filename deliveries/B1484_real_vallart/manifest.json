@@ -1,0 +1,64 @@
+{
+  "id": "B1484",
+  "title": "Bloque Real Vallarta Calle del Greco #1484",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1484_real_vallart.glb",
+  "builderScript": "build_B1484.mjs",
+  "lat": 20.676774,
+  "lon": -103.425276,
+  "catedralOffsetM": [
+    -8086,
+    0,
+    -6
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 6.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1484_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle del Greco",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.814,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 545396,
+    "kb": 532.61,
+    "vertices": 13176,
+    "triangles": 8606,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.1423,
+      0,
+      -2.64
+    ],
+    "bboxMax": [
+      3.74,
+      9.044,
+      3.7952
+    ]
+  }
+}

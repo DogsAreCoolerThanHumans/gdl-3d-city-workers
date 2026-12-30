@@ -1,0 +1,64 @@
+{
+  "id": "B1256",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #1256",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1256_real_vallart.glb",
+  "builderScript": "build_B1256.mjs",
+  "lat": 20.671126,
+  "lon": -103.425159,
+  "catedralOffsetM": [
+    -8073.8,
+    0,
+    619.3
+  ],
+  "yawDeg": 97.4,
+  "streetFrontAzimuthDeg": 97.4,
+  "dimensionsM": {
+    "widthX": 4.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1256_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 930480,
+    "kb": 908.67,
+    "vertices": 23122,
+    "triangles": 12534,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -2.804,
+      0,
+      -2.655
+    ],
+    "bboxMax": [
+      2.804,
+      9.145,
+      4.035
+    ]
+  }
+}

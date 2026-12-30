@@ -1,0 +1,64 @@
+{
+  "id": "B1883",
+  "title": "Bloque Rafael Sanzio Calle Johann Sebastián Bach #1883",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1883_rafael_sanzi.glb",
+  "builderScript": "build_B1883.mjs",
+  "lat": 20.673752,
+  "lon": -103.429638,
+  "catedralOffsetM": [
+    -8539.5,
+    0,
+    328.6
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 10.7,
+    "heightY": 7.6,
+    "depthZ": 5.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1883_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Johann Sebastián Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.704
+    }
+  ],
+  "stats": {
+    "bytes": 955160,
+    "kb": 932.77,
+    "vertices": 23588,
+    "triangles": 13700,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -6.403,
+      0,
+      -3.054
+    ],
+    "bboxMax": [
+      6.403,
+      9.145,
+      5.1461
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B2181",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #2181",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2181_real_vallart.glb",
+  "builderScript": "build_B2181.mjs",
+  "lat": 20.671149,
+  "lon": -103.4214,
+  "catedralOffsetM": [
+    -7683,
+    0,
+    616.8
+  ],
+  "yawDeg": 63.1,
+  "streetFrontAzimuthDeg": 63.1,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B2181_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 752056,
+    "kb": 734.43,
+    "vertices": 18227,
+    "triangles": 12746,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.1287,
+      0,
+      -2.69
+    ],
+    "bboxMax": [
+      2.9574,
+      10.3834,
+      4.2004
+    ]
+  }
+}

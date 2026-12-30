@@ -1,0 +1,64 @@
+{
+  "id": "B1905",
+  "title": "Bloque Real Vallarta Calle Doctores #1905",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1905_real_vallart.glb",
+  "builderScript": "build_B1905.mjs",
+  "lat": 20.669989,
+  "lon": -103.423402,
+  "catedralOffsetM": [
+    -7891.2,
+    0,
+    745.2
+  ],
+  "yawDeg": 22.3,
+  "streetFrontAzimuthDeg": 22.3,
+  "dimensionsM": {
+    "widthX": 5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1905_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Doctores",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 688744,
+    "kb": 672.6,
+    "vertices": 16750,
+    "triangles": 10922,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -2.95,
+      0,
+      -2.64
+    ],
+    "bboxMax": [
+      2.95,
+      8.89,
+      3.61
+    ]
+  }
+}

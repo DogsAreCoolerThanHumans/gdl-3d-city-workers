@@ -1,0 +1,64 @@
+{
+  "id": "B2010",
+  "title": "Bloque Real Vallarta Calle a las Montañas #2010",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2010_real_vallart.glb",
+  "builderScript": "build_B2010.mjs",
+  "lat": 20.675278,
+  "lon": -103.421215,
+  "catedralOffsetM": [
+    -7663.8,
+    0,
+    159.7
+  ],
+  "yawDeg": 9.5,
+  "streetFrontAzimuthDeg": 9.5,
+  "dimensionsM": {
+    "widthX": 23.6,
+    "heightY": 7.6,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2010_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.056
+    }
+  ],
+  "stats": {
+    "bytes": 942988,
+    "kb": 920.89,
+    "vertices": 23140,
+    "triangles": 14354,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -13.04,
+      0,
+      -4.536
+    ],
+    "bboxMax": [
+      13.04,
+      9.29,
+      6.9276
+    ]
+  }
+}

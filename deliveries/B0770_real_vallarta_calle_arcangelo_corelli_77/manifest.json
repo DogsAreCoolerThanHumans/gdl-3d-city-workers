@@ -1,0 +1,64 @@
+{
+  "id": "B0770",
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #770",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0770_real_vallarta_calle_arcangelo_corelli_77.glb",
+  "builderScript": "build_B0770.mjs",
+  "lat": 20.673896,
+  "lon": -103.420985,
+  "catedralOffsetM": [
+    -7639.9,
+    0,
+    312.7
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 22.8,
+    "heightY": 7.6,
+    "depthZ": 40.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0770_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Arcángelo Corelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 20.35,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 639324,
+    "kb": 624.34,
+    "vertices": 15546,
+    "triangles": 9464,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -12.77,
+      0,
+      -21.3
+    ],
+    "bboxMax": [
+      12.77,
+      9.79,
+      23.6688
+    ]
+  }
+}

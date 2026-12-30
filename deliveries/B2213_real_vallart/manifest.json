@@ -1,0 +1,64 @@
+{
+  "id": "B2213",
+  "title": "Bloque Real Vallarta Calle M. Torelli #2213",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2213_real_vallart.glb",
+  "builderScript": "build_B2213.mjs",
+  "lat": 20.674567,
+  "lon": -103.420678,
+  "catedralOffsetM": [
+    -7608,
+    0,
+    238.4
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 14.3,
+    "heightY": 7.6,
+    "depthZ": 7.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B2213_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle M. Torelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.85
+    }
+  ],
+  "stats": {
+    "bytes": 665548,
+    "kb": 649.95,
+    "vertices": 16164,
+    "triangles": 9994,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -7.968,
+      0,
+      -4.16
+    ],
+    "bboxMax": [
+      7.844,
+      9.9,
+      7.3304
+    ]
+  }
+}

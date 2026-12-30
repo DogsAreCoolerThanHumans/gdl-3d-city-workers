@@ -1,0 +1,64 @@
+{
+  "id": "B0965",
+  "title": "Bloque Real Vallarta Calle Georges Bizet #965",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0965_real_vallart.glb",
+  "builderScript": "build_B0965.mjs",
+  "lat": 20.672776,
+  "lon": -103.426242,
+  "catedralOffsetM": [
+    -8186.4,
+    0,
+    436.7
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 5.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0965_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.95,
+      "widthM": 2.52,
+      "heightM": 3.35,
+      "hollowDepthM": 3.07
+    }
+  ],
+  "stats": {
+    "bytes": 649132,
+    "kb": 633.92,
+    "vertices": 15838,
+    "triangles": 9218,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -3.62,
+      0,
+      -3.41
+    ],
+    "bboxMax": [
+      3.62,
+      9.9,
+      5.758
+    ]
+  }
+}

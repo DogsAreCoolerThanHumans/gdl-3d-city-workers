@@ -1,0 +1,64 @@
+{
+  "id": "B1910",
+  "title": "Bloque Real Vallarta Calle Van Gogh #1910",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1910_real_vallart.glb",
+  "builderScript": "build_B1910.mjs",
+  "lat": 20.677557,
+  "lon": -103.426416,
+  "catedralOffsetM": [
+    -8204.5,
+    0,
+    -92.7
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 18.6,
+    "heightY": 7.8,
+    "depthZ": 14.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1910_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Van Gogh",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 974776,
+    "kb": 951.93,
+    "vertices": 24085,
+    "triangles": 14428,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.323,
+      0,
+      -8.1
+    ],
+    "bboxMax": [
+      10.323,
+      9.472,
+      10.6321
+    ]
+  }
+}

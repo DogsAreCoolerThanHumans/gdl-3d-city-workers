@@ -1,0 +1,64 @@
+{
+  "id": "B2298",
+  "title": "Bloque Real Vallarta Calle Millet #2298",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2298_real_vallart.glb",
+  "builderScript": "build_B2298.mjs",
+  "lat": 20.670903,
+  "lon": -103.429312,
+  "catedralOffsetM": [
+    -8505.6,
+    0,
+    644
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 18.5,
+    "heightY": 7.6,
+    "depthZ": 12.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2298_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 814032,
+    "kb": 794.95,
+    "vertices": 19981,
+    "triangles": 12546,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -11.2795,
+      0,
+      -7.354
+    ],
+    "bboxMax": [
+      11.4145,
+      9.64,
+      10.0322
+    ]
+  }
+}

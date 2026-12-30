@@ -1,0 +1,64 @@
+{
+  "id": "B0950",
+  "title": "Bloque Real Vallarta Calle Tizano #950",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0950_real_vallart.glb",
+  "builderScript": "build_B0950.mjs",
+  "lat": 20.67419,
+  "lon": -103.424347,
+  "catedralOffsetM": [
+    -7989.4,
+    0,
+    280.1
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 5.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0950_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Tizano",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.95,
+      "widthM": 3.402,
+      "heightM": 3.35,
+      "hollowDepthM": 3.068
+    }
+  ],
+  "stats": {
+    "bytes": 1072556,
+    "kb": 1047.42,
+    "vertices": 26632,
+    "triangles": 14998,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -4.869,
+      0,
+      -3.453
+    ],
+    "bboxMax": [
+      4.869,
+      9.145,
+      4.735
+    ]
+  }
+}

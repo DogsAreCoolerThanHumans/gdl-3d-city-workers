@@ -1,0 +1,64 @@
+{
+  "id": "B1880",
+  "title": "Bloque Rafael Sanzio Calle Wolfgang Amadeus Mozart #1880",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1880_rafael_sanzi.glb",
+  "builderScript": "build_B1880.mjs",
+  "lat": 20.672693,
+  "lon": -103.429513,
+  "catedralOffsetM": [
+    -8526.5,
+    0,
+    445.8
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 12.9,
+    "heightY": 7.6,
+    "depthZ": 8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1880_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Wolfgang Amadeus Mozart",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.16
+    }
+  ],
+  "stats": {
+    "bytes": 735568,
+    "kb": 718.33,
+    "vertices": 18009,
+    "triangles": 10888,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.482,
+      0,
+      -4.56
+    ],
+    "bboxMax": [
+      7.482,
+      9.4312,
+      6.592
+    ]
+  }
+}

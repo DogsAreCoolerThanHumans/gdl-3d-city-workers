@@ -1,0 +1,64 @@
+{
+  "id": "B2030",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #2030",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2030_real_vallart.glb",
+  "builderScript": "build_B2030.mjs",
+  "lat": 20.669444,
+  "lon": -103.426194,
+  "catedralOffsetM": [
+    -8181.4,
+    0,
+    805.6
+  ],
+  "yawDeg": 10.2,
+  "streetFrontAzimuthDeg": 10.2,
+  "dimensionsM": {
+    "widthX": 18.8,
+    "heightY": 7.6,
+    "depthZ": 12.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2030_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.1,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 948640,
+    "kb": 926.41,
+    "vertices": 23403,
+    "triangles": 14164,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.434,
+      0,
+      -6.649
+    ],
+    "bboxMax": [
+      10.434,
+      9.294,
+      8.9188
+    ]
+  }
+}

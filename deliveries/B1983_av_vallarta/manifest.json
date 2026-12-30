@@ -1,0 +1,64 @@
+{
+  "id": "B1983",
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #1983",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1983_av_vallarta.glb",
+  "builderScript": "build_B1983.mjs",
+  "lat": 20.67757,
+  "lon": -103.423859,
+  "catedralOffsetM": [
+    -7938.7,
+    0,
+    -94.1
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 17,
+    "heightY": 7.6,
+    "depthZ": 9.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1983_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Ignacio L. Vallarta",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.888
+    }
+  ],
+  "stats": {
+    "bytes": 835236,
+    "kb": 815.66,
+    "vertices": 20519,
+    "triangles": 12568,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.435,
+      0,
+      -5.123
+    ],
+    "bboxMax": [
+      9.435,
+      9.294,
+      6.9057
+    ]
+  }
+}

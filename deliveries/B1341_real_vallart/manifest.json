@@ -1,0 +1,64 @@
+{
+  "id": "B1341",
+  "title": "Bloque Real Vallarta Calle del Greco #1341",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1341_real_vallart.glb",
+  "builderScript": "build_B1341.mjs",
+  "lat": 20.67641,
+  "lon": -103.425667,
+  "catedralOffsetM": [
+    -8126.6,
+    0,
+    34.3
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 8.4,
+    "heightY": 7.6,
+    "depthZ": 4.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1341_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle del Greco",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.3,
+      "widthM": 3.528,
+      "heightM": 3.35,
+      "hollowDepthM": 2.392
+    }
+  ],
+  "stats": {
+    "bytes": 694000,
+    "kb": 677.73,
+    "vertices": 16896,
+    "triangles": 10916,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.872,
+      0,
+      -2.69
+    ],
+    "bboxMax": [
+      4.872,
+      8.89,
+      3.66
+    ]
+  }
+}

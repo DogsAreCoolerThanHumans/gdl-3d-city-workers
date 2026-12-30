@@ -1,0 +1,64 @@
+{
+  "id": "B0342",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #342",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0342_real_vallarta_calle_hector_berlioz_342.glb",
+  "builderScript": "build_B0342.mjs",
+  "lat": 20.670914,
+  "lon": -103.425302,
+  "catedralOffsetM": [
+    -8088.7,
+    0,
+    642.8
+  ],
+  "yawDeg": 97.4,
+  "streetFrontAzimuthDeg": 97.4,
+  "dimensionsM": {
+    "widthX": 14.3,
+    "heightY": 7.6,
+    "depthZ": 22.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0342_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 668740,
+    "kb": 653.07,
+    "vertices": 16394,
+    "triangles": 9300,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.2425,
+      0,
+      -12.15
+    ],
+    "bboxMax": [
+      8.2425,
+      9.79,
+      14.8204
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B2352",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #2352",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2352_real_vallart.glb",
+  "builderScript": "build_B2352.mjs",
+  "lat": 20.671079,
+  "lon": -103.421184,
+  "catedralOffsetM": [
+    -7660.6,
+    0,
+    624.5
+  ],
+  "yawDeg": 63.1,
+  "streetFrontAzimuthDeg": 63.1,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2352_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 691036,
+    "kb": 674.84,
+    "vertices": 17010,
+    "triangles": 10022,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.4105,
+      0,
+      -2.68
+    ],
+    "bboxMax": [
+      2.8819,
+      9.64,
+      4.2441
+    ]
+  }
+}

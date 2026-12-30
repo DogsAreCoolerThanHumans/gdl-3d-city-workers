@@ -1,0 +1,64 @@
+{
+  "id": "B0801",
+  "title": "Bloque Real Vallarta Calle M. Torelli #801",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0801_real_vallarta_calle_m_torelli_801.glb",
+  "builderScript": "build_B0801.mjs",
+  "lat": 20.674529,
+  "lon": -103.420904,
+  "catedralOffsetM": [
+    -7631.4,
+    0,
+    242.6
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 7.6,
+    "depthZ": 23
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0801_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle M. Torelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.5,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 577636,
+    "kb": 564.1,
+    "vertices": 14070,
+    "triangles": 8062,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.9725,
+      0,
+      -12.45
+    ],
+    "bboxMax": [
+      5.7125,
+      10.263,
+      15.2006
+    ]
+  }
+}

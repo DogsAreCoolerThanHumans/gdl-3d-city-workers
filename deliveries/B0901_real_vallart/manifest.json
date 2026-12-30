@@ -1,0 +1,64 @@
+{
+  "id": "B0901",
+  "title": "Bloque Real Vallarta Calle Durero #901",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0901_real_vallart.glb",
+  "builderScript": "build_B0901.mjs",
+  "lat": 20.67381,
+  "lon": -103.425644,
+  "catedralOffsetM": [
+    -8124.2,
+    0,
+    322.2
+  ],
+  "yawDeg": 107.1,
+  "streetFrontAzimuthDeg": 107.1,
+  "dimensionsM": {
+    "widthX": 10,
+    "heightY": 7.6,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0901_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.328
+    }
+  ],
+  "stats": {
+    "bytes": 712800,
+    "kb": 696.09,
+    "vertices": 17408,
+    "triangles": 10838,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.8,
+      0,
+      -3.648
+    ],
+    "bboxMax": [
+      5.8,
+      9.4312,
+      5.214
+    ]
+  }
+}

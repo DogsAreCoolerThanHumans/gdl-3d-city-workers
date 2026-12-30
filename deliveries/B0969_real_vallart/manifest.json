@@ -1,0 +1,64 @@
+{
+  "id": "B0969",
+  "title": "Bloque Real Vallarta Calle Durero #969",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0969_real_vallart.glb",
+  "builderScript": "build_B0969.mjs",
+  "lat": 20.673176,
+  "lon": -103.424167,
+  "catedralOffsetM": [
+    -7970.7,
+    0,
+    392.4
+  ],
+  "yawDeg": 106.9,
+  "streetFrontAzimuthDeg": 106.9,
+  "dimensionsM": {
+    "widthX": 11,
+    "heightY": 7.6,
+    "depthZ": 9.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0969_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.888
+    }
+  ],
+  "stats": {
+    "bytes": 942068,
+    "kb": 919.99,
+    "vertices": 23071,
+    "triangles": 15348,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.42,
+      0,
+      -5.14
+    ],
+    "bboxMax": [
+      6.42,
+      10.24,
+      7.8576
+    ]
+  }
+}

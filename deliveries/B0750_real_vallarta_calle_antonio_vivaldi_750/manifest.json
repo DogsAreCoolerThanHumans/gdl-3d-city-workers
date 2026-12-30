@@ -1,0 +1,64 @@
+{
+  "id": "B0750",
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #750",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0750_real_vallarta_calle_antonio_vivaldi_750.glb",
+  "builderScript": "build_B0750.mjs",
+  "lat": 20.674019,
+  "lon": -103.421094,
+  "catedralOffsetM": [
+    -7651.2,
+    0,
+    299
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 7.6,
+    "depthZ": 30.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0750_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Antonio Vivaldi",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 15.35,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 557332,
+    "kb": 544.27,
+    "vertices": 13524,
+    "triangles": 7946,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.9325,
+      0,
+      -16.3
+    ],
+    "bboxMax": [
+      8.9325,
+      10.263,
+      18.7379
+    ]
+  }
+}

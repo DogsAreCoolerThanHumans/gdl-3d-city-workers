@@ -1,0 +1,64 @@
+{
+  "id": "B2223",
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #2223",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2223_real_vallart.glb",
+  "builderScript": "build_B2223.mjs",
+  "lat": 20.673506,
+  "lon": -103.420552,
+  "catedralOffsetM": [
+    -7594.9,
+    0,
+    355.8
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 22.9,
+    "heightY": 7.6,
+    "depthZ": 15.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2223_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Arcángelo Corelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 870472,
+    "kb": 850.07,
+    "vertices": 21371,
+    "triangles": 13334,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -12.55,
+      0,
+      -8.25
+    ],
+    "bboxMax": [
+      12.55,
+      9.4312,
+      11.1391
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B2013",
+  "title": "Bloque Av. Vallarta Calle Velázquez #2013",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2013_av_vallarta.glb",
+  "builderScript": "build_B2013.mjs",
+  "lat": 20.677735,
+  "lon": -103.426356,
+  "catedralOffsetM": [
+    -8198.3,
+    0,
+    -112.4
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 14.2,
+    "heightY": 7.6,
+    "depthZ": 12.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B2013_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1192748,
+    "kb": 1164.79,
+    "vertices": 29397,
+    "triangles": 19164,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.02,
+      0,
+      -6.84
+    ],
+    "bboxMax": [
+      8.02,
+      10.3819,
+      9.4949
+    ]
+  }
+}

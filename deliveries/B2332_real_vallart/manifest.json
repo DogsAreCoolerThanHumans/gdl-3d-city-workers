@@ -1,0 +1,64 @@
+{
+  "id": "B2332",
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #2332",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2332_real_vallart.glb",
+  "builderScript": "build_B2332.mjs",
+  "lat": 20.674085,
+  "lon": -103.420433,
+  "catedralOffsetM": [
+    -7582.5,
+    0,
+    291.7
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 15.6,
+    "heightY": 7.6,
+    "depthZ": 8.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2332_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Antonio Vivaldi",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.05,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.212
+    }
+  ],
+  "stats": {
+    "bytes": 1148612,
+    "kb": 1121.69,
+    "vertices": 28234,
+    "triangles": 18644,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.72,
+      0,
+      -4.49
+    ],
+    "bboxMax": [
+      8.72,
+      10.3882,
+      7.1759
+    ]
+  }
+}

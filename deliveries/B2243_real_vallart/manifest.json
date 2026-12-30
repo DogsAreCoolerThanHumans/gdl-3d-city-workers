@@ -1,0 +1,64 @@
+{
+  "id": "B2243",
+  "title": "Bloque Real Vallarta Av. Miguel Angel #2243",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2243_real_vallart.glb",
+  "builderScript": "build_B2243.mjs",
+  "lat": 20.672128,
+  "lon": -103.420789,
+  "catedralOffsetM": [
+    -7619.5,
+    0,
+    508.4
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 9.3,
+    "heightY": 7.6,
+    "depthZ": 4.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2243_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Miguel Angel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.548
+    }
+  ],
+  "stats": {
+    "bytes": 982960,
+    "kb": 959.92,
+    "vertices": 24272,
+    "triangles": 14088,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.577,
+      0,
+      -2.89
+    ],
+    "bboxMax": [
+      5.577,
+      9.145,
+      4.235
+    ]
+  }
+}

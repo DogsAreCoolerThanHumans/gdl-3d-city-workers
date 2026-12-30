@@ -1,0 +1,64 @@
+{
+  "id": "B2271",
+  "title": "Bloque Real Vallarta Calle Richard Wagner #2271",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2271_real_vallart.glb",
+  "builderScript": "build_B2271.mjs",
+  "lat": 20.671478,
+  "lon": -103.429651,
+  "catedralOffsetM": [
+    -8540.8,
+    0,
+    580.4
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 6.3,
+    "heightY": 7.6,
+    "depthZ": 5.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2271_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Richard Wagner",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.6,
+      "widthM": 2.646,
+      "heightM": 3.35,
+      "hollowDepthM": 2.704
+    }
+  ],
+  "stats": {
+    "bytes": 546372,
+    "kb": 533.57,
+    "vertices": 13198,
+    "triangles": 8640,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.6691,
+      0,
+      -2.99
+    ],
+    "bboxMax": [
+      3.54,
+      9.044,
+      3.8971
+    ]
+  }
+}

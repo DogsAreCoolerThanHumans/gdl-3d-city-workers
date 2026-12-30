@@ -1,0 +1,64 @@
+{
+  "id": "B2086",
+  "title": "Bloque Real Vallarta Calle M. Torelli #2086",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2086_real_vallart.glb",
+  "builderScript": "build_B2086.mjs",
+  "lat": 20.674924,
+  "lon": -103.420957,
+  "catedralOffsetM": [
+    -7637,
+    0,
+    198.8
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 19.2,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2086_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle M. Torelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.75,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.9
+    }
+  ],
+  "stats": {
+    "bytes": 876552,
+    "kb": 856.01,
+    "vertices": 21555,
+    "triangles": 13240,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.65,
+      0,
+      -4.16
+    ],
+    "bboxMax": [
+      10.65,
+      9.174,
+      5.8198
+    ]
+  }
+}

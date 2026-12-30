@@ -1,0 +1,64 @@
+{
+  "id": "B1046",
+  "title": "Bloque Real Vallarta Calle Velázquez #1046",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1046_real_vallart.glb",
+  "builderScript": "build_B1046.mjs",
+  "lat": 20.673137,
+  "lon": -103.426927,
+  "catedralOffsetM": [
+    -8257.6,
+    0,
+    396.7
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 5.3,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1046_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.5,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.6
+    }
+  ],
+  "stats": {
+    "bytes": 795120,
+    "kb": 776.48,
+    "vertices": 19316,
+    "triangles": 13522,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.3271,
+      0,
+      -2.94
+    ],
+    "bboxMax": [
+      3.2549,
+      9.76,
+      4.442
+    ]
+  }
+}

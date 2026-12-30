@@ -1,0 +1,64 @@
+{
+  "id": "B1835",
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #1835",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1835_real_vallart.glb",
+  "builderScript": "build_B1835.mjs",
+  "lat": 20.674136,
+  "lon": -103.4212,
+  "catedralOffsetM": [
+    -7662.2,
+    0,
+    286.1
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 7.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1835_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Antonio Vivaldi",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 3.066,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 685716,
+    "kb": 669.64,
+    "vertices": 16661,
+    "triangles": 10808,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.234,
+      0,
+      -2.64
+    ],
+    "bboxMax": [
+      4.234,
+      8.89,
+      3.61
+    ]
+  }
+}

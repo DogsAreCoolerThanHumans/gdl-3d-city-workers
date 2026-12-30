@@ -1,0 +1,64 @@
+{
+  "id": "B2400",
+  "title": "Bloque Av. Vallarta Calle Rubens #2400",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2400_av_vallarta.glb",
+  "builderScript": "build_B2400.mjs",
+  "lat": 20.678332,
+  "lon": -103.424981,
+  "catedralOffsetM": [
+    -8055.3,
+    0,
+    -178.5
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2400_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rubens",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 668076,
+    "kb": 652.42,
+    "vertices": 16326,
+    "triangles": 9448,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -2.72,
+      0,
+      -2.71
+    ],
+    "bboxMax": [
+      2.72,
+      9.9,
+      4.47
+    ]
+  }
+}

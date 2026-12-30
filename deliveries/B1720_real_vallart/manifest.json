@@ -1,0 +1,64 @@
+{
+  "id": "B1720",
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #1720",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1720_real_vallart.glb",
+  "builderScript": "build_B1720.mjs",
+  "lat": 20.67347,
+  "lon": -103.421439,
+  "catedralOffsetM": [
+    -7687.1,
+    0,
+    359.8
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 6.3,
+    "heightY": 7.6,
+    "depthZ": 5.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1720_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Arcángelo Corelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.65,
+      "widthM": 2.646,
+      "heightM": 3.35,
+      "hollowDepthM": 2.756
+    }
+  ],
+  "stats": {
+    "bytes": 967072,
+    "kb": 944.41,
+    "vertices": 23948,
+    "triangles": 13524,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -3.807,
+      0,
+      -3.111
+    ],
+    "bboxMax": [
+      3.807,
+      9.145,
+      4.435
+    ]
+  }
+}

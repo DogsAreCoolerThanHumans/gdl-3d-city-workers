@@ -1,0 +1,64 @@
+{
+  "id": "B1250",
+  "title": "Bloque Rafael Sanzio Calle Durero #1250",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1250_rafael_sanzi.glb",
+  "builderScript": "build_B1250.mjs",
+  "lat": 20.674598,
+  "lon": -103.427782,
+  "catedralOffsetM": [
+    -8346.5,
+    0,
+    234.9
+  ],
+  "yawDeg": 105.1,
+  "streetFrontAzimuthDeg": 105.1,
+  "dimensionsM": {
+    "widthX": 5.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1250_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.44,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 666076,
+    "kb": 650.46,
+    "vertices": 16294,
+    "triangles": 9446,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -3.5,
+      0,
+      -2.71
+    ],
+    "bboxMax": [
+      3.5,
+      9.9,
+      4.47
+    ]
+  }
+}

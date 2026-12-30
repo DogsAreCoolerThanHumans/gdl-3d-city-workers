@@ -1,0 +1,64 @@
+{
+  "id": "B1527",
+  "title": "Bloque Real Vallarta Av. Miguel Angel #1527",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1527_real_vallart.glb",
+  "builderScript": "build_B1527.mjs",
+  "lat": 20.67565,
+  "lon": -103.422655,
+  "catedralOffsetM": [
+    -7813.5,
+    0,
+    118.5
+  ],
+  "yawDeg": 98,
+  "streetFrontAzimuthDeg": 98,
+  "dimensionsM": {
+    "widthX": 13.4,
+    "heightY": 11.2,
+    "depthZ": 13.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1527_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Miguel Angel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1406788,
+    "kb": 1373.82,
+    "vertices": 34885,
+    "triangles": 21900,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.62,
+      0,
+      -7.14
+    ],
+    "bboxMax": [
+      7.62,
+      13.9819,
+      10.7247
+    ]
+  }
+}

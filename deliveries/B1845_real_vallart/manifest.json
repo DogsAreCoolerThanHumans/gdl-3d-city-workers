@@ -1,0 +1,64 @@
+{
+  "id": "B1845",
+  "title": "Bloque Real Vallarta Calle a las Montañas #1845",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1845_real_vallart.glb",
+  "builderScript": "build_B1845.mjs",
+  "lat": 20.67527,
+  "lon": -103.421531,
+  "catedralOffsetM": [
+    -7696.6,
+    0,
+    160.5
+  ],
+  "yawDeg": 9.5,
+  "streetFrontAzimuthDeg": 9.5,
+  "dimensionsM": {
+    "widthX": 17.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1845_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 839764,
+    "kb": 820.08,
+    "vertices": 20669,
+    "triangles": 12564,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.8235,
+      0,
+      -2.66
+    ],
+    "bboxMax": [
+      9.8235,
+      9.044,
+      4.4805
+    ]
+  }
+}

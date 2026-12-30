@@ -1,0 +1,64 @@
+{
+  "id": "B1167",
+  "title": "Bloque Real Vallarta Calle Boticelli #1167",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1167_real_vallart.glb",
+  "builderScript": "build_B1167.mjs",
+  "lat": 20.675768,
+  "lon": -103.425686,
+  "catedralOffsetM": [
+    -8128.6,
+    0,
+    105.4
+  ],
+  "yawDeg": 102,
+  "streetFrontAzimuthDeg": 102,
+  "dimensionsM": {
+    "widthX": 9,
+    "heightY": 7.6,
+    "depthZ": 8.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1167_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Boticelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.63
+    }
+  ],
+  "stats": {
+    "bytes": 808064,
+    "kb": 789.13,
+    "vertices": 19889,
+    "triangles": 12108,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.35,
+      0,
+      -5.114
+    ],
+    "bboxMax": [
+      5.35,
+      9.64,
+      7.684
+    ]
+  }
+}

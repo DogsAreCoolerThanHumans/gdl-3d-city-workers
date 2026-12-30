@@ -1,0 +1,64 @@
+{
+  "id": "B1603",
+  "title": "Bloque Real Vallarta Calle Van Gogh #1603",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1603_real_vallart.glb",
+  "builderScript": "build_B1603.mjs",
+  "lat": 20.677011,
+  "lon": -103.425243,
+  "catedralOffsetM": [
+    -8082.6,
+    0,
+    -32.2
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 8.7,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1603_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Van Gogh",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.35,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.44
+    }
+  ],
+  "stats": {
+    "bytes": 622616,
+    "kb": 608.02,
+    "vertices": 15105,
+    "triangles": 9192,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.02,
+      0,
+      -2.81
+    ],
+    "bboxMax": [
+      5.202,
+      9.9,
+      5.4086
+    ]
+  }
+}

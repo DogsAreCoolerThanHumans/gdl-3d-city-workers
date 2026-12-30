@@ -1,0 +1,64 @@
+{
+  "id": "B2336",
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #2336",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2336_av_vallarta.glb",
+  "builderScript": "build_B2336.mjs",
+  "lat": 20.677496,
+  "lon": -103.422632,
+  "catedralOffsetM": [
+    -7811.1,
+    0,
+    -85.9
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2336_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Ignacio L. Vallarta",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 3.402,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 692024,
+    "kb": 675.8,
+    "vertices": 16826,
+    "triangles": 10872,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.698,
+      0,
+      -2.64
+    ],
+    "bboxMax": [
+      4.698,
+      8.89,
+      3.61
+    ]
+  }
+}

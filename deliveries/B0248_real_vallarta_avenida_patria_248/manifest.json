@@ -1,0 +1,64 @@
+{
+  "id": "B0248",
+  "title": "Bloque Real Vallarta Avenida Patria #248",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0248_real_vallarta_avenida_patria_248.glb",
+  "builderScript": "build_B0248.mjs",
+  "lat": 20.673137,
+  "lon": -103.422993,
+  "catedralOffsetM": [
+    -7848.6,
+    0,
+    396.7
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 15.2,
+    "heightY": 7.6,
+    "depthZ": 15
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0248_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.5,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 577332,
+    "kb": 563.8,
+    "vertices": 14102,
+    "triangles": 8100,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.76,
+      0,
+      -8.4
+    ],
+    "bboxMax": [
+      8.76,
+      9.79,
+      10.8756
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B2193",
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #2193",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2193_real_vallart.glb",
+  "builderScript": "build_B2193.mjs",
+  "lat": 20.672735,
+  "lon": -103.420683,
+  "catedralOffsetM": [
+    -7608.5,
+    0,
+    441.2
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 24.9,
+    "heightY": 7.6,
+    "depthZ": 4.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B2193_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Johann Sebastián Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.3,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.392
+    }
+  ],
+  "stats": {
+    "bytes": 785328,
+    "kb": 766.92,
+    "vertices": 19187,
+    "triangles": 12242,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -13.55,
+      0,
+      -2.69
+    ],
+    "bboxMax": [
+      13.55,
+      8.89,
+      4.3488
+    ]
+  }
+}

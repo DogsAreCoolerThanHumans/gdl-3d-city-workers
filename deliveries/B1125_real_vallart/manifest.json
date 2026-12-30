@@ -1,0 +1,64 @@
+{
+  "id": "B1125",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #1125",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1125_real_vallart.glb",
+  "builderScript": "build_B1125.mjs",
+  "lat": 20.675572,
+  "lon": -103.425394,
+  "catedralOffsetM": [
+    -8098.2,
+    0,
+    127.1
+  ],
+  "yawDeg": 175.9,
+  "streetFrontAzimuthDeg": 175.9,
+  "dimensionsM": {
+    "widthX": 5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1125_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 542884,
+    "kb": 530.16,
+    "vertices": 13118,
+    "triangles": 8542,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.0667,
+      0,
+      -2.64
+    ],
+    "bboxMax": [
+      2.89,
+      9.044,
+      3.5504
+    ]
+  }
+}

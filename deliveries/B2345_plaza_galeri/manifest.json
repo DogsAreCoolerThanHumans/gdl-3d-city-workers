@@ -1,0 +1,64 @@
+{
+  "id": "B2345",
+  "title": "Bloque Plaza Galerias Av. Vallarta #2345",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2345_plaza_galeri.glb",
+  "builderScript": "build_B2345.mjs",
+  "lat": 20.677502,
+  "lon": -103.428078,
+  "catedralOffsetM": [
+    -8377.3,
+    0,
+    -86.6
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 13.4,
+    "heightY": 7.6,
+    "depthZ": 12.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B2345_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Vallarta",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.1,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 720900,
+    "kb": 704,
+    "vertices": 17620,
+    "triangles": 11196,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.902,
+      0,
+      -6.962
+    ],
+    "bboxMax": [
+      7.902,
+      9.75,
+      10.4739
+    ]
+  }
+}

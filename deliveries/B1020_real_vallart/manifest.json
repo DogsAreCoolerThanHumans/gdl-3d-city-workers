@@ -1,0 +1,64 @@
+{
+  "id": "B1020",
+  "title": "Bloque Real Vallarta Calle Rembrandt #1020",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1020_real_vallart.glb",
+  "builderScript": "build_B1020.mjs",
+  "lat": 20.674821,
+  "lon": -103.424522,
+  "catedralOffsetM": [
+    -8007.6,
+    0,
+    210.2
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1020_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rembrandt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 767848,
+    "kb": 749.85,
+    "vertices": 18640,
+    "triangles": 13038,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.0849,
+      0,
+      -2.69
+    ],
+    "bboxMax": [
+      3.4748,
+      10.3893,
+      4.146
+    ]
+  }
+}

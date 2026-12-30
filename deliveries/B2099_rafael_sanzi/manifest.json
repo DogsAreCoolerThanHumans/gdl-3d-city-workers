@@ -1,0 +1,64 @@
+{
+  "id": "B2099",
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #2099",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2099_rafael_sanzi.glb",
+  "builderScript": "build_B2099.mjs",
+  "lat": 20.673415,
+  "lon": -103.429973,
+  "catedralOffsetM": [
+    -8574.3,
+    0,
+    365.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 16.5,
+    "heightY": 7.6,
+    "depthZ": 7.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2099_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.55,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.692
+    }
+  ],
+  "stats": {
+    "bytes": 1162760,
+    "kb": 1135.51,
+    "vertices": 28567,
+    "triangles": 18996,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.17,
+      0,
+      -3.99
+    ],
+    "bboxMax": [
+      9.17,
+      10.3882,
+      6.4017
+    ]
+  }
+}

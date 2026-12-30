@@ -1,0 +1,64 @@
+{
+  "id": "B0973",
+  "title": "Bloque Real Vallarta Calle Durero #973",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0973_real_vallart.glb",
+  "builderScript": "build_B0973.mjs",
+  "lat": 20.674228,
+  "lon": -103.426469,
+  "catedralOffsetM": [
+    -8210,
+    0,
+    275.9
+  ],
+  "yawDeg": 107.2,
+  "streetFrontAzimuthDeg": 107.2,
+  "dimensionsM": {
+    "widthX": 5.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0973_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 736580,
+    "kb": 719.32,
+    "vertices": 18176,
+    "triangles": 10610,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.6049,
+      0,
+      -2.68
+    ],
+    "bboxMax": [
+      3.6525,
+      9.64,
+      4.3359
+    ]
+  }
+}

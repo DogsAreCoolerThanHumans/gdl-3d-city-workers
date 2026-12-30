@@ -1,0 +1,64 @@
+{
+  "id": "B2240",
+  "title": "Bloque Real Vallarta Avenida Patria #2240",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2240_real_vallart.glb",
+  "builderScript": "build_B2240.mjs",
+  "lat": 20.669281,
+  "lon": -103.423935,
+  "catedralOffsetM": [
+    -7946.6,
+    0,
+    823.6
+  ],
+  "yawDeg": 14.9,
+  "streetFrontAzimuthDeg": 14.9,
+  "dimensionsM": {
+    "widthX": 13.8,
+    "heightY": 7.6,
+    "depthZ": 11.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2240_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1173884,
+    "kb": 1146.37,
+    "vertices": 28887,
+    "triangles": 18934,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.82,
+      0,
+      -6.04
+    ],
+    "bboxMax": [
+      7.82,
+      10.24,
+      8.9463
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B2430",
+  "title": "Bloque Real Vallarta Calle a las Montañas #2430",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2430_real_vallart.glb",
+  "builderScript": "build_B2430.mjs",
+  "lat": 20.676234,
+  "lon": -103.421115,
+  "catedralOffsetM": [
+    -7653.4,
+    0,
+    53.8
+  ],
+  "yawDeg": 51,
+  "streetFrontAzimuthDeg": 51,
+  "dimensionsM": {
+    "widthX": 20.5,
+    "heightY": 7.6,
+    "depthZ": 13.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2430_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 996408,
+    "kb": 973.05,
+    "vertices": 24627,
+    "triangles": 14776,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -11.3,
+      0,
+      -7.412
+    ],
+    "bboxMax": [
+      11.3,
+      9.294,
+      9.7722
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B2428",
+  "title": "Bloque Av. Vallarta Calle Miguel Ángel #2428",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2428_av_vallarta.glb",
+  "builderScript": "build_B2428.mjs",
+  "lat": 20.678295,
+  "lon": -103.424422,
+  "catedralOffsetM": [
+    -7997.2,
+    0,
+    -174.4
+  ],
+  "yawDeg": 9,
+  "streetFrontAzimuthDeg": 9,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2428_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 696564,
+    "kb": 680.24,
+    "vertices": 17130,
+    "triangles": 10082,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.3031,
+      0,
+      -2.68
+    ],
+    "bboxMax": [
+      3.0632,
+      9.64,
+      4.3588
+    ]
+  }
+}

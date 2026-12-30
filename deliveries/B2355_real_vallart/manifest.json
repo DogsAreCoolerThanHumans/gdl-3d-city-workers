@@ -1,0 +1,64 @@
+{
+  "id": "B2355",
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2355",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2355_real_vallart.glb",
+  "builderScript": "build_B2355.mjs",
+  "lat": 20.669626,
+  "lon": -103.422769,
+  "catedralOffsetM": [
+    -7825.3,
+    0,
+    785.4
+  ],
+  "yawDeg": 91.1,
+  "streetFrontAzimuthDeg": 91.1,
+  "dimensionsM": {
+    "widthX": 7.5,
+    "heightY": 7.6,
+    "depthZ": 5.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2355_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Frederick Chopin",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.65,
+      "widthM": 3.15,
+      "heightM": 3.35,
+      "hollowDepthM": 2.756
+    }
+  ],
+  "stats": {
+    "bytes": 552536,
+    "kb": 539.59,
+    "vertices": 13362,
+    "triangles": 8680,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.426,
+      0,
+      -3.06
+    ],
+    "bboxMax": [
+      4.1625,
+      9.044,
+      3.9597
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B1001",
+  "title": "Bloque Real Vallarta Calle Georges Bizet #1001",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1001_real_vallart.glb",
+  "builderScript": "build_B1001.mjs",
+  "lat": 20.672515,
+  "lon": -103.426193,
+  "catedralOffsetM": [
+    -8181.3,
+    0,
+    465.6
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 7.6,
+    "heightY": 7.6,
+    "depthZ": 5.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1001_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.6,
+      "widthM": 3.192,
+      "heightM": 3.35,
+      "hollowDepthM": 2.704
+    }
+  ],
+  "stats": {
+    "bytes": 687688,
+    "kb": 671.57,
+    "vertices": 16733,
+    "triangles": 10844,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.408,
+      0,
+      -2.99
+    ],
+    "bboxMax": [
+      4.408,
+      9.0597,
+      3.96
+    ]
+  }
+}

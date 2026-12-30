@@ -1,0 +1,64 @@
+{
+  "id": "B1766",
+  "title": "Bloque Real Vallarta Calle Franz Liszt #1766",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1766_real_vallart.glb",
+  "builderScript": "build_B1766.mjs",
+  "lat": 20.670047,
+  "lon": -103.426675,
+  "catedralOffsetM": [
+    -8231.4,
+    0,
+    738.8
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 5.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1766_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Franz Liszt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.44,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 779472,
+    "kb": 761.2,
+    "vertices": 19244,
+    "triangles": 11210,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.7919,
+      0,
+      -2.68
+    ],
+    "bboxMax": [
+      3.494,
+      9.64,
+      4.578
+    ]
+  }
+}

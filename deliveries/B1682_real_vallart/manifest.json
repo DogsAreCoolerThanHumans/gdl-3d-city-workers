@@ -1,0 +1,64 @@
+{
+  "id": "B1682",
+  "title": "Bloque Real Vallarta Calle a las Montañas #1682",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1682_real_vallart.glb",
+  "builderScript": "build_B1682.mjs",
+  "lat": 20.674935,
+  "lon": -103.421811,
+  "catedralOffsetM": [
+    -7725.7,
+    0,
+    197.6
+  ],
+  "yawDeg": 9.5,
+  "streetFrontAzimuthDeg": 9.5,
+  "dimensionsM": {
+    "widthX": 5.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1682_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.436,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 857392,
+    "kb": 837.3,
+    "vertices": 20815,
+    "triangles": 14628,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.434,
+      0,
+      -2.69
+    ],
+    "bboxMax": [
+      3.5026,
+      9.76,
+      3.8522
+    ]
+  }
+}

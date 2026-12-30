@@ -1,0 +1,64 @@
+{
+  "id": "B2158",
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #2158",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2158_rafael_sanzi.glb",
+  "builderScript": "build_B2158.mjs",
+  "lat": 20.674269,
+  "lon": -103.430017,
+  "catedralOffsetM": [
+    -8578.9,
+    0,
+    271.4
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 17.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2158_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Rafael Sanzio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 649964,
+    "kb": 634.73,
+    "vertices": 15756,
+    "triangles": 9842,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.32,
+      0,
+      -2.71
+    ],
+    "bboxMax": [
+      9.4455,
+      9.9,
+      5.686
+    ]
+  }
+}

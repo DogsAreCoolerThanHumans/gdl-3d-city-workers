@@ -1,0 +1,64 @@
+{
+  "id": "B2105",
+  "title": "Bloque Av. Vallarta Calle Velázquez #2105",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2105_av_vallarta.glb",
+  "builderScript": "build_B2105.mjs",
+  "lat": 20.677884,
+  "lon": -103.426254,
+  "catedralOffsetM": [
+    -8187.7,
+    0,
+    -128.9
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 5.8,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B2105_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.5,
+      "widthM": 2.436,
+      "heightM": 3.35,
+      "hollowDepthM": 2.6
+    }
+  ],
+  "stats": {
+    "bytes": 1056260,
+    "kb": 1031.5,
+    "vertices": 26208,
+    "triangles": 14830,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -3.512,
+      0,
+      -2.94
+    ],
+    "bboxMax": [
+      3.512,
+      9.145,
+      4.285
+    ]
+  }
+}

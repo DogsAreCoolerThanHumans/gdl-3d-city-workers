@@ -1,0 +1,64 @@
+{
+  "id": "B2461",
+  "title": "Bloque Rafael Sanzio Avenida Rafael Sanzio #2461",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2461_rafael_sanzi.glb",
+  "builderScript": "build_B2461.mjs",
+  "lat": 20.674611,
+  "lon": -103.430354,
+  "catedralOffsetM": [
+    -8613.9,
+    0,
+    233.5
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 17.4,
+    "heightY": 7.6,
+    "depthZ": 10.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B2461_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Rafael Sanzio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.05,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 979864,
+    "kb": 956.9,
+    "vertices": 24217,
+    "triangles": 14484,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.657,
+      0,
+      -5.5045
+    ],
+    "bboxMax": [
+      9.657,
+      9.294,
+      7.6281
+    ]
+  }
+}

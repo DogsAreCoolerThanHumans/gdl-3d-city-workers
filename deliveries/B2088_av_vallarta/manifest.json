@@ -1,0 +1,64 @@
+{
+  "id": "B2088",
+  "title": "Bloque Av. Vallarta Calle Velázquez #2088",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2088_av_vallarta.glb",
+  "builderScript": "build_B2088.mjs",
+  "lat": 20.677918,
+  "lon": -103.425892,
+  "catedralOffsetM": [
+    -8150,
+    0,
+    -132.6
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 4.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B2088_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 1079776,
+    "kb": 1054.47,
+    "vertices": 26850,
+    "triangles": 14900,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -2.981,
+      0,
+      -2.655
+    ],
+    "bboxMax": [
+      2.981,
+      9.145,
+      4.035
+    ]
+  }
+}

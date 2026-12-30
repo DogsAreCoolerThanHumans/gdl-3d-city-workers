@@ -1,0 +1,64 @@
+{
+  "id": "B1359",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #1359",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1359_real_vallart.glb",
+  "builderScript": "build_B1359.mjs",
+  "lat": 20.671375,
+  "lon": -103.427218,
+  "catedralOffsetM": [
+    -8287.9,
+    0,
+    591.8
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 4.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1359_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 1048936,
+    "kb": 1024.35,
+    "vertices": 26102,
+    "triangles": 14252,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -2.922,
+      0,
+      -2.655
+    ],
+    "bboxMax": [
+      2.922,
+      9.145,
+      4.035
+    ]
+  }
+}

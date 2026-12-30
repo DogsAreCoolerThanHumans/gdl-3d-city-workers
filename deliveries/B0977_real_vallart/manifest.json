@@ -1,0 +1,64 @@
+{
+  "id": "B0977",
+  "title": "Bloque Real Vallarta Calle Georges Bizet #977",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0977_real_vallart.glb",
+  "builderScript": "build_B0977.mjs",
+  "lat": 20.672422,
+  "lon": -103.424983,
+  "catedralOffsetM": [
+    -8055.5,
+    0,
+    475.9
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 8.4,
+    "heightY": 7.6,
+    "depthZ": 7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0977_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.5,
+      "widthM": 3.53,
+      "heightM": 3.35,
+      "hollowDepthM": 3.64
+    }
+  ],
+  "stats": {
+    "bytes": 638404,
+    "kb": 623.44,
+    "vertices": 15497,
+    "triangles": 9336,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -4.87,
+      0,
+      -4.08
+    ],
+    "bboxMax": [
+      4.87,
+      10.579,
+      7.2265
+    ]
+  }
+}

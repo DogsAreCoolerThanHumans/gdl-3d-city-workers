@@ -1,0 +1,64 @@
+{
+  "id": "B1296",
+  "title": "Bloque Real Vallarta Calle Boticelli #1296",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1296_real_vallart.glb",
+  "builderScript": "build_B1296.mjs",
+  "lat": 20.675868,
+  "lon": -103.423854,
+  "catedralOffsetM": [
+    -7938.1,
+    0,
+    94.3
+  ],
+  "yawDeg": 103.6,
+  "streetFrontAzimuthDeg": 103.6,
+  "dimensionsM": {
+    "widthX": 7.4,
+    "heightY": 7.6,
+    "depthZ": 5.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B1296_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Boticelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.95,
+      "widthM": 3.108,
+      "heightM": 3.35,
+      "hollowDepthM": 3.068
+    }
+  ],
+  "stats": {
+    "bytes": 569408,
+    "kb": 556.06,
+    "vertices": 13828,
+    "triangles": 8696,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.2042,
+      0,
+      -3.36
+    ],
+    "bboxMax": [
+      4.107,
+      9.044,
+      4.2312
+    ]
+  }
+}

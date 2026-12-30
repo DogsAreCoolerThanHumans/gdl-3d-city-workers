@@ -1,0 +1,64 @@
+{
+  "id": "B2203",
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #2203",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2203_real_vallart.glb",
+  "builderScript": "build_B2203.mjs",
+  "lat": 20.673298,
+  "lon": -103.42059,
+  "catedralOffsetM": [
+    -7598.8,
+    0,
+    378.9
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 22.2,
+    "heightY": 7.6,
+    "depthZ": 6.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2203_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Joseph Haydn",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.35,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.48
+    }
+  ],
+  "stats": {
+    "bytes": 862152,
+    "kb": 841.95,
+    "vertices": 21057,
+    "triangles": 13252,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -11.77,
+      0,
+      -3.93
+    ],
+    "bboxMax": [
+      11.77,
+      10.5779,
+      7.1921
+    ]
+  }
+}

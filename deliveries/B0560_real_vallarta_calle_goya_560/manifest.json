@@ -1,0 +1,64 @@
+{
+  "id": "B0560",
+  "title": "Bloque Real Vallarta Calle Goya #560",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0560_real_vallarta_calle_goya_560.glb",
+  "builderScript": "build_B0560.mjs",
+  "lat": 20.670198,
+  "lon": -103.424818,
+  "catedralOffsetM": [
+    -8038.4,
+    0,
+    722.1
+  ],
+  "yawDeg": 17.9,
+  "streetFrontAzimuthDeg": 17.9,
+  "dimensionsM": {
+    "widthX": 16.7,
+    "heightY": 7.6,
+    "depthZ": 8.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0560_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.576
+    }
+  ],
+  "stats": {
+    "bytes": 554976,
+    "kb": 541.97,
+    "vertices": 13462,
+    "triangles": 7932,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.6225,
+      0,
+      -4.928
+    ],
+    "bboxMax": [
+      9.6225,
+      9.79,
+      7.5261
+    ]
+  }
+}

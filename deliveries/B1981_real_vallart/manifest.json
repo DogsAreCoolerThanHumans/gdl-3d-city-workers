@@ -1,0 +1,64 @@
+{
+  "id": "B1981",
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #1981",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1981_real_vallart.glb",
+  "builderScript": "build_B1981.mjs",
+  "lat": 20.67341,
+  "lon": -103.420892,
+  "catedralOffsetM": [
+    -7630.2,
+    0,
+    366.5
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 6.5,
+    "heightY": 7.6,
+    "depthZ": 5.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1981_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Arcángelo Corelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.9,
+      "widthM": 2.73,
+      "heightM": 3.35,
+      "hollowDepthM": 3.016
+    }
+  ],
+  "stats": {
+    "bytes": 708504,
+    "kb": 691.9,
+    "vertices": 17277,
+    "triangles": 10908,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.77,
+      0,
+      -3.306
+    ],
+    "bboxMax": [
+      3.77,
+      9.3422,
+      4.302
+    ]
+  }
+}

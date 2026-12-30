@@ -1,0 +1,64 @@
+{
+  "id": "B2070",
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #2070",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2070_real_vallart.glb",
+  "builderScript": "build_B2070.mjs",
+  "lat": 20.674371,
+  "lon": -103.42084,
+  "catedralOffsetM": [
+    -7624.8,
+    0,
+    260.1
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 12.3,
+    "heightY": 7.6,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2070_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Antonio Vivaldi",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 761984,
+    "kb": 744.13,
+    "vertices": 18729,
+    "triangles": 11248,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.134,
+      0,
+      -6.55
+    ],
+    "bboxMax": [
+      7.134,
+      9.4312,
+      8.4711
+    ]
+  }
+}

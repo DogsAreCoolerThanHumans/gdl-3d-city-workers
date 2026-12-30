@@ -1,0 +1,64 @@
+{
+  "id": "B1669",
+  "title": "Bloque Real Vallarta Calle Doctores #1669",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1669_real_vallart.glb",
+  "builderScript": "build_B1669.mjs",
+  "lat": 20.671507,
+  "lon": -103.422317,
+  "catedralOffsetM": [
+    -7778.3,
+    0,
+    577.2
+  ],
+  "yawDeg": 31,
+  "streetFrontAzimuthDeg": 31,
+  "dimensionsM": {
+    "widthX": 20.4,
+    "heightY": 8.1,
+    "depthZ": 12.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B1669_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Doctores",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 945908,
+    "kb": 923.74,
+    "vertices": 23255,
+    "triangles": 14028,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -10.87,
+      0,
+      -6.71
+    ],
+    "bboxMax": [
+      10.87,
+      10.705,
+      9.6459
+    ]
+  }
+}

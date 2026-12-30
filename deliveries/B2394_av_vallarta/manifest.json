@@ -1,0 +1,64 @@
+{
+  "id": "B2394",
+  "title": "Bloque Av. Vallarta Calle Domenico Scarlatti #2394",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2394_av_vallarta.glb",
+  "builderScript": "build_B2394.mjs",
+  "lat": 20.676672,
+  "lon": -103.421525,
+  "catedralOffsetM": [
+    -7696,
+    0,
+    5.3
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 6.2,
+    "heightY": 7.6,
+    "depthZ": 4.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2394_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Domenico Scarlatti",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.45,
+      "widthM": 2.604,
+      "heightM": 3.35,
+      "hollowDepthM": 2.548
+    }
+  ],
+  "stats": {
+    "bytes": 864708,
+    "kb": 844.44,
+    "vertices": 21067,
+    "triangles": 14614,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.666,
+      0,
+      -2.89
+    ],
+    "bboxMax": [
+      3.666,
+      10.38,
+      4.2526
+    ]
+  }
+}

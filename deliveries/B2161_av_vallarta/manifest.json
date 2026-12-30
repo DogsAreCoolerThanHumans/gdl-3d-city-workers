@@ -1,0 +1,64 @@
+{
+  "id": "B2161",
+  "title": "Bloque Av. Vallarta Calle Velázquez #2161",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2161_av_vallarta.glb",
+  "builderScript": "build_B2161.mjs",
+  "lat": 20.677971,
+  "lon": -103.42623,
+  "catedralOffsetM": [
+    -8185.2,
+    0,
+    -138.5
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 11.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B2161_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 824436,
+    "kb": 805.11,
+    "vertices": 20325,
+    "triangles": 12362,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.8,
+      0,
+      -2.68
+    ],
+    "bboxMax": [
+      6.8,
+      9.64,
+      4.4386
+    ]
+  }
+}

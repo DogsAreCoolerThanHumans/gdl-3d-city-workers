@@ -1,0 +1,64 @@
+{
+  "id": "B2089",
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #2089",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2089_real_vallart.glb",
+  "builderScript": "build_B2089.mjs",
+  "lat": 20.673508,
+  "lon": -103.420738,
+  "catedralOffsetM": [
+    -7614.2,
+    0,
+    355.6
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 15,
+    "heightY": 7.6,
+    "depthZ": 8.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B2089_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Arcángelo Corelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.1,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.26
+    }
+  ],
+  "stats": {
+    "bytes": 753448,
+    "kb": 735.79,
+    "vertices": 18405,
+    "triangles": 11768,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.83,
+      0,
+      -4.722
+    ],
+    "bboxMax": [
+      8.83,
+      9.75,
+      7.4186
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B1382",
+  "title": "Bloque Rafael Sanzio Calle Rembrandt #1382",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1382_rafael_sanzi.glb",
+  "builderScript": "build_B1382.mjs",
+  "lat": 20.67545,
+  "lon": -103.42777,
+  "catedralOffsetM": [
+    -8345.3,
+    0,
+    140.6
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 5.1,
+    "heightY": 7.6,
+    "depthZ": 4.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1382_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rembrandt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.4,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.496
+    }
+  ],
+  "stats": {
+    "bytes": 685676,
+    "kb": 669.61,
+    "vertices": 16692,
+    "triangles": 10898,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3,
+      0,
+      -2.79
+    ],
+    "bboxMax": [
+      3,
+      8.89,
+      3.76
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B1446",
+  "title": "Bloque Real Vallarta Calle Goya #1446",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1446_real_vallart.glb",
+  "builderScript": "build_B1446.mjs",
+  "lat": 20.670583,
+  "lon": -103.424877,
+  "catedralOffsetM": [
+    -8044.5,
+    0,
+    679.5
+  ],
+  "yawDeg": 23.6,
+  "streetFrontAzimuthDeg": 23.6,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1446_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 747216,
+    "kb": 729.7,
+    "vertices": 18153,
+    "triangles": 12658,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -2.9975,
+      0,
+      -2.69
+    ],
+    "bboxMax": [
+      2.9241,
+      10.3834,
+      4.0871
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B2303",
+  "title": "Bloque Av. Vallarta Calle Rubens #2303",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2303_av_vallarta.glb",
+  "builderScript": "build_B2303.mjs",
+  "lat": 20.678225,
+  "lon": -103.425438,
+  "catedralOffsetM": [
+    -8102.8,
+    0,
+    -166.6
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2303_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rubens",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 669960,
+    "kb": 654.26,
+    "vertices": 16276,
+    "triangles": 10636,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -2.7,
+      0,
+      -2.64
+    ],
+    "bboxMax": [
+      2.7,
+      8.89,
+      3.61
+    ]
+  }
+}

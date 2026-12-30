@@ -1,0 +1,64 @@
+{
+  "id": "B1310",
+  "title": "Bloque Rafael Sanzio Calle Johann Sebastián Bach #1310",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1310_rafael_sanzi.glb",
+  "builderScript": "build_B1310.mjs",
+  "lat": 20.673443,
+  "lon": -103.428216,
+  "catedralOffsetM": [
+    -8391.6,
+    0,
+    362.8
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B1310_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Johann Sebastián Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 942144,
+    "kb": 920.06,
+    "vertices": 22969,
+    "triangles": 15974,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.29,
+      0,
+      -2.69
+    ],
+    "bboxMax": [
+      5.29,
+      9.76,
+      3.9125
+    ]
+  }
+}

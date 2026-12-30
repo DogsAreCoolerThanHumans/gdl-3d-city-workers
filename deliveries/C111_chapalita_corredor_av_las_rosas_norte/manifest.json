@@ -1,0 +1,68 @@
+{
+  "id": "C111",
+  "title": "Chapalita Corredor Av Las Rosas Norte",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C111_chapalita_corredor_av_las_rosas_norte.glb",
+  "builderScript": "build_C111.mjs",
+  "lat": 20.6648,
+  "lon": -103.3968,
+  "catedralOffsetM": [
+    -5125.5,
+    0,
+    1319.7
+  ],
+  "yawDeg": 22,
+  "streetFrontAzimuthDeg": 22,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C111_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. de las Rosas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 24,
+      "widthM": 3.6,
+      "heightM": 3.94,
+      "hollowDepthM": 6.4
+    }
+  ],
+  "stats": {
+    "bytes": 4735376,
+    "kb": 4624.39,
+    "vertices": 118542,
+    "triangles": 73432,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.94,
+      46
+    ]
+  }
+}

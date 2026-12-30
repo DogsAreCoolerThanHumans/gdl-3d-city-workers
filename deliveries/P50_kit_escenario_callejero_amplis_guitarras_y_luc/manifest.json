@@ -1,0 +1,53 @@
+{
+  "id": "P50",
+  "title": "Kit Escenario Callejero Amplis Guitarras y Luces Calidas",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P50_kit_escenario_callejero_amplis_guitarras_y_luc.glb",
+  "builderScript": "build_P50.mjs",
+  "lat": 20.6745,
+  "lon": -103.425,
+  "catedralOffsetM": [
+    -8057.3,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 16,
+    "heightY": 5.4,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "P50_Root",
+    "Module_A_Primary_Asset",
+    "Module_B_Corner_Or_Variant",
+    "Module_C_Secondary_Fixture",
+    "Module_D_Canopy_Or_Cover",
+    "Module_E_Signage_Or_Details",
+    "Module_F_Curb_Or_Base_Plinth",
+    "Module_G_Accent_Hardware"
+  ],
+  "stats": {
+    "bytes": 1822844,
+    "kb": 1780.12,
+    "vertices": 43922,
+    "triangles": 32922,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 11,
+    "bboxMin": [
+      -7.4,
+      0,
+      -4.8
+    ],
+    "bboxMax": [
+      7.4,
+      5.32,
+      6.1
+    ]
+  }
+}

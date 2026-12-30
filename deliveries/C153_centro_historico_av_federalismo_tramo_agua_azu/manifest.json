@@ -1,0 +1,68 @@
+{
+  "id": "C153",
+  "title": "Centro Historico Av Federalismo Tramo Agua Azul",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C153_centro_historico_av_federalismo_tramo_agua_azu.glb",
+  "builderScript": "build_C153.mjs",
+  "lat": 20.6624,
+  "lon": -103.3548,
+  "catedralOffsetM": [
+    -758.9,
+    0,
+    1585.4
+  ],
+  "yawDeg": 2,
+  "streetFrontAzimuthDeg": 2,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C153_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Federalismo Sur",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": -21.5,
+      "widthM": 3.6,
+      "heightM": 4.2,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 4853124,
+    "kb": 4739.38,
+    "vertices": 121698,
+    "triangles": 73690,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -38.7215,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.179,
+      46
+    ]
+  }
+}

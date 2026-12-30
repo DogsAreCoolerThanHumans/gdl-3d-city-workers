@@ -1,0 +1,54 @@
+{
+  "id": "V55",
+  "title": "Camion Reparto Gas LP Cilindros Jalisco",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V55_camion_reparto_gas_lp_cilindros_jalisco.glb",
+  "builderScript": "build_V55.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.38,
+    "heightY": 2.68,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V55_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 1772328,
+    "kb": 1730.79,
+    "vertices": 42588,
+    "triangles": 35816,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 9,
+    "bboxMin": [
+      -1.185,
+      0,
+      -3.42
+    ],
+    "bboxMax": [
+      1.185,
+      2.66,
+      3.412
+    ]
+  }
+}

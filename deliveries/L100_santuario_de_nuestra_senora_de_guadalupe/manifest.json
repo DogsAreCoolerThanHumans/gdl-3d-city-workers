@@ -1,0 +1,67 @@
+{
+  "id": "L100",
+  "title": "Santuario de Nuestra Senora de Guadalupe",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L100_santuario_de_nuestra_senora_de_guadalupe.glb",
+  "builderScript": "build_L100.mjs",
+  "lat": 20.6866,
+  "lon": -103.3484,
+  "catedralOffsetM": [
+    -93.6,
+    0,
+    -1093.9
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 34.74,
+    "depthZ": 51.86
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L100_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Paseo Fray Antonio Alcalde",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.5,
+      "widthM": 3.4,
+      "heightM": 4.6,
+      "hollowDepthM": 6.2
+    }
+  ],
+  "stats": {
+    "bytes": 2824624,
+    "kb": 2758.42,
+    "vertices": 68648,
+    "triangles": 52724,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 9,
+    "bboxMin": [
+      -22,
+      0,
+      -25.86
+    ],
+    "bboxMax": [
+      22,
+      34.7397,
+      26
+    ]
+  }
+}

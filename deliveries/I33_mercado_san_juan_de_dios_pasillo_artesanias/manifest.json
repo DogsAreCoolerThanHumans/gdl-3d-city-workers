@@ -1,0 +1,67 @@
+{
+  "id": "I33",
+  "title": "Mercado San Juan de Dios Pasillo Artesanias",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I33_mercado_san_juan_de_dios_pasillo_artesanias.glb",
+  "builderScript": "build_I33.mjs",
+  "lat": 20.6754,
+  "lon": -103.3396,
+  "catedralOffsetM": [
+    821.3,
+    0,
+    146.1
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "I33_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calzada Independencia",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 15,
+      "widthM": 6.4,
+      "heightM": 5.2,
+      "hollowDepthM": 8.5
+    }
+  ],
+  "stats": {
+    "bytes": 4157420,
+    "kb": 4059.98,
+    "vertices": 101668,
+    "triangles": 78538,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.96,
+      19
+    ]
+  }
+}

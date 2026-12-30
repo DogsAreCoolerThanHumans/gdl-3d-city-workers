@@ -1,0 +1,68 @@
+{
+  "id": "C163",
+  "title": "Av Lopez Mateos Sur Corredor Plaza del Sol",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C163_av_lopez_mateos_sur_corredor_plaza_del_sol.glb",
+  "builderScript": "build_C163.mjs",
+  "lat": 20.6512,
+  "lon": -103.4014,
+  "catedralOffsetM": [
+    -5603.7,
+    0,
+    2825.4
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C163_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Adolfo Lopez Mateos Sur",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 32,
+      "widthM": 4.2,
+      "heightM": 4.2,
+      "hollowDepthM": 6.2
+    }
+  ],
+  "stats": {
+    "bytes": 5301304,
+    "kb": 5177.05,
+    "vertices": 131280,
+    "triangles": 91032,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.19,
+      46
+    ]
+  }
+}

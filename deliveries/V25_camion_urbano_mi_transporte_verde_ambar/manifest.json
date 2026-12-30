@@ -1,0 +1,54 @@
+{
+  "id": "V25",
+  "title": "Camion Urbano Mi Transporte Verde Ambar",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V25_camion_urbano_mi_transporte_verde_ambar.glb",
+  "builderScript": "build_V25.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.15,
+    "depthZ": 10.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V25_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 1824096,
+    "kb": 1781.34,
+    "vertices": 44794,
+    "triangles": 31156,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 10,
+    "bboxMin": [
+      -1.5675,
+      0,
+      -5.43
+    ],
+    "bboxMax": [
+      1.5675,
+      3.15,
+      5.46
+    ]
+  }
+}

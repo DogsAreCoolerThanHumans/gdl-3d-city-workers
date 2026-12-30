@@ -1,0 +1,68 @@
+{
+  "id": "C65",
+  "title": "Real Vallarta Bloque Verrocchio y Giotto",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C65_real_vallarta_bloque_verrocchio_y_giotto.glb",
+  "builderScript": "build_C65.mjs",
+  "lat": 20.6731,
+  "lon": -103.424,
+  "catedralOffsetM": [
+    -7953.3,
+    0,
+    400.8
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18.18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C65_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Verrocchio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 30,
+      "widthM": 4,
+      "heightM": 4.2,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 5254248,
+    "kb": 5131.1,
+    "vertices": 132600,
+    "triangles": 74850,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.18,
+      46
+    ]
+  }
+}

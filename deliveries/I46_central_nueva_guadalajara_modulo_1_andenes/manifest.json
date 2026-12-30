@@ -1,0 +1,67 @@
+{
+  "id": "I46",
+  "title": "Central Nueva Guadalajara Modulo 1 Andenes",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I46_central_nueva_guadalajara_modulo_1_andenes.glb",
+  "builderScript": "build_I46.mjs",
+  "lat": 20.6208,
+  "lon": -103.2854,
+  "catedralOffsetM": [
+    6456.2,
+    0,
+    6191.2
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38.11
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "I46_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Patria Oriente",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 16.2,
+      "widthM": 6.4,
+      "heightM": 4.6,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3224448,
+    "kb": 3148.88,
+    "vertices": 80420,
+    "triangles": 49406,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 9,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      14,
+      19.11
+    ]
+  }
+}

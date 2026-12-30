@@ -1,0 +1,56 @@
+{
+  "id": "B7260",
+  "wave": 26,
+  "title": "Bloque Chapalita Av. Lazaro Cardenas #760",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7260_chapalita_av_lazaro_cardenas_760.glb",
+  "builderScript": "build_B7260.mjs",
+  "lat": 20.668926,
+  "lon": -103.432575,
+  "catedralOffsetM": [
+    -8844.8,
+    0,
+    862.9
+  ],
+  "yawDeg": 97.4,
+  "streetFrontAzimuthDeg": 97.4,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 20.4,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.08,
+      "heightM": 3.54,
+      "position": [
+        0,
+        0.18,
+        7.9
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 594684,
+    "vertices": 14550,
+    "triangles": 8138,
+    "nodes": 5
+  },
+  "triangles": 8138,
+  "vertices": 14550,
+  "kb": 580.75
+}

@@ -1,0 +1,56 @@
+{
+  "id": "B7374",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #874",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7374_real_vallarta_calle_sebastian_bach_874.glb",
+  "builderScript": "build_B7374.mjs",
+  "lat": 20.665887,
+  "lon": -103.425984,
+  "catedralOffsetM": [
+    -8159.6,
+    0,
+    1199.4
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 17.1,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.55,
+      "heightM": 3.3,
+      "position": [
+        0,
+        0.18,
+        7.25
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 597112,
+    "vertices": 14523,
+    "triangles": 8098,
+    "nodes": 5
+  },
+  "triangles": 8098,
+  "vertices": 14523,
+  "kb": 583.12
+}

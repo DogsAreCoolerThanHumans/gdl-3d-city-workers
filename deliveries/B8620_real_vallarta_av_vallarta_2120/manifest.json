@@ -1,0 +1,56 @@
+{
+  "id": "B8620",
+  "wave": 28,
+  "title": "Bloque Real Vallarta Av. Vallarta #2120",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8620_real_vallarta_av_vallarta_2120.glb",
+  "builderScript": "build_B8620.mjs",
+  "lat": 20.67614,
+  "lon": -103.433207,
+  "catedralOffsetM": [
+    -8910.5,
+    0,
+    64.2
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 20.4,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.4,
+      "heightM": 3.48,
+      "position": [
+        0,
+        0.18,
+        9.5
+      ]
+    }
+  ],
+  "triangles": 8236,
+  "vertices": 15132,
+  "kb": 601.7,
+  "stats": {
+    "bytes": 616136,
+    "vertices": 15132,
+    "triangles": 8236,
+    "nodes": 5
+  }
+}

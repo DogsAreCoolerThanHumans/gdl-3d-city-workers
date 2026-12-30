@@ -1,0 +1,56 @@
+{
+  "id": "B6840",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #340",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6840_real_vallarta_av_rafael_sanzio_340.glb",
+  "builderScript": "build_B6840.mjs",
+  "lat": 20.667303,
+  "lon": -103.428182,
+  "catedralOffsetM": [
+    -8388.1,
+    0,
+    1042.6
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 20.4,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.8,
+      "heightM": 3.42,
+      "position": [
+        0,
+        0.18,
+        5.55
+      ]
+    }
+  ],
+  "triangles": 8516,
+  "vertices": 15446,
+  "kb": 618.93,
+  "stats": {
+    "bytes": 633788,
+    "vertices": 15446,
+    "triangles": 8516,
+    "nodes": 5
+  }
+}

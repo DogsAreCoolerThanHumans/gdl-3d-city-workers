@@ -1,0 +1,56 @@
+{
+  "id": "B7425",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #925",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7425_real_vallarta_av_rafael_sanzio_925.glb",
+  "builderScript": "build_B7425.mjs",
+  "lat": 20.674216,
+  "lon": -103.42986,
+  "catedralOffsetM": [
+    -8562.6,
+    0,
+    277.2
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 20.4,
+    "depthZ": 11
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.85,
+      "heightM": 3.29,
+      "position": [
+        0,
+        0.18,
+        3.905
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 725940,
+    "vertices": 17866,
+    "triangles": 9676,
+    "nodes": 5
+  },
+  "triangles": 9676,
+  "vertices": 17866,
+  "kb": 708.93
+}

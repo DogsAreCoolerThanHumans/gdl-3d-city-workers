@@ -1,0 +1,56 @@
+{
+  "id": "B7242",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Av. Vallarta #742",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7242_real_vallarta_av_vallarta_742.glb",
+  "builderScript": "build_B7242.mjs",
+  "lat": 20.676482,
+  "lon": -103.433914,
+  "catedralOffsetM": [
+    -8984,
+    0,
+    26.4
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 10.6,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.4,
+      "heightM": 3.4,
+      "position": [
+        0,
+        0.18,
+        8.8
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 649360,
+    "vertices": 15806,
+    "triangles": 8744,
+    "nodes": 5
+  },
+  "triangles": 8744,
+  "vertices": 15806,
+  "kb": 634.14
+}

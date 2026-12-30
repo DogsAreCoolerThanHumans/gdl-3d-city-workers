@@ -321,7 +321,7 @@ function detectLocalDeliveredIds(queueMap) {
     });
     if (r.status === 0 && r.stdout.trim()) {
       for (const br of r.stdout.trim().split(/\r?\n/)) {
-        const m = br.match(/^shard\/([LVPCIAWNDTBM][0-9]{2,4})(?:[-_/]|$)/i);
+        const m = br.match(/^shard\/([LVPCIAWNDTBM][0-9]{2,5})(?:[-_/]|$)/i);
         if (m) found.add(m[1].toUpperCase());
       }
     }

@@ -1,0 +1,56 @@
+{
+  "id": "B7115",
+  "wave": 25,
+  "title": "Bloque Zapopan Sur Av. Patria #615",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7115_zapopan_sur_av_patria_615.glb",
+  "builderScript": "build_B7115.mjs",
+  "lat": 20.671179,
+  "lon": -103.420417,
+  "catedralOffsetM": [
+    -7580.8,
+    0,
+    613.5
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 20.4,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.712,
+      "heightM": 3.42,
+      "position": [
+        0,
+        0.18,
+        9.5
+      ]
+    }
+  ],
+  "triangles": 7864,
+  "vertices": 13798,
+  "kb": 560.13,
+  "stats": {
+    "bytes": 573576,
+    "vertices": 13798,
+    "triangles": 7864,
+    "nodes": 5
+  }
+}

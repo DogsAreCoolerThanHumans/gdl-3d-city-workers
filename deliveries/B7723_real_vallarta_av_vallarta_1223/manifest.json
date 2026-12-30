@@ -1,0 +1,69 @@
+{
+  "id": "B7723",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Av. Vallarta #1223",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7723_real_vallarta_av_vallarta_1223.glb",
+  "builderScript": "build_B7723.mjs",
+  "lat": 20.675023,
+  "lon": -103.418475,
+  "catedralOffsetM": [
+    -7378.9,
+    0,
+    187.9
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 18.3,
+    "heightY": 13.8,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.5,
+      "heightM": 3.36,
+      "position": [
+        0,
+        0.18,
+        8.7
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 722132,
+    "kb": 705.21,
+    "vertices": 17392,
+    "triangles": 10170,
+    "nodes": 5,
+    "meshes": 5,
+    "materials": 13,
+    "bboxMin": [
+      -9.51,
+      0,
+      -9.06
+    ],
+    "bboxMax": [
+      9.55,
+      15.325,
+      10.37
+    ]
+  },
+  "triangles": 10170,
+  "vertices": 17392,
+  "kb": 705.21
+}

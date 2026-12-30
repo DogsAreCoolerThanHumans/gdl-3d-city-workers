@@ -36,14 +36,14 @@ jobs:
       - name: Validate glTF 2.0 shards and manifests
         run: node scripts/validate_shard.mjs --all
 
-      - name: Verify 20,000-shard queue, 200 engine bounties & SHARD_ID_RE invariants
+      - name: Verify 30,000-shard queue, 200 engine bounties & SHARD_ID_RE invariants
         run: |
           node --input-type=module -e '
             import fs from "node:fs";
             import { SHARD_ID_RE } from "./scripts/validate_shard.mjs";
             const q = JSON.parse(fs.readFileSync("WORK_QUEUE.json", "utf8"));
-            if (q.shards.length !== 20000) throw new Error("Expected 20000 shards, got " + q.shards.length);
-            for (const sample of ["L01","V01","C188","P54","I66","A26","B0001","B6500","B9900","C1500","P2500","V1500","I0900","N1300","W0700","D0750","L0440","T0260","M0224"]) {
+            if (q.shards.length !== 30000) throw new Error("Expected 30000 shards, got " + q.shards.length);
+            for (const sample of ["L01","V01","C188","P54","I66","A26","B0001","B6500","B9900","B10001","B15100","C1500","C2600","P2500","P3600","V1500","V2000","I0900","I1440","N1300","N1800","W0700","W0900","D0750","D1050","L0440","L0800","T0260","T0360","M0224","M0324"]) {
               if (!SHARD_ID_RE.test(sample)) throw new Error("SHARD_ID_RE failed on " + sample);
             }
             const eb = JSON.parse(fs.readFileSync("ENGINE_BOUNTIES.json", "utf8"));

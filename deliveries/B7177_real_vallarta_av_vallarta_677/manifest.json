@@ -1,0 +1,56 @@
+{
+  "id": "B7177",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Vallarta #677",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7177_real_vallarta_av_vallarta_677.glb",
+  "builderScript": "build_B7177.mjs",
+  "lat": 20.675164,
+  "lon": -103.417583,
+  "catedralOffsetM": [
+    -7286.2,
+    0,
+    172.3
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 10.6,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.16,
+      "heightM": 3.4,
+      "position": [
+        0,
+        0.18,
+        7.2
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 604692,
+    "vertices": 14703,
+    "triangles": 8060,
+    "nodes": 5
+  },
+  "triangles": 8060,
+  "vertices": 14703,
+  "kb": 590.52
+}

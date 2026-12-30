@@ -1,0 +1,56 @@
+{
+  "id": "B7546",
+  "wave": 26,
+  "title": "Bloque Chapalita Av. Lazaro Cardenas #1046",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7546_chapalita_av_lazaro_cardenas_1046.glb",
+  "builderScript": "build_B7546.mjs",
+  "lat": 20.667855,
+  "lon": -103.429194,
+  "catedralOffsetM": [
+    -8493.3,
+    0,
+    981.5
+  ],
+  "yawDeg": 97.4,
+  "streetFrontAzimuthDeg": 97.4,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 7.3,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.65,
+      "heightM": 3.28,
+      "position": [
+        0,
+        0.18,
+        5.04
+      ]
+    }
+  ],
+  "triangles": 7968,
+  "vertices": 14670,
+  "kb": 588.79,
+  "stats": {
+    "bytes": 602924,
+    "vertices": 14670,
+    "triangles": 7968,
+    "nodes": 5
+  }
+}

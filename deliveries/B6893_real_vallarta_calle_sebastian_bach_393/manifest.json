@@ -1,0 +1,56 @@
+{
+  "id": "B6893",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #393",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6893_real_vallarta_calle_sebastian_bach_393.glb",
+  "builderScript": "build_B6893.mjs",
+  "lat": 20.66975,
+  "lon": -103.427484,
+  "catedralOffsetM": [
+    -8315.5,
+    0,
+    771.7
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 13.8,
+    "depthZ": 11
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.6,
+      "heightM": 3.44,
+      "position": [
+        0,
+        0.18,
+        3.65
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 644348,
+    "vertices": 15649,
+    "triangles": 8864,
+    "nodes": 5
+  },
+  "triangles": 8864,
+  "vertices": 15649,
+  "kb": 629.25
+}

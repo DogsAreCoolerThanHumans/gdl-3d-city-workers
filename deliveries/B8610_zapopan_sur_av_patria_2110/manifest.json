@@ -1,0 +1,56 @@
+{
+  "id": "B8610",
+  "wave": 28,
+  "title": "Bloque Zapopan Sur Av. Patria #2110",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8610_zapopan_sur_av_patria_2110.glb",
+  "builderScript": "build_B8610.mjs",
+  "lat": 20.674295,
+  "lon": -103.419114,
+  "catedralOffsetM": [
+    -7445.3,
+    0,
+    268.5
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 20.4,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.54,
+      "heightM": 3.26,
+      "position": [
+        0,
+        0.18,
+        5.041
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 678844,
+    "vertices": 16644,
+    "triangles": 8904,
+    "nodes": 5
+  },
+  "triangles": 8904,
+  "vertices": 16644,
+  "kb": 662.93
+}

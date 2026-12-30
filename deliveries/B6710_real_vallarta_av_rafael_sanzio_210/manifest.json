@@ -1,0 +1,56 @@
+{
+  "id": "B6710",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #210",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6710_real_vallarta_av_rafael_sanzio_210.glb",
+  "builderScript": "build_B6710.mjs",
+  "lat": 20.676192,
+  "lon": -103.429293,
+  "catedralOffsetM": [
+    -8503.6,
+    0,
+    58.5
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 20.4,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.282,
+      "heightM": 3.44,
+      "position": [
+        0,
+        0.18,
+        7.75
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 572664,
+    "vertices": 13801,
+    "triangles": 8006,
+    "nodes": 5
+  },
+  "triangles": 8006,
+  "vertices": 13801,
+  "kb": 559.24
+}

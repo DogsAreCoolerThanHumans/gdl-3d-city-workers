@@ -1,0 +1,56 @@
+{
+  "id": "B8126",
+  "wave": 27,
+  "title": "Bloque Real Vallarta Av. Vallarta #1626",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8126_real_vallarta_av_vallarta_1626.glb",
+  "builderScript": "build_B8126.mjs",
+  "lat": 20.675996,
+  "lon": -103.420583,
+  "catedralOffsetM": [
+    -7598.1,
+    0,
+    80.2
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 7.3,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.25,
+      "heightM": 3.3,
+      "position": [
+        0,
+        0.18,
+        4.536
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 496460,
+    "vertices": 11688,
+    "triangles": 7916,
+    "nodes": 5
+  },
+  "triangles": 7916,
+  "vertices": 11688,
+  "kb": 484.82
+}

@@ -1,0 +1,56 @@
+{
+  "id": "B7284",
+  "wave": 26,
+  "title": "Bloque Zapopan Sur Av. Patria #784",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7284_zapopan_sur_av_patria_784.glb",
+  "builderScript": "build_B7284.mjs",
+  "lat": 20.665295,
+  "lon": -103.420205,
+  "catedralOffsetM": [
+    -7558.8,
+    0,
+    1264.9
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 17.1,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.55,
+      "heightM": 3.44,
+      "position": [
+        0,
+        0.18,
+        8.1
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 687904,
+    "vertices": 16539,
+    "triangles": 9174,
+    "nodes": 5
+  },
+  "triangles": 9174,
+  "vertices": 16539,
+  "kb": 671.78
+}

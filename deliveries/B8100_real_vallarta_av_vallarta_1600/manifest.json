@@ -1,0 +1,56 @@
+{
+  "id": "B8100",
+  "wave": 27,
+  "title": "Bloque Real Vallarta Av. Vallarta #1600",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8100_real_vallarta_av_vallarta_1600.glb",
+  "builderScript": "build_B8100.mjs",
+  "lat": 20.675976,
+  "lon": -103.426453,
+  "catedralOffsetM": [
+    -8208.3,
+    0,
+    82.4
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 20.4,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.6,
+      "heightM": 3.44,
+      "position": [
+        0,
+        0.18,
+        5.7
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 752992,
+    "vertices": 18199,
+    "triangles": 10058,
+    "nodes": 5
+  },
+  "triangles": 10058,
+  "vertices": 18199,
+  "kb": 735.34
+}

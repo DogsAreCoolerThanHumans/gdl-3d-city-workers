@@ -1,0 +1,56 @@
+{
+  "id": "B8074",
+  "wave": 27,
+  "title": "Bloque Real Vallarta Av. Vallarta #1574",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8074_real_vallarta_av_vallarta_1574.glb",
+  "builderScript": "build_B8074.mjs",
+  "lat": 20.678267,
+  "lon": -103.432264,
+  "catedralOffsetM": [
+    -8812.5,
+    0,
+    -171.3
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 18.3,
+    "heightY": 17.1,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.32,
+      "heightM": 3.26,
+      "position": [
+        0,
+        0.18,
+        9.5
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 610564,
+    "vertices": 14936,
+    "triangles": 8328,
+    "nodes": 5
+  },
+  "triangles": 8328,
+  "vertices": 14936,
+  "kb": 596.25
+}

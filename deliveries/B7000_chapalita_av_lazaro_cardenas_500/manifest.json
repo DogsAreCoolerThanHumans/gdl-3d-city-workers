@@ -1,0 +1,56 @@
+{
+  "id": "B7000",
+  "wave": 25,
+  "title": "Bloque Chapalita Av. Lazaro Cardenas #500",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7000_chapalita_av_lazaro_cardenas_500.glb",
+  "builderScript": "build_B7000.mjs",
+  "lat": 20.668348,
+  "lon": -103.427868,
+  "catedralOffsetM": [
+    -8355.5,
+    0,
+    926.9
+  ],
+  "yawDeg": 97.4,
+  "streetFrontAzimuthDeg": 97.4,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 20.4,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.4,
+      "heightM": 3.48,
+      "position": [
+        0,
+        0.18,
+        7.1
+      ]
+    }
+  ],
+  "triangles": 8414,
+  "vertices": 15488,
+  "kb": 615.25,
+  "stats": {
+    "bytes": 630012,
+    "vertices": 15488,
+    "triangles": 8414,
+    "nodes": 5
+  }
+}

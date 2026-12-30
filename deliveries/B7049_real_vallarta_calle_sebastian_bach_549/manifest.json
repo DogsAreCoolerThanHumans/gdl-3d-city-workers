@@ -1,0 +1,56 @@
+{
+  "id": "B7049",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #549",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7049_real_vallarta_calle_sebastian_bach_549.glb",
+  "builderScript": "build_B7049.mjs",
+  "lat": 20.676638,
+  "lon": -103.428875,
+  "catedralOffsetM": [
+    -8460.2,
+    0,
+    9.1
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 19.7,
+    "heightY": 17.1,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.16,
+      "heightM": 3.402,
+      "position": [
+        0,
+        0.18,
+        7.1
+      ]
+    }
+  ],
+  "triangles": 8884,
+  "vertices": 15801,
+  "kb": 636.54,
+  "stats": {
+    "bytes": 651820,
+    "vertices": 15801,
+    "triangles": 8884,
+    "nodes": 5
+  }
+}

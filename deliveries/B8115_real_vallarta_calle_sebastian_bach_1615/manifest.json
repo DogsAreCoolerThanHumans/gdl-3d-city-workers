@@ -1,0 +1,56 @@
+{
+  "id": "B8115",
+  "wave": 27,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #1615",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8115_real_vallarta_calle_sebastian_bach_1615.glb",
+  "builderScript": "build_B8115.mjs",
+  "lat": 20.67858,
+  "lon": -103.429394,
+  "catedralOffsetM": [
+    -8514.1,
+    0,
+    -205.9
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 20.4,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.56,
+      "heightM": 3.5,
+      "position": [
+        0,
+        0.18,
+        7.625
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 626488,
+    "vertices": 15333,
+    "triangles": 8308,
+    "nodes": 5
+  },
+  "triangles": 8308,
+  "vertices": 15333,
+  "kb": 611.8
+}

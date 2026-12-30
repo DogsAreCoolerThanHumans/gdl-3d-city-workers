@@ -1,0 +1,56 @@
+{
+  "id": "B7139",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #639",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7139_real_vallarta_av_rafael_sanzio_639.glb",
+  "builderScript": "build_B7139.mjs",
+  "lat": 20.674893,
+  "lon": -103.430642,
+  "catedralOffsetM": [
+    -8643.9,
+    0,
+    202.3
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 19.7,
+    "heightY": 17.1,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.789,
+      "heightM": 3.485,
+      "position": [
+        0,
+        0.18,
+        6.3
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 642692,
+    "vertices": 15783,
+    "triangles": 8736,
+    "nodes": 5
+  },
+  "triangles": 8736,
+  "vertices": 15783,
+  "kb": 627.63
+}

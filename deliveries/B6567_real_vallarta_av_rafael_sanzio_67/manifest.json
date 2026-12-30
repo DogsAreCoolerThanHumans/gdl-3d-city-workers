@@ -1,0 +1,56 @@
+{
+  "id": "B6567",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #67",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6567_real_vallarta_av_rafael_sanzio_67.glb",
+  "builderScript": "build_B6567.mjs",
+  "lat": 20.676441,
+  "lon": -103.430486,
+  "catedralOffsetM": [
+    -8627.6,
+    0,
+    30.9
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 10.6,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.58,
+      "heightM": 3.24,
+      "position": [
+        0,
+        0.18,
+        5.65
+      ]
+    }
+  ],
+  "triangles": 8736,
+  "vertices": 16672,
+  "kb": 660.45,
+  "stats": {
+    "bytes": 676304,
+    "vertices": 16672,
+    "triangles": 8736,
+    "nodes": 5
+  }
+}

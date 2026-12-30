@@ -1,0 +1,69 @@
+{
+  "id": "B6579",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Vallarta #79",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6579_real_vallarta_av_vallarta_79.glb",
+  "builderScript": "build_B6579.mjs",
+  "lat": 20.675102,
+  "lon": -103.428437,
+  "catedralOffsetM": [
+    -8414.6,
+    0,
+    179.1
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 17.1,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.5,
+      "heightM": 3.36,
+      "position": [
+        0,
+        0.18,
+        6.3
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 663264,
+    "kb": 647.72,
+    "vertices": 15900,
+    "triangles": 9172,
+    "nodes": 5,
+    "meshes": 5,
+    "materials": 13,
+    "bboxMin": [
+      -8.81,
+      0,
+      -6.66
+    ],
+    "bboxMax": [
+      8.85,
+      18.625,
+      7.97
+    ]
+  },
+  "triangles": 9172,
+  "vertices": 15900,
+  "kb": 647.72
+}

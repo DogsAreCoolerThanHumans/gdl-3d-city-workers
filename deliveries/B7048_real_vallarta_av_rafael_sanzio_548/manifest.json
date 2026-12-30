@@ -1,0 +1,56 @@
+{
+  "id": "B7048",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #548",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7048_real_vallarta_av_rafael_sanzio_548.glb",
+  "builderScript": "build_B7048.mjs",
+  "lat": 20.671843,
+  "lon": -103.429098,
+  "catedralOffsetM": [
+    -8483.3,
+    0,
+    540
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 18.3,
+    "heightY": 13.8,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.36,
+      "heightM": 3.24,
+      "position": [
+        0,
+        0.18,
+        5.185
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 633580,
+    "vertices": 15562,
+    "triangles": 8670,
+    "nodes": 5
+  },
+  "triangles": 8670,
+  "vertices": 15562,
+  "kb": 618.73
+}

@@ -1,0 +1,56 @@
+{
+  "id": "B7895",
+  "wave": 27,
+  "title": "Bloque Zapopan Sur Av. Patria #1395",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7895_zapopan_sur_av_patria_1395.glb",
+  "builderScript": "build_B7895.mjs",
+  "lat": 20.679468,
+  "lon": -103.419573,
+  "catedralOffsetM": [
+    -7493.1,
+    0,
+    -304.2
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 19.7,
+    "heightY": 20.4,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.6,
+      "heightM": 3.56,
+      "position": [
+        0,
+        0.18,
+        4.41
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 736616,
+    "vertices": 18027,
+    "triangles": 9600,
+    "nodes": 5
+  },
+  "triangles": 9600,
+  "vertices": 18027,
+  "kb": 719.35
+}

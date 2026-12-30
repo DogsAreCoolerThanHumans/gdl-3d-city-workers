@@ -1,0 +1,56 @@
+{
+  "id": "B6597",
+  "wave": 25,
+  "title": "Bloque Chapalita Av. Lazaro Cardenas #97",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6597_chapalita_av_lazaro_cardenas_97.glb",
+  "builderScript": "build_B6597.mjs",
+  "lat": 20.666586,
+  "lon": -103.425089,
+  "catedralOffsetM": [
+    -8066.5,
+    0,
+    1122
+  ],
+  "yawDeg": 97.4,
+  "streetFrontAzimuthDeg": 97.4,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 10.6,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 4.04,
+      "heightM": 3.26,
+      "position": [
+        0,
+        0.18,
+        7.25
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 635536,
+    "vertices": 15450,
+    "triangles": 8728,
+    "nodes": 5
+  },
+  "triangles": 8728,
+  "vertices": 15450,
+  "kb": 620.64
+}

@@ -1,0 +1,69 @@
+{
+  "id": "B8493",
+  "wave": 27,
+  "title": "Bloque Zapopan Sur Av. Patria #1993",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8493_zapopan_sur_av_patria_1993.glb",
+  "builderScript": "build_B8493.mjs",
+  "lat": 20.670566,
+  "lon": -103.420132,
+  "catedralOffsetM": [
+    -7551.2,
+    0,
+    681.3
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 13.8,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.31,
+      "heightM": 3.22,
+      "position": [
+        0,
+        0.18,
+        6.15
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 728492,
+    "kb": 711.42,
+    "vertices": 17849,
+    "triangles": 9712,
+    "nodes": 5,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -6.35,
+      0,
+      -8.698
+    ],
+    "bboxMax": [
+      6.35,
+      14.815,
+      8.7
+    ]
+  },
+  "triangles": 9712,
+  "vertices": 17849,
+  "kb": 711.42
+}

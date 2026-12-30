@@ -1,0 +1,56 @@
+{
+  "id": "B6619",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #119",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6619_real_vallarta_av_rafael_sanzio_119.glb",
+  "builderScript": "build_B6619.mjs",
+  "lat": 20.672847,
+  "lon": -103.430386,
+  "catedralOffsetM": [
+    -8617.2,
+    0,
+    428.8
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 17.1,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.821,
+      "heightM": 3.62,
+      "position": [
+        0,
+        0.18,
+        7.82
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 707712,
+    "vertices": 17273,
+    "triangles": 9374,
+    "nodes": 5
+  },
+  "triangles": 9374,
+  "vertices": 17273,
+  "kb": 691.13
+}

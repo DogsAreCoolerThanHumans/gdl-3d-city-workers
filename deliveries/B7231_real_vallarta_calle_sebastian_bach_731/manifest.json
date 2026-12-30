@@ -1,0 +1,69 @@
+{
+  "id": "B7231",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #731",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7231_real_vallarta_calle_sebastian_bach_731.glb",
+  "builderScript": "build_B7231.mjs",
+  "lat": 20.666009,
+  "lon": -103.427351,
+  "catedralOffsetM": [
+    -8301.7,
+    0,
+    1185.9
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 7.3,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.97,
+      "heightM": 3.27,
+      "position": [
+        0,
+        0.18,
+        7.1
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 572708,
+    "kb": 559.29,
+    "vertices": 13595,
+    "triangles": 8058,
+    "nodes": 5,
+    "meshes": 5,
+    "materials": 13,
+    "bboxMin": [
+      -5.31,
+      0,
+      -7.46
+    ],
+    "bboxMax": [
+      5.35,
+      8.27,
+      8.77
+    ]
+  },
+  "triangles": 8058,
+  "vertices": 13595,
+  "kb": 559.29
+}

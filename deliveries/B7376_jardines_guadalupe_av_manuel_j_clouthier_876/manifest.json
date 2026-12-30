@@ -1,0 +1,56 @@
+{
+  "id": "B7376",
+  "wave": 26,
+  "title": "Bloque Jardines Guadalupe Av. Manuel J. Clouthier #876",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7376_jardines_guadalupe_av_manuel_j_clouthier_876.glb",
+  "builderScript": "build_B7376.mjs",
+  "lat": 20.669296,
+  "lon": -103.435786,
+  "catedralOffsetM": [
+    -9178.7,
+    0,
+    821.9
+  ],
+  "yawDeg": 158.4,
+  "streetFrontAzimuthDeg": 158.4,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 7.3,
+    "depthZ": 11
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.31,
+      "heightM": 3.26,
+      "position": [
+        0,
+        0.18,
+        3.905
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 567312,
+    "vertices": 13387,
+    "triangles": 8270,
+    "nodes": 5
+  },
+  "triangles": 8270,
+  "vertices": 13387,
+  "kb": 554.02
+}

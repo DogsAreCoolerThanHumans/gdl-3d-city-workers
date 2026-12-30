@@ -1,0 +1,56 @@
+{
+  "id": "B7662",
+  "wave": 26,
+  "title": "Bloque Jardines Guadalupe Av. Manuel J. Clouthier #1162",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7662_jardines_guadalupe_av_manuel_j_clouthier_1162.glb",
+  "builderScript": "build_B7662.mjs",
+  "lat": 20.66845,
+  "lon": -103.435247,
+  "catedralOffsetM": [
+    -9122.6,
+    0,
+    915.6
+  ],
+  "yawDeg": 158.4,
+  "streetFrontAzimuthDeg": 158.4,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 10.6,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.58,
+      "heightM": 3.34,
+      "position": [
+        0,
+        0.18,
+        9.225
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 634876,
+    "vertices": 15586,
+    "triangles": 8332,
+    "nodes": 5
+  },
+  "triangles": 8332,
+  "vertices": 15586,
+  "kb": 620
+}

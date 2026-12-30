@@ -1,0 +1,56 @@
+{
+  "id": "B8243",
+  "wave": 27,
+  "title": "Bloque Real Vallarta Av. Vallarta #1743",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8243_real_vallarta_av_vallarta_1743.glb",
+  "builderScript": "build_B8243.mjs",
+  "lat": 20.672298,
+  "lon": -103.425303,
+  "catedralOffsetM": [
+    -8088.8,
+    0,
+    489.6
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 13.8,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.6,
+      "heightM": 3.64,
+      "position": [
+        0,
+        0.18,
+        7.75
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 555600,
+    "vertices": 13379,
+    "triangles": 7692,
+    "nodes": 5
+  },
+  "triangles": 7692,
+  "vertices": 13379,
+  "kb": 542.58
+}

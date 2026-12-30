@@ -1,0 +1,56 @@
+{
+  "id": "B7036",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #536",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7036_real_vallarta_calle_sebastian_bach_536.glb",
+  "builderScript": "build_B7036.mjs",
+  "lat": 20.669473,
+  "lon": -103.427143,
+  "catedralOffsetM": [
+    -8280.1,
+    0,
+    802.4
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 7.3,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.44,
+      "heightM": 3.26,
+      "position": [
+        0,
+        0.18,
+        6.93
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 600100,
+    "vertices": 14608,
+    "triangles": 8012,
+    "nodes": 5
+  },
+  "triangles": 8012,
+  "vertices": 14608,
+  "kb": 586.04
+}

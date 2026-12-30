@@ -1,0 +1,56 @@
+{
+  "id": "B8844",
+  "wave": 28,
+  "title": "Bloque Zapopan Sur Av. Patria #2344",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8844_zapopan_sur_av_patria_2344.glb",
+  "builderScript": "build_B8844.mjs",
+  "lat": 20.681872,
+  "lon": -103.418516,
+  "catedralOffsetM": [
+    -7383.2,
+    0,
+    -570.4
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 17.1,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.32,
+      "heightM": 3.26,
+      "position": [
+        0,
+        0.18,
+        9.5
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 621532,
+    "vertices": 15052,
+    "triangles": 8612,
+    "nodes": 5
+  },
+  "triangles": 8612,
+  "vertices": 15052,
+  "kb": 606.96
+}

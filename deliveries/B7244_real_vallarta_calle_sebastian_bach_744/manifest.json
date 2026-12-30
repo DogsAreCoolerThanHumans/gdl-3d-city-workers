@@ -1,0 +1,56 @@
+{
+  "id": "B7244",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #744",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7244_real_vallarta_calle_sebastian_bach_744.glb",
+  "builderScript": "build_B7244.mjs",
+  "lat": 20.673904,
+  "lon": -103.424279,
+  "catedralOffsetM": [
+    -7982.3,
+    0,
+    311.8
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 17.1,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.38,
+      "heightM": 3.22,
+      "position": [
+        0,
+        0.18,
+        5.44
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 683792,
+    "vertices": 16709,
+    "triangles": 9220,
+    "nodes": 5
+  },
+  "triangles": 9220,
+  "vertices": 16709,
+  "kb": 667.77
+}

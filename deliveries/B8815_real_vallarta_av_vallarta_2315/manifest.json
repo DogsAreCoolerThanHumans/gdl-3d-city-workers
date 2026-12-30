@@ -1,0 +1,56 @@
+{
+  "id": "B8815",
+  "wave": 28,
+  "title": "Bloque Real Vallarta Av. Vallarta #2315",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8815_real_vallarta_av_vallarta_2315.glb",
+  "builderScript": "build_B8815.mjs",
+  "lat": 20.674741,
+  "lon": -103.420258,
+  "catedralOffsetM": [
+    -7564.3,
+    0,
+    219.1
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 20.4,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.733,
+      "heightM": 3.363,
+      "position": [
+        0,
+        0.18,
+        7.73
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 602364,
+    "vertices": 14727,
+    "triangles": 7936,
+    "nodes": 5
+  },
+  "triangles": 7936,
+  "vertices": 14727,
+  "kb": 588.25
+}

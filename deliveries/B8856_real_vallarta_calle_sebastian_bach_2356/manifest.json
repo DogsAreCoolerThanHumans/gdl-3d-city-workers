@@ -1,0 +1,56 @@
+{
+  "id": "B8856",
+  "wave": 28,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #2356",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8856_real_vallarta_calle_sebastian_bach_2356.glb",
+  "builderScript": "build_B8856.mjs",
+  "lat": 20.675561,
+  "lon": -103.428217,
+  "catedralOffsetM": [
+    -8391.7,
+    0,
+    128.3
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 7.3,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.373,
+      "heightM": 3.24,
+      "position": [
+        0,
+        0.18,
+        5.65
+      ]
+    }
+  ],
+  "triangles": 8716,
+  "vertices": 16573,
+  "kb": 658.5,
+  "stats": {
+    "bytes": 674308,
+    "vertices": 16573,
+    "triangles": 8716,
+    "nodes": 5
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "B8529",
+  "wave": 27,
+  "title": "Bloque Real Vallarta Av. Vallarta #2029",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8529_real_vallarta_av_vallarta_2029.glb",
+  "builderScript": "build_B8529.mjs",
+  "lat": 20.674964,
+  "lon": -103.422743,
+  "catedralOffsetM": [
+    -7822.6,
+    0,
+    194.4
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 17.1,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.32,
+      "heightM": 3.26,
+      "position": [
+        0,
+        0.18,
+        9.5
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 586828,
+    "vertices": 14266,
+    "triangles": 8108,
+    "nodes": 5
+  },
+  "triangles": 8108,
+  "vertices": 14266,
+  "kb": 573.07
+}

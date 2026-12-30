@@ -1,0 +1,56 @@
+{
+  "id": "B8334",
+  "wave": 27,
+  "title": "Bloque Real Vallarta Av. Vallarta #1834",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8334_real_vallarta_av_vallarta_1834.glb",
+  "builderScript": "build_B8334.mjs",
+  "lat": 20.676037,
+  "lon": -103.435701,
+  "catedralOffsetM": [
+    -9169.8,
+    0,
+    75.6
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 17.1,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.373,
+      "heightM": 3.32,
+      "position": [
+        0,
+        0.18,
+        8.05
+      ]
+    }
+  ],
+  "triangles": 8746,
+  "vertices": 16870,
+  "kb": 668.3,
+  "stats": {
+    "bytes": 684340,
+    "vertices": 16870,
+    "triangles": 8746,
+    "nodes": 5
+  }
+}

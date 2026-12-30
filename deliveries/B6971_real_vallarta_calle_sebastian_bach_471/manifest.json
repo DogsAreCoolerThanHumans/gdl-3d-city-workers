@@ -1,0 +1,56 @@
+{
+  "id": "B6971",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #471",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6971_real_vallarta_calle_sebastian_bach_471.glb",
+  "builderScript": "build_B6971.mjs",
+  "lat": 20.681119,
+  "lon": -103.430017,
+  "catedralOffsetM": [
+    -8578.9,
+    0,
+    -487
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 7.3,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.938,
+      "heightM": 3.317,
+      "position": [
+        0,
+        0.18,
+        5.44
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 596072,
+    "vertices": 14475,
+    "triangles": 8148,
+    "nodes": 5
+  },
+  "triangles": 8148,
+  "vertices": 14475,
+  "kb": 582.1
+}

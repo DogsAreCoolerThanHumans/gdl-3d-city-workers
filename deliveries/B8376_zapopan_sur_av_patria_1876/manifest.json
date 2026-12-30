@@ -1,0 +1,56 @@
+{
+  "id": "B8376",
+  "wave": 27,
+  "title": "Bloque Zapopan Sur Av. Patria #1876",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8376_zapopan_sur_av_patria_1876.glb",
+  "builderScript": "build_B8376.mjs",
+  "lat": 20.666718,
+  "lon": -103.419712,
+  "catedralOffsetM": [
+    -7507.5,
+    0,
+    1107.4
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 7.3,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.56,
+      "heightM": 3.24,
+      "position": [
+        0,
+        0.18,
+        9.225
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 669772,
+    "vertices": 16376,
+    "triangles": 8848,
+    "nodes": 5
+  },
+  "triangles": 8848,
+  "vertices": 16376,
+  "kb": 654.07
+}

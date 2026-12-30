@@ -1,0 +1,56 @@
+{
+  "id": "B6788",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #288",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6788_real_vallarta_av_rafael_sanzio_288.glb",
+  "builderScript": "build_B6788.mjs",
+  "lat": 20.67082,
+  "lon": -103.42897,
+  "catedralOffsetM": [
+    -8470,
+    0,
+    653.2
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 19.7,
+    "heightY": 13.8,
+    "depthZ": 11
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.44,
+      "heightM": 3.38,
+      "position": [
+        0,
+        0.18,
+        4.715
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 608988,
+    "vertices": 14919,
+    "triangles": 8032,
+    "nodes": 5
+  },
+  "triangles": 8032,
+  "vertices": 14919,
+  "kb": 594.71
+}

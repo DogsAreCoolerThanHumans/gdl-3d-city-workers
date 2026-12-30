@@ -1,0 +1,56 @@
+{
+  "id": "B7151",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Vallarta #651",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7151_real_vallarta_av_vallarta_651.glb",
+  "builderScript": "build_B7151.mjs",
+  "lat": 20.675469,
+  "lon": -103.423445,
+  "catedralOffsetM": [
+    -7895.6,
+    0,
+    138.5
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 7.3,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.986,
+      "heightM": 3.3,
+      "position": [
+        0,
+        0.18,
+        9.63
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 594312,
+    "vertices": 14380,
+    "triangles": 8012,
+    "nodes": 5
+  },
+  "triangles": 8012,
+  "vertices": 14380,
+  "kb": 580.38
+}

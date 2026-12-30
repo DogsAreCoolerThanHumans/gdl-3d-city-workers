@@ -1,0 +1,56 @@
+{
+  "id": "B7554",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Av. Vallarta #1054",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7554_real_vallarta_av_vallarta_1054.glb",
+  "builderScript": "build_B7554.mjs",
+  "lat": 20.675792,
+  "lon": -103.42557,
+  "catedralOffsetM": [
+    -8116.5,
+    0,
+    102.7
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 17.1,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.58,
+      "heightM": 3.5,
+      "position": [
+        0,
+        0.18,
+        6.825
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 675152,
+    "vertices": 16618,
+    "triangles": 8848,
+    "nodes": 5
+  },
+  "triangles": 8848,
+  "vertices": 16618,
+  "kb": 659.33
+}

@@ -1,0 +1,56 @@
+{
+  "id": "B7399",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #899",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7399_real_vallarta_av_rafael_sanzio_899.glb",
+  "builderScript": "build_B7399.mjs",
+  "lat": 20.675917,
+  "lon": -103.43077,
+  "catedralOffsetM": [
+    -8657.2,
+    0,
+    88.9
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 18.3,
+    "heightY": 17.1,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.55,
+      "heightM": 3.356,
+      "position": [
+        0,
+        0.18,
+        5.041
+      ]
+    }
+  ],
+  "triangles": 8748,
+  "vertices": 16382,
+  "kb": 649.66,
+  "stats": {
+    "bytes": 665252,
+    "vertices": 16382,
+    "triangles": 8748,
+    "nodes": 5
+  }
+}

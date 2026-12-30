@@ -1,0 +1,56 @@
+{
+  "id": "B7400",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #900",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7400_real_vallarta_calle_sebastian_bach_900.glb",
+  "builderScript": "build_B7400.mjs",
+  "lat": 20.680382,
+  "lon": -103.428366,
+  "catedralOffsetM": [
+    -8407.2,
+    0,
+    -405.4
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 19.7,
+    "heightY": 20.4,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.65,
+      "heightM": 3.359,
+      "position": [
+        0,
+        0.18,
+        7.165
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 740152,
+    "vertices": 18200,
+    "triangles": 9762,
+    "nodes": 5
+  },
+  "triangles": 9762,
+  "vertices": 18200,
+  "kb": 722.8
+}

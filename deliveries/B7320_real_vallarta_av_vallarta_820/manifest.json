@@ -1,0 +1,56 @@
+{
+  "id": "B7320",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Av. Vallarta #820",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7320_real_vallarta_av_vallarta_820.glb",
+  "builderScript": "build_B7320.mjs",
+  "lat": 20.67573,
+  "lon": -103.416323,
+  "catedralOffsetM": [
+    -7155.2,
+    0,
+    109.6
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 20.4,
+    "depthZ": 11
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.669,
+      "heightM": 3.29,
+      "position": [
+        0,
+        0.18,
+        3.905
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 660372,
+    "vertices": 16232,
+    "triangles": 8692,
+    "nodes": 5
+  },
+  "triangles": 8692,
+  "vertices": 16232,
+  "kb": 644.89
+}

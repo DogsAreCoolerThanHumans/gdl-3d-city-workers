@@ -1,0 +1,56 @@
+{
+  "id": "B7385",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Av. Vallarta #885",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7385_real_vallarta_av_vallarta_885.glb",
+  "builderScript": "build_B7385.mjs",
+  "lat": 20.675043,
+  "lon": -103.432705,
+  "catedralOffsetM": [
+    -8858.3,
+    0,
+    185.7
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 20.4,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.114,
+      "heightM": 3.24,
+      "position": [
+        0,
+        0.18,
+        5.785
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 582804,
+    "vertices": 14238,
+    "triangles": 8006,
+    "nodes": 5
+  },
+  "triangles": 8006,
+  "vertices": 14238,
+  "kb": 569.14
+}

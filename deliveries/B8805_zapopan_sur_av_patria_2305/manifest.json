@@ -1,0 +1,56 @@
+{
+  "id": "B8805",
+  "wave": 28,
+  "title": "Bloque Zapopan Sur Av. Patria #2305",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8805_zapopan_sur_av_patria_2305.glb",
+  "builderScript": "build_B8805.mjs",
+  "lat": 20.663758,
+  "lon": -103.421173,
+  "catedralOffsetM": [
+    -7659.4,
+    0,
+    1435.1
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 20.4,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.65,
+      "heightM": 3.48,
+      "position": [
+        0,
+        0.18,
+        4.47
+      ]
+    }
+  ],
+  "triangles": 9384,
+  "vertices": 17034,
+  "kb": 680.27,
+  "stats": {
+    "bytes": 696600,
+    "vertices": 17034,
+    "triangles": 9384,
+    "nodes": 5
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "B7074",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #574",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7074_real_vallarta_av_rafael_sanzio_574.glb",
+  "builderScript": "build_B7074.mjs",
+  "lat": 20.670085,
+  "lon": -103.428704,
+  "catedralOffsetM": [
+    -8442.4,
+    0,
+    734.6
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 17.1,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.8,
+      "heightM": 3.41,
+      "position": [
+        0,
+        0.18,
+        7.95
+      ]
+    }
+  ],
+  "triangles": 8686,
+  "vertices": 15597,
+  "kb": 623.7,
+  "stats": {
+    "bytes": 638664,
+    "vertices": 15597,
+    "triangles": 8686,
+    "nodes": 5
+  }
+}

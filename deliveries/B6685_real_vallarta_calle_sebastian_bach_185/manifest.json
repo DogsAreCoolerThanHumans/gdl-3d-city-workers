@@ -1,0 +1,56 @@
+{
+  "id": "B6685",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #185",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6685_real_vallarta_calle_sebastian_bach_185.glb",
+  "builderScript": "build_B6685.mjs",
+  "lat": 20.665806,
+  "lon": -103.427139,
+  "catedralOffsetM": [
+    -8279.7,
+    0,
+    1208.3
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 20.4,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.6,
+      "heightM": 3.56,
+      "position": [
+        0,
+        0.18,
+        4.97
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 691468,
+    "vertices": 16869,
+    "triangles": 9024,
+    "nodes": 5
+  },
+  "triangles": 9024,
+  "vertices": 16869,
+  "kb": 675.26
+}

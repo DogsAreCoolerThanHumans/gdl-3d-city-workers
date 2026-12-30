@@ -1,0 +1,56 @@
+{
+  "id": "B7437",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Av. Vallarta #937",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7437_real_vallarta_av_vallarta_937.glb",
+  "builderScript": "build_B7437.mjs",
+  "lat": 20.675246,
+  "lon": -103.42096,
+  "catedralOffsetM": [
+    -7637.3,
+    0,
+    163.2
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 10.6,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.55,
+      "heightM": 3.41,
+      "position": [
+        0,
+        0.18,
+        7.3
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 601328,
+    "vertices": 14229,
+    "triangles": 8622,
+    "nodes": 5
+  },
+  "triangles": 8622,
+  "vertices": 14229,
+  "kb": 587.23
+}

@@ -1,0 +1,56 @@
+{
+  "id": "B7143",
+  "wave": 25,
+  "title": "Bloque Chapalita Av. Lazaro Cardenas #643",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7143_chapalita_av_lazaro_cardenas_643.glb",
+  "builderScript": "build_B7143.mjs",
+  "lat": 20.666576,
+  "lon": -103.426348,
+  "catedralOffsetM": [
+    -8197.4,
+    0,
+    1123.1
+  ],
+  "yawDeg": 97.4,
+  "streetFrontAzimuthDeg": 97.4,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 13.8,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.32,
+      "heightM": 3.26,
+      "position": [
+        0,
+        0.18,
+        9.5
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 611756,
+    "vertices": 14906,
+    "triangles": 8428,
+    "nodes": 5
+  },
+  "triangles": 8428,
+  "vertices": 14906,
+  "kb": 597.42
+}

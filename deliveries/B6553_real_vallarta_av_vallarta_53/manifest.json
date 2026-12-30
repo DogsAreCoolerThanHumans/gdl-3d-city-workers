@@ -1,0 +1,56 @@
+{
+  "id": "B6553",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Vallarta #53",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6553_real_vallarta_av_vallarta_53.glb",
+  "builderScript": "build_B6553.mjs",
+  "lat": 20.675407,
+  "lon": -103.434299,
+  "catedralOffsetM": [
+    -9024.1,
+    0,
+    145.4
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 18.3,
+    "heightY": 13.8,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.6,
+      "heightM": 3.44,
+      "position": [
+        0,
+        0.18,
+        5.7
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 690804,
+    "vertices": 16645,
+    "triangles": 9170,
+    "nodes": 5
+  },
+  "triangles": 9170,
+  "vertices": 16645,
+  "kb": 674.61
+}

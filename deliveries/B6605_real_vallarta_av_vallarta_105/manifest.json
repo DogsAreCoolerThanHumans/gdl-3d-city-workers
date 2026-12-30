@@ -1,0 +1,56 @@
+{
+  "id": "B6605",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Vallarta #105",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6605_real_vallarta_av_vallarta_105.glb",
+  "builderScript": "build_B6605.mjs",
+  "lat": 20.674798,
+  "lon": -103.422575,
+  "catedralOffsetM": [
+    -7805.2,
+    0,
+    212.8
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 20.4,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.36,
+      "heightM": 3.24,
+      "position": [
+        0,
+        0.18,
+        8.96
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 641924,
+    "vertices": 15768,
+    "triangles": 8828,
+    "nodes": 5
+  },
+  "triangles": 8828,
+  "vertices": 15768,
+  "kb": 626.88
+}

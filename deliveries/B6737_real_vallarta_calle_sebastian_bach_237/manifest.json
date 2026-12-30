@@ -1,0 +1,56 @@
+{
+  "id": "B6737",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #237",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6737_real_vallarta_calle_sebastian_bach_237.glb",
+  "builderScript": "build_B6737.mjs",
+  "lat": 20.678712,
+  "lon": -103.429768,
+  "catedralOffsetM": [
+    -8553,
+    0,
+    -220.5
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 10.6,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.33,
+      "heightM": 3.35,
+      "position": [
+        0,
+        0.18,
+        7.15
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 617176,
+    "vertices": 14875,
+    "triangles": 8056,
+    "nodes": 5
+  },
+  "triangles": 8056,
+  "vertices": 14875,
+  "kb": 602.71
+}

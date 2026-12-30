@@ -1,0 +1,56 @@
+{
+  "id": "B8207",
+  "wave": 27,
+  "title": "Bloque Zapopan Sur Av. Patria #1707",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8207_zapopan_sur_av_patria_1707.glb",
+  "builderScript": "build_B8207.mjs",
+  "lat": 20.672589,
+  "lon": -103.419752,
+  "catedralOffsetM": [
+    -7511.7,
+    0,
+    457.4
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 10.6,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.32,
+      "heightM": 3.26,
+      "position": [
+        0,
+        0.18,
+        9.5
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 680288,
+    "vertices": 16548,
+    "triangles": 9440,
+    "nodes": 5
+  },
+  "triangles": 9440,
+  "vertices": 16548,
+  "kb": 664.34
+}

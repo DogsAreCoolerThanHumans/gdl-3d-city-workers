@@ -1,0 +1,56 @@
+{
+  "id": "B7689",
+  "wave": 26,
+  "title": "Bloque Chapalita Av. Lazaro Cardenas #1189",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7689_chapalita_av_lazaro_cardenas_1189.glb",
+  "builderScript": "build_B7689.mjs",
+  "lat": 20.667373,
+  "lon": -103.427496,
+  "catedralOffsetM": [
+    -8316.8,
+    0,
+    1034.9
+  ],
+  "yawDeg": 97.4,
+  "streetFrontAzimuthDeg": 97.4,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 17.1,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.58,
+      "heightM": 3.5,
+      "position": [
+        0,
+        0.18,
+        8.425
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 687876,
+    "vertices": 16941,
+    "triangles": 9028,
+    "nodes": 5
+  },
+  "triangles": 9028,
+  "vertices": 16941,
+  "kb": 671.75
+}

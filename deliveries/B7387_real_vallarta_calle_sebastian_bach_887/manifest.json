@@ -1,0 +1,56 @@
+{
+  "id": "B7387",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #887",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7387_real_vallarta_calle_sebastian_bach_887.glb",
+  "builderScript": "build_B7387.mjs",
+  "lat": 20.672896,
+  "lon": -103.428742,
+  "catedralOffsetM": [
+    -8446.3,
+    0,
+    423.4
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 10.6,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.95,
+      "heightM": 3.3,
+      "position": [
+        0,
+        0.18,
+        6.45
+      ]
+    }
+  ],
+  "triangles": 8304,
+  "vertices": 15262,
+  "kb": 611.61,
+  "stats": {
+    "bytes": 626288,
+    "vertices": 15262,
+    "triangles": 8304,
+    "nodes": 5
+  }
+}

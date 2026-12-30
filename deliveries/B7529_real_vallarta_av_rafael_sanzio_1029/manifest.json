@@ -1,0 +1,56 @@
+{
+  "id": "B7529",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #1029",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7529_real_vallarta_av_rafael_sanzio_1029.glb",
+  "builderScript": "build_B7529.mjs",
+  "lat": 20.667028,
+  "lon": -103.429659,
+  "catedralOffsetM": [
+    -8541.7,
+    0,
+    1073
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 17.1,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.58,
+      "heightM": 3.32,
+      "position": [
+        0,
+        0.18,
+        8.05
+      ]
+    }
+  ],
+  "triangles": 8748,
+  "vertices": 16696,
+  "kb": 662.22,
+  "stats": {
+    "bytes": 678112,
+    "vertices": 16696,
+    "triangles": 8748,
+    "nodes": 5
+  }
+}

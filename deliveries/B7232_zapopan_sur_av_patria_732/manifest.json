@@ -1,0 +1,56 @@
+{
+  "id": "B7232",
+  "wave": 26,
+  "title": "Bloque Zapopan Sur Av. Patria #732",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7232_zapopan_sur_av_patria_732.glb",
+  "builderScript": "build_B7232.mjs",
+  "lat": 20.674852,
+  "lon": -103.418709,
+  "catedralOffsetM": [
+    -7403.2,
+    0,
+    206.8
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 10.6,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.565,
+      "heightM": 3.286,
+      "position": [
+        0,
+        0.18,
+        5.65
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 611044,
+    "vertices": 14920,
+    "triangles": 8350,
+    "nodes": 5
+  },
+  "triangles": 8350,
+  "vertices": 14920,
+  "kb": 596.72
+}

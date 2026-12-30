@@ -1,0 +1,56 @@
+{
+  "id": "B6515",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #15",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6515_real_vallarta_av_rafael_sanzio_15.glb",
+  "builderScript": "build_B6515.mjs",
+  "lat": 20.680034,
+  "lon": -103.430587,
+  "catedralOffsetM": [
+    -8638.1,
+    0,
+    -366.9
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 20.4,
+    "depthZ": 11
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.079,
+      "heightM": 3.36,
+      "position": [
+        0,
+        0.18,
+        3.63
+      ]
+    }
+  ],
+  "triangles": 8746,
+  "vertices": 16870,
+  "kb": 669.16,
+  "stats": {
+    "bytes": 685224,
+    "vertices": 16870,
+    "triangles": 8746,
+    "nodes": 5
+  }
+}

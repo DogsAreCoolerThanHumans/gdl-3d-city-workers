@@ -1,0 +1,56 @@
+{
+  "id": "B6774",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Vallarta #274",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6774_real_vallarta_av_vallarta_274.glb",
+  "builderScript": "build_B6774.mjs",
+  "lat": 20.675546,
+  "lon": -103.41544,
+  "catedralOffsetM": [
+    -7063.4,
+    0,
+    130
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 17.1,
+    "depthZ": 11
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.42,
+      "heightM": 3.28,
+      "position": [
+        0,
+        0.18,
+        3.465
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 688044,
+    "vertices": 17054,
+    "triangles": 9154,
+    "nodes": 5
+  },
+  "triangles": 9154,
+  "vertices": 17054,
+  "kb": 671.92
+}

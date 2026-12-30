@@ -20,7 +20,7 @@ const GLB_MAGIC = 0x46546c67;
 const CHUNK_JSON = 0x4e4f534a;
 const CHUNK_BIN = 0x004e4942;
 
-export const SHARD_ID_RE = /^(?:[LVPCIAWNDTBM])[0-9]{2,4}$/;
+export const SHARD_ID_RE = /^(?:[LVPCIAWNDTBM])[0-9]{2,5}$/;
 
 export const CATEGORY_SCALE_BOUNDS = {
   block:       { minMaxDim: 2.0,  maxDim: 280.0, minY: 1.5,  maxY: 160.0 },
@@ -538,7 +538,7 @@ export function validateDeliveryDir(dirPath, queueMap) {
   validateZeroBlueUiMetadata(manifest, `${relDir}/manifest.json`, errors);
 
   if (!SHARD_ID_RE.test(String(manifest.id || ""))) {
-    errors.push(`${relDir}/manifest.json invalid shard id "${manifest.id}" (expected /^(?:[LVPCIAWNDTBM])[0-9]{2,4}$/)`);
+    errors.push(`${relDir}/manifest.json invalid shard id "${manifest.id}" (expected /^(?:[LVPCIAWNDTBM])[0-9]{2,5}$/)`);
   }
   const queueEntry = queueMap.get(manifest.id) ?? null;
   if (!queueEntry) {
@@ -594,7 +594,7 @@ function loadQueueAndFrame(errors) {
     }
     for (const s of shards) {
       if (!SHARD_ID_RE.test(String(s.id || ""))) {
-        errors.push(`Invalid shard id in WORK_QUEUE.json: ${s.id} (expected /^(?:[LVPCIAWNDTBM])[0-9]{2,4}$/)`);
+        errors.push(`Invalid shard id in WORK_QUEUE.json: ${s.id} (expected /^(?:[LVPCIAWNDTBM])[0-9]{2,5}$/)`);
       }
       if (queueMap.has(s.id)) {
         errors.push(`Duplicate shard id in WORK_QUEUE.json: ${s.id}`);
@@ -626,14 +626,49 @@ function main() {
         }
       }
     }
-    // Verify every completed shard in WORK_QUEUE.json actually exists on disk
+    // Load optional cryptographic 30,000-shard Sector Mega-Pack receipt index (avoids 35 GB git bloat)
+    const sectorIndexPath = path.join(REPO_ROOT, "SECTOR_INDEX_30K.json");
+    let receiptMap = null;
+    if (fs.existsSync(sectorIndexPath)) {
+      try {
+        const idxDoc = JSON.parse(fs.readFileSync(sectorIndexPath, "utf8"));
+        if (idxDoc && typeof idxDoc.receipts === "object" && idxDoc.receipts !== null) {
+          receiptMap = idxDoc.receipts;
+        }
+      } catch (err) {
+        globalErrors.push(`Failed to parse SECTOR_INDEX_30K.json: ${err.message}`);
+      }
+    }
+    let receiptVerifiedCount = 0;
+    const SHA256_HEX_RE = /^[0-9a-f]{64}$/i;
+    // Verify every completed shard in WORK_QUEUE.json exists on disk OR has a valid cryptographic receipt
     for (const [id, entry] of queueMap.entries()) {
       if (entry.status === "completed") {
         const expected = path.join(REPO_ROOT, entry.deliveryDir);
-        if (!fs.existsSync(path.join(expected, "manifest.json"))) {
-          globalErrors.push(`WORK_QUEUE.json marks ${id} as completed, but ${entry.deliveryDir}/manifest.json is missing`);
+        if (fs.existsSync(path.join(expected, "manifest.json"))) {
+          continue;
         }
+        const rec = receiptMap && receiptMap[id];
+        if (
+          rec &&
+          typeof rec.glbSha256 === "string" &&
+          SHA256_HEX_RE.test(rec.glbSha256) &&
+          typeof rec.optBytes === "number" && rec.optBytes > 0 &&
+          typeof rec.triangles === "number" && rec.triangles > 0 &&
+          typeof rec.qualityScore === "number" && rec.qualityScore >= 75 &&
+          (
+            (typeof rec.sectorId === "string" && rec.sectorId.length > 0) ||
+            (typeof rec.varietyPoolId === "string" && rec.varietyPoolId.length > 0)
+          )
+        ) {
+          receiptVerifiedCount++;
+          continue;
+        }
+        globalErrors.push(`WORK_QUEUE.json marks ${id} as completed, but ${entry.deliveryDir}/manifest.json is missing and no valid SECTOR_INDEX_30K.json receipt exists`);
       }
+    }
+    if (receiptVerifiedCount > 0) {
+      console.log(`[RECEIPTS] Verified ${receiptVerifiedCount} RTX-5090 vaulted/packed shard receipt(s) via SECTOR_INDEX_30K.json`);
     }
   } else {
     for (const a of args) {

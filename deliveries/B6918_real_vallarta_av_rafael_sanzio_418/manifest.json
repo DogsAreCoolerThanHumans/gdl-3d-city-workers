@@ -1,0 +1,56 @@
+{
+  "id": "B6918",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #418",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6918_real_vallarta_av_rafael_sanzio_418.glb",
+  "builderScript": "build_B6918.mjs",
+  "lat": 20.680732,
+  "lon": -103.430209,
+  "catedralOffsetM": [
+    -8598.8,
+    0,
+    -444.2
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 13.8,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.82,
+      "heightM": 3.41,
+      "position": [
+        0,
+        0.18,
+        7.886
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 626000,
+    "vertices": 15268,
+    "triangles": 8622,
+    "nodes": 5
+  },
+  "triangles": 8622,
+  "vertices": 15268,
+  "kb": 611.33
+}

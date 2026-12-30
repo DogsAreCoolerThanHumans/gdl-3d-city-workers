@@ -1,0 +1,56 @@
+{
+  "id": "B6867",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #367",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6867_real_vallarta_calle_sebastian_bach_367.glb",
+  "builderScript": "build_B6867.mjs",
+  "lat": 20.671157,
+  "lon": -103.428435,
+  "catedralOffsetM": [
+    -8414.4,
+    0,
+    615.9
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 10.6,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.373,
+      "heightM": 3.24,
+      "position": [
+        0,
+        0.18,
+        4.85
+      ]
+    }
+  ],
+  "triangles": 8722,
+  "vertices": 16822,
+  "kb": 665.66,
+  "stats": {
+    "bytes": 681636,
+    "vertices": 16822,
+    "triangles": 8722,
+    "nodes": 5
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "B8152",
+  "wave": 27,
+  "title": "Bloque Real Vallarta Av. Vallarta #1652",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8152_real_vallarta_av_vallarta_1652.glb",
+  "builderScript": "build_B8152.mjs",
+  "lat": 20.676016,
+  "lon": -103.414712,
+  "catedralOffsetM": [
+    -6987.7,
+    0,
+    77.9
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 10.6,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.55,
+      "heightM": 3.333,
+      "position": [
+        0,
+        0.18,
+        8.05
+      ]
+    }
+  ],
+  "triangles": 7880,
+  "vertices": 14569,
+  "kb": 581.63,
+  "stats": {
+    "bytes": 595588,
+    "vertices": 14569,
+    "triangles": 7880,
+    "nodes": 5
+  }
+}

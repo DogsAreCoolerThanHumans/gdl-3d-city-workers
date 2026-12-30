@@ -1,0 +1,69 @@
+{
+  "id": "B7204",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #704",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7204_real_vallarta_av_rafael_sanzio_704.glb",
+  "builderScript": "build_B7204.mjs",
+  "lat": 20.679997,
+  "lon": -103.429943,
+  "catedralOffsetM": [
+    -8571.2,
+    0,
+    -362.8
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 17.1,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.56,
+      "heightM": 3.22,
+      "position": [
+        0,
+        0.18,
+        5.35
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 674416,
+    "kb": 658.61,
+    "vertices": 16550,
+    "triangles": 9190,
+    "nodes": 5,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -4.95,
+      0,
+      -7.898
+    ],
+    "bboxMax": [
+      4.95,
+      17.9,
+      7.9
+    ]
+  },
+  "triangles": 9190,
+  "vertices": 16550,
+  "kb": 658.61
+}

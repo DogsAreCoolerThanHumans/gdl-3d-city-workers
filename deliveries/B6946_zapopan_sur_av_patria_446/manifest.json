@@ -1,0 +1,56 @@
+{
+  "id": "B6946",
+  "wave": 25,
+  "title": "Bloque Zapopan Sur Av. Patria #446",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6946_zapopan_sur_av_patria_446.glb",
+  "builderScript": "build_B6946.mjs",
+  "lat": 20.676903,
+  "lon": -103.418675,
+  "catedralOffsetM": [
+    -7399.7,
+    0,
+    -20.3
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 7.3,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.933,
+      "heightM": 3.32,
+      "position": [
+        0,
+        0.18,
+        8.7
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 609852,
+    "vertices": 14873,
+    "triangles": 8732,
+    "nodes": 5
+  },
+  "triangles": 8732,
+  "vertices": 14873,
+  "kb": 595.56
+}

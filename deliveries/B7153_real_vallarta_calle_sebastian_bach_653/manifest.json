@@ -1,0 +1,56 @@
+{
+  "id": "B7153",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #653",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7153_real_vallarta_calle_sebastian_bach_653.glb",
+  "builderScript": "build_B7153.mjs",
+  "lat": 20.67062,
+  "lon": -103.427638,
+  "catedralOffsetM": [
+    -8331.5,
+    0,
+    675.4
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 13.8,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.6,
+      "heightM": 3.44,
+      "position": [
+        0,
+        0.18,
+        4.473
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 726688,
+    "vertices": 17535,
+    "triangles": 9654,
+    "nodes": 5
+  },
+  "triangles": 9654,
+  "vertices": 17535,
+  "kb": 709.66
+}

@@ -1,0 +1,69 @@
+{
+  "id": "B8181",
+  "wave": 27,
+  "title": "Bloque Zapopan Sur Av. Patria #1681",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8181_zapopan_sur_av_patria_1681.glb",
+  "builderScript": "build_B8181.mjs",
+  "lat": 20.677445,
+  "lon": -103.419953,
+  "catedralOffsetM": [
+    -7532.6,
+    0,
+    -80.3
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 7.3,
+    "depthZ": 11
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.44,
+      "heightM": 3.22,
+      "position": [
+        0,
+        0.18,
+        3.41
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 612816,
+    "kb": 598.45,
+    "vertices": 14943,
+    "triangles": 8292,
+    "nodes": 5,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -8.45,
+      0,
+      -5.498
+    ],
+    "bboxMax": [
+      8.45,
+      8.012,
+      5.5
+    ]
+  },
+  "triangles": 8292,
+  "vertices": 14943,
+  "kb": 598.45
+}

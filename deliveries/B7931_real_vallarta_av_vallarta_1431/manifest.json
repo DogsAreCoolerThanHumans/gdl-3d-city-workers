@@ -1,0 +1,56 @@
+{
+  "id": "B7931",
+  "wave": 27,
+  "title": "Bloque Real Vallarta Av. Vallarta #1431",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7931_real_vallarta_av_vallarta_1431.glb",
+  "builderScript": "build_B7931.mjs",
+  "lat": 20.675715,
+  "lon": -103.433576,
+  "catedralOffsetM": [
+    -8948.9,
+    0,
+    111.3
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 19.7,
+    "heightY": 7.3,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.42,
+      "heightM": 3.22,
+      "position": [
+        0,
+        0.18,
+        4.55
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 590188,
+    "vertices": 14540,
+    "triangles": 7932,
+    "nodes": 5
+  },
+  "triangles": 7932,
+  "vertices": 14540,
+  "kb": 576.36
+}

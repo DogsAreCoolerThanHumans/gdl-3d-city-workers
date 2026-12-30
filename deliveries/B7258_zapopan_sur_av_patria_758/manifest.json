@@ -1,0 +1,56 @@
+{
+  "id": "B7258",
+  "wave": 26,
+  "title": "Bloque Zapopan Sur Av. Patria #758",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7258_zapopan_sur_av_patria_758.glb",
+  "builderScript": "build_B7258.mjs",
+  "lat": 20.670038,
+  "lon": -103.419026,
+  "catedralOffsetM": [
+    -7436.2,
+    0,
+    739.8
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 13.8,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.821,
+      "heightM": 3.62,
+      "position": [
+        0,
+        0.18,
+        4.45
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 594976,
+    "vertices": 14419,
+    "triangles": 7860,
+    "nodes": 5
+  },
+  "triangles": 7860,
+  "vertices": 14419,
+  "kb": 581.03
+}

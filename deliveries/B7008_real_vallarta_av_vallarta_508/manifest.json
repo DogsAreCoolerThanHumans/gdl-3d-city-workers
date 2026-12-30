@@ -1,0 +1,56 @@
+{
+  "id": "B7008",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Vallarta #508",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7008_real_vallarta_av_vallarta_508.glb",
+  "builderScript": "build_B7008.mjs",
+  "lat": 20.67642,
+  "lon": -103.424666,
+  "catedralOffsetM": [
+    -8022.6,
+    0,
+    33.2
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 13.8,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.048,
+      "heightM": 3.375,
+      "position": [
+        0,
+        0.18,
+        7.9
+      ]
+    }
+  ],
+  "triangles": 8302,
+  "vertices": 14563,
+  "kb": 590.37,
+  "stats": {
+    "bytes": 604536,
+    "vertices": 14563,
+    "triangles": 8302,
+    "nodes": 5
+  }
+}

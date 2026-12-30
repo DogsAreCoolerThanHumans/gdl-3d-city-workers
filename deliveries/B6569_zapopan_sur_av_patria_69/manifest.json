@@ -1,0 +1,56 @@
+{
+  "id": "B6569",
+  "wave": 25,
+  "title": "Bloque Zapopan Sur Av. Patria #69",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6569_zapopan_sur_av_patria_69.glb",
+  "builderScript": "build_B6569.mjs",
+  "lat": 20.670439,
+  "lon": -103.420318,
+  "catedralOffsetM": [
+    -7570.5,
+    0,
+    695.4
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 17.1,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.95,
+      "heightM": 3.35,
+      "position": [
+        0,
+        0.18,
+        8.686
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 719576,
+    "vertices": 17744,
+    "triangles": 9638,
+    "nodes": 5
+  },
+  "triangles": 9638,
+  "vertices": 17744,
+  "kb": 702.71
+}

@@ -1,0 +1,56 @@
+{
+  "id": "B7349",
+  "wave": 26,
+  "title": "Bloque Zapopan Sur Av. Patria #849",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7349_zapopan_sur_av_patria_849.glb",
+  "builderScript": "build_B7349.mjs",
+  "lat": 20.678728,
+  "lon": -103.419474,
+  "catedralOffsetM": [
+    -7482.8,
+    0,
+    -222.3
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 17.1,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.986,
+      "heightM": 3.4,
+      "position": [
+        0,
+        0.18,
+        5.63
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 615068,
+    "vertices": 14852,
+    "triangles": 8216,
+    "nodes": 5
+  },
+  "triangles": 8216,
+  "vertices": 14852,
+  "kb": 600.65
+}

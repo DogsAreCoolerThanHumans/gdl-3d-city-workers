@@ -1,0 +1,56 @@
+{
+  "id": "B6917",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Vallarta #417",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6917_real_vallarta_av_vallarta_417.glb",
+  "builderScript": "build_B6917.mjs",
+  "lat": 20.675083,
+  "lon": -103.414207,
+  "catedralOffsetM": [
+    -6935.2,
+    0,
+    181.2
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 10.6,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.31,
+      "heightM": 3.41,
+      "position": [
+        0,
+        0.18,
+        5.7
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 628964,
+    "vertices": 14967,
+    "triangles": 8654,
+    "nodes": 5
+  },
+  "triangles": 8654,
+  "vertices": 14967,
+  "kb": 614.22
+}

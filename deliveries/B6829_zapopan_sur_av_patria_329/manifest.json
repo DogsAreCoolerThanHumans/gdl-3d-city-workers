@@ -1,0 +1,56 @@
+{
+  "id": "B6829",
+  "wave": 25,
+  "title": "Bloque Zapopan Sur Av. Patria #329",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6829_zapopan_sur_av_patria_329.glb",
+  "builderScript": "build_B6829.mjs",
+  "lat": 20.673202,
+  "lon": -103.420037,
+  "catedralOffsetM": [
+    -7541.3,
+    0,
+    389.5
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 17.1,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.65,
+      "heightM": 3.383,
+      "position": [
+        0,
+        0.18,
+        9.565
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 600224,
+    "vertices": 14606,
+    "triangles": 8002,
+    "nodes": 5
+  },
+  "triangles": 8002,
+  "vertices": 14606,
+  "kb": 586.16
+}

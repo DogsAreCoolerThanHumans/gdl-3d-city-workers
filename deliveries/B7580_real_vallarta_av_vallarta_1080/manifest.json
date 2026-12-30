@@ -1,0 +1,56 @@
+{
+  "id": "B7580",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Av. Vallarta #1080",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7580_real_vallarta_av_vallarta_1080.glb",
+  "builderScript": "build_B7580.mjs",
+  "lat": 20.675812,
+  "lon": -103.4197,
+  "catedralOffsetM": [
+    -7506.3,
+    0,
+    100.5
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 19.7,
+    "heightY": 20.4,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.36,
+      "heightM": 3.24,
+      "position": [
+        0,
+        0.18,
+        5.185
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 650208,
+    "vertices": 15980,
+    "triangles": 8934,
+    "nodes": 5
+  },
+  "triangles": 8934,
+  "vertices": 15980,
+  "kb": 634.97
+}

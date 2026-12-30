@@ -1,0 +1,56 @@
+{
+  "id": "B7646",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #1146",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7646_real_vallarta_av_rafael_sanzio_1146.glb",
+  "builderScript": "build_B7646.mjs",
+  "lat": 20.668615,
+  "lon": -103.428172,
+  "catedralOffsetM": [
+    -8387.1,
+    0,
+    897.3
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 7.3,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.114,
+      "heightM": 3.24,
+      "position": [
+        0,
+        0.18,
+        7.36
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 585432,
+    "vertices": 14292,
+    "triangles": 8132,
+    "nodes": 5
+  },
+  "triangles": 8132,
+  "vertices": 14292,
+  "kb": 571.71
+}

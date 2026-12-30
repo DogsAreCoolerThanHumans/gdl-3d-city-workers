@@ -1,0 +1,69 @@
+{
+  "id": "B8453",
+  "wave": 27,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #1953",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8453_real_vallarta_calle_sebastian_bach_1953.glb",
+  "builderScript": "build_B8453.mjs",
+  "lat": 20.674968,
+  "lon": -103.428405,
+  "catedralOffsetM": [
+    -8411.3,
+    0,
+    194
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 19.7,
+    "heightY": 13.8,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.5,
+      "heightM": 3.36,
+      "position": [
+        0,
+        0.18,
+        10.3
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 699116,
+    "kb": 682.73,
+    "vertices": 16836,
+    "triangles": 9522,
+    "nodes": 5,
+    "meshes": 5,
+    "materials": 13,
+    "bboxMin": [
+      -10.21,
+      0,
+      -10.66
+    ],
+    "bboxMax": [
+      10.25,
+      15.325,
+      11.97
+    ]
+  },
+  "triangles": 9522,
+  "vertices": 16836,
+  "kb": 682.73
+}

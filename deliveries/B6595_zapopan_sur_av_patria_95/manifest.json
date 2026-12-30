@@ -1,0 +1,69 @@
+{
+  "id": "B6595",
+  "wave": 25,
+  "title": "Bloque Zapopan Sur Av. Patria #95",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6595_zapopan_sur_av_patria_95.glb",
+  "builderScript": "build_B6595.mjs",
+  "lat": 20.665654,
+  "lon": -103.42098,
+  "catedralOffsetM": [
+    -7639.3,
+    0,
+    1225.2
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 20.4,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.44,
+      "heightM": 3.22,
+      "position": [
+        0,
+        0.18,
+        5.35
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 671720,
+    "kb": 655.98,
+    "vertices": 16448,
+    "triangles": 9072,
+    "nodes": 5,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -7.05,
+      0,
+      -7.898
+    ],
+    "bboxMax": [
+      7.05,
+      21.2,
+      7.9
+    ]
+  },
+  "triangles": 9072,
+  "vertices": 16448,
+  "kb": 655.98
+}

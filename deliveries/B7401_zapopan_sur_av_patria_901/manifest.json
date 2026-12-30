@@ -1,0 +1,56 @@
+{
+  "id": "B7401",
+  "wave": 26,
+  "title": "Bloque Zapopan Sur Av. Patria #901",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7401_zapopan_sur_av_patria_901.glb",
+  "builderScript": "build_B7401.mjs",
+  "lat": 20.669157,
+  "lon": -103.420797,
+  "catedralOffsetM": [
+    -7620.3,
+    0,
+    837.3
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 7.3,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.62,
+      "heightM": 3.26,
+      "position": [
+        0,
+        0.18,
+        8.7
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 670768,
+    "vertices": 16252,
+    "triangles": 9624,
+    "nodes": 5
+  },
+  "triangles": 9624,
+  "vertices": 16252,
+  "kb": 655.05
+}

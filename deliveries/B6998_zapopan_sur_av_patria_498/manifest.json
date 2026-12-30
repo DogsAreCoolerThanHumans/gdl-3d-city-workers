@@ -1,0 +1,56 @@
+{
+  "id": "B6998",
+  "wave": 25,
+  "title": "Bloque Zapopan Sur Av. Patria #498",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6998_zapopan_sur_av_patria_498.glb",
+  "builderScript": "build_B6998.mjs",
+  "lat": 20.667275,
+  "lon": -103.419307,
+  "catedralOffsetM": [
+    -7465.4,
+    0,
+    1045.7
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 13.8,
+    "depthZ": 11
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.04,
+      "heightM": 3.26,
+      "position": [
+        0,
+        0.18,
+        5.5
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 626780,
+    "vertices": 15270,
+    "triangles": 8612,
+    "nodes": 5
+  },
+  "triangles": 8612,
+  "vertices": 15270,
+  "kb": 612.09
+}

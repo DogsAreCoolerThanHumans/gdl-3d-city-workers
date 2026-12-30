@@ -1,0 +1,56 @@
+{
+  "id": "B6632",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #132",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6632_real_vallarta_av_rafael_sanzio_132.glb",
+  "builderScript": "build_B6632.mjs",
+  "lat": 20.681467,
+  "lon": -103.430476,
+  "catedralOffsetM": [
+    -8626.6,
+    0,
+    -525.6
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 10.6,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.6,
+      "heightM": 3.36,
+      "position": [
+        0,
+        0.18,
+        7.78
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 532256,
+    "vertices": 12637,
+    "triangles": 7528,
+    "nodes": 5
+  },
+  "triangles": 7528,
+  "vertices": 12637,
+  "kb": 519.78
+}

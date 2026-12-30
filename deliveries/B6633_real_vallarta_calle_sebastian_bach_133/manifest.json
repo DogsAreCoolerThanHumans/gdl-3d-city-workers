@@ -1,0 +1,56 @@
+{
+  "id": "B6633",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #133",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6633_real_vallarta_calle_sebastian_bach_133.glb",
+  "builderScript": "build_B6633.mjs",
+  "lat": 20.66888,
+  "lon": -103.427331,
+  "catedralOffsetM": [
+    -8299.6,
+    0,
+    868
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 13.8,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.38,
+      "heightM": 3.22,
+      "position": [
+        0,
+        0.18,
+        9.44
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 655000,
+    "vertices": 15987,
+    "triangles": 8896,
+    "nodes": 5
+  },
+  "triangles": 8896,
+  "vertices": 15987,
+  "kb": 639.65
+}

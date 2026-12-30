@@ -1,0 +1,56 @@
+{
+  "id": "B7465",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #965",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7465_real_vallarta_calle_sebastian_bach_965.glb",
+  "builderScript": "build_B7465.mjs",
+  "lat": 20.668415,
+  "lon": -103.4276,
+  "catedralOffsetM": [
+    -8327.6,
+    0,
+    919.5
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 20.4,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.608,
+      "heightM": 3.4,
+      "position": [
+        0,
+        0.18,
+        8.83
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 619748,
+    "vertices": 14956,
+    "triangles": 8232,
+    "nodes": 5
+  },
+  "triangles": 8232,
+  "vertices": 14956,
+  "kb": 605.22
+}

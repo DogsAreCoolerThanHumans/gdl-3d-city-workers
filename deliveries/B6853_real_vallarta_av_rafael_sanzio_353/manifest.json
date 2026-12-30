@@ -1,0 +1,56 @@
+{
+  "id": "B6853",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Rafael Sanzio #353",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6853_real_vallarta_av_rafael_sanzio_353.glb",
+  "builderScript": "build_B6853.mjs",
+  "lat": 20.675667,
+  "lon": -103.430564,
+  "catedralOffsetM": [
+    -8635.7,
+    0,
+    116.6
+  ],
+  "yawDeg": 173.2,
+  "streetFrontAzimuthDeg": 173.2,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 13.8,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.862,
+      "heightM": 3.44,
+      "position": [
+        0,
+        0.18,
+        4.757
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 678528,
+    "vertices": 16515,
+    "triangles": 9364,
+    "nodes": 5
+  },
+  "triangles": 9364,
+  "vertices": 16515,
+  "kb": 662.63
+}

@@ -1,0 +1,56 @@
+{
+  "id": "B6891",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Vallarta #391",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6891_real_vallarta_av_vallarta_391.glb",
+  "builderScript": "build_B6891.mjs",
+  "lat": 20.675387,
+  "lon": -103.420069,
+  "catedralOffsetM": [
+    -7544.6,
+    0,
+    147.6
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 7.3,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.199,
+      "heightM": 3.32,
+      "position": [
+        0,
+        0.18,
+        9.5
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 606748,
+    "vertices": 14793,
+    "triangles": 8692,
+    "nodes": 5
+  },
+  "triangles": 8692,
+  "vertices": 14793,
+  "kb": 592.53
+}

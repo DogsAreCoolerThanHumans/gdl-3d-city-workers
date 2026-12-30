@@ -1,0 +1,56 @@
+{
+  "id": "B6984",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #484",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6984_real_vallarta_calle_sebastian_bach_484.glb",
+  "builderScript": "build_B6984.mjs",
+  "lat": 20.673035,
+  "lon": -103.424125,
+  "catedralOffsetM": [
+    -7966.3,
+    0,
+    408
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 17.1,
+    "depthZ": 11
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.373,
+      "heightM": 3.32,
+      "position": [
+        0,
+        0.18,
+        3.63
+      ]
+    }
+  ],
+  "triangles": 8746,
+  "vertices": 16870,
+  "kb": 667.49,
+  "stats": {
+    "bytes": 683512,
+    "vertices": 16870,
+    "triangles": 8746,
+    "nodes": 5
+  }
+}

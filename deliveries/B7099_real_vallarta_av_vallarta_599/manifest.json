@@ -1,0 +1,56 @@
+{
+  "id": "B7099",
+  "wave": 25,
+  "title": "Bloque Real Vallarta Av. Vallarta #599",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7099_real_vallarta_av_vallarta_599.glb",
+  "builderScript": "build_B7099.mjs",
+  "lat": 20.675266,
+  "lon": -103.435191,
+  "catedralOffsetM": [
+    -9116.8,
+    0,
+    161
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 17.1,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 2.848,
+      "heightM": 3.485,
+      "position": [
+        0,
+        0.18,
+        7.9
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 596072,
+    "vertices": 14586,
+    "triangles": 8156,
+    "nodes": 5
+  },
+  "triangles": 8156,
+  "vertices": 14586,
+  "kb": 582.1
+}

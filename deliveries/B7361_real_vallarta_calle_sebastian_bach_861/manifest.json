@@ -1,0 +1,56 @@
+{
+  "id": "B7361",
+  "wave": 26,
+  "title": "Bloque Real Vallarta Calle Sebastian Bach #861",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B7361_real_vallarta_calle_sebastian_bach_861.glb",
+  "builderScript": "build_B7361.mjs",
+  "lat": 20.674433,
+  "lon": -103.428837,
+  "catedralOffsetM": [
+    -8456.2,
+    0,
+    253.2
+  ],
+  "yawDeg": 170.8,
+  "streetFrontAzimuthDeg": 170.8,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 7.3,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.4,
+      "heightM": 3.4,
+      "position": [
+        0,
+        0.18,
+        8.8
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 575796,
+    "vertices": 13909,
+    "triangles": 7868,
+    "nodes": 5
+  },
+  "triangles": 7868,
+  "vertices": 13909,
+  "kb": 562.3
+}

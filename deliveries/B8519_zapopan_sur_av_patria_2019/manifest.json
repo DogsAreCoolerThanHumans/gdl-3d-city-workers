@@ -1,0 +1,56 @@
+{
+  "id": "B8519",
+  "wave": 27,
+  "title": "Bloque Zapopan Sur Av. Patria #2019",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B8519_zapopan_sur_av_patria_2019.glb",
+  "builderScript": "build_B8519.mjs",
+  "lat": 20.66578,
+  "lon": -103.420793,
+  "catedralOffsetM": [
+    -7619.9,
+    0,
+    1211.2
+  ],
+  "yawDeg": 185,
+  "streetFrontAzimuthDeg": 185,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 17.1,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#C87A3B",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.114,
+      "heightM": 3.24,
+      "position": [
+        0,
+        0.18,
+        5.785
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 585520,
+    "vertices": 14306,
+    "triangles": 8048,
+    "nodes": 5
+  },
+  "triangles": 8048,
+  "vertices": 14306,
+  "kb": 571.8
+}

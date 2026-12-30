@@ -1,0 +1,56 @@
+{
+  "id": "B6857",
+  "wave": 25,
+  "title": "Bloque Chapalita Av. Lazaro Cardenas #357",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "authorAlias": "agyr",
+  "glbFile": "B6857_chapalita_av_lazaro_cardenas_357.glb",
+  "builderScript": "build_B6857.mjs",
+  "lat": 20.667164,
+  "lon": -103.429796,
+  "catedralOffsetM": [
+    -8555.9,
+    0,
+    1058
+  ],
+  "yawDeg": 97.4,
+  "streetFrontAzimuthDeg": 97.4,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 10.6,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_018m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "name": "entrance_main",
+      "facing": "+Z",
+      "widthM": 3.38,
+      "heightM": 3.22,
+      "position": [
+        0,
+        0.18,
+        9.44
+      ]
+    }
+  ],
+  "stats": {
+    "bytes": 725548,
+    "vertices": 17757,
+    "triangles": 9892,
+    "nodes": 5
+  },
+  "triangles": 9892,
+  "vertices": 17757,
+  "kb": 708.54
+}

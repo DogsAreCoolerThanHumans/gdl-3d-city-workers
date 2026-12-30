@@ -1,0 +1,64 @@
+{
+  "id": "B0265",
+  "title": "Bloque Real Vallarta Calle Goya #265",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0265_real_vallarta_calle_goya_265.glb",
+  "builderScript": "build_B0265.mjs",
+  "lat": 20.674819,
+  "lon": -103.423241,
+  "catedralOffsetM": [
+    -7874.4,
+    0,
+    210.5
+  ],
+  "yawDeg": 7.7,
+  "streetFrontAzimuthDeg": 7.7,
+  "dimensionsM": {
+    "widthX": 9.7,
+    "heightY": 7.6,
+    "depthZ": 5.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0265_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.65,
+      "widthM": 2.716,
+      "heightM": 3.2,
+      "hollowDepthM": 2.385
+    }
+  ],
+  "stats": {
+    "bytes": 488888,
+    "kb": 477.43,
+    "vertices": 11729,
+    "triangles": 7854,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -5.432,
+      -0.0068,
+      -3.014
+    ],
+    "bboxMax": [
+      6.1302,
+      9.5,
+      5.981
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0339",
+  "title": "Bloque Real Vallarta Calle Rembrandt #339",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0339_real_vallarta_calle_rembrandt_339.glb",
+  "builderScript": "build_B0339.mjs",
+  "lat": 20.675429,
+  "lon": -103.427476,
+  "catedralOffsetM": [
+    -8314.7,
+    0,
+    142.9
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 8,
+    "heightY": 7.6,
+    "depthZ": 8.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0339_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rembrandt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.15,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 3.735
+    }
+  ],
+  "stats": {
+    "bytes": 440980,
+    "kb": 430.64,
+    "vertices": 10534,
+    "triangles": 7044,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -4.48,
+      -0.0068,
+      -4.514
+    ],
+    "bboxMax": [
+      4.48,
+      9.5,
+      5.53
+    ]
+  }
+}

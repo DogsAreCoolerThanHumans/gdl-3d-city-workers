@@ -1,0 +1,64 @@
+{
+  "id": "B0160",
+  "title": "Bloque Real Vallarta Calle Velázquez #160",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0160_real_vallarta_calle_velazquez_160.glb",
+  "builderScript": "build_B0160.mjs",
+  "lat": 20.675134,
+  "lon": -103.426478,
+  "catedralOffsetM": [
+    -8210.9,
+    0,
+    175.6
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 12.5,
+    "heightY": 7.6,
+    "depthZ": 17
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0160_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.5,
+      "widthM": 2.75,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 573076,
+    "kb": 559.64,
+    "vertices": 13811,
+    "triangles": 9560,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -6.8,
+      0,
+      -8.75
+    ],
+    "bboxMax": [
+      6.8,
+      9.66,
+      11.663
+    ]
+  }
+}

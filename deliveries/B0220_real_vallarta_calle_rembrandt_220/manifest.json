@@ -1,0 +1,64 @@
+{
+  "id": "B0220",
+  "title": "Bloque Real Vallarta Calle Rembrandt #220",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0220_real_vallarta_calle_rembrandt_220.glb",
+  "builderScript": "build_B0220.mjs",
+  "lat": 20.6756,
+  "lon": -103.426162,
+  "catedralOffsetM": [
+    -8178.1,
+    0,
+    124
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 19.7,
+    "heightY": 7.6,
+    "depthZ": 17.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0220_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rembrandt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.8,
+      "widthM": 3.4,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 766864,
+    "kb": 748.89,
+    "vertices": 18779,
+    "triangles": 12044,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -10.4,
+      0,
+      -9.05
+    ],
+    "bboxMax": [
+      10.4,
+      9.66,
+      12.194
+    ]
+  }
+}

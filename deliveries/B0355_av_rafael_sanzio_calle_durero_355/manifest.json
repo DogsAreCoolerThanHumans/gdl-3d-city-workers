@@ -1,0 +1,64 @@
+{
+  "id": "B0355",
+  "title": "Bloque Av. Rafael Sanzio Calle Durero #355",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0355_av_rafael_sanzio_calle_durero_355.glb",
+  "builderScript": "build_B0355.mjs",
+  "lat": 20.674676,
+  "lon": -103.428047,
+  "catedralOffsetM": [
+    -8374.1,
+    0,
+    226.3
+  ],
+  "yawDeg": 105.1,
+  "streetFrontAzimuthDeg": 105.1,
+  "dimensionsM": {
+    "widthX": 12,
+    "heightY": 11.2,
+    "depthZ": 12.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0355_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.779,
+      "widthM": 2.9,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 656468,
+    "kb": 641.08,
+    "vertices": 15617,
+    "triangles": 12154,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -6.3,
+      0,
+      -6.0588
+    ],
+    "bboxMax": [
+      6.3,
+      14.0921,
+      8.4871
+    ]
+  }
+}

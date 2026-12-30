@@ -1,0 +1,53 @@
+{
+  "id": "B0129",
+  "title": "Bloque Real Vallarta Calle Georges Bizet #129",
+  "category": "block",
+  "wave": 10,
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "B0129_real_vallarta_calle_georges_bizet_129.glb",
+  "builderScript": "build_B0129.mjs",
+  "lat": 20.671975,
+  "lon": -103.425058,
+  "catedralOffsetM": [
+    -8063.3,
+    0,
+    525.3
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 10.2,
+    "heightY": 7.6,
+    "depthZ": 18.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0129_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "stats": {
+    "bytes": 271596,
+    "kb": 265.23,
+    "vertices": 6003,
+    "triangles": 6610,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 7,
+    "bboxMin": [
+      -5.12,
+      0,
+      -9.25
+    ],
+    "bboxMax": [
+      6.2285,
+      9.14,
+      10.5825
+    ]
+  }
+}

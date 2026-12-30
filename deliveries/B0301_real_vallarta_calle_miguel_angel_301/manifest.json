@@ -1,0 +1,64 @@
+{
+  "id": "B0301",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #301",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0301_real_vallarta_calle_miguel_angel_301.glb",
+  "builderScript": "build_B0301.mjs",
+  "lat": 20.67613,
+  "lon": -103.425426,
+  "catedralOffsetM": [
+    -8101.6,
+    0,
+    65.3
+  ],
+  "yawDeg": 19.7,
+  "streetFrontAzimuthDeg": 19.7,
+  "dimensionsM": {
+    "widthX": 19,
+    "heightY": 7.6,
+    "depthZ": 18.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0301_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.3,
+      "widthM": 3.4,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 742520,
+    "kb": 725.12,
+    "vertices": 18155,
+    "triangles": 11732,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -10.05,
+      0,
+      -9.55
+    ],
+    "bboxMax": [
+      10.05,
+      9.66,
+      12.4784
+    ]
+  }
+}

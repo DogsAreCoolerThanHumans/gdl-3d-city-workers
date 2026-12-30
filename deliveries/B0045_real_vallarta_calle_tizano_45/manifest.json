@@ -1,0 +1,64 @@
+{
+  "id": "B0045",
+  "title": "Bloque Real Vallarta Calle Tizano #45",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0045_real_vallarta_calle_tizano_45.glb",
+  "builderScript": "build_B0045.mjs",
+  "lat": 20.674443,
+  "lon": -103.426067,
+  "catedralOffsetM": [
+    -8168.2,
+    0,
+    252.1
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 18.2,
+    "heightY": 7.6,
+    "depthZ": 20.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0045_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Tizano",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.15,
+      "widthM": 3.189,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 817792,
+    "kb": 798.63,
+    "vertices": 20086,
+    "triangles": 11692,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.65,
+      0,
+      -10.388
+    ],
+    "bboxMax": [
+      9.65,
+      9.5336,
+      13.7947
+    ]
+  }
+}

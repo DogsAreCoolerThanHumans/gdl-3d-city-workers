@@ -1,0 +1,53 @@
+{
+  "id": "B0427",
+  "title": "Bloque Real Vallarta Calle Boticelli #427",
+  "category": "block",
+  "wave": 10,
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "B0427_real_vallarta_calle_boticelli_427.glb",
+  "builderScript": "build_B0427.mjs",
+  "lat": 20.675574,
+  "lon": -103.422952,
+  "catedralOffsetM": [
+    -7844.4,
+    0,
+    126.9
+  ],
+  "yawDeg": 102.5,
+  "streetFrontAzimuthDeg": 102.5,
+  "dimensionsM": {
+    "widthX": 17,
+    "heightY": 7.6,
+    "depthZ": 15.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0427_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "stats": {
+    "bytes": 428596,
+    "kb": 418.55,
+    "vertices": 9566,
+    "triangles": 11398,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 7,
+    "bboxMin": [
+      -9.6828,
+      0,
+      -7.7
+    ],
+    "bboxMax": [
+      10.4958,
+      9.14,
+      10.3789
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "B0141",
+  "title": "Bloque Real Vallarta Calle Velázquez #141",
+  "category": "block",
+  "wave": 10,
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "B0141_real_vallarta_calle_velazquez_141.glb",
+  "builderScript": "build_B0141.mjs",
+  "lat": 20.674901,
+  "lon": -103.426653,
+  "catedralOffsetM": [
+    -8229.1,
+    0,
+    201.4
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 13.6,
+    "heightY": 7.6,
+    "depthZ": 14.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0141_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "stats": {
+    "bytes": 288248,
+    "kb": 281.49,
+    "vertices": 6411,
+    "triangles": 6938,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 7,
+    "bboxMin": [
+      -7.5067,
+      0,
+      -7.2
+    ],
+    "bboxMax": [
+      6.82,
+      9.14,
+      8.96
+    ]
+  }
+}

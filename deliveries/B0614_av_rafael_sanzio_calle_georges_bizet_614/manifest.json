@@ -1,0 +1,53 @@
+{
+  "id": "B0614",
+  "title": "Bloque Av. Rafael Sanzio Calle Georges Bizet #614",
+  "category": "block",
+  "wave": 10,
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "B0614_av_rafael_sanzio_calle_georges_bizet_614.glb",
+  "builderScript": "build_B0614.mjs",
+  "lat": 20.673322,
+  "lon": -103.429154,
+  "catedralOffsetM": [
+    -8489.2,
+    0,
+    376.2
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 8.4,
+    "heightY": 7.6,
+    "depthZ": 8.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0614_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "stats": {
+    "bytes": 329188,
+    "kb": 321.47,
+    "vertices": 7284,
+    "triangles": 8520,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 7,
+    "bboxMin": [
+      -4.22,
+      0,
+      -4.05
+    ],
+    "bboxMax": [
+      6.06,
+      9.12,
+      6.3307
+    ]
+  }
+}

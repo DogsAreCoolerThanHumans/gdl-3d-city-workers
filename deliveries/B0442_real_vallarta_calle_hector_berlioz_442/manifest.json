@@ -1,0 +1,53 @@
+{
+  "id": "B0442",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #442",
+  "category": "block",
+  "wave": 10,
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "B0442_real_vallarta_calle_hector_berlioz_442.glb",
+  "builderScript": "build_B0442.mjs",
+  "lat": 20.671775,
+  "lon": -103.427926,
+  "catedralOffsetM": [
+    -8361.5,
+    0,
+    547.5
+  ],
+  "yawDeg": 103.5,
+  "streetFrontAzimuthDeg": 103.5,
+  "dimensionsM": {
+    "widthX": 23.8,
+    "heightY": 7.6,
+    "depthZ": 24.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0442_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "stats": {
+    "bytes": 465512,
+    "kb": 454.6,
+    "vertices": 10464,
+    "triangles": 12154,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 7,
+    "bboxMin": [
+      -13.4592,
+      0,
+      -12.1
+    ],
+    "bboxMax": [
+      13.4328,
+      9.14,
+      14.1282
+    ]
+  }
+}

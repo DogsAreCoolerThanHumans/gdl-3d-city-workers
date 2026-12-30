@@ -1,0 +1,53 @@
+{
+  "id": "B0753",
+  "title": "Bloque Real Vallarta Calle a las Montañas #753",
+  "category": "block",
+  "wave": 10,
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "B0753_real_vallarta_calle_a_las_montanas_753.glb",
+  "builderScript": "build_B0753.mjs",
+  "lat": 20.674955,
+  "lon": -103.421304,
+  "catedralOffsetM": [
+    -7673,
+    0,
+    195.4
+  ],
+  "yawDeg": 9.5,
+  "streetFrontAzimuthDeg": 9.5,
+  "dimensionsM": {
+    "widthX": 28.5,
+    "heightY": 7.6,
+    "depthZ": 24.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0753_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "stats": {
+    "bytes": 478356,
+    "kb": 467.14,
+    "vertices": 10788,
+    "triangles": 12350,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 7,
+    "bboxMin": [
+      -14.9449,
+      0,
+      -12.45
+    ],
+    "bboxMax": [
+      15.0126,
+      9.14,
+      15.0867
+    ]
+  }
+}

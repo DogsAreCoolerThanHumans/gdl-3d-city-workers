@@ -1,0 +1,53 @@
+{
+  "id": "B0496",
+  "title": "Bloque Real Vallarta Calle a las Montañas #496",
+  "category": "block",
+  "wave": 10,
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "B0496_real_vallarta_calle_a_las_montanas_496.glb",
+  "builderScript": "build_B0496.mjs",
+  "lat": 20.673646,
+  "lon": -103.421916,
+  "catedralOffsetM": [
+    -7736.7,
+    0,
+    340.3
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 65.1,
+    "heightY": 7.6,
+    "depthZ": 21.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0496_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "stats": {
+    "bytes": 608088,
+    "kb": 593.84,
+    "vertices": 13817,
+    "triangles": 15786,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 7,
+    "bboxMin": [
+      -32.57,
+      0,
+      -10.55
+    ],
+    "bboxMax": [
+      32.57,
+      9.14,
+      12.47
+    ]
+  }
+}

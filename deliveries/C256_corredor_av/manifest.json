@@ -1,0 +1,36 @@
+{
+  "id": "C256",
+  "wave": 23,
+  "title": "Corredor Av. Guadalupe Chapalita",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "C256_corredor_av.glb",
+  "builderScript": "build_C256.mjs",
+  "lat": 20.6648,
+  "lon": -103.4045,
+  "catedralOffsetM": [
+    -5926,
+    0,
+    1319.7
+  ],
+  "yawDeg": 76,
+  "streetFrontAzimuthDeg": 76,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "triangles": 33094,
+  "vertices": 53343,
+  "kb": 2098.74
+}

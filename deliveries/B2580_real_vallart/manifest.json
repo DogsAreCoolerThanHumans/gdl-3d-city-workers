@@ -1,0 +1,36 @@
+{
+  "id": "B2580",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #2580",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2580_real_vallart.glb",
+  "builderScript": "build_B2580.mjs",
+  "lat": 20.6687,
+  "lon": -103.425769,
+  "catedralOffsetM": [
+    -8137.2,
+    0,
+    887.9
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 5.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8828,
+  "vertices": 12184,
+  "kb": 497.3
+}

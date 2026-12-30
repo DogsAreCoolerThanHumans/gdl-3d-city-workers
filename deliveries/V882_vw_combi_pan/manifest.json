@@ -1,0 +1,38 @@
+{
+  "id": "V882",
+  "wave": 19,
+  "title": "VW Combi Panel Retro GDL — Jardines",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V882_vw_combi_pan.glb",
+  "builderScript": "build_V882.mjs",
+  "lat": 20.663437,
+  "lon": -103.389791,
+  "catedralOffsetM": [
+    -4396.8,
+    0,
+    1470.6
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 1.76,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10220,
+  "vertices": 13550,
+  "kb": 558.76
+}

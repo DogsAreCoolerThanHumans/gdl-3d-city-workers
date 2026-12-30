@@ -1,0 +1,36 @@
+{
+  "id": "B2585",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2585",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2585_real_vallart.glb",
+  "builderScript": "build_B2585.mjs",
+  "lat": 20.670229,
+  "lon": -103.429174,
+  "catedralOffsetM": [
+    -8491.2,
+    0,
+    718.7
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 8.8,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8654,
+  "vertices": 14847,
+  "kb": 597.35
+}

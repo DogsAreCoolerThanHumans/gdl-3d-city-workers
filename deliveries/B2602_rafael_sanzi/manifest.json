@@ -1,0 +1,36 @@
+{
+  "id": "B2602",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #2602",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2602_rafael_sanzi.glb",
+  "builderScript": "build_B2602.mjs",
+  "lat": 20.675028,
+  "lon": -103.430405,
+  "catedralOffsetM": [
+    -8619.2,
+    0,
+    187.3
+  ],
+  "yawDeg": 104.1,
+  "streetFrontAzimuthDeg": 104.1,
+  "dimensionsM": {
+    "widthX": 10.9,
+    "heightY": 7.6,
+    "depthZ": 10.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8990,
+  "vertices": 15382,
+  "kb": 612.33
+}

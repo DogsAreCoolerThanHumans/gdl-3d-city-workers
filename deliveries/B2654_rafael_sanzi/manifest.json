@@ -1,0 +1,36 @@
+{
+  "id": "B2654",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Avenida Rafael Sanzio #2654",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2654_rafael_sanzi.glb",
+  "builderScript": "build_B2654.mjs",
+  "lat": 20.673153,
+  "lon": -103.430652,
+  "catedralOffsetM": [
+    -8644.9,
+    0,
+    394.9
+  ],
+  "yawDeg": 12.7,
+  "streetFrontAzimuthDeg": 12.7,
+  "dimensionsM": {
+    "widthX": 7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9556,
+  "vertices": 16415,
+  "kb": 656.25
+}

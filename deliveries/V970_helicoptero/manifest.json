@@ -1,0 +1,36 @@
+{
+  "id": "V970",
+  "wave": 19,
+  "title": "Helicoptero Halcon Zapopan — Parque Metro",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V970_helicoptero.glb",
+  "builderScript": "build_V970.mjs",
+  "lat": 20.679102,
+  "lon": -103.428933,
+  "catedralOffsetM": [
+    -8466.2,
+    0,
+    -263.7
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 3.2,
+    "heightY": 3.45,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "aircraft_fuselage",
+    "main_rotor",
+    "tail_rotor",
+    "landing_skids",
+    "cockpit_glass"
+  ],
+  "triangles": 12456,
+  "vertices": 12587,
+  "kb": 527.8
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V878",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Periferico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V878_camioneta_va.glb",
+  "builderScript": "build_V878.mjs",
+  "lat": 20.675759,
+  "lon": -103.392438,
+  "catedralOffsetM": [
+    -4672,
+    0,
+    106.4
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9656,
+  "vertices": 12988,
+  "kb": 535.7
+}

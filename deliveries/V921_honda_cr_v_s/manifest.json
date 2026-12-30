@@ -1,0 +1,38 @@
+{
+  "id": "V921",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Col. Americana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V921_honda_cr_v_s.glb",
+  "builderScript": "build_V921.mjs",
+  "lat": 20.677013,
+  "lon": -103.346587,
+  "catedralOffsetM": [
+    94.9,
+    0,
+    -32.4
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9768,
+  "vertices": 12834,
+  "kb": 530.95
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V910",
+  "wave": 19,
+  "title": "Policia Guadalajara Patrulla Sedan — Col. Americana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V910_policia_guad.glb",
+  "builderScript": "build_V910.mjs",
+  "lat": 20.671068,
+  "lon": -103.393859,
+  "catedralOffsetM": [
+    -4819.7,
+    0,
+    625.8
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.54,
+    "depthZ": 4.92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9820,
+  "vertices": 12840,
+  "kb": 533.05
+}

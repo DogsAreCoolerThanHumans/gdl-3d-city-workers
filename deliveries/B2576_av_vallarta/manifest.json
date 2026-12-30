@@ -1,0 +1,36 @@
+{
+  "id": "B2576",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #2576",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2576_av_vallarta.glb",
+  "builderScript": "build_B2576.mjs",
+  "lat": 20.67838,
+  "lon": -103.424017,
+  "catedralOffsetM": [
+    -7955.1,
+    0,
+    -183.8
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 11.1,
+    "heightY": 7.6,
+    "depthZ": 9.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9424,
+  "vertices": 15792,
+  "kb": 631.84
+}

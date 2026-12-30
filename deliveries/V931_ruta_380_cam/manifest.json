@@ -1,0 +1,38 @@
+{
+  "id": "V931",
+  "wave": 19,
+  "title": "Ruta 380 Camion Urbano GDL — Estadio Akron",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V931_ruta_380_cam.glb",
+  "builderScript": "build_V931.mjs",
+  "lat": 20.70965,
+  "lon": -103.412375,
+  "catedralOffsetM": [
+    -6744.7,
+    0,
+    -3645.8
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.15,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11268,
+  "vertices": 15272,
+  "kb": 626.31
+}

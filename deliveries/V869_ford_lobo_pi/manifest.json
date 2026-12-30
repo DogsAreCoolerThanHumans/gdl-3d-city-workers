@@ -1,0 +1,38 @@
+{
+  "id": "V869",
+  "wave": 19,
+  "title": "Ford Lobo Pickup Doble Cabina — Periferico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V869_ford_lobo_pi.glb",
+  "builderScript": "build_V869.mjs",
+  "lat": 20.667918,
+  "lon": -103.435136,
+  "catedralOffsetM": [
+    -9111.1,
+    0,
+    974.5
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 2.08,
+    "heightY": 1.95,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9924,
+  "vertices": 13312,
+  "kb": 548.66
+}

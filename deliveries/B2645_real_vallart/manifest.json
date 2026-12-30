@@ -1,0 +1,36 @@
+{
+  "id": "B2645",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #2645",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2645_real_vallart.glb",
+  "builderScript": "build_B2645.mjs",
+  "lat": 20.671071,
+  "lon": -103.429921,
+  "catedralOffsetM": [
+    -8568.9,
+    0,
+    625.4
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 8.9,
+    "heightY": 7.6,
+    "depthZ": 7.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8666,
+  "vertices": 14841,
+  "kb": 597.21
+}

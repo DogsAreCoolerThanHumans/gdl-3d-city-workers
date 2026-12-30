@@ -1,0 +1,36 @@
+{
+  "id": "V972",
+  "wave": 19,
+  "title": "Triciclo Elotes y Tejuino GDL — Parque Metro",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V972_triciclo_elo.glb",
+  "builderScript": "build_V972.mjs",
+  "lat": 20.684254,
+  "lon": -103.422963,
+  "catedralOffsetM": [
+    -7845.5,
+    0,
+    -834.1
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 1.05,
+    "heightY": 1.62,
+    "depthZ": 2.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10220,
+  "vertices": 9974,
+  "kb": 426.14
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2668",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #2668",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2668_real_vallart.glb",
+  "builderScript": "build_B2668.mjs",
+  "lat": 20.668622,
+  "lon": -103.424828,
+  "catedralOffsetM": [
+    -8039.4,
+    0,
+    896.6
+  ],
+  "yawDeg": 176,
+  "streetFrontAzimuthDeg": 176,
+  "dimensionsM": {
+    "widthX": 15.1,
+    "heightY": 7.6,
+    "depthZ": 11.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9440,
+  "vertices": 14382,
+  "kb": 581.57
+}

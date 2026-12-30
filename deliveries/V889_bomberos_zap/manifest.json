@@ -1,0 +1,38 @@
+{
+  "id": "V889",
+  "wave": 19,
+  "title": "Bomberos Zapopan Camion Escalera — Jardines",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V889_bomberos_zap.glb",
+  "builderScript": "build_V889.mjs",
+  "lat": 20.71401,
+  "lon": -103.412734,
+  "catedralOffsetM": [
+    -6782.1,
+    0,
+    -4128.6
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.35,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13644,
+  "vertices": 18660,
+  "kb": 760.92
+}

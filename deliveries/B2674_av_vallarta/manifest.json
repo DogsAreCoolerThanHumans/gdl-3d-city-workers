@@ -1,0 +1,36 @@
+{
+  "id": "B2674",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Goya #2674",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2674_av_vallarta.glb",
+  "builderScript": "build_B2674.mjs",
+  "lat": 20.677985,
+  "lon": -103.422723,
+  "catedralOffsetM": [
+    -7820.6,
+    0,
+    -140.1
+  ],
+  "yawDeg": 6.8,
+  "streetFrontAzimuthDeg": 6.8,
+  "dimensionsM": {
+    "widthX": 38.4,
+    "heightY": 7.6,
+    "depthZ": 19.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9836,
+  "vertices": 18308,
+  "kb": 720.25
+}

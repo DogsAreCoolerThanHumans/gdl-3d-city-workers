@@ -1,0 +1,38 @@
+{
+  "id": "V909",
+  "wave": 19,
+  "title": "Policia Zapopan Patrulla Pickup — Col. Americana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V909_policia_zapo.glb",
+  "builderScript": "build_V909.mjs",
+  "lat": 20.717375,
+  "lon": -103.395406,
+  "catedralOffsetM": [
+    -4980.5,
+    0,
+    -4501.1
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 1.92,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10004,
+  "vertices": 13370,
+  "kb": 552.86
+}

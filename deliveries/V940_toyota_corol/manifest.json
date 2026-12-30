@@ -1,0 +1,38 @@
+{
+  "id": "V940",
+  "wave": 19,
+  "title": "Toyota Corolla Fastback Urbano — Estadio Akron",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V940_toyota_corol.glb",
+  "builderScript": "build_V940.mjs",
+  "lat": 20.680933,
+  "lon": -103.462262,
+  "catedralOffsetM": [
+    -11931.2,
+    0,
+    -466.4
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.64
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9988,
+  "vertices": 13134,
+  "kb": 543.68
+}

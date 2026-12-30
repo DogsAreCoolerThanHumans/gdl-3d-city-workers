@@ -1,0 +1,36 @@
+{
+  "id": "B2671",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2671",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2671_real_vallart.glb",
+  "builderScript": "build_B2671.mjs",
+  "lat": 20.669516,
+  "lon": -103.428434,
+  "catedralOffsetM": [
+    -8414.3,
+    0,
+    797.6
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8376,
+  "vertices": 10696,
+  "kb": 451.04
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2569",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Velázquez #2569",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2569_av_vallarta.glb",
+  "builderScript": "build_B2569.mjs",
+  "lat": 20.67851,
+  "lon": -103.425919,
+  "catedralOffsetM": [
+    -8152.8,
+    0,
+    -198.2
+  ],
+  "yawDeg": 9.2,
+  "streetFrontAzimuthDeg": 9.2,
+  "dimensionsM": {
+    "widthX": 11.7,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8896,
+  "vertices": 13198,
+  "kb": 540.17
+}

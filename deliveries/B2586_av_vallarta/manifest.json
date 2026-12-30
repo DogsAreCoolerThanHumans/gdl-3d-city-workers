@@ -1,0 +1,36 @@
+{
+  "id": "B2586",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #2586",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2586_av_vallarta.glb",
+  "builderScript": "build_B2586.mjs",
+  "lat": 20.678158,
+  "lon": -103.423296,
+  "catedralOffsetM": [
+    -7880.1,
+    0,
+    -159.2
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 15.8,
+    "heightY": 7.6,
+    "depthZ": 10.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8824,
+  "vertices": 17278,
+  "kb": 680.45
+}

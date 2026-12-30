@@ -1,0 +1,36 @@
+{
+  "id": "V898",
+  "wave": 19,
+  "title": "Helicoptero Halcon Zapopan — Jardines",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V898_helicoptero.glb",
+  "builderScript": "build_V898.mjs",
+  "lat": 20.677032,
+  "lon": -103.460159,
+  "catedralOffsetM": [
+    -11712.6,
+    0,
+    -34.5
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 3.2,
+    "heightY": 3.45,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "aircraft_fuselage",
+    "main_rotor",
+    "tail_rotor",
+    "landing_skids",
+    "cockpit_glass"
+  ],
+  "triangles": 12592,
+  "vertices": 12724,
+  "kb": 533.42
+}

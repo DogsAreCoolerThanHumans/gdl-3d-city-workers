@@ -1,0 +1,36 @@
+{
+  "id": "B2618",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #2618",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2618_real_vallart.glb",
+  "builderScript": "build_B2618.mjs",
+  "lat": 20.668667,
+  "lon": -103.425768,
+  "catedralOffsetM": [
+    -8137.1,
+    0,
+    891.6
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 5.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9484,
+  "vertices": 16117,
+  "kb": 646.2
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V872",
+  "wave": 19,
+  "title": "Mazda 3 Sedan Deportivo — Periferico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V872_mazda_3_seda.glb",
+  "builderScript": "build_V872.mjs",
+  "lat": 20.672578,
+  "lon": -103.42829,
+  "catedralOffsetM": [
+    -8399.3,
+    0,
+    458.6
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10020,
+  "vertices": 13204,
+  "kb": 546.3
+}

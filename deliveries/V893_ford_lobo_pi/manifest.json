@@ -1,0 +1,38 @@
+{
+  "id": "V893",
+  "wave": 19,
+  "title": "Ford Lobo Pickup Doble Cabina — Jardines",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V893_ford_lobo_pi.glb",
+  "builderScript": "build_V893.mjs",
+  "lat": 20.671748,
+  "lon": -103.348035,
+  "catedralOffsetM": [
+    -55.6,
+    0,
+    550.5
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 2.08,
+    "heightY": 1.95,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9924,
+  "vertices": 13312,
+  "kb": 548.66
+}

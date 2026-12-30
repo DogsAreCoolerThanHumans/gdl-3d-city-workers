@@ -1,0 +1,36 @@
+{
+  "id": "B2715",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Rubens #2715",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2715_av_vallarta.glb",
+  "builderScript": "build_B2715.mjs",
+  "lat": 20.678328,
+  "lon": -103.427314,
+  "catedralOffsetM": [
+    -8297.9,
+    0,
+    -178
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 15.9,
+    "heightY": 7.6,
+    "depthZ": 10.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9458,
+  "vertices": 18252,
+  "kb": 718.39
+}

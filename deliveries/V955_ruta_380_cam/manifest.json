@@ -1,0 +1,38 @@
+{
+  "id": "V955",
+  "wave": 19,
+  "title": "Ruta 380 Camion Urbano GDL — Parque Metro",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V955_ruta_380_cam.glb",
+  "builderScript": "build_V955.mjs",
+  "lat": 20.674598,
+  "lon": -103.42431,
+  "catedralOffsetM": [
+    -7985.6,
+    0,
+    234.9
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.15,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11268,
+  "vertices": 15272,
+  "kb": 626.31
+}

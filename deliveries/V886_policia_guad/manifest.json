@@ -1,0 +1,38 @@
+{
+  "id": "V886",
+  "wave": 19,
+  "title": "Policia Guadalajara Patrulla Sedan — Jardines",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V886_policia_guad.glb",
+  "builderScript": "build_V886.mjs",
+  "lat": 20.68057,
+  "lon": -103.432685,
+  "catedralOffsetM": [
+    -8856.3,
+    0,
+    -426.3
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.54,
+    "depthZ": 4.92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9820,
+  "vertices": 12840,
+  "kb": 533.05
+}

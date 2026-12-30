@@ -1,0 +1,36 @@
+{
+  "id": "B2598",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2598",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2598_real_vallart.glb",
+  "builderScript": "build_B2598.mjs",
+  "lat": 20.669954,
+  "lon": -103.428895,
+  "catedralOffsetM": [
+    -8462.2,
+    0,
+    749.1
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 17.1,
+    "heightY": 8.3,
+    "depthZ": 17
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9096,
+  "vertices": 17822,
+  "kb": 701.14
+}

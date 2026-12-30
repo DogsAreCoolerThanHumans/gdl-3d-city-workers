@@ -1,0 +1,36 @@
+{
+  "id": "B2530",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #2530",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2530_real_vallart.glb",
+  "builderScript": "build_B2530.mjs",
+  "lat": 20.669629,
+  "lon": -103.422342,
+  "catedralOffsetM": [
+    -7780.9,
+    0,
+    785.1
+  ],
+  "yawDeg": 1.7,
+  "streetFrontAzimuthDeg": 1.7,
+  "dimensionsM": {
+    "widthX": 5.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7790,
+  "vertices": 14401,
+  "kb": 570.86
+}

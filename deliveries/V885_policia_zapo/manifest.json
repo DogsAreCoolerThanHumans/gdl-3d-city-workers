@@ -1,0 +1,38 @@
+{
+  "id": "V885",
+  "wave": 19,
+  "title": "Policia Zapopan Patrulla Pickup — Jardines",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V885_policia_zapo.glb",
+  "builderScript": "build_V885.mjs",
+  "lat": 20.669091,
+  "lon": -103.424702,
+  "catedralOffsetM": [
+    -8026.3,
+    0,
+    844.6
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 1.92,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10004,
+  "vertices": 13370,
+  "kb": 552.86
+}

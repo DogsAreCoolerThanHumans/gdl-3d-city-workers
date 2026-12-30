@@ -1,0 +1,38 @@
+{
+  "id": "V953",
+  "wave": 19,
+  "title": "VW Vocho Clasico Tapatio — Parque Metro",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V953_vw_vocho_cla.glb",
+  "builderScript": "build_V953.mjs",
+  "lat": 20.669711,
+  "lon": -103.438558,
+  "catedralOffsetM": [
+    -9466.8,
+    0,
+    776
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10288,
+  "vertices": 13520,
+  "kb": 557.29
+}

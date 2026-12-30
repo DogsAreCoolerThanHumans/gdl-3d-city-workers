@@ -1,0 +1,36 @@
+{
+  "id": "B2710",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2710",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2710_real_vallart.glb",
+  "builderScript": "build_B2710.mjs",
+  "lat": 20.669817,
+  "lon": -103.428905,
+  "catedralOffsetM": [
+    -8463.3,
+    0,
+    764.3
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 20.2,
+    "heightY": 7.6,
+    "depthZ": 6.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9352,
+  "vertices": 16060,
+  "kb": 638.33
+}

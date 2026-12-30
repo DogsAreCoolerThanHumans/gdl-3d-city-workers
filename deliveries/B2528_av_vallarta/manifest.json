@@ -1,0 +1,36 @@
+{
+  "id": "B2528",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #2528",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2528_av_vallarta.glb",
+  "builderScript": "build_B2528.mjs",
+  "lat": 20.678499,
+  "lon": -103.425339,
+  "catedralOffsetM": [
+    -8092.5,
+    0,
+    -197
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7776,
+  "vertices": 11614,
+  "kb": 473.63
+}

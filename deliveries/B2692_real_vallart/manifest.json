@@ -1,0 +1,36 @@
+{
+  "id": "B2692",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #2692",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2692_real_vallart.glb",
+  "builderScript": "build_B2692.mjs",
+  "lat": 20.669484,
+  "lon": -103.422284,
+  "catedralOffsetM": [
+    -7774.9,
+    0,
+    801.1
+  ],
+  "yawDeg": 1.6,
+  "streetFrontAzimuthDeg": 1.6,
+  "dimensionsM": {
+    "widthX": 16.4,
+    "heightY": 7.6,
+    "depthZ": 8.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9374,
+  "vertices": 13828,
+  "kb": 561.73
+}

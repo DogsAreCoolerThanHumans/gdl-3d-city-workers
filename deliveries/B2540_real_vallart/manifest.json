@@ -1,0 +1,36 @@
+{
+  "id": "B2540",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #2540",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2540_real_vallart.glb",
+  "builderScript": "build_B2540.mjs",
+  "lat": 20.669638,
+  "lon": -103.422307,
+  "catedralOffsetM": [
+    -7777.3,
+    0,
+    784.1
+  ],
+  "yawDeg": 1.7,
+  "streetFrontAzimuthDeg": 1.7,
+  "dimensionsM": {
+    "widthX": 7.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8780,
+  "vertices": 13634,
+  "kb": 549.74
+}

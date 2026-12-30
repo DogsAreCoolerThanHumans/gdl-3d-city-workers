@@ -1,0 +1,36 @@
+{
+  "id": "B2675",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Domenico Scarlatti #2675",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2675_real_vallart.glb",
+  "builderScript": "build_B2675.mjs",
+  "lat": 20.675923,
+  "lon": -103.420604,
+  "catedralOffsetM": [
+    -7600.3,
+    0,
+    88.2
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 10.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7896,
+  "vertices": 10711,
+  "kb": 445.16
+}

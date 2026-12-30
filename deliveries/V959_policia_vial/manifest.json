@@ -1,0 +1,38 @@
+{
+  "id": "V959",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Parque Metro",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V959_policia_vial.glb",
+  "builderScript": "build_V959.mjs",
+  "lat": 20.708652,
+  "lon": -103.414141,
+  "catedralOffsetM": [
+    -6928.3,
+    0,
+    -3535.4
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9760,
+  "vertices": 12894,
+  "kb": 534.66
+}

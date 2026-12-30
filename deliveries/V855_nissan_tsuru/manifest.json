@@ -1,0 +1,38 @@
+{
+  "id": "V855",
+  "wave": 19,
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Periferico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V855_nissan_tsuru.glb",
+  "builderScript": "build_V855.mjs",
+  "lat": 20.675137,
+  "lon": -103.438729,
+  "catedralOffsetM": [
+    -9484.6,
+    0,
+    175.3
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9724,
+  "vertices": 13280,
+  "kb": 546.45
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2732",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Rubens #2732",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2732_av_vallarta.glb",
+  "builderScript": "build_B2732.mjs",
+  "lat": 20.678533,
+  "lon": -103.42669,
+  "catedralOffsetM": [
+    -8233,
+    0,
+    -200.7
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 14.4,
+    "heightY": 7.6,
+    "depthZ": 10.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9632,
+  "vertices": 15662,
+  "kb": 628.46
+}

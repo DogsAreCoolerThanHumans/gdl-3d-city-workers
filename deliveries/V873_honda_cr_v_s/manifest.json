@@ -1,0 +1,38 @@
+{
+  "id": "V873",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Periferico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V873_honda_cr_v_s.glb",
+  "builderScript": "build_V873.mjs",
+  "lat": 20.682486,
+  "lon": -103.435074,
+  "catedralOffsetM": [
+    -9104.6,
+    0,
+    -638.4
+  ],
+  "yawDeg": 104.5,
+  "streetFrontAzimuthDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9768,
+  "vertices": 12834,
+  "kb": 530.95
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2558",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Domenico Scarlatti #2558",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2558_real_vallart.glb",
+  "builderScript": "build_B2558.mjs",
+  "lat": 20.675829,
+  "lon": -103.420681,
+  "catedralOffsetM": [
+    -7608.3,
+    0,
+    98.6
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 19.2,
+    "heightY": 7.6,
+    "depthZ": 13.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10220,
+  "vertices": 17551,
+  "kb": 700.01
+}

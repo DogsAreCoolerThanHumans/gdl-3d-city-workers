@@ -1,0 +1,36 @@
+{
+  "id": "B2726",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle George F. Handel #2726",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2726_real_vallart.glb",
+  "builderScript": "build_B2726.mjs",
+  "lat": 20.674873,
+  "lon": -103.420117,
+  "catedralOffsetM": [
+    -7549.6,
+    0,
+    204.5
+  ],
+  "yawDeg": 154.4,
+  "streetFrontAzimuthDeg": 154.4,
+  "dimensionsM": {
+    "widthX": 13.2,
+    "heightY": 7.6,
+    "depthZ": 10.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10462,
+  "vertices": 17517,
+  "kb": 701.04
+}

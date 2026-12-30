@@ -1,0 +1,36 @@
+{
+  "id": "B2537",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Velázquez #2537",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2537_real_vallart.glb",
+  "builderScript": "build_B2537.mjs",
+  "lat": 20.669153,
+  "lon": -103.427498,
+  "catedralOffsetM": [
+    -8317,
+    0,
+    837.8
+  ],
+  "yawDeg": 175.1,
+  "streetFrontAzimuthDeg": 175.1,
+  "dimensionsM": {
+    "widthX": 22.2,
+    "heightY": 7.6,
+    "depthZ": 17.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10558,
+  "vertices": 18630,
+  "kb": 743.16
+}

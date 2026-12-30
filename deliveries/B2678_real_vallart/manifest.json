@@ -1,0 +1,36 @@
+{
+  "id": "B2678",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle George F. Handel #2678",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2678_real_vallart.glb",
+  "builderScript": "build_B2678.mjs",
+  "lat": 20.675095,
+  "lon": -103.42024,
+  "catedralOffsetM": [
+    -7562.4,
+    0,
+    179.9
+  ],
+  "yawDeg": 142.5,
+  "streetFrontAzimuthDeg": 142.5,
+  "dimensionsM": {
+    "widthX": 9.4,
+    "heightY": 7.6,
+    "depthZ": 6.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10146,
+  "vertices": 17301,
+  "kb": 691.73
+}

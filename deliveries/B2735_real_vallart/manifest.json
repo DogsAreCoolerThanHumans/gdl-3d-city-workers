@@ -1,0 +1,36 @@
+{
+  "id": "B2735",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #2735",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2735_real_vallart.glb",
+  "builderScript": "build_B2735.mjs",
+  "lat": 20.669307,
+  "lon": -103.428216,
+  "catedralOffsetM": [
+    -8391.6,
+    0,
+    820.7
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 18.7,
+    "heightY": 7.6,
+    "depthZ": 8.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8336,
+  "vertices": 12721,
+  "kb": 516.79
+}

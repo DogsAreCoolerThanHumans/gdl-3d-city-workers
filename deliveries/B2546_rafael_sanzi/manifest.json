@@ -1,0 +1,36 @@
+{
+  "id": "B2546",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #2546",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2546_rafael_sanzi.glb",
+  "builderScript": "build_B2546.mjs",
+  "lat": 20.676778,
+  "lon": -103.429337,
+  "catedralOffsetM": [
+    -8508.2,
+    0,
+    -6.4
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 18.2,
+    "heightY": 7.6,
+    "depthZ": 12.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10646,
+  "vertices": 18171,
+  "kb": 725.12
+}

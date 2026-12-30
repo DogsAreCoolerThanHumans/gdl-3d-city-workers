@@ -1,0 +1,38 @@
+{
+  "id": "V911",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Col. Americana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V911_policia_vial.glb",
+  "builderScript": "build_V911.mjs",
+  "lat": 20.666362,
+  "lon": -103.435539,
+  "catedralOffsetM": [
+    -9153,
+    0,
+    1146.8
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9760,
+  "vertices": 12894,
+  "kb": 534.66
+}

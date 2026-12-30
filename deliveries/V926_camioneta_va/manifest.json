@@ -1,0 +1,38 @@
+{
+  "id": "V926",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Col. Americana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V926_camioneta_va.glb",
+  "builderScript": "build_V926.mjs",
+  "lat": 20.682205,
+  "lon": -103.461947,
+  "catedralOffsetM": [
+    -11898.5,
+    0,
+    -607.3
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9656,
+  "vertices": 12988,
+  "kb": 535.7
+}

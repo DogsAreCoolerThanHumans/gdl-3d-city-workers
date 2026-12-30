@@ -1,0 +1,36 @@
+{
+  "id": "B2741",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #2741",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2741_real_vallart.glb",
+  "builderScript": "build_B2741.mjs",
+  "lat": 20.66993,
+  "lon": -103.421619,
+  "catedralOffsetM": [
+    -7705.8,
+    0,
+    751.8
+  ],
+  "yawDeg": 90.5,
+  "streetFrontAzimuthDeg": 90.5,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8400,
+  "vertices": 13397,
+  "kb": 540.82
+}

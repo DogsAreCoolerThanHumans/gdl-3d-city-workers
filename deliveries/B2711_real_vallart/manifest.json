@@ -1,0 +1,36 @@
+{
+  "id": "B2711",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #2711",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2711_real_vallart.glb",
+  "builderScript": "build_B2711.mjs",
+  "lat": 20.669624,
+  "lon": -103.422045,
+  "catedralOffsetM": [
+    -7750.1,
+    0,
+    785.6
+  ],
+  "yawDeg": 1.6,
+  "streetFrontAzimuthDeg": 1.6,
+  "dimensionsM": {
+    "widthX": 8.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7902,
+  "vertices": 10401,
+  "kb": 434.3
+}

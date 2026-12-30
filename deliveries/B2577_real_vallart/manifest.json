@@ -1,0 +1,36 @@
+{
+  "id": "B2577",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #2577",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2577_real_vallart.glb",
+  "builderScript": "build_B2577.mjs",
+  "lat": 20.668717,
+  "lon": -103.425922,
+  "catedralOffsetM": [
+    -8153.1,
+    0,
+    886.1
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 18.6,
+    "heightY": 7.6,
+    "depthZ": 15.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9052,
+  "vertices": 16112,
+  "kb": 642.58
+}

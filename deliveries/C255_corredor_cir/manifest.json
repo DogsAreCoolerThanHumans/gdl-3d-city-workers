@@ -1,0 +1,36 @@
+{
+  "id": "C255",
+  "wave": 23,
+  "title": "Corredor Circuito JVC Estadio Akron",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "C255_corredor_cir.glb",
+  "builderScript": "build_C255.mjs",
+  "lat": 20.6812,
+  "lon": -103.4618,
+  "catedralOffsetM": [
+    -11883.2,
+    0,
+    -496
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "triangles": 31830,
+  "vertices": 50707,
+  "kb": 1998.68
+}

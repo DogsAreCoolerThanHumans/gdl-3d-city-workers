@@ -1,0 +1,38 @@
+{
+  "id": "V894",
+  "wave": 19,
+  "title": "Nissan NP300 Estacas Reparto — Jardines",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V894_nissan_np300.glb",
+  "builderScript": "build_V894.mjs",
+  "lat": 20.644429,
+  "lon": -103.314991,
+  "catedralOffsetM": [
+    3379.8,
+    0,
+    3575.1
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 2.18,
+    "depthZ": 5.25
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10220,
+  "vertices": 13312,
+  "kb": 550.41
+}

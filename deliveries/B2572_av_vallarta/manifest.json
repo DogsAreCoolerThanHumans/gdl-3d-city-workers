@@ -1,0 +1,36 @@
+{
+  "id": "B2572",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Domenico Scarlatti #2572",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2572_av_vallarta.glb",
+  "builderScript": "build_B2572.mjs",
+  "lat": 20.676752,
+  "lon": -103.421308,
+  "catedralOffsetM": [
+    -7673.4,
+    0,
+    -3.5
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 4.8,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8790,
+  "vertices": 10627,
+  "kb": 446.61
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2554",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Velázquez #2554",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2554_real_vallart.glb",
+  "builderScript": "build_B2554.mjs",
+  "lat": 20.6693,
+  "lon": -103.427847,
+  "catedralOffsetM": [
+    -8353.3,
+    0,
+    821.5
+  ],
+  "yawDeg": 175,
+  "streetFrontAzimuthDeg": 175,
+  "dimensionsM": {
+    "widthX": 17.4,
+    "heightY": 7.6,
+    "depthZ": 13.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8920,
+  "vertices": 15746,
+  "kb": 624.72
+}

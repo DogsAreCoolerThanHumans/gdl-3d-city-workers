@@ -1,0 +1,38 @@
+{
+  "id": "V929",
+  "wave": 19,
+  "title": "VW Vocho Clasico Tapatio — Estadio Akron",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V929_vw_vocho_cla.glb",
+  "builderScript": "build_V929.mjs",
+  "lat": 20.678664,
+  "lon": -103.430678,
+  "catedralOffsetM": [
+    -8647.6,
+    0,
+    -215.2
+  ],
+  "yawDeg": 104.5,
+  "streetFrontAzimuthDeg": 104.5,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10312,
+  "vertices": 13568,
+  "kb": 559.11
+}

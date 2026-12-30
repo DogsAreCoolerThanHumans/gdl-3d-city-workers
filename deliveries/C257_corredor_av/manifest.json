@@ -1,0 +1,36 @@
+{
+  "id": "C257",
+  "wave": 23,
+  "title": "Corredor Av. Mexico Col. Ladron de Guevara",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "C257_corredor_av.glb",
+  "builderScript": "build_C257.mjs",
+  "lat": 20.6806,
+  "lon": -103.3812,
+  "catedralOffsetM": [
+    -3503.6,
+    0,
+    -429.6
+  ],
+  "yawDeg": 92,
+  "streetFrontAzimuthDeg": 92,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "triangles": 32320,
+  "vertices": 51703,
+  "kb": 2036.56
+}

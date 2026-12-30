@@ -1,0 +1,36 @@
+{
+  "id": "B2657",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #2657",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2657_real_vallart.glb",
+  "builderScript": "build_B2657.mjs",
+  "lat": 20.672979,
+  "lon": -103.420068,
+  "catedralOffsetM": [
+    -7544.5,
+    0,
+    414.2
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 12,
+    "heightY": 7.6,
+    "depthZ": 9.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8828,
+  "vertices": 15283,
+  "kb": 615.31
+}

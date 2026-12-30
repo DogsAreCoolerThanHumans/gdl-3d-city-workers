@@ -1,0 +1,38 @@
+{
+  "id": "V902",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Jardines",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V902_camioneta_va.glb",
+  "builderScript": "build_V902.mjs",
+  "lat": 20.690142,
+  "lon": -103.422595,
+  "catedralOffsetM": [
+    -7807.3,
+    0,
+    -1486
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9656,
+  "vertices": 12988,
+  "kb": 535.7
+}

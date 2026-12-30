@@ -1,0 +1,36 @@
+{
+  "id": "B2716",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Velázquez #2716",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2716_av_vallarta.glb",
+  "builderScript": "build_B2716.mjs",
+  "lat": 20.678599,
+  "lon": -103.426287,
+  "catedralOffsetM": [
+    -8191.1,
+    0,
+    -208
+  ],
+  "yawDeg": 9.2,
+  "streetFrontAzimuthDeg": 9.2,
+  "dimensionsM": {
+    "widthX": 12.3,
+    "heightY": 7.6,
+    "depthZ": 10.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9272,
+  "vertices": 13890,
+  "kb": 563.3
+}

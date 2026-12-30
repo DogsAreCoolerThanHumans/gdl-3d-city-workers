@@ -1,0 +1,36 @@
+{
+  "id": "B2539",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #2539",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2539_av_vallarta.glb",
+  "builderScript": "build_B2539.mjs",
+  "lat": 20.678507,
+  "lon": -103.42559,
+  "catedralOffsetM": [
+    -8118.6,
+    0,
+    -197.8
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 5.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8410,
+  "vertices": 10966,
+  "kb": 459.93
+}

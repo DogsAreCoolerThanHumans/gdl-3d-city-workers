@@ -1,0 +1,36 @@
+{
+  "id": "B2650",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2650",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2650_real_vallart.glb",
+  "builderScript": "build_B2650.mjs",
+  "lat": 20.669459,
+  "lon": -103.428303,
+  "catedralOffsetM": [
+    -8400.7,
+    0,
+    803.9
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 10.2,
+    "heightY": 7.6,
+    "depthZ": 9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9190,
+  "vertices": 17090,
+  "kb": 673.56
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2594",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #2594",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2594_real_vallart.glb",
+  "builderScript": "build_B2594.mjs",
+  "lat": 20.668673,
+  "lon": -103.425421,
+  "catedralOffsetM": [
+    -8101.1,
+    0,
+    890.9
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 9.2,
+    "heightY": 7.6,
+    "depthZ": 7.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9889,
+  "vertices": 16786,
+  "kb": 672.1
+}

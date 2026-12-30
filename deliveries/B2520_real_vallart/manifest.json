@@ -1,0 +1,36 @@
+{
+  "id": "B2520",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #2520",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2520_real_vallart.glb",
+  "builderScript": "build_B2520.mjs",
+  "lat": 20.670147,
+  "lon": -103.421702,
+  "catedralOffsetM": [
+    -7714.4,
+    0,
+    727.7
+  ],
+  "yawDeg": 90.5,
+  "streetFrontAzimuthDeg": 90.5,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9272,
+  "vertices": 12344,
+  "kb": 506.36
+}

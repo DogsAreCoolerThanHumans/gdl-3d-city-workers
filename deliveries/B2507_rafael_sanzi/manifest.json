@@ -1,0 +1,36 @@
+{
+  "id": "B2507",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Avenida Rafael Sanzio #2507",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2507_rafael_sanzi.glb",
+  "builderScript": "build_B2507.mjs",
+  "lat": 20.673487,
+  "lon": -103.430521,
+  "catedralOffsetM": [
+    -8631.3,
+    0,
+    357.9
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 8.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8254,
+  "vertices": 11760,
+  "kb": 485.81
+}

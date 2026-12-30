@@ -1,0 +1,36 @@
+{
+  "id": "B2697",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #2697",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2697_av_vallarta.glb",
+  "builderScript": "build_B2697.mjs",
+  "lat": 20.678657,
+  "lon": -103.425359,
+  "catedralOffsetM": [
+    -8094.6,
+    0,
+    -214.5
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 7.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8284,
+  "vertices": 15452,
+  "kb": 615.74
+}

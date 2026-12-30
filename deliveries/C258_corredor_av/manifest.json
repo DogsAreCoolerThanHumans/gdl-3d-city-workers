@@ -1,0 +1,36 @@
+{
+  "id": "C258",
+  "wave": 23,
+  "title": "Corredor Av. Las Americas Punto Sao Paulo",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "C258_corredor_av.glb",
+  "builderScript": "build_C258.mjs",
+  "lat": 20.6994,
+  "lon": -103.3742,
+  "catedralOffsetM": [
+    -2775.9,
+    0,
+    -2511
+  ],
+  "yawDeg": 162,
+  "streetFrontAzimuthDeg": 162,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "triangles": 31830,
+  "vertices": 50707,
+  "kb": 1998.68
+}

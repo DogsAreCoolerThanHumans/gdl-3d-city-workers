@@ -1,0 +1,38 @@
+{
+  "id": "V903",
+  "wave": 19,
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Col. Americana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V903_nissan_tsuru.glb",
+  "builderScript": "build_V903.mjs",
+  "lat": 20.705746,
+  "lon": -103.407728,
+  "catedralOffsetM": [
+    -6261.6,
+    0,
+    -3213.6
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9724,
+  "vertices": 13280,
+  "kb": 546.45
+}

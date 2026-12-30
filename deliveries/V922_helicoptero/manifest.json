@@ -1,0 +1,36 @@
+{
+  "id": "V922",
+  "wave": 19,
+  "title": "Helicoptero Halcon Zapopan — Col. Americana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V922_helicoptero.glb",
+  "builderScript": "build_V922.mjs",
+  "lat": 20.639627,
+  "lon": -103.312271,
+  "catedralOffsetM": [
+    3662.6,
+    0,
+    4106.8
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 3.2,
+    "heightY": 3.45,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "aircraft_fuselage",
+    "main_rotor",
+    "tail_rotor",
+    "landing_skids",
+    "cockpit_glass"
+  ],
+  "triangles": 12592,
+  "vertices": 12724,
+  "kb": 533.42
+}

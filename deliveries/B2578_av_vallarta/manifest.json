@@ -1,0 +1,36 @@
+{
+  "id": "B2578",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Velázquez #2578",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2578_av_vallarta.glb",
+  "builderScript": "build_B2578.mjs",
+  "lat": 20.67849,
+  "lon": -103.426115,
+  "catedralOffsetM": [
+    -8173.2,
+    0,
+    -196
+  ],
+  "yawDeg": 9.2,
+  "streetFrontAzimuthDeg": 9.2,
+  "dimensionsM": {
+    "widthX": 6.7,
+    "heightY": 7.6,
+    "depthZ": 4.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7816,
+  "vertices": 14428,
+  "kb": 571.95
+}

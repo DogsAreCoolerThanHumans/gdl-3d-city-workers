@@ -1,0 +1,36 @@
+{
+  "id": "B2573",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Millet #2573",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2573_av_vallarta.glb",
+  "builderScript": "build_B2573.mjs",
+  "lat": 20.678115,
+  "lon": -103.427484,
+  "catedralOffsetM": [
+    -8315.5,
+    0,
+    -154.4
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 12.4,
+    "heightY": 7.6,
+    "depthZ": 11.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8922,
+  "vertices": 16631,
+  "kb": 663.26
+}

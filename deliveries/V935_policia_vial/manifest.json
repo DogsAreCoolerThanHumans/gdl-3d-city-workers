@@ -1,0 +1,38 @@
+{
+  "id": "V935",
+  "wave": 19,
+  "title": "Policia Vial Jalisco Patrulla — Estadio Akron",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V935_policia_vial.glb",
+  "builderScript": "build_V935.mjs",
+  "lat": 20.676099,
+  "lon": -103.347579,
+  "catedralOffsetM": [
+    -8.2,
+    0,
+    68.8
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.88,
+    "heightY": 1.56,
+    "depthZ": 4.88
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9784,
+  "vertices": 12942,
+  "kb": 536.49
+}

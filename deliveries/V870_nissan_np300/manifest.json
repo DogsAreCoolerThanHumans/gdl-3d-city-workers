@@ -1,0 +1,38 @@
+{
+  "id": "V870",
+  "wave": 19,
+  "title": "Nissan NP300 Estacas Reparto — Periferico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V870_nissan_np300.glb",
+  "builderScript": "build_V870.mjs",
+  "lat": 20.681474,
+  "lon": -103.467322,
+  "catedralOffsetM": [
+    -12457.3,
+    0,
+    -526.3
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 2.18,
+    "depthZ": 5.25
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10220,
+  "vertices": 13312,
+  "kb": 550.41
+}

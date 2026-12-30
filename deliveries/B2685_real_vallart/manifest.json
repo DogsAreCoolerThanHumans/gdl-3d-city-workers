@@ -1,0 +1,36 @@
+{
+  "id": "B2685",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Velázquez #2685",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2685_real_vallart.glb",
+  "builderScript": "build_B2685.mjs",
+  "lat": 20.669162,
+  "lon": -103.427839,
+  "catedralOffsetM": [
+    -8352.4,
+    0,
+    836.8
+  ],
+  "yawDeg": 175,
+  "streetFrontAzimuthDeg": 175,
+  "dimensionsM": {
+    "widthX": 9.5,
+    "heightY": 7.6,
+    "depthZ": 7.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8468,
+  "vertices": 15362,
+  "kb": 612.83
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2640",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #2640",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2640_av_vallarta.glb",
+  "builderScript": "build_B2640.mjs",
+  "lat": 20.677811,
+  "lon": -103.422488,
+  "catedralOffsetM": [
+    -7796.1,
+    0,
+    -120.8
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 12,
+    "heightY": 7.6,
+    "depthZ": 9.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10102,
+  "vertices": 14996,
+  "kb": 603.59
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2627",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #2627",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2627_plaza_galeri.glb",
+  "builderScript": "build_B2627.mjs",
+  "lat": 20.677199,
+  "lon": -103.42902,
+  "catedralOffsetM": [
+    -8475.2,
+    0,
+    -53
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 18.4,
+    "heightY": 7.6,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8448,
+  "vertices": 13163,
+  "kb": 532.97
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2542",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Velázquez #2542",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2542_real_vallart.glb",
+  "builderScript": "build_B2542.mjs",
+  "lat": 20.669373,
+  "lon": -103.42796,
+  "catedralOffsetM": [
+    -8365,
+    0,
+    813.4
+  ],
+  "yawDeg": 175,
+  "streetFrontAzimuthDeg": 175,
+  "dimensionsM": {
+    "widthX": 10.5,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8966,
+  "vertices": 15662,
+  "kb": 622.03
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2696",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Rubens #2696",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2696_av_vallarta.glb",
+  "builderScript": "build_B2696.mjs",
+  "lat": 20.678549,
+  "lon": -103.426442,
+  "catedralOffsetM": [
+    -8207.2,
+    0,
+    -202.5
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8040,
+  "vertices": 11902,
+  "kb": 485.29
+}

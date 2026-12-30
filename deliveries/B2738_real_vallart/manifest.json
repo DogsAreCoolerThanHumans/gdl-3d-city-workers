@@ -1,0 +1,36 @@
+{
+  "id": "B2738",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Millet #2738",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2738_real_vallart.glb",
+  "builderScript": "build_B2738.mjs",
+  "lat": 20.670242,
+  "lon": -103.429398,
+  "catedralOffsetM": [
+    -8514.5,
+    0,
+    717.2
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 10.9,
+    "heightY": 7.6,
+    "depthZ": 7.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9760,
+  "vertices": 16411,
+  "kb": 658.13
+}

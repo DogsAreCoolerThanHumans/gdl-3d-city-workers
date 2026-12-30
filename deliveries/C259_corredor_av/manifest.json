@@ -1,0 +1,36 @@
+{
+  "id": "C259",
+  "wave": 23,
+  "title": "Corredor Av. Acueducto Real Acueducto",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "C259_corredor_av.glb",
+  "builderScript": "build_C259.mjs",
+  "lat": 20.7112,
+  "lon": -103.4108,
+  "catedralOffsetM": [
+    -6581,
+    0,
+    -3817.5
+  ],
+  "yawDeg": 48,
+  "streetFrontAzimuthDeg": 48,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "triangles": 31830,
+  "vertices": 50707,
+  "kb": 1998.68
+}

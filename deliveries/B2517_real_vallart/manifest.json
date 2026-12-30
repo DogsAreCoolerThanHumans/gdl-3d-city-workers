@@ -1,0 +1,36 @@
+{
+  "id": "B2517",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Millet #2517",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2517_real_vallart.glb",
+  "builderScript": "build_B2517.mjs",
+  "lat": 20.677921,
+  "lon": -103.427776,
+  "catedralOffsetM": [
+    -8345.9,
+    0,
+    -133
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 18.1,
+    "heightY": 8.3,
+    "depthZ": 17.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9088,
+  "vertices": 16184,
+  "kb": 643.68
+}

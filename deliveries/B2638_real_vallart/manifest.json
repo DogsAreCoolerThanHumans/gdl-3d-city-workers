@@ -1,0 +1,36 @@
+{
+  "id": "B2638",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2638",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2638_real_vallart.glb",
+  "builderScript": "build_B2638.mjs",
+  "lat": 20.669144,
+  "lon": -103.42301,
+  "catedralOffsetM": [
+    -7850.4,
+    0,
+    838.8
+  ],
+  "yawDeg": 91.1,
+  "streetFrontAzimuthDeg": 91.1,
+  "dimensionsM": {
+    "widthX": 20,
+    "heightY": 7.6,
+    "depthZ": 8.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9116,
+  "vertices": 17152,
+  "kb": 676.17
+}

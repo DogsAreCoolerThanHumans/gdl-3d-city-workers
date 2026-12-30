@@ -1,0 +1,36 @@
+{
+  "id": "B2624",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle George F. Handel #2624",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2624_real_vallart.glb",
+  "builderScript": "build_B2624.mjs",
+  "lat": 20.67481,
+  "lon": -103.420214,
+  "catedralOffsetM": [
+    -7559.7,
+    0,
+    211.5
+  ],
+  "yawDeg": 154.7,
+  "streetFrontAzimuthDeg": 154.7,
+  "dimensionsM": {
+    "widthX": 6.1,
+    "heightY": 7.6,
+    "depthZ": 4.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8784,
+  "vertices": 13282,
+  "kb": 538.17
+}

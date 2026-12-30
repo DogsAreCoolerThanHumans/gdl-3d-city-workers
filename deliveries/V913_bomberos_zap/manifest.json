@@ -1,0 +1,38 @@
+{
+  "id": "V913",
+  "wave": 19,
+  "title": "Bomberos Zapopan Camion Escalera — Col. Americana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V913_bomberos_zap.glb",
+  "builderScript": "build_V913.mjs",
+  "lat": 20.674504,
+  "lon": -103.425265,
+  "catedralOffsetM": [
+    -8084.8,
+    0,
+    245.3
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.35,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 13644,
+  "vertices": 18660,
+  "kb": 760.92
+}

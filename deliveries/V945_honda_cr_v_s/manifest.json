@@ -1,0 +1,38 @@
+{
+  "id": "V945",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Estadio Akron",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V945_honda_cr_v_s.glb",
+  "builderScript": "build_V945.mjs",
+  "lat": 20.70792,
+  "lon": -103.411787,
+  "catedralOffsetM": [
+    -6683.6,
+    0,
+    -3454.3
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9600,
+  "vertices": 12570,
+  "kb": 520.68
+}

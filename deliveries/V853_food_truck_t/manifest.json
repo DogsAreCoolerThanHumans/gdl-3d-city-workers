@@ -1,0 +1,38 @@
+{
+  "id": "V853",
+  "wave": 19,
+  "title": "Food Truck Tacos y Burritos — Metropolitano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V853_food_truck_t.glb",
+  "builderScript": "build_V853.mjs",
+  "lat": 20.721126,
+  "lon": -103.386375,
+  "catedralOffsetM": [
+    -4041.6,
+    0,
+    -4916.4
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 2.25,
+    "heightY": 2.75,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10196,
+  "vertices": 13512,
+  "kb": 558.19
+}

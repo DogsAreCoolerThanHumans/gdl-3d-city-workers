@@ -1,0 +1,36 @@
+{
+  "id": "B2604",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #2604",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2604_plaza_galeri.glb",
+  "builderScript": "build_B2604.mjs",
+  "lat": 20.677641,
+  "lon": -103.428423,
+  "catedralOffsetM": [
+    -8413.2,
+    0,
+    -102
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 17.8,
+    "heightY": 8.2,
+    "depthZ": 15.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10642,
+  "vertices": 17224,
+  "kb": 684.26
+}

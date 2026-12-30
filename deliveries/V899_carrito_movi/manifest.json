@@ -1,0 +1,36 @@
+{
+  "id": "V899",
+  "wave": 19,
+  "title": "Carrito Movil Tamales y Atole — Jardines",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V899_carrito_movi.glb",
+  "builderScript": "build_V899.mjs",
+  "lat": 20.676411,
+  "lon": -103.431164,
+  "catedralOffsetM": [
+    -8698.1,
+    0,
+    34.2
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 0.95,
+    "heightY": 1.55,
+    "depthZ": 1.85
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 10692,
+  "vertices": 10673,
+  "kb": 452.55
+}

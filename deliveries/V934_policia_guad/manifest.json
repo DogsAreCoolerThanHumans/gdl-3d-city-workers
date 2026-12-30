@@ -1,0 +1,38 @@
+{
+  "id": "V934",
+  "wave": 19,
+  "title": "Policia Guadalajara Patrulla Sedan — Estadio Akron",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V934_policia_guad.glb",
+  "builderScript": "build_V934.mjs",
+  "lat": 20.67475,
+  "lon": -103.386545,
+  "catedralOffsetM": [
+    -4059.3,
+    0,
+    218.1
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.54,
+    "depthZ": 4.92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9844,
+  "vertices": 12888,
+  "kb": 534.88
+}

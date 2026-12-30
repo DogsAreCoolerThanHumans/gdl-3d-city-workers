@@ -1,0 +1,36 @@
+{
+  "id": "B2714",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #2714",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2714_real_vallart.glb",
+  "builderScript": "build_B2714.mjs",
+  "lat": 20.671769,
+  "lon": -103.430367,
+  "catedralOffsetM": [
+    -8615.3,
+    0,
+    548.1
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 5.5,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9568,
+  "vertices": 16285,
+  "kb": 652.63
+}

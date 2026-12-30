@@ -1,0 +1,36 @@
+{
+  "id": "V914",
+  "wave": 19,
+  "title": "Moto Repartidor Delivery GDL — Col. Americana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V914_moto_reparti.glb",
+  "builderScript": "build_V914.mjs",
+  "lat": 20.676937,
+  "lon": -103.428376,
+  "catedralOffsetM": [
+    -8408.3,
+    0,
+    -24
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.24,
+    "depthZ": 2.08
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_front",
+    "wheel_rear",
+    "handlebars_and_seat",
+    "lights_and_trim"
+  ],
+  "triangles": 12036,
+  "vertices": 11298,
+  "kb": 485.06
+}

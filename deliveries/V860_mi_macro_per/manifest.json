@@ -1,0 +1,38 @@
+{
+  "id": "V860",
+  "wave": 19,
+  "title": "Mi Macro Periferico Bus Articulado — Periferico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V860_mi_macro_per.glb",
+  "builderScript": "build_V860.mjs",
+  "lat": 20.688848,
+  "lon": -103.4236,
+  "catedralOffsetM": [
+    -7911.7,
+    0,
+    -1342.8
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 12792,
+  "vertices": 17380,
+  "kb": 709.23
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2516",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Montañas #2516",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2516_real_vallart.glb",
+  "builderScript": "build_B2516.mjs",
+  "lat": 20.676293,
+  "lon": -103.421018,
+  "catedralOffsetM": [
+    -7643.3,
+    0,
+    47.3
+  ],
+  "yawDeg": 51,
+  "streetFrontAzimuthDeg": 51,
+  "dimensionsM": {
+    "widthX": 21.9,
+    "heightY": 7.6,
+    "depthZ": 13.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10000,
+  "vertices": 16346,
+  "kb": 653.04
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V846",
+  "wave": 19,
+  "title": "Nissan NP300 Estacas Reparto — Metropolitano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V846_nissan_np300.glb",
+  "builderScript": "build_V846.mjs",
+  "lat": 20.680888,
+  "lon": -103.423212,
+  "catedralOffsetM": [
+    -7871.4,
+    0,
+    -461.5
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 2.18,
+    "depthZ": 5.25
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10220,
+  "vertices": 13312,
+  "kb": 550.41
+}

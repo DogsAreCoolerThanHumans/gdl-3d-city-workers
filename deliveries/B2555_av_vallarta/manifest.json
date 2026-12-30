@@ -1,0 +1,36 @@
+{
+  "id": "B2555",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Domenico Scarlatti #2555",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2555_av_vallarta.glb",
+  "builderScript": "build_B2555.mjs",
+  "lat": 20.676859,
+  "lon": -103.421425,
+  "catedralOffsetM": [
+    -7685.6,
+    0,
+    -15.4
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 4.8,
+    "heightY": 7.6,
+    "depthZ": 4.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7720,
+  "vertices": 9941,
+  "kb": 417.88
+}

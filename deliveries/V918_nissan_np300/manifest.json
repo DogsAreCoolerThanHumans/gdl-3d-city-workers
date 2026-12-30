@@ -1,0 +1,38 @@
+{
+  "id": "V918",
+  "wave": 19,
+  "title": "Nissan NP300 Estacas Reparto — Col. Americana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V918_nissan_np300.glb",
+  "builderScript": "build_V918.mjs",
+  "lat": 20.697926,
+  "lon": -103.384523,
+  "catedralOffsetM": [
+    -3849.1,
+    0,
+    -2347.8
+  ],
+  "yawDeg": 22,
+  "streetFrontAzimuthDeg": 22,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 2.18,
+    "depthZ": 5.25
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10220,
+  "vertices": 13312,
+  "kb": 550.41
+}

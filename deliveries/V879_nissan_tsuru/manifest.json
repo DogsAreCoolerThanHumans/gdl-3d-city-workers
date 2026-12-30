@@ -1,0 +1,38 @@
+{
+  "id": "V879",
+  "wave": 19,
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Jardines",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V879_nissan_tsuru.glb",
+  "builderScript": "build_V879.mjs",
+  "lat": 20.679093,
+  "lon": -103.342507,
+  "catedralOffsetM": [
+    519.1,
+    0,
+    -262.7
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9724,
+  "vertices": 13280,
+  "kb": 546.45
+}

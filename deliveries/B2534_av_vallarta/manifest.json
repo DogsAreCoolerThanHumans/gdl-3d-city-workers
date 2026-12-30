@@ -1,0 +1,36 @@
+{
+  "id": "B2534",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Velázquez #2534",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2534_av_vallarta.glb",
+  "builderScript": "build_B2534.mjs",
+  "lat": 20.678477,
+  "lon": -103.425913,
+  "catedralOffsetM": [
+    -8152.2,
+    0,
+    -194.5
+  ],
+  "yawDeg": 9.2,
+  "streetFrontAzimuthDeg": 9.2,
+  "dimensionsM": {
+    "widthX": 4.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9898,
+  "vertices": 17149,
+  "kb": 684.06
+}

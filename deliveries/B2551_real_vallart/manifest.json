@@ -1,0 +1,36 @@
+{
+  "id": "B2551",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2551",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2551_real_vallart.glb",
+  "builderScript": "build_B2551.mjs",
+  "lat": 20.669872,
+  "lon": -103.428732,
+  "catedralOffsetM": [
+    -8445.3,
+    0,
+    758.2
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 6.7,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8318,
+  "vertices": 10624,
+  "kb": 448.2
+}

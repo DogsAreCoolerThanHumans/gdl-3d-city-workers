@@ -1,0 +1,36 @@
+{
+  "id": "B2522",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle George F. Handel #2522",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2522_real_vallart.glb",
+  "builderScript": "build_B2522.mjs",
+  "lat": 20.674032,
+  "lon": -103.420176,
+  "catedralOffsetM": [
+    -7555.8,
+    0,
+    297.6
+  ],
+  "yawDeg": 160.4,
+  "streetFrontAzimuthDeg": 160.4,
+  "dimensionsM": {
+    "widthX": 15.9,
+    "heightY": 7.6,
+    "depthZ": 18.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10364,
+  "vertices": 17839,
+  "kb": 710.98
+}

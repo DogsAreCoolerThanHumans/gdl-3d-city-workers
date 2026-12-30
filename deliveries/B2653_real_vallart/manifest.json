@@ -1,0 +1,36 @@
+{
+  "id": "B2653",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle George F. Handel #2653",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2653_real_vallart.glb",
+  "builderScript": "build_B2653.mjs",
+  "lat": 20.674851,
+  "lon": -103.420194,
+  "catedralOffsetM": [
+    -7557.6,
+    0,
+    206.9
+  ],
+  "yawDeg": 154.4,
+  "streetFrontAzimuthDeg": 154.4,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8516,
+  "vertices": 12360,
+  "kb": 510.11
+}

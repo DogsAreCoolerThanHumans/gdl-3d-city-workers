@@ -1,0 +1,36 @@
+{
+  "id": "B2510",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #2510",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2510_av_vallarta.glb",
+  "builderScript": "build_B2510.mjs",
+  "lat": 20.678475,
+  "lon": -103.425413,
+  "catedralOffsetM": [
+    -8100.2,
+    0,
+    -194.3
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9397,
+  "vertices": 15944,
+  "kb": 638.76
+}

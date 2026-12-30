@@ -1,0 +1,38 @@
+{
+  "id": "V856",
+  "wave": 19,
+  "title": "Nissan Versa Sedan Urbano — Periferico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V856_nissan_versa.glb",
+  "builderScript": "build_V856.mjs",
+  "lat": 20.67843,
+  "lon": -103.45948,
+  "catedralOffsetM": [
+    -11642,
+    0,
+    -189.3
+  ],
+  "yawDeg": 34,
+  "streetFrontAzimuthDeg": 34,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9724,
+  "vertices": 12658,
+  "kb": 524.59
+}

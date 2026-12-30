@@ -1,0 +1,38 @@
+{
+  "id": "V930",
+  "wave": 19,
+  "title": "VW Combi Panel Retro GDL — Estadio Akron",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V930_vw_combi_pan.glb",
+  "builderScript": "build_V930.mjs",
+  "lat": 20.684316,
+  "lon": -103.421977,
+  "catedralOffsetM": [
+    -7743,
+    0,
+    -841
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 1.76,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10244,
+  "vertices": 13598,
+  "kb": 560.59
+}

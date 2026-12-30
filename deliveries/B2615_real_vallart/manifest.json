@@ -1,0 +1,36 @@
+{
+  "id": "B2615",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #2615",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2615_real_vallart.glb",
+  "builderScript": "build_B2615.mjs",
+  "lat": 20.671665,
+  "lon": -103.430208,
+  "catedralOffsetM": [
+    -8598.7,
+    0,
+    559.7
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 21.1,
+    "heightY": 7.6,
+    "depthZ": 15.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8662,
+  "vertices": 13789,
+  "kb": 556.24
+}

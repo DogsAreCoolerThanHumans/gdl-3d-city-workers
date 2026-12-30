@@ -1,0 +1,38 @@
+{
+  "id": "V973",
+  "wave": 19,
+  "title": "Food Truck Tacos y Burritos — Parque Metro",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V973_food_truck_t.glb",
+  "builderScript": "build_V973.mjs",
+  "lat": 20.710321,
+  "lon": -103.411692,
+  "catedralOffsetM": [
+    -6673.7,
+    0,
+    -3720.1
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 2.25,
+    "heightY": 2.75,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10196,
+  "vertices": 13512,
+  "kb": 558.19
+}

@@ -1,0 +1,38 @@
+{
+  "id": "V854",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Metropolitano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V854_camioneta_va.glb",
+  "builderScript": "build_V854.mjs",
+  "lat": 20.662574,
+  "lon": -103.397819,
+  "catedralOffsetM": [
+    -5231.4,
+    0,
+    1566.2
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9656,
+  "vertices": 12988,
+  "kb": 535.7
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2723",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #2723",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2723_real_vallart.glb",
+  "builderScript": "build_B2723.mjs",
+  "lat": 20.668606,
+  "lon": -103.426192,
+  "catedralOffsetM": [
+    -8181.2,
+    0,
+    898.3
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 5.9,
+    "heightY": 7.6,
+    "depthZ": 4.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7764,
+  "vertices": 10189,
+  "kb": 427.71
+}

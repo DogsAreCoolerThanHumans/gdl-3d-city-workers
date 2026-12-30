@@ -1,0 +1,38 @@
+{
+  "id": "V880",
+  "wave": 19,
+  "title": "Nissan Versa Sedan Urbano — Jardines",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V880_nissan_versa.glb",
+  "builderScript": "build_V880.mjs",
+  "lat": 20.635506,
+  "lon": -103.313783,
+  "catedralOffsetM": [
+    3505.4,
+    0,
+    4563
+  ],
+  "yawDeg": 95,
+  "streetFrontAzimuthDeg": 95,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9724,
+  "vertices": 12658,
+  "kb": 524.58
+}

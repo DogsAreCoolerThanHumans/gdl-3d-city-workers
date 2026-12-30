@@ -1,0 +1,38 @@
+{
+  "id": "V881",
+  "wave": 19,
+  "title": "VW Vocho Clasico Tapatio — Jardines",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V881_vw_vocho_cla.glb",
+  "builderScript": "build_V881.mjs",
+  "lat": 20.725582,
+  "lon": -103.392917,
+  "catedralOffsetM": [
+    -4721.8,
+    0,
+    -5409.8
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10288,
+  "vertices": 13520,
+  "kb": 557.29
+}

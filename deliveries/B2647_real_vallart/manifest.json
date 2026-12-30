@@ -1,0 +1,36 @@
+{
+  "id": "B2647",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle George F. Handel #2647",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2647_real_vallart.glb",
+  "builderScript": "build_B2647.mjs",
+  "lat": 20.672226,
+  "lon": -103.420245,
+  "catedralOffsetM": [
+    -7562.9,
+    0,
+    497.6
+  ],
+  "yawDeg": 17.2,
+  "streetFrontAzimuthDeg": 17.2,
+  "dimensionsM": {
+    "widthX": 27.9,
+    "heightY": 7.6,
+    "depthZ": 21.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9598,
+  "vertices": 14965,
+  "kb": 607.5
+}

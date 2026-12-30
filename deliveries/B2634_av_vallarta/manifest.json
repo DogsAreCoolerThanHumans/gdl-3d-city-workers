@@ -1,0 +1,36 @@
+{
+  "id": "B2634",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Rubens #2634",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2634_av_vallarta.glb",
+  "builderScript": "build_B2634.mjs",
+  "lat": 20.678328,
+  "lon": -103.427048,
+  "catedralOffsetM": [
+    -8270.2,
+    0,
+    -178
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 13.7,
+    "heightY": 7.6,
+    "depthZ": 12.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8832,
+  "vertices": 17294,
+  "kb": 680.22
+}

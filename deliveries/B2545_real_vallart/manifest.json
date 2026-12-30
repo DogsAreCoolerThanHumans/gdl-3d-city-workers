@@ -1,0 +1,36 @@
+{
+  "id": "B2545",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #2545",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2545_real_vallart.glb",
+  "builderScript": "build_B2545.mjs",
+  "lat": 20.671008,
+  "lon": -103.42977,
+  "catedralOffsetM": [
+    -8553.2,
+    0,
+    632.4
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 26.7,
+    "heightY": 7.6,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9516,
+  "vertices": 16698,
+  "kb": 670.26
+}

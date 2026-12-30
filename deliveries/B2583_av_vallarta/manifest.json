@@ -1,0 +1,36 @@
+{
+  "id": "B2583",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Miguel Ángel #2583",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2583_av_vallarta.glb",
+  "builderScript": "build_B2583.mjs",
+  "lat": 20.678481,
+  "lon": -103.424497,
+  "catedralOffsetM": [
+    -8005,
+    0,
+    -195
+  ],
+  "yawDeg": 9,
+  "streetFrontAzimuthDeg": 9,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 11.2,
+    "depthZ": 15.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12070,
+  "vertices": 23476,
+  "kb": 918.19
+}

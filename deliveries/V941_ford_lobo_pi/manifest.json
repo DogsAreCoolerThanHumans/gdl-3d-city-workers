@@ -1,0 +1,38 @@
+{
+  "id": "V941",
+  "wave": 19,
+  "title": "Ford Lobo Pickup Doble Cabina — Estadio Akron",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V941_ford_lobo_pi.glb",
+  "builderScript": "build_V941.mjs",
+  "lat": 20.674934,
+  "lon": -103.426764,
+  "catedralOffsetM": [
+    -8240.7,
+    0,
+    197.7
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 2.08,
+    "heightY": 1.95,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9948,
+  "vertices": 13360,
+  "kb": 550.49
+}

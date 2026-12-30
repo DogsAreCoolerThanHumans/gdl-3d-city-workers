@@ -1,0 +1,36 @@
+{
+  "id": "B2588",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #2588",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2588_av_vallarta.glb",
+  "builderScript": "build_B2588.mjs",
+  "lat": 20.678548,
+  "lon": -103.425599,
+  "catedralOffsetM": [
+    -8119.6,
+    0,
+    -202.4
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 12.4,
+    "heightY": 7.6,
+    "depthZ": 7.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9496,
+  "vertices": 15678,
+  "kb": 627.45
+}

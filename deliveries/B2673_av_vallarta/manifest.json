@@ -1,0 +1,36 @@
+{
+  "id": "B2673",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Rubens #2673",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2673_av_vallarta.glb",
+  "builderScript": "build_B2673.mjs",
+  "lat": 20.678313,
+  "lon": -103.42723,
+  "catedralOffsetM": [
+    -8289.1,
+    0,
+    -176.4
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 14.5,
+    "heightY": 7.6,
+    "depthZ": 7.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8632,
+  "vertices": 15378,
+  "kb": 616.04
+}

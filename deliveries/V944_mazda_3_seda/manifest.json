@@ -1,0 +1,38 @@
+{
+  "id": "V944",
+  "wave": 19,
+  "title": "Mazda 3 Sedan Deportivo — Estadio Akron",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V944_mazda_3_seda.glb",
+  "builderScript": "build_V944.mjs",
+  "lat": 20.685965,
+  "lon": -103.421167,
+  "catedralOffsetM": [
+    -7658.8,
+    0,
+    -1023.6
+  ],
+  "yawDeg": 72,
+  "streetFrontAzimuthDeg": 72,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10044,
+  "vertices": 13252,
+  "kb": 547.3
+}

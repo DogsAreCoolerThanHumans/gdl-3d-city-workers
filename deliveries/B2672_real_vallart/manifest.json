@@ -1,0 +1,36 @@
+{
+  "id": "B2672",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #2672",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2672_real_vallart.glb",
+  "builderScript": "build_B2672.mjs",
+  "lat": 20.673665,
+  "lon": -103.420007,
+  "catedralOffsetM": [
+    -7538.2,
+    0,
+    338.2
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 18.2,
+    "heightY": 7.6,
+    "depthZ": 16.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10248,
+  "vertices": 16148,
+  "kb": 647.5
+}

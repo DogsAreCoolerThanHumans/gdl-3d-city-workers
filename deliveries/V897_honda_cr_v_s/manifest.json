@@ -1,0 +1,38 @@
+{
+  "id": "V897",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Jardines",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V897_honda_cr_v_s.glb",
+  "builderScript": "build_V897.mjs",
+  "lat": 20.675737,
+  "lon": -103.437223,
+  "catedralOffsetM": [
+    -9328.1,
+    0,
+    108.8
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9768,
+  "vertices": 12834,
+  "kb": 530.95
+}

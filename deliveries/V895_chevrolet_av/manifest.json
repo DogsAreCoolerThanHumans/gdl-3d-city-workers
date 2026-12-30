@@ -1,0 +1,38 @@
+{
+  "id": "V895",
+  "wave": 19,
+  "title": "Chevrolet Aveo Hatchback GDL — Jardines",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V895_chevrolet_av.glb",
+  "builderScript": "build_V895.mjs",
+  "lat": 20.719769,
+  "lon": -103.385607,
+  "catedralOffsetM": [
+    -3961.8,
+    0,
+    -4766.2
+  ],
+  "yawDeg": 82,
+  "streetFrontAzimuthDeg": 82,
+  "dimensionsM": {
+    "widthX": 1.72,
+    "heightY": 1.49,
+    "depthZ": 4.18
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9740,
+  "vertices": 12786,
+  "kb": 529.13
+}

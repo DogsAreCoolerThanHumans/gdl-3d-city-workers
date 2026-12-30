@@ -1,0 +1,38 @@
+{
+  "id": "V907",
+  "wave": 19,
+  "title": "Ruta 380 Camion Urbano GDL — Col. Americana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V907_ruta_380_cam.glb",
+  "builderScript": "build_V907.mjs",
+  "lat": 20.680704,
+  "lon": -103.351431,
+  "catedralOffsetM": [
+    -408.7,
+    0,
+    -441.1
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.15,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 11268,
+  "vertices": 15272,
+  "kb": 626.31
+}

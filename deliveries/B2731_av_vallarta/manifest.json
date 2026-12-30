@@ -1,0 +1,36 @@
+{
+  "id": "B2731",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Millet #2731",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2731_av_vallarta.glb",
+  "builderScript": "build_B2731.mjs",
+  "lat": 20.67814,
+  "lon": -103.427801,
+  "catedralOffsetM": [
+    -8348.5,
+    0,
+    -157.2
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8254,
+  "vertices": 10771,
+  "kb": 452.13
+}

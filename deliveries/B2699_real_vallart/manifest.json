@@ -1,0 +1,36 @@
+{
+  "id": "B2699",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #2699",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2699_real_vallart.glb",
+  "builderScript": "build_B2699.mjs",
+  "lat": 20.669284,
+  "lon": -103.428102,
+  "catedralOffsetM": [
+    -8379.8,
+    0,
+    823.3
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 16.8,
+    "heightY": 7.6,
+    "depthZ": 10.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8350,
+  "vertices": 13031,
+  "kb": 527.76
+}

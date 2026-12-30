@@ -1,0 +1,38 @@
+{
+  "id": "V925",
+  "wave": 19,
+  "title": "Food Truck Tacos y Burritos — Col. Americana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V925_food_truck_t.glb",
+  "builderScript": "build_V925.mjs",
+  "lat": 20.670789,
+  "lon": -103.439625,
+  "catedralOffsetM": [
+    -9577.8,
+    0,
+    656.7
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 2.25,
+    "heightY": 2.75,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 10196,
+  "vertices": 13512,
+  "kb": 558.19
+}

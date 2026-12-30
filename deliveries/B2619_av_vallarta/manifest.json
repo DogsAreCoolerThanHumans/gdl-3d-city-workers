@@ -1,0 +1,36 @@
+{
+  "id": "B2619",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #2619",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2619_av_vallarta.glb",
+  "builderScript": "build_B2619.mjs",
+  "lat": 20.678578,
+  "lon": -103.42523,
+  "catedralOffsetM": [
+    -8081.2,
+    0,
+    -205.7
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 17.3,
+    "heightY": 7.6,
+    "depthZ": 13.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10090,
+  "vertices": 19516,
+  "kb": 767.39
+}

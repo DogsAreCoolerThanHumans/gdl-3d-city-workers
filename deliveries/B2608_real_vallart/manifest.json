@@ -1,0 +1,36 @@
+{
+  "id": "B2608",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #2608",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2608_real_vallart.glb",
+  "builderScript": "build_B2608.mjs",
+  "lat": 20.672064,
+  "lon": -103.420341,
+  "catedralOffsetM": [
+    -7572.9,
+    0,
+    515.5
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 6.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8836,
+  "vertices": 10716,
+  "kb": 450.05
+}

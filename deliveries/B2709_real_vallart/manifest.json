@@ -1,0 +1,36 @@
+{
+  "id": "B2709",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Domenico Scarlatti #2709",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2709_real_vallart.glb",
+  "builderScript": "build_B2709.mjs",
+  "lat": 20.676174,
+  "lon": -103.42071,
+  "catedralOffsetM": [
+    -7611.3,
+    0,
+    60.5
+  ],
+  "yawDeg": 141.5,
+  "streetFrontAzimuthDeg": 141.5,
+  "dimensionsM": {
+    "widthX": 18.8,
+    "heightY": 9.2,
+    "depthZ": 13.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8984,
+  "vertices": 15976,
+  "kb": 636.6
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2629",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Domenico Scarlatti #2629",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2629_real_vallart.glb",
+  "builderScript": "build_B2629.mjs",
+  "lat": 20.675636,
+  "lon": -103.420513,
+  "catedralOffsetM": [
+    -7590.8,
+    0,
+    120
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 15.3,
+    "heightY": 7.6,
+    "depthZ": 6.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8516,
+  "vertices": 13300,
+  "kb": 544.89
+}

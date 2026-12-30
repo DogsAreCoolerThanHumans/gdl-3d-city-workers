@@ -1,0 +1,36 @@
+{
+  "id": "B2610",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Millet #2610",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2610_av_vallarta.glb",
+  "builderScript": "build_B2610.mjs",
+  "lat": 20.678208,
+  "lon": -103.42733,
+  "catedralOffsetM": [
+    -8299.5,
+    0,
+    -164.7
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 5.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8236,
+  "vertices": 16318,
+  "kb": 641.6
+}

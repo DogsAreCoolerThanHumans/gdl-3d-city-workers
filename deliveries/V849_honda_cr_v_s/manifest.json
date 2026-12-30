@@ -1,0 +1,38 @@
+{
+  "id": "V849",
+  "wave": 19,
+  "title": "Honda CR-V SUV Familiar — Metropolitano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V849_honda_cr_v_s.glb",
+  "builderScript": "build_V849.mjs",
+  "lat": 20.673619,
+  "lon": -103.373331,
+  "catedralOffsetM": [
+    -2685.5,
+    0,
+    343.3
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.68
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9768,
+  "vertices": 12834,
+  "kb": 530.95
+}

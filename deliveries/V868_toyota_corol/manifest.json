@@ -1,0 +1,38 @@
+{
+  "id": "V868",
+  "wave": 19,
+  "title": "Toyota Corolla Fastback Urbano — Periferico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V868_toyota_corol.glb",
+  "builderScript": "build_V868.mjs",
+  "lat": 20.670176,
+  "lon": -103.395276,
+  "catedralOffsetM": [
+    -4967,
+    0,
+    724.5
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.64
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9964,
+  "vertices": 13086,
+  "kb": 541.86
+}

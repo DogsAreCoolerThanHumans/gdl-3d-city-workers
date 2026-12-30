@@ -1,0 +1,36 @@
+{
+  "id": "B2712",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Van Gogh #2712",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2712_av_vallarta.glb",
+  "builderScript": "build_B2712.mjs",
+  "lat": 20.678047,
+  "lon": -103.427941,
+  "catedralOffsetM": [
+    -8363,
+    0,
+    -146.9
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8808,
+  "vertices": 11802,
+  "kb": 484.58
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2519",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Velázquez #2519",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2519_av_vallarta.glb",
+  "builderScript": "build_B2519.mjs",
+  "lat": 20.678474,
+  "lon": -103.425768,
+  "catedralOffsetM": [
+    -8137.1,
+    0,
+    -194.2
+  ],
+  "yawDeg": 9.2,
+  "streetFrontAzimuthDeg": 9.2,
+  "dimensionsM": {
+    "widthX": 7.5,
+    "heightY": 7.6,
+    "depthZ": 5.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7846,
+  "vertices": 10249,
+  "kb": 427.82
+}

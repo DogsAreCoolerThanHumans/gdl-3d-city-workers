@@ -1,0 +1,36 @@
+{
+  "id": "B2566",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Domenico Scarlatti #2566",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2566_av_vallarta.glb",
+  "builderScript": "build_B2566.mjs",
+  "lat": 20.67692,
+  "lon": -103.421466,
+  "catedralOffsetM": [
+    -7689.9,
+    0,
+    -22.1
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 6.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7808,
+  "vertices": 14438,
+  "kb": 572.27
+}

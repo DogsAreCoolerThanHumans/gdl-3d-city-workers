@@ -1,0 +1,38 @@
+{
+  "id": "V952",
+  "wave": 19,
+  "title": "Nissan Versa Sedan Urbano — Parque Metro",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V952_nissan_versa.glb",
+  "builderScript": "build_V952.mjs",
+  "lat": 20.666683,
+  "lon": -103.394043,
+  "catedralOffsetM": [
+    -4838.8,
+    0,
+    1111.2
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9724,
+  "vertices": 12658,
+  "kb": 524.58
+}

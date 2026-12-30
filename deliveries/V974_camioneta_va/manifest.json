@@ -1,0 +1,38 @@
+{
+  "id": "V974",
+  "wave": 19,
+  "title": "Camioneta Van Sprinter Turismo — Parque Metro",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "V974_camioneta_va.glb",
+  "builderScript": "build_V974.mjs",
+  "lat": 20.695703,
+  "lon": -103.384375,
+  "catedralOffsetM": [
+    -3833.7,
+    0,
+    -2101.7
+  ],
+  "yawDeg": 22,
+  "streetFrontAzimuthDeg": 22,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.62,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "triangles": 9656,
+  "vertices": 12988,
+  "kb": 535.7
+}

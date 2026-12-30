@@ -1,0 +1,36 @@
+{
+  "id": "B2713",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Velázquez #2713",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2713_real_vallart.glb",
+  "builderScript": "build_B2713.mjs",
+  "lat": 20.669183,
+  "lon": -103.427943,
+  "catedralOffsetM": [
+    -8363.3,
+    0,
+    834.5
+  ],
+  "yawDeg": 175,
+  "streetFrontAzimuthDeg": 175,
+  "dimensionsM": {
+    "widthX": 11.8,
+    "heightY": 7.6,
+    "depthZ": 9.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9128,
+  "vertices": 14354,
+  "kb": 585.48
+}

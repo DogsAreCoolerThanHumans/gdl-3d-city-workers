@@ -1,0 +1,67 @@
+{
+  "id": "L115",
+  "title": "Estadio Akron Volcan Exterior y Explanada",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L115_estadio_akron_volcan_exterior_y_explanada.glb",
+  "builderScript": "build_L115.mjs",
+  "lat": 20.6817,
+  "lon": -103.4626,
+  "catedralOffsetM": [
+    -11966.4,
+    0,
+    -551.4
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 110,
+    "heightY": 34,
+    "depthZ": 96
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L115_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Circuito JVC",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 36.6,
+      "widthM": 6.8,
+      "heightM": 4.6,
+      "hollowDepthM": 7.4
+    }
+  ],
+  "stats": {
+    "bytes": 2485456,
+    "kb": 2427.2,
+    "vertices": 59908,
+    "triangles": 50120,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 9,
+    "bboxMin": [
+      -54,
+      0,
+      -47
+    ],
+    "bboxMax": [
+      54,
+      33.2126,
+      47
+    ]
+  }
+}

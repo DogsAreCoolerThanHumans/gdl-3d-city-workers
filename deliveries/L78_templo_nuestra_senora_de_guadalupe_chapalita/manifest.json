@@ -1,0 +1,67 @@
+{
+  "id": "L78",
+  "title": "Templo Nuestra Senora de Guadalupe Chapalita",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L78_templo_nuestra_senora_de_guadalupe_chapalita.glb",
+  "builderScript": "build_L78.mjs",
+  "lat": 20.6648,
+  "lon": -103.4016,
+  "catedralOffsetM": [
+    -5624.5,
+    0,
+    1319.7
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 38,
+    "heightY": 28,
+    "depthZ": 46
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L78_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "entrance_main",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Tepeyac",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.4,
+      "widthM": 4.8,
+      "heightM": 4.8,
+      "hollowDepthM": 6.6
+    }
+  ],
+  "stats": {
+    "bytes": 2738000,
+    "kb": 2673.83,
+    "vertices": 67497,
+    "triangles": 45879,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -21.19,
+      0,
+      -23
+    ],
+    "bboxMax": [
+      21.19,
+      28.0171,
+      23
+    ]
+  }
+}

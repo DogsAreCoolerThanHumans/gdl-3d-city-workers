@@ -1,0 +1,67 @@
+{
+  "id": "I55",
+  "title": "Lobby Hotel Riu Guadalajara Mirador",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I55_lobby_hotel_riu_guadalajara_mirador.glb",
+  "builderScript": "build_I55.mjs",
+  "lat": 20.6652,
+  "lon": -103.3902,
+  "catedralOffsetM": [
+    -4439.3,
+    0,
+    1275.4
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "I55_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Adolfo Lopez Mateos Sur",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 15.2,
+      "widthM": 5.6,
+      "heightM": 4.6,
+      "hollowDepthM": 6.2
+    }
+  ],
+  "stats": {
+    "bytes": 3246104,
+    "kb": 3170.02,
+    "vertices": 78355,
+    "triangles": 65720,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.95,
+      19.4623
+    ]
+  }
+}

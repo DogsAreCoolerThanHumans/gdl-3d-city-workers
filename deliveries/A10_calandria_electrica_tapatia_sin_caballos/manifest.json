@@ -1,0 +1,53 @@
+{
+  "id": "A10",
+  "title": "Calandria Electrica Tapatia Sin Caballos",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "A10_calandria_electrica_tapatia_sin_caballos.glb",
+  "builderScript": "build_A10.mjs",
+  "lat": 20.6767,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    2.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.72,
+    "heightY": 2.25,
+    "depthZ": 3.95
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "A10_Root",
+    "Lead_Module_Chassis",
+    "Articulated_Bellows_Or_Fuselage",
+    "Trailing_Module_Or_Tail",
+    "Bogies_Wheels_Or_Skids",
+    "Cabin_Glazing_And_Doors",
+    "Roof_Pantograph_Rotors_Or_HVAC",
+    "LED_Destination_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 1828896,
+    "kb": 1786.03,
+    "vertices": 41727,
+    "triangles": 50500,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 8,
+    "bboxMin": [
+      -0.861,
+      -0.0022,
+      -1.98
+    ],
+    "bboxMax": [
+      0.861,
+      2.247,
+      1.977
+    ]
+  }
+}

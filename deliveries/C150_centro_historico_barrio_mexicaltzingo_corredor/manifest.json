@@ -1,0 +1,68 @@
+{
+  "id": "C150",
+  "title": "Centro Historico Barrio Mexicaltzingo Corredor",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C150_centro_historico_barrio_mexicaltzingo_corredor.glb",
+  "builderScript": "build_C150.mjs",
+  "lat": 20.6656,
+  "lon": -103.3514,
+  "catedralOffsetM": [
+    -405.5,
+    0,
+    1231.2
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C150_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Mexicaltzingo",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": -12,
+      "widthM": 3.8,
+      "heightM": 4,
+      "hollowDepthM": 6.4
+    }
+  ],
+  "stats": {
+    "bytes": 4190788,
+    "kb": 4092.57,
+    "vertices": 104679,
+    "triangles": 65836,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.43,
+      46
+    ]
+  }
+}

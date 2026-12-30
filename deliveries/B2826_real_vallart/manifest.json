@@ -1,0 +1,36 @@
+{
+  "id": "B2826",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #2826",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2826_real_vallart.glb",
+  "builderScript": "build_B2826.mjs",
+  "lat": 20.674337,
+  "lon": -103.419912,
+  "catedralOffsetM": [
+    -7528.3,
+    0,
+    263.8
+  ],
+  "yawDeg": 90.4,
+  "streetFrontAzimuthDeg": 90.4,
+  "dimensionsM": {
+    "widthX": 24.4,
+    "heightY": 7.6,
+    "depthZ": 13.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9240,
+  "vertices": 18110,
+  "kb": 712.18
+}

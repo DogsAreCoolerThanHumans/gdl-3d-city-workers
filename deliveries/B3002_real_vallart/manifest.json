@@ -1,0 +1,36 @@
+{
+  "id": "B3002",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle George F. Handel #3002",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3002_real_vallart.glb",
+  "builderScript": "build_B3002.mjs",
+  "lat": 20.672803,
+  "lon": -103.419755,
+  "catedralOffsetM": [
+    -7512,
+    0,
+    433.7
+  ],
+  "yawDeg": 3.2,
+  "streetFrontAzimuthDeg": 3.2,
+  "dimensionsM": {
+    "widthX": 10,
+    "heightY": 7.6,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9923,
+  "vertices": 16766,
+  "kb": 671.58
+}

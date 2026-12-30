@@ -1,0 +1,36 @@
+{
+  "id": "B3011",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #3011",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3011_rafael_sanzi.glb",
+  "builderScript": "build_B3011.mjs",
+  "lat": 20.67513,
+  "lon": -103.430784,
+  "catedralOffsetM": [
+    -8658.6,
+    0,
+    176
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 17.9,
+    "heightY": 7.6,
+    "depthZ": 12.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8420,
+  "vertices": 13129,
+  "kb": 531.62
+}

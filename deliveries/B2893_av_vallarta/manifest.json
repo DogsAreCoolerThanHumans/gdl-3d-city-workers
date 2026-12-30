@@ -1,0 +1,36 @@
+{
+  "id": "B2893",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Rubens #2893",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2893_av_vallarta.glb",
+  "builderScript": "build_B2893.mjs",
+  "lat": 20.678695,
+  "lon": -103.426655,
+  "catedralOffsetM": [
+    -8229.3,
+    0,
+    -218.7
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 9.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8366,
+  "vertices": 12454,
+  "kb": 511.71
+}

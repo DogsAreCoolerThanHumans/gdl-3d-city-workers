@@ -1,0 +1,36 @@
+{
+  "id": "B2784",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2784",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2784_real_vallart.glb",
+  "builderScript": "build_B2784.mjs",
+  "lat": 20.669167,
+  "lon": -103.422651,
+  "catedralOffsetM": [
+    -7813.1,
+    0,
+    836.2
+  ],
+  "yawDeg": 91.1,
+  "streetFrontAzimuthDeg": 91.1,
+  "dimensionsM": {
+    "widthX": 23.9,
+    "heightY": 7.6,
+    "depthZ": 8.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10486,
+  "vertices": 16096,
+  "kb": 643.75
+}

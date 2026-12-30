@@ -1,0 +1,36 @@
+{
+  "id": "B2819",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #2819",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2819_real_vallart.glb",
+  "builderScript": "build_B2819.mjs",
+  "lat": 20.671009,
+  "lon": -103.430084,
+  "catedralOffsetM": [
+    -8585.8,
+    0,
+    632.3
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 18.6,
+    "heightY": 7.6,
+    "depthZ": 7.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8288,
+  "vertices": 13023,
+  "kb": 528.78
+}

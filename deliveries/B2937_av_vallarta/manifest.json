@@ -1,0 +1,36 @@
+{
+  "id": "B2937",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Rubens #2937",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2937_av_vallarta.glb",
+  "builderScript": "build_B2937.mjs",
+  "lat": 20.678701,
+  "lon": -103.426812,
+  "catedralOffsetM": [
+    -8245.7,
+    0,
+    -219.3
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 21.4,
+    "heightY": 7.9,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9444,
+  "vertices": 16584,
+  "kb": 660.7
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2925",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #2925",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2925_real_vallart.glb",
+  "builderScript": "build_B2925.mjs",
+  "lat": 20.668412,
+  "lon": -103.426161,
+  "catedralOffsetM": [
+    -8178,
+    0,
+    919.8
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 24,
+    "heightY": 7.6,
+    "depthZ": 13.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9156,
+  "vertices": 16024,
+  "kb": 639.31
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2806",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Domenico Scarlatti #2806",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2806_av_vallarta.glb",
+  "builderScript": "build_B2806.mjs",
+  "lat": 20.676684,
+  "lon": -103.420958,
+  "catedralOffsetM": [
+    -7637.1,
+    0,
+    4
+  ],
+  "yawDeg": 141.5,
+  "streetFrontAzimuthDeg": 141.5,
+  "dimensionsM": {
+    "widthX": 11.9,
+    "heightY": 7.6,
+    "depthZ": 8.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9062,
+  "vertices": 17876,
+  "kb": 701.29
+}

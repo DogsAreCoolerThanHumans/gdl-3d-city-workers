@@ -1,0 +1,36 @@
+{
+  "id": "B2804",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #2804",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2804_real_vallart.glb",
+  "builderScript": "build_B2804.mjs",
+  "lat": 20.668487,
+  "lon": -103.424951,
+  "catedralOffsetM": [
+    -8052.2,
+    0,
+    911.5
+  ],
+  "yawDeg": 176,
+  "streetFrontAzimuthDeg": 176,
+  "dimensionsM": {
+    "widthX": 11.7,
+    "heightY": 7.6,
+    "depthZ": 9.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9448,
+  "vertices": 15720,
+  "kb": 628.64
+}

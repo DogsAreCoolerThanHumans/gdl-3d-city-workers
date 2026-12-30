@@ -1,0 +1,36 @@
+{
+  "id": "B2812",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #2812",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2812_av_vallarta.glb",
+  "builderScript": "build_B2812.mjs",
+  "lat": 20.678007,
+  "lon": -103.422494,
+  "catedralOffsetM": [
+    -7796.8,
+    0,
+    -142.5
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 21.4,
+    "heightY": 7.6,
+    "depthZ": 8.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9550,
+  "vertices": 14228,
+  "kb": 576.87
+}

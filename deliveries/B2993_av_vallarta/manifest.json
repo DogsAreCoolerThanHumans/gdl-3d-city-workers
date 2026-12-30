@@ -1,0 +1,36 @@
+{
+  "id": "B2993",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cumbres #2993",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2993_av_vallarta.glb",
+  "builderScript": "build_B2993.mjs",
+  "lat": 20.677329,
+  "lon": -103.421314,
+  "catedralOffsetM": [
+    -7674.1,
+    0,
+    -67.4
+  ],
+  "yawDeg": 141.5,
+  "streetFrontAzimuthDeg": 141.5,
+  "dimensionsM": {
+    "widthX": 7.6,
+    "heightY": 7.6,
+    "depthZ": 5.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8560,
+  "vertices": 14201,
+  "kb": 574.09
+}

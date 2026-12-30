@@ -1,0 +1,36 @@
+{
+  "id": "B3030",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #3030",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3030_real_vallart.glb",
+  "builderScript": "build_B3030.mjs",
+  "lat": 20.668611,
+  "lon": -103.427348,
+  "catedralOffsetM": [
+    -8301.4,
+    0,
+    897.8
+  ],
+  "yawDeg": 168.4,
+  "streetFrontAzimuthDeg": 168.4,
+  "dimensionsM": {
+    "widthX": 14.6,
+    "heightY": 7.6,
+    "depthZ": 7.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8664,
+  "vertices": 16958,
+  "kb": 667.45
+}

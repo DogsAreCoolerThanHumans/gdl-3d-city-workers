@@ -1,0 +1,36 @@
+{
+  "id": "B2761",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Millet #2761",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2761_real_vallart.glb",
+  "builderScript": "build_B2761.mjs",
+  "lat": 20.670524,
+  "lon": -103.42967,
+  "catedralOffsetM": [
+    -8542.8,
+    0,
+    686
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 32.8,
+    "heightY": 7.6,
+    "depthZ": 20.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10426,
+  "vertices": 18230,
+  "kb": 729.46
+}

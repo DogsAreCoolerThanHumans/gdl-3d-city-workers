@@ -1,0 +1,36 @@
+{
+  "id": "B2772",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #2772",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2772_av_vallarta.glb",
+  "builderScript": "build_B2772.mjs",
+  "lat": 20.678101,
+  "lon": -103.427956,
+  "catedralOffsetM": [
+    -8364.6,
+    0,
+    -152.9
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 7.6,
+    "depthZ": 7.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9832,
+  "vertices": 13676,
+  "kb": 555.63
+}

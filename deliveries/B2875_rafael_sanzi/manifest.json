@@ -1,0 +1,36 @@
+{
+  "id": "B2875",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Claude Debussy #2875",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2875_rafael_sanzi.glb",
+  "builderScript": "build_B2875.mjs",
+  "lat": 20.674909,
+  "lon": -103.430721,
+  "catedralOffsetM": [
+    -8652.1,
+    0,
+    200.5
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 20.8,
+    "heightY": 7.6,
+    "depthZ": 18.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9242,
+  "vertices": 14317,
+  "kb": 582.59
+}

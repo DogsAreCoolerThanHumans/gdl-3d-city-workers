@@ -1,0 +1,36 @@
+{
+  "id": "B2764",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Avenida Rafael Sanzio #2764",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2764_rafael_sanzi.glb",
+  "builderScript": "build_B2764.mjs",
+  "lat": 20.672944,
+  "lon": -103.430737,
+  "catedralOffsetM": [
+    -8653.7,
+    0,
+    418.1
+  ],
+  "yawDeg": 12.7,
+  "streetFrontAzimuthDeg": 12.7,
+  "dimensionsM": {
+    "widthX": 13.8,
+    "heightY": 7.6,
+    "depthZ": 8.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9242,
+  "vertices": 13168,
+  "kb": 537.75
+}

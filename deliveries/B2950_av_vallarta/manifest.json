@@ -1,0 +1,36 @@
+{
+  "id": "B2950",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #2950",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2950_av_vallarta.glb",
+  "builderScript": "build_B2950.mjs",
+  "lat": 20.678498,
+  "lon": -103.423216,
+  "catedralOffsetM": [
+    -7871.8,
+    0,
+    -196.9
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 14,
+    "heightY": 7.6,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9444,
+  "vertices": 15558,
+  "kb": 621.15
+}

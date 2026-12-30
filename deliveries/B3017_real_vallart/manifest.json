@@ -1,0 +1,36 @@
+{
+  "id": "B3017",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #3017",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3017_real_vallart.glb",
+  "builderScript": "build_B3017.mjs",
+  "lat": 20.669905,
+  "lon": -103.42128,
+  "catedralOffsetM": [
+    -7670.5,
+    0,
+    754.5
+  ],
+  "yawDeg": 90.5,
+  "streetFrontAzimuthDeg": 90.5,
+  "dimensionsM": {
+    "widthX": 8.7,
+    "heightY": 7.6,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8598,
+  "vertices": 14425,
+  "kb": 584.71
+}

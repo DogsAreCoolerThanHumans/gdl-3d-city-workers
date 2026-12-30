@@ -1,0 +1,36 @@
+{
+  "id": "B2754",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #2754",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2754_rafael_sanzi.glb",
+  "builderScript": "build_B2754.mjs",
+  "lat": 20.673601,
+  "lon": -103.430779,
+  "catedralOffsetM": [
+    -8658.1,
+    0,
+    345.3
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 17.8,
+    "heightY": 7.6,
+    "depthZ": 7.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8808,
+  "vertices": 17246,
+  "kb": 679.23
+}

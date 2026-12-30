@@ -1,0 +1,36 @@
+{
+  "id": "B2874",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #2874",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2874_rafael_sanzi.glb",
+  "builderScript": "build_B2874.mjs",
+  "lat": 20.676685,
+  "lon": -103.429828,
+  "catedralOffsetM": [
+    -8559.2,
+    0,
+    3.9
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 15.4,
+    "heightY": 11.2,
+    "depthZ": 15
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10164,
+  "vertices": 19958,
+  "kb": 782.49
+}

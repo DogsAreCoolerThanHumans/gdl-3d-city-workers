@@ -1,0 +1,36 @@
+{
+  "id": "B3000",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #3000",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3000_real_vallart.glb",
+  "builderScript": "build_B3000.mjs",
+  "lat": 20.670392,
+  "lon": -103.429848,
+  "catedralOffsetM": [
+    -8561.3,
+    0,
+    700.6
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 16.5,
+    "heightY": 7.6,
+    "depthZ": 6.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9476,
+  "vertices": 13528,
+  "kb": 548.38
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2832",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #2832",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2832_real_vallart.glb",
+  "builderScript": "build_B2832.mjs",
+  "lat": 20.671381,
+  "lon": -103.430314,
+  "catedralOffsetM": [
+    -8609.8,
+    0,
+    591.1
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 6.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8884,
+  "vertices": 11898,
+  "kb": 488.4
+}

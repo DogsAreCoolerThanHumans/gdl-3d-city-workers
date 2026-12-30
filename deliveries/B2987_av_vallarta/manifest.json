@@ -1,0 +1,36 @@
+{
+  "id": "B2987",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Goya #2987",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2987_av_vallarta.glb",
+  "builderScript": "build_B2987.mjs",
+  "lat": 20.678433,
+  "lon": -103.422989,
+  "catedralOffsetM": [
+    -7848.2,
+    0,
+    -189.7
+  ],
+  "yawDeg": 7.6,
+  "streetFrontAzimuthDeg": 7.6,
+  "dimensionsM": {
+    "widthX": 15.1,
+    "heightY": 7.6,
+    "depthZ": 10.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8264,
+  "vertices": 12473,
+  "kb": 507.63
+}

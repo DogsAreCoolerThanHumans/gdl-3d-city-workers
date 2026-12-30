@@ -1,0 +1,36 @@
+{
+  "id": "B2928",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #2928",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2928_real_vallart.glb",
+  "builderScript": "build_B2928.mjs",
+  "lat": 20.668594,
+  "lon": -103.423678,
+  "catedralOffsetM": [
+    -7919.8,
+    0,
+    899.7
+  ],
+  "yawDeg": 2.5,
+  "streetFrontAzimuthDeg": 2.5,
+  "dimensionsM": {
+    "widthX": 7.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9954,
+  "vertices": 13346,
+  "kb": 545.57
+}

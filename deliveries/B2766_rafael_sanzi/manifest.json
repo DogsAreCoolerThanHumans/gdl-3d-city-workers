@@ -1,0 +1,36 @@
+{
+  "id": "B2766",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Claude Debussy #2766",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2766_rafael_sanzi.glb",
+  "builderScript": "build_B2766.mjs",
+  "lat": 20.674728,
+  "lon": -103.430655,
+  "catedralOffsetM": [
+    -8645.2,
+    0,
+    220.5
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 24.4,
+    "heightY": 7.6,
+    "depthZ": 9.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9084,
+  "vertices": 17798,
+  "kb": 700.33
+}

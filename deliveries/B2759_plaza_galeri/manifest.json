@@ -1,0 +1,36 @@
+{
+  "id": "B2759",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #2759",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2759_plaza_galeri.glb",
+  "builderScript": "build_B2759.mjs",
+  "lat": 20.677192,
+  "lon": -103.42922,
+  "catedralOffsetM": [
+    -8496,
+    0,
+    -52.3
+  ],
+  "yawDeg": 102.3,
+  "streetFrontAzimuthDeg": 102.3,
+  "dimensionsM": {
+    "widthX": 16.5,
+    "heightY": 7.7,
+    "depthZ": 15.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8486,
+  "vertices": 13347,
+  "kb": 539.65
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2762",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #2762",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2762_plaza_galeri.glb",
+  "builderScript": "build_B2762.mjs",
+  "lat": 20.67777,
+  "lon": -103.428499,
+  "catedralOffsetM": [
+    -8421.1,
+    0,
+    -116.3
+  ],
+  "yawDeg": 10.9,
+  "streetFrontAzimuthDeg": 10.9,
+  "dimensionsM": {
+    "widthX": 19,
+    "heightY": 11.2,
+    "depthZ": 13.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12084,
+  "vertices": 20535,
+  "kb": 815.8
+}

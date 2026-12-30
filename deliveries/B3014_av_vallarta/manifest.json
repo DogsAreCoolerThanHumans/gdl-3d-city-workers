@@ -1,0 +1,36 @@
+{
+  "id": "B3014",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Montañas #3014",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3014_av_vallarta.glb",
+  "builderScript": "build_B3014.mjs",
+  "lat": 20.676538,
+  "lon": -103.420611,
+  "catedralOffsetM": [
+    -7601,
+    0,
+    20.2
+  ],
+  "yawDeg": 51.1,
+  "streetFrontAzimuthDeg": 51.1,
+  "dimensionsM": {
+    "widthX": 11.9,
+    "heightY": 7.6,
+    "depthZ": 9.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10244,
+  "vertices": 17149,
+  "kb": 686.08
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2897",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Millet #2897",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2897_av_vallarta.glb",
+  "builderScript": "build_B2897.mjs",
+  "lat": 20.678326,
+  "lon": -103.42777,
+  "catedralOffsetM": [
+    -8345.3,
+    0,
+    -177.8
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 7.6,
+    "depthZ": 7.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8880,
+  "vertices": 15673,
+  "kb": 629.36
+}

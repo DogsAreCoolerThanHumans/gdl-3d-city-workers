@@ -1,0 +1,36 @@
+{
+  "id": "B2959",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Domenico Scarlatti #2959",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2959_real_vallart.glb",
+  "builderScript": "build_B2959.mjs",
+  "lat": 20.675919,
+  "lon": -103.420288,
+  "catedralOffsetM": [
+    -7567.4,
+    0,
+    88.7
+  ],
+  "yawDeg": 141.5,
+  "streetFrontAzimuthDeg": 141.5,
+  "dimensionsM": {
+    "widthX": 15.6,
+    "heightY": 7.6,
+    "depthZ": 14.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9120,
+  "vertices": 13554,
+  "kb": 557.5
+}

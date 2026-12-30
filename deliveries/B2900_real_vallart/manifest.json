@@ -1,0 +1,36 @@
+{
+  "id": "B2900",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2900",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2900_real_vallart.glb",
+  "builderScript": "build_B2900.mjs",
+  "lat": 20.669486,
+  "lon": -103.42193,
+  "catedralOffsetM": [
+    -7738.1,
+    0,
+    800.9
+  ],
+  "yawDeg": 91.1,
+  "streetFrontAzimuthDeg": 91.1,
+  "dimensionsM": {
+    "widthX": 17.5,
+    "heightY": 7.6,
+    "depthZ": 8.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9624,
+  "vertices": 14900,
+  "kb": 600.83
+}

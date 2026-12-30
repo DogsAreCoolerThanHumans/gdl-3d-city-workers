@@ -1,0 +1,36 @@
+{
+  "id": "B2825",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #2825",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2825_rafael_sanzi.glb",
+  "builderScript": "build_B2825.mjs",
+  "lat": 20.673701,
+  "lon": -103.430844,
+  "catedralOffsetM": [
+    -8664.9,
+    0,
+    334.2
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 5.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8428,
+  "vertices": 13543,
+  "kb": 546.93
+}

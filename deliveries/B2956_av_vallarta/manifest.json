@@ -1,0 +1,36 @@
+{
+  "id": "B2956",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Velázquez #2956",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2956_av_vallarta.glb",
+  "builderScript": "build_B2956.mjs",
+  "lat": 20.678846,
+  "lon": -103.426125,
+  "catedralOffsetM": [
+    -8174.2,
+    0,
+    -235.4
+  ],
+  "yawDeg": 9.2,
+  "streetFrontAzimuthDeg": 9.2,
+  "dimensionsM": {
+    "widthX": 13.8,
+    "heightY": 7.6,
+    "depthZ": 12.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9428,
+  "vertices": 14022,
+  "kb": 568.86
+}

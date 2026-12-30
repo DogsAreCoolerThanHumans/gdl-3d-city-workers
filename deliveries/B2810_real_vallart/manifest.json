@@ -1,0 +1,36 @@
+{
+  "id": "B2810",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Domenico Scarlatti #2810",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2810_real_vallart.glb",
+  "builderScript": "build_B2810.mjs",
+  "lat": 20.675283,
+  "lon": -103.420167,
+  "catedralOffsetM": [
+    -7554.8,
+    0,
+    159.1
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 16.5,
+    "heightY": 7.6,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10448,
+  "vertices": 18483,
+  "kb": 734.89
+}

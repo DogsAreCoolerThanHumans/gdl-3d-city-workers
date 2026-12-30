@@ -1,0 +1,36 @@
+{
+  "id": "B2847",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #2847",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2847_real_vallart.glb",
+  "builderScript": "build_B2847.mjs",
+  "lat": 20.67455,
+  "lon": -103.419924,
+  "catedralOffsetM": [
+    -7529.6,
+    0,
+    240.3
+  ],
+  "yawDeg": 61.8,
+  "streetFrontAzimuthDeg": 61.8,
+  "dimensionsM": {
+    "widthX": 7.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8154,
+  "vertices": 15972,
+  "kb": 629.8
+}

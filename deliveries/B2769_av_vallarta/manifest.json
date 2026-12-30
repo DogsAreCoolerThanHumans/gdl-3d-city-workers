@@ -1,0 +1,36 @@
+{
+  "id": "B2769",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida de la Patria Sur #2769",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2769_av_vallarta.glb",
+  "builderScript": "build_B2769.mjs",
+  "lat": 20.677719,
+  "lon": -103.422113,
+  "catedralOffsetM": [
+    -7757.1,
+    0,
+    -110.6
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 8,
+    "heightY": 7.6,
+    "depthZ": 8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8412,
+  "vertices": 15318,
+  "kb": 610.89
+}

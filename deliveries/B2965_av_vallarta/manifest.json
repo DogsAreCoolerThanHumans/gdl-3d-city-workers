@@ -1,0 +1,36 @@
+{
+  "id": "B2965",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Goya #2965",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2965_av_vallarta.glb",
+  "builderScript": "build_B2965.mjs",
+  "lat": 20.67843,
+  "lon": -103.423017,
+  "catedralOffsetM": [
+    -7851.1,
+    0,
+    -189.3
+  ],
+  "yawDeg": 7.6,
+  "streetFrontAzimuthDeg": 7.6,
+  "dimensionsM": {
+    "widthX": 16.3,
+    "heightY": 7.6,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8830,
+  "vertices": 15124,
+  "kb": 610.81
+}

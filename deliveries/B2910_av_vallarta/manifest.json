@@ -1,0 +1,36 @@
+{
+  "id": "B2910",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Rubens #2910",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2910_av_vallarta.glb",
+  "builderScript": "build_B2910.mjs",
+  "lat": 20.678625,
+  "lon": -103.427003,
+  "catedralOffsetM": [
+    -8265.5,
+    0,
+    -210.9
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 9.6,
+    "heightY": 7.6,
+    "depthZ": 6.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8472,
+  "vertices": 16574,
+  "kb": 652.8
+}

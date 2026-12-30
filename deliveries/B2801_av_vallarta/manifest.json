@@ -1,0 +1,36 @@
+{
+  "id": "B2801",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida de la Patria Sur #2801",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2801_av_vallarta.glb",
+  "builderScript": "build_B2801.mjs",
+  "lat": 20.677802,
+  "lon": -103.422177,
+  "catedralOffsetM": [
+    -7763.8,
+    0,
+    -119.8
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 10.4,
+    "heightY": 7.6,
+    "depthZ": 8.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8728,
+  "vertices": 14997,
+  "kb": 602.23
+}

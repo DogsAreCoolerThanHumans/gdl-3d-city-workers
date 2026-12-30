@@ -1,0 +1,36 @@
+{
+  "id": "B2945",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #2945",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2945_av_vallarta.glb",
+  "builderScript": "build_B2945.mjs",
+  "lat": 20.678822,
+  "lon": -103.426246,
+  "catedralOffsetM": [
+    -8186.8,
+    0,
+    -232.7
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 17.1,
+    "heightY": 7.6,
+    "depthZ": 8.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8994,
+  "vertices": 16753,
+  "kb": 667.99
+}

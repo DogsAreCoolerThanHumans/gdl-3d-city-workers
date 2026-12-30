@@ -1,0 +1,36 @@
+{
+  "id": "B2994",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Millet #2994",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2994_av_vallarta.glb",
+  "builderScript": "build_B2994.mjs",
+  "lat": 20.678412,
+  "lon": -103.42777,
+  "catedralOffsetM": [
+    -8345.3,
+    0,
+    -187.3
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 19.4,
+    "heightY": 7.6,
+    "depthZ": 10.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8968,
+  "vertices": 17566,
+  "kb": 690.61
+}

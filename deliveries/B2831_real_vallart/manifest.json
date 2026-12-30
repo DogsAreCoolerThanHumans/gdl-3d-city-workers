@@ -1,0 +1,36 @@
+{
+  "id": "B2831",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #2831",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2831_real_vallart.glb",
+  "builderScript": "build_B2831.mjs",
+  "lat": 20.669153,
+  "lon": -103.428127,
+  "catedralOffsetM": [
+    -8382.4,
+    0,
+    837.8
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 17.4,
+    "heightY": 11.2,
+    "depthZ": 13.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9650,
+  "vertices": 16381,
+  "kb": 653.15
+}

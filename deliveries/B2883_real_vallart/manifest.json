@@ -1,0 +1,36 @@
+{
+  "id": "B2883",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #2883",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2883_real_vallart.glb",
+  "builderScript": "build_B2883.mjs",
+  "lat": 20.668619,
+  "lon": -103.423739,
+  "catedralOffsetM": [
+    -7926.2,
+    0,
+    896.9
+  ],
+  "yawDeg": 2.5,
+  "streetFrontAzimuthDeg": 2.5,
+  "dimensionsM": {
+    "widthX": 12.1,
+    "heightY": 7.6,
+    "depthZ": 8.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8690,
+  "vertices": 16716,
+  "kb": 659.93
+}

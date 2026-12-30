@@ -1,0 +1,36 @@
+{
+  "id": "B2958",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Rubens #2958",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2958_av_vallarta.glb",
+  "builderScript": "build_B2958.mjs",
+  "lat": 20.678671,
+  "lon": -103.426986,
+  "catedralOffsetM": [
+    -8263.8,
+    0,
+    -216
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 7.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8320,
+  "vertices": 16486,
+  "kb": 648.83
+}

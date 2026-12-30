@@ -1,0 +1,36 @@
+{
+  "id": "B2797",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Avenida Rafael Sanzio #2797",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2797_rafael_sanzi.glb",
+  "builderScript": "build_B2797.mjs",
+  "lat": 20.673078,
+  "lon": -103.430787,
+  "catedralOffsetM": [
+    -8658.9,
+    0,
+    403.2
+  ],
+  "yawDeg": 12.7,
+  "streetFrontAzimuthDeg": 12.7,
+  "dimensionsM": {
+    "widthX": 9.5,
+    "heightY": 7.6,
+    "depthZ": 9.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8772,
+  "vertices": 13428,
+  "kb": 550.83
+}

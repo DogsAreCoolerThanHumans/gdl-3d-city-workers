@@ -1,0 +1,36 @@
+{
+  "id": "B2795",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #2795",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2795_rafael_sanzi.glb",
+  "builderScript": "build_B2795.mjs",
+  "lat": 20.67649,
+  "lon": -103.429877,
+  "catedralOffsetM": [
+    -8564.3,
+    0,
+    25.5
+  ],
+  "yawDeg": 5.5,
+  "streetFrontAzimuthDeg": 5.5,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 15.4,
+    "depthZ": 13.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10962,
+  "vertices": 19839,
+  "kb": 781.57
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2990",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #2990",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2990_real_vallart.glb",
+  "builderScript": "build_B2990.mjs",
+  "lat": 20.669804,
+  "lon": -103.421418,
+  "catedralOffsetM": [
+    -7684.9,
+    0,
+    765.7
+  ],
+  "yawDeg": 90.5,
+  "streetFrontAzimuthDeg": 90.5,
+  "dimensionsM": {
+    "widthX": 30.7,
+    "heightY": 7.6,
+    "depthZ": 17.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11060,
+  "vertices": 20027,
+  "kb": 792.75
+}

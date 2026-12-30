@@ -1,0 +1,36 @@
+{
+  "id": "B2975",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #2975",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2975_real_vallart.glb",
+  "builderScript": "build_B2975.mjs",
+  "lat": 20.670716,
+  "lon": -103.430078,
+  "catedralOffsetM": [
+    -8585.2,
+    0,
+    664.7
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 16.3,
+    "heightY": 7.6,
+    "depthZ": 7.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8202,
+  "vertices": 12343,
+  "kb": 502.71
+}

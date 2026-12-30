@@ -1,0 +1,36 @@
+{
+  "id": "B2961",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Miguel Ángel #2961",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2961_av_vallarta.glb",
+  "builderScript": "build_B2961.mjs",
+  "lat": 20.678729,
+  "lon": -103.423926,
+  "catedralOffsetM": [
+    -7945.6,
+    0,
+    -222.4
+  ],
+  "yawDeg": 14.1,
+  "streetFrontAzimuthDeg": 14.1,
+  "dimensionsM": {
+    "widthX": 30.4,
+    "heightY": 7.6,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9332,
+  "vertices": 16376,
+  "kb": 651.9
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2882",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #2882",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2882_real_vallart.glb",
+  "builderScript": "build_B2882.mjs",
+  "lat": 20.671018,
+  "lon": -103.430173,
+  "catedralOffsetM": [
+    -8595.1,
+    0,
+    631.3
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 13.1,
+    "heightY": 7.6,
+    "depthZ": 5.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10324,
+  "vertices": 17239,
+  "kb": 690.57
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2947",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #2947",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2947_real_vallart.glb",
+  "builderScript": "build_B2947.mjs",
+  "lat": 20.671385,
+  "lon": -103.420258,
+  "catedralOffsetM": [
+    -7564.3,
+    0,
+    590.7
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 15.9,
+    "heightY": 8.8,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8884,
+  "vertices": 13992,
+  "kb": 569.07
+}

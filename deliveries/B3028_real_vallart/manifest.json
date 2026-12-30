@@ -1,0 +1,36 @@
+{
+  "id": "B3028",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #3028",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3028_real_vallart.glb",
+  "builderScript": "build_B3028.mjs",
+  "lat": 20.673272,
+  "lon": -103.419675,
+  "catedralOffsetM": [
+    -7503.7,
+    0,
+    381.7
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 22.5,
+    "heightY": 7.6,
+    "depthZ": 16.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9830,
+  "vertices": 14700,
+  "kb": 595.05
+}

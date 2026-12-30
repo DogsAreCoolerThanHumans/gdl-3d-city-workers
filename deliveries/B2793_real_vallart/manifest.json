@@ -1,0 +1,36 @@
+{
+  "id": "B2793",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #2793",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2793_real_vallart.glb",
+  "builderScript": "build_B2793.mjs",
+  "lat": 20.668532,
+  "lon": -103.426092,
+  "catedralOffsetM": [
+    -8170.8,
+    0,
+    906.5
+  ],
+  "yawDeg": 89.7,
+  "streetFrontAzimuthDeg": 89.7,
+  "dimensionsM": {
+    "widthX": 10.5,
+    "heightY": 7.6,
+    "depthZ": 9.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8552,
+  "vertices": 15530,
+  "kb": 619.22
+}

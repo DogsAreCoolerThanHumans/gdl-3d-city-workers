@@ -1,0 +1,36 @@
+{
+  "id": "B3015",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #3015",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3015_real_vallart.glb",
+  "builderScript": "build_B3015.mjs",
+  "lat": 20.669494,
+  "lon": -103.421758,
+  "catedralOffsetM": [
+    -7720.2,
+    0,
+    800
+  ],
+  "yawDeg": 91.1,
+  "streetFrontAzimuthDeg": 91.1,
+  "dimensionsM": {
+    "widthX": 11.5,
+    "heightY": 7.6,
+    "depthZ": 8.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8686,
+  "vertices": 16708,
+  "kb": 661.29
+}

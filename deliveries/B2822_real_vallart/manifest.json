@@ -1,0 +1,36 @@
+{
+  "id": "B2822",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2822",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2822_real_vallart.glb",
+  "builderScript": "build_B2822.mjs",
+  "lat": 20.669489,
+  "lon": -103.422063,
+  "catedralOffsetM": [
+    -7751.9,
+    0,
+    800.6
+  ],
+  "yawDeg": 91.1,
+  "streetFrontAzimuthDeg": 91.1,
+  "dimensionsM": {
+    "widthX": 20.3,
+    "heightY": 7.6,
+    "depthZ": 17.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10736,
+  "vertices": 19589,
+  "kb": 775.47
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2800",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Johann Sebastián Bach #2800",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2800_rafael_sanzi.glb",
+  "builderScript": "build_B2800.mjs",
+  "lat": 20.673975,
+  "lon": -103.43081,
+  "catedralOffsetM": [
+    -8661.3,
+    0,
+    303.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 15.6,
+    "heightY": 7.6,
+    "depthZ": 11.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9398,
+  "vertices": 14056,
+  "kb": 569.87
+}

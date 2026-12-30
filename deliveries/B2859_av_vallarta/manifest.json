@@ -1,0 +1,36 @@
+{
+  "id": "B2859",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Rubens #2859",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2859_av_vallarta.glb",
+  "builderScript": "build_B2859.mjs",
+  "lat": 20.678657,
+  "lon": -103.42667,
+  "catedralOffsetM": [
+    -8230.9,
+    0,
+    -214.5
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8042,
+  "vertices": 15782,
+  "kb": 620.77
+}

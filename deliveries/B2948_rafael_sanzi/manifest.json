@@ -1,0 +1,36 @@
+{
+  "id": "B2948",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #2948",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2948_rafael_sanzi.glb",
+  "builderScript": "build_B2948.mjs",
+  "lat": 20.673617,
+  "lon": -103.430971,
+  "catedralOffsetM": [
+    -8678.1,
+    0,
+    343.5
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 7.6,
+    "depthZ": 11.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9620,
+  "vertices": 15638,
+  "kb": 627.55
+}

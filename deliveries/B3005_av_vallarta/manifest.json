@@ -1,0 +1,36 @@
+{
+  "id": "B3005",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #3005",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3005_av_vallarta.glb",
+  "builderScript": "build_B3005.mjs",
+  "lat": 20.678629,
+  "lon": -103.423461,
+  "catedralOffsetM": [
+    -7897.3,
+    0,
+    -211.4
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8530,
+  "vertices": 13717,
+  "kb": 552.86
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2973",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2973",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2973_real_vallart.glb",
+  "builderScript": "build_B2973.mjs",
+  "lat": 20.66917,
+  "lon": -103.422281,
+  "catedralOffsetM": [
+    -7774.6,
+    0,
+    835.9
+  ],
+  "yawDeg": 91.1,
+  "streetFrontAzimuthDeg": 91.1,
+  "dimensionsM": {
+    "widthX": 15.4,
+    "heightY": 7.6,
+    "depthZ": 10
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8740,
+  "vertices": 15594,
+  "kb": 622.55
+}

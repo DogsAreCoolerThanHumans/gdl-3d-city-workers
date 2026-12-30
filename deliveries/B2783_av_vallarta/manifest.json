@@ -1,0 +1,36 @@
+{
+  "id": "B2783",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Millet #2783",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2783_av_vallarta.glb",
+  "builderScript": "build_B2783.mjs",
+  "lat": 20.678357,
+  "lon": -103.427401,
+  "catedralOffsetM": [
+    -8306.9,
+    0,
+    -181.2
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 18.5,
+    "heightY": 7.6,
+    "depthZ": 9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8324,
+  "vertices": 12805,
+  "kb": 519.66
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2879",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #2879",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2879_real_vallart.glb",
+  "builderScript": "build_B2879.mjs",
+  "lat": 20.668566,
+  "lon": -103.426732,
+  "catedralOffsetM": [
+    -8237.4,
+    0,
+    902.8
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 19.9,
+    "heightY": 7.6,
+    "depthZ": 10.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8438,
+  "vertices": 13361,
+  "kb": 539.9
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3042",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cumbres #3042",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3042_av_vallarta.glb",
+  "builderScript": "build_B3042.mjs",
+  "lat": 20.677179,
+  "lon": -103.421098,
+  "catedralOffsetM": [
+    -7651.6,
+    0,
+    -50.8
+  ],
+  "yawDeg": 141.5,
+  "streetFrontAzimuthDeg": 141.5,
+  "dimensionsM": {
+    "widthX": 21.3,
+    "heightY": 7.6,
+    "depthZ": 7.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8908,
+  "vertices": 17446,
+  "kb": 686.89
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B2901",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #2901",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2901_plaza_galeri.glb",
+  "builderScript": "build_B2901.mjs",
+  "lat": 20.677429,
+  "lon": -103.429165,
+  "catedralOffsetM": [
+    -8490.3,
+    0,
+    -78.5
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 18.2,
+    "heightY": 11.2,
+    "depthZ": 16.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10256,
+  "vertices": 18520,
+  "kb": 732.66
+}

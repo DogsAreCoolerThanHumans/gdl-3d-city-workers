@@ -1,0 +1,36 @@
+{
+  "id": "B2909",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle George F. Handel #2909",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2909_real_vallart.glb",
+  "builderScript": "build_B2909.mjs",
+  "lat": 20.670581,
+  "lon": -103.420799,
+  "catedralOffsetM": [
+    -7620.5,
+    0,
+    679.7
+  ],
+  "yawDeg": 17.4,
+  "streetFrontAzimuthDeg": 17.4,
+  "dimensionsM": {
+    "widthX": 27.2,
+    "heightY": 7.6,
+    "depthZ": 20.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9740,
+  "vertices": 18162,
+  "kb": 719.47
+}

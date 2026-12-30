@@ -1,0 +1,36 @@
+{
+  "id": "B2906",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2906",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2906_real_vallart.glb",
+  "builderScript": "build_B2906.mjs",
+  "lat": 20.66913,
+  "lon": -103.422467,
+  "catedralOffsetM": [
+    -7793.9,
+    0,
+    840.3
+  ],
+  "yawDeg": 91.1,
+  "streetFrontAzimuthDeg": 91.1,
+  "dimensionsM": {
+    "widthX": 18.8,
+    "heightY": 7.6,
+    "depthZ": 8.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10376,
+  "vertices": 17281,
+  "kb": 691.49
+}

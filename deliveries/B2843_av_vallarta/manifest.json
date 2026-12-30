@@ -1,0 +1,36 @@
+{
+  "id": "B2843",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Domenico Scarlatti #2843",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2843_av_vallarta.glb",
+  "builderScript": "build_B2843.mjs",
+  "lat": 20.676842,
+  "lon": -103.421038,
+  "catedralOffsetM": [
+    -7645.4,
+    0,
+    -13.5
+  ],
+  "yawDeg": 141.5,
+  "streetFrontAzimuthDeg": 141.5,
+  "dimensionsM": {
+    "widthX": 36,
+    "heightY": 7.6,
+    "depthZ": 24.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9488,
+  "vertices": 15635,
+  "kb": 627.72
+}

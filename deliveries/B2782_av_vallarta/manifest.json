@@ -1,0 +1,36 @@
+{
+  "id": "B2782",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Velázquez #2782",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2782_av_vallarta.glb",
+  "builderScript": "build_B2782.mjs",
+  "lat": 20.678677,
+  "lon": -103.426148,
+  "catedralOffsetM": [
+    -8176.6,
+    0,
+    -216.7
+  ],
+  "yawDeg": 9.2,
+  "streetFrontAzimuthDeg": 9.2,
+  "dimensionsM": {
+    "widthX": 8.5,
+    "heightY": 7.6,
+    "depthZ": 6.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8562,
+  "vertices": 16064,
+  "kb": 633.84
+}

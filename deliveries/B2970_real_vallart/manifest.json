@@ -1,0 +1,36 @@
+{
+  "id": "B2970",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #2970",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2970_real_vallart.glb",
+  "builderScript": "build_B2970.mjs",
+  "lat": 20.670315,
+  "lon": -103.429762,
+  "catedralOffsetM": [
+    -8552.4,
+    0,
+    709.1
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 10.6,
+    "heightY": 7.6,
+    "depthZ": 8.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8580,
+  "vertices": 16790,
+  "kb": 661.88
+}

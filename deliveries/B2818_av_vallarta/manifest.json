@@ -1,0 +1,36 @@
+{
+  "id": "B2818",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Velázquez #2818",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2818_av_vallarta.glb",
+  "builderScript": "build_B2818.mjs",
+  "lat": 20.678694,
+  "lon": -103.426273,
+  "catedralOffsetM": [
+    -8189.6,
+    0,
+    -218.6
+  ],
+  "yawDeg": 9.2,
+  "streetFrontAzimuthDeg": 9.2,
+  "dimensionsM": {
+    "widthX": 6.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7814,
+  "vertices": 14885,
+  "kb": 588.84
+}

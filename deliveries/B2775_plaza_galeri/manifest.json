@@ -1,0 +1,36 @@
+{
+  "id": "B2775",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #2775",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2775_plaza_galeri.glb",
+  "builderScript": "build_B2775.mjs",
+  "lat": 20.677485,
+  "lon": -103.428906,
+  "catedralOffsetM": [
+    -8463.4,
+    0,
+    -84.7
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 19.7,
+    "heightY": 8.7,
+    "depthZ": 16.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10342,
+  "vertices": 20020,
+  "kb": 785.74
+}

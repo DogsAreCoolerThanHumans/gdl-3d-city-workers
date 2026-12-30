@@ -1,0 +1,36 @@
+{
+  "id": "B2849",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #2849",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2849_real_vallart.glb",
+  "builderScript": "build_B2849.mjs",
+  "lat": 20.668456,
+  "lon": -103.424826,
+  "catedralOffsetM": [
+    -8039.2,
+    0,
+    914.9
+  ],
+  "yawDeg": 176,
+  "streetFrontAzimuthDeg": 176,
+  "dimensionsM": {
+    "widthX": 13.1,
+    "heightY": 7.6,
+    "depthZ": 12.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8992,
+  "vertices": 17107,
+  "kb": 680.4
+}

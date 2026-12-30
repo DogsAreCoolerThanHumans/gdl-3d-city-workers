@@ -1,0 +1,36 @@
+{
+  "id": "B3040",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #3040",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3040_real_vallart.glb",
+  "builderScript": "build_B3040.mjs",
+  "lat": 20.668499,
+  "lon": -103.423677,
+  "catedralOffsetM": [
+    -7919.7,
+    0,
+    910.2
+  ],
+  "yawDeg": 2.5,
+  "streetFrontAzimuthDeg": 2.5,
+  "dimensionsM": {
+    "widthX": 9.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8990,
+  "vertices": 12096,
+  "kb": 497.79
+}

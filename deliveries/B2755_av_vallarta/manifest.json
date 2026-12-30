@@ -1,0 +1,36 @@
+{
+  "id": "B2755",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Rubens #2755",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2755_av_vallarta.glb",
+  "builderScript": "build_B2755.mjs",
+  "lat": 20.678535,
+  "lon": -103.426768,
+  "catedralOffsetM": [
+    -8241.1,
+    0,
+    -200.9
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 7.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8276,
+  "vertices": 10903,
+  "kb": 456.93
+}

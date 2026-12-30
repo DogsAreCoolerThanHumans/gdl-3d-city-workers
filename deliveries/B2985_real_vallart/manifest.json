@@ -1,0 +1,36 @@
+{
+  "id": "B2985",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #2985",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2985_real_vallart.glb",
+  "builderScript": "build_B2985.mjs",
+  "lat": 20.668608,
+  "lon": -103.42349,
+  "catedralOffsetM": [
+    -7900.3,
+    0,
+    898.1
+  ],
+  "yawDeg": 2.5,
+  "streetFrontAzimuthDeg": 2.5,
+  "dimensionsM": {
+    "widthX": 15.6,
+    "heightY": 8.3,
+    "depthZ": 12
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8824,
+  "vertices": 15762,
+  "kb": 628.13
+}

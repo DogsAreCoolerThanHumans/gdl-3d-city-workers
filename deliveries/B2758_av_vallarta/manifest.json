@@ -1,0 +1,36 @@
+{
+  "id": "B2758",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #2758",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2758_av_vallarta.glb",
+  "builderScript": "build_B2758.mjs",
+  "lat": 20.678549,
+  "lon": -103.423983,
+  "catedralOffsetM": [
+    -7951.6,
+    0,
+    -202.5
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 17.2,
+    "heightY": 8.6,
+    "depthZ": 12.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9508,
+  "vertices": 16356,
+  "kb": 649.62
+}

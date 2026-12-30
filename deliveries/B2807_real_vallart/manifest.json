@@ -1,0 +1,36 @@
+{
+  "id": "B2807",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #2807",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2807_real_vallart.glb",
+  "builderScript": "build_B2807.mjs",
+  "lat": 20.670407,
+  "lon": -103.421069,
+  "catedralOffsetM": [
+    -7648.6,
+    0,
+    698.9
+  ],
+  "yawDeg": 90.5,
+  "streetFrontAzimuthDeg": 90.5,
+  "dimensionsM": {
+    "widthX": 9,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8500,
+  "vertices": 11735,
+  "kb": 484.71
+}

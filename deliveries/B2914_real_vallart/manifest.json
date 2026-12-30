@@ -1,0 +1,36 @@
+{
+  "id": "B2914",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle George F. Handel #2914",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2914_real_vallart.glb",
+  "builderScript": "build_B2914.mjs",
+  "lat": 20.672976,
+  "lon": -103.419803,
+  "catedralOffsetM": [
+    -7517,
+    0,
+    414.5
+  ],
+  "yawDeg": 3.2,
+  "streetFrontAzimuthDeg": 3.2,
+  "dimensionsM": {
+    "widthX": 16.3,
+    "heightY": 11.2,
+    "depthZ": 12.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10552,
+  "vertices": 18162,
+  "kb": 720.06
+}

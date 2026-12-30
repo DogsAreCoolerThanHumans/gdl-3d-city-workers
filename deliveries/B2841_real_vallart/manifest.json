@@ -1,0 +1,36 @@
+{
+  "id": "B2841",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Millet #2841",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2841_real_vallart.glb",
+  "builderScript": "build_B2841.mjs",
+  "lat": 20.670235,
+  "lon": -103.429528,
+  "catedralOffsetM": [
+    -8528,
+    0,
+    718
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 17.6,
+    "heightY": 9,
+    "depthZ": 13.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8956,
+  "vertices": 15920,
+  "kb": 633.63
+}

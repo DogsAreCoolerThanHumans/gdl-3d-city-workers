@@ -1,0 +1,36 @@
+{
+  "id": "B2962",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Johann Sebastián Bach #2962",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2962_rafael_sanzi.glb",
+  "builderScript": "build_B2962.mjs",
+  "lat": 20.673962,
+  "lon": -103.430967,
+  "catedralOffsetM": [
+    -8677.6,
+    0,
+    305.4
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 12.2,
+    "heightY": 7.6,
+    "depthZ": 7.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9070,
+  "vertices": 15972,
+  "kb": 633.58
+}

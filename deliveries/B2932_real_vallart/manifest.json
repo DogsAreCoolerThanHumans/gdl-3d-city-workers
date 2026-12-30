@@ -1,0 +1,36 @@
+{
+  "id": "B2932",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #2932",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2932_real_vallart.glb",
+  "builderScript": "build_B2932.mjs",
+  "lat": 20.674542,
+  "lon": -103.419832,
+  "catedralOffsetM": [
+    -7520,
+    0,
+    241.1
+  ],
+  "yawDeg": 61.8,
+  "streetFrontAzimuthDeg": 61.8,
+  "dimensionsM": {
+    "widthX": 11.6,
+    "heightY": 7.6,
+    "depthZ": 5.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9058,
+  "vertices": 12071,
+  "kb": 498.13
+}

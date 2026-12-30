@@ -1,0 +1,36 @@
+{
+  "id": "B2952",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #2952",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2952_real_vallart.glb",
+  "builderScript": "build_B2952.mjs",
+  "lat": 20.668656,
+  "lon": -103.427281,
+  "catedralOffsetM": [
+    -8294.4,
+    0,
+    892.8
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 7.4,
+    "heightY": 7.6,
+    "depthZ": 4.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9788,
+  "vertices": 13314,
+  "kb": 542.66
+}

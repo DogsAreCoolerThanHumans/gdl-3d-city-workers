@@ -1,0 +1,36 @@
+{
+  "id": "B2752",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Claude Debussy #2752",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B2752_rafael_sanzi.glb",
+  "builderScript": "build_B2752.mjs",
+  "lat": 20.67502,
+  "lon": -103.430567,
+  "catedralOffsetM": [
+    -8636.1,
+    0,
+    188.2
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 6.8,
+    "heightY": 7.6,
+    "depthZ": 4.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8866,
+  "vertices": 11223,
+  "kb": 468.07
+}

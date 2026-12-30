@@ -1,0 +1,36 @@
+{
+  "id": "B3480",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #3480",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3480_real_vallart.glb",
+  "builderScript": "build_B3480.mjs",
+  "lat": 20.670749,
+  "lon": -103.430615,
+  "catedralOffsetM": [
+    -8641.1,
+    0,
+    661.1
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 20,
+    "heightY": 7.6,
+    "depthZ": 7.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9494,
+  "vertices": 14576,
+  "kb": 584.48
+}

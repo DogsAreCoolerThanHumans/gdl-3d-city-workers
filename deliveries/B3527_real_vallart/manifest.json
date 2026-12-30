@@ -1,0 +1,36 @@
+{
+  "id": "B3527",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #3527",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3527_real_vallart.glb",
+  "builderScript": "build_B3527.mjs",
+  "lat": 20.671487,
+  "lon": -103.431036,
+  "catedralOffsetM": [
+    -8684.8,
+    0,
+    579.4
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 8.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7902,
+  "vertices": 10401,
+  "kb": 434.3
+}

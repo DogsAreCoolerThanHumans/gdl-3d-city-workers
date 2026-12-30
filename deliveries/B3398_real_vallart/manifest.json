@@ -1,0 +1,36 @@
+{
+  "id": "B3398",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #3398",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3398_real_vallart.glb",
+  "builderScript": "build_B3398.mjs",
+  "lat": 20.675705,
+  "lon": -103.419773,
+  "catedralOffsetM": [
+    -7513.9,
+    0,
+    112.4
+  ],
+  "yawDeg": 141.2,
+  "streetFrontAzimuthDeg": 141.2,
+  "dimensionsM": {
+    "widthX": 20.9,
+    "heightY": 7.6,
+    "depthZ": 11.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10396,
+  "vertices": 18577,
+  "kb": 737.88
+}

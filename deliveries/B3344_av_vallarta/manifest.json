@@ -1,0 +1,36 @@
+{
+  "id": "B3344",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #3344",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3344_av_vallarta.glb",
+  "builderScript": "build_B3344.mjs",
+  "lat": 20.679199,
+  "lon": -103.42523,
+  "catedralOffsetM": [
+    -8081.2,
+    0,
+    -274.5
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 29.5,
+    "heightY": 7.6,
+    "depthZ": 16.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10692,
+  "vertices": 18358,
+  "kb": 728.68
+}

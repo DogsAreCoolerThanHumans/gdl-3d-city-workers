@@ -1,0 +1,36 @@
+{
+  "id": "B3458",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #3458",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3458_real_vallart.glb",
+  "builderScript": "build_B3458.mjs",
+  "lat": 20.668144,
+  "lon": -103.423665,
+  "catedralOffsetM": [
+    -7918.5,
+    0,
+    949.5
+  ],
+  "yawDeg": 1.8,
+  "streetFrontAzimuthDeg": 1.8,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 11.2,
+    "depthZ": 13.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11692,
+  "vertices": 21221,
+  "kb": 838.42
+}

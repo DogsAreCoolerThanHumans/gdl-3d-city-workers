@@ -1,0 +1,36 @@
+{
+  "id": "B3443",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #3443",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3443_real_vallart.glb",
+  "builderScript": "build_B3443.mjs",
+  "lat": 20.668491,
+  "lon": -103.42796,
+  "catedralOffsetM": [
+    -8365,
+    0,
+    911.1
+  ],
+  "yawDeg": 168.4,
+  "streetFrontAzimuthDeg": 168.4,
+  "dimensionsM": {
+    "widthX": 7.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7830,
+  "vertices": 10173,
+  "kb": 425.86
+}

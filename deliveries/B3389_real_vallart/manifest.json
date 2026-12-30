@@ -1,0 +1,36 @@
+{
+  "id": "B3389",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #3389",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3389_real_vallart.glb",
+  "builderScript": "build_B3389.mjs",
+  "lat": 20.674026,
+  "lon": -103.419371,
+  "catedralOffsetM": [
+    -7472.1,
+    0,
+    298.3
+  ],
+  "yawDeg": 90.4,
+  "streetFrontAzimuthDeg": 90.4,
+  "dimensionsM": {
+    "widthX": 15.6,
+    "heightY": 7.6,
+    "depthZ": 15.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9170,
+  "vertices": 16662,
+  "kb": 665.8
+}

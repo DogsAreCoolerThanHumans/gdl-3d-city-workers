@@ -1,0 +1,36 @@
+{
+  "id": "B3467",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #3467",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3467_av_vallarta.glb",
+  "builderScript": "build_B3467.mjs",
+  "lat": 20.679075,
+  "lon": -103.423595,
+  "catedralOffsetM": [
+    -7911.2,
+    0,
+    -260.7
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 8,
+    "heightY": 7.6,
+    "depthZ": 7.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7958,
+  "vertices": 10601,
+  "kb": 441.63
+}

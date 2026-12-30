@@ -1,0 +1,36 @@
+{
+  "id": "B3310",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #3310",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3310_real_vallart.glb",
+  "builderScript": "build_B3310.mjs",
+  "lat": 20.668374,
+  "lon": -103.427337,
+  "catedralOffsetM": [
+    -8300.3,
+    0,
+    924
+  ],
+  "yawDeg": 168.4,
+  "streetFrontAzimuthDeg": 168.4,
+  "dimensionsM": {
+    "widthX": 8.2,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8388,
+  "vertices": 16478,
+  "kb": 648.16
+}

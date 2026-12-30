@@ -1,0 +1,36 @@
+{
+  "id": "B3330",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Domenico Scarlatti #3330",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3330_real_vallart.glb",
+  "builderScript": "build_B3330.mjs",
+  "lat": 20.675339,
+  "lon": -103.419701,
+  "catedralOffsetM": [
+    -7506.4,
+    0,
+    152.9
+  ],
+  "yawDeg": 141.5,
+  "streetFrontAzimuthDeg": 141.5,
+  "dimensionsM": {
+    "widthX": 5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8236,
+  "vertices": 16318,
+  "kb": 640.76
+}

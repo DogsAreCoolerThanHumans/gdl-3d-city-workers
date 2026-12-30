@@ -1,0 +1,36 @@
+{
+  "id": "B3399",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Claude Debussy #3399",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3399_rafael_sanzi.glb",
+  "builderScript": "build_B3399.mjs",
+  "lat": 20.675174,
+  "lon": -103.431125,
+  "catedralOffsetM": [
+    -8694.1,
+    0,
+    171.2
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 14.8,
+    "heightY": 7.6,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9362,
+  "vertices": 18060,
+  "kb": 710.26
+}

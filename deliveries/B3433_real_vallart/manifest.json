@@ -1,0 +1,36 @@
+{
+  "id": "B3433",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #3433",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3433_real_vallart.glb",
+  "builderScript": "build_B3433.mjs",
+  "lat": 20.67564,
+  "lon": -103.419708,
+  "catedralOffsetM": [
+    -7507.1,
+    0,
+    119.6
+  ],
+  "yawDeg": 141.2,
+  "streetFrontAzimuthDeg": 141.2,
+  "dimensionsM": {
+    "widthX": 18.1,
+    "heightY": 7.6,
+    "depthZ": 5.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9252,
+  "vertices": 14106,
+  "kb": 575.89
+}

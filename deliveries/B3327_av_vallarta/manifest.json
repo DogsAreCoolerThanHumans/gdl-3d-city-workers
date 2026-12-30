@@ -1,0 +1,36 @@
+{
+  "id": "B3327",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Goya #3327",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3327_av_vallarta.glb",
+  "builderScript": "build_B3327.mjs",
+  "lat": 20.678734,
+  "lon": -103.422998,
+  "catedralOffsetM": [
+    -7849.1,
+    0,
+    -223
+  ],
+  "yawDeg": 7.6,
+  "streetFrontAzimuthDeg": 7.6,
+  "dimensionsM": {
+    "widthX": 12,
+    "heightY": 7.6,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8602,
+  "vertices": 16540,
+  "kb": 653.21
+}

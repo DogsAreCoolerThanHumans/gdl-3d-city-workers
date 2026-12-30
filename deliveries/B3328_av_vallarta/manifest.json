@@ -1,0 +1,36 @@
+{
+  "id": "B3328",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cumbres #3328",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3328_av_vallarta.glb",
+  "builderScript": "build_B3328.mjs",
+  "lat": 20.677671,
+  "lon": -103.421274,
+  "catedralOffsetM": [
+    -7669.9,
+    0,
+    -105.3
+  ],
+  "yawDeg": 141.5,
+  "streetFrontAzimuthDeg": 141.5,
+  "dimensionsM": {
+    "widthX": 9.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8980,
+  "vertices": 12274,
+  "kb": 503.99
+}

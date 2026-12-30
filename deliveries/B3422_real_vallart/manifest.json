@@ -1,0 +1,36 @@
+{
+  "id": "B3422",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #3422",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3422_real_vallart.glb",
+  "builderScript": "build_B3422.mjs",
+  "lat": 20.674331,
+  "lon": -103.419368,
+  "catedralOffsetM": [
+    -7471.8,
+    0,
+    264.5
+  ],
+  "yawDeg": 90.4,
+  "streetFrontAzimuthDeg": 90.4,
+  "dimensionsM": {
+    "widthX": 9.5,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10278,
+  "vertices": 17565,
+  "kb": 701.72
+}

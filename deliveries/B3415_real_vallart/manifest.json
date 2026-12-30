@@ -1,0 +1,36 @@
+{
+  "id": "B3415",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #3415",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3415_real_vallart.glb",
+  "builderScript": "build_B3415.mjs",
+  "lat": 20.673275,
+  "lon": -103.419339,
+  "catedralOffsetM": [
+    -7468.7,
+    0,
+    381.4
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 14.5,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8762,
+  "vertices": 12960,
+  "kb": 534.55
+}

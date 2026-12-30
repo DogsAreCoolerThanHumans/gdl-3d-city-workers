@@ -1,0 +1,36 @@
+{
+  "id": "B3493",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #3493",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3493_real_vallart.glb",
+  "builderScript": "build_B3493.mjs",
+  "lat": 20.668017,
+  "lon": -103.424087,
+  "catedralOffsetM": [
+    -7962.4,
+    0,
+    963.6
+  ],
+  "yawDeg": 173.5,
+  "streetFrontAzimuthDeg": 173.5,
+  "dimensionsM": {
+    "widthX": 112.6,
+    "heightY": 7.6,
+    "depthZ": 25
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 13166,
+  "vertices": 21502,
+  "kb": 859.8
+}

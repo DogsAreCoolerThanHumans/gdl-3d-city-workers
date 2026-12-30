@@ -1,0 +1,36 @@
+{
+  "id": "B3531",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Claude Debussy #3531",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3531_rafael_sanzi.glb",
+  "builderScript": "build_B3531.mjs",
+  "lat": 20.674856,
+  "lon": -103.431329,
+  "catedralOffsetM": [
+    -8715.3,
+    0,
+    206.4
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 6.2,
+    "heightY": 7.6,
+    "depthZ": 4.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8114,
+  "vertices": 15926,
+  "kb": 626.28
+}

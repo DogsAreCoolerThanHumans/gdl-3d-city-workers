@@ -1,0 +1,36 @@
+{
+  "id": "B3518",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #3518",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3518_real_vallart.glb",
+  "builderScript": "build_B3518.mjs",
+  "lat": 20.67405,
+  "lon": -103.419256,
+  "catedralOffsetM": [
+    -7460.1,
+    0,
+    295.6
+  ],
+  "yawDeg": 90.4,
+  "streetFrontAzimuthDeg": 90.4,
+  "dimensionsM": {
+    "widthX": 8.9,
+    "heightY": 7.6,
+    "depthZ": 6.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10028,
+  "vertices": 17063,
+  "kb": 682.66
+}

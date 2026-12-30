@@ -1,0 +1,36 @@
+{
+  "id": "B3441",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #3441",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3441_real_vallart.glb",
+  "builderScript": "build_B3441.mjs",
+  "lat": 20.672779,
+  "lon": -103.41937,
+  "catedralOffsetM": [
+    -7472,
+    0,
+    436.3
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 5.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8200,
+  "vertices": 15284,
+  "kb": 609.31
+}

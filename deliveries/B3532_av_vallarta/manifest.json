@@ -1,0 +1,36 @@
+{
+  "id": "B3532",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cumbres #3532",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3532_av_vallarta.glb",
+  "builderScript": "build_B3532.mjs",
+  "lat": 20.67714,
+  "lon": -103.420512,
+  "catedralOffsetM": [
+    -7590.7,
+    0,
+    -46.5
+  ],
+  "yawDeg": 141.6,
+  "streetFrontAzimuthDeg": 141.6,
+  "dimensionsM": {
+    "widthX": 32.8,
+    "heightY": 7.6,
+    "depthZ": 36.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10904,
+  "vertices": 15766,
+  "kb": 638.88
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3498",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #3498",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3498_av_vallarta.glb",
+  "builderScript": "build_B3498.mjs",
+  "lat": 20.679271,
+  "lon": -103.426287,
+  "catedralOffsetM": [
+    -8191.1,
+    0,
+    -282.4
+  ],
+  "yawDeg": 11,
+  "streetFrontAzimuthDeg": 11,
+  "dimensionsM": {
+    "widthX": 9.4,
+    "heightY": 7.6,
+    "depthZ": 8.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8520,
+  "vertices": 16670,
+  "kb": 658.16
+}

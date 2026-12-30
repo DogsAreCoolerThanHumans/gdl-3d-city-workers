@@ -1,0 +1,36 @@
+{
+  "id": "B3445",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #3445",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3445_real_vallart.glb",
+  "builderScript": "build_B3445.mjs",
+  "lat": 20.668385,
+  "lon": -103.427715,
+  "catedralOffsetM": [
+    -8339.6,
+    0,
+    922.8
+  ],
+  "yawDeg": 168.4,
+  "streetFrontAzimuthDeg": 168.4,
+  "dimensionsM": {
+    "widthX": 14.4,
+    "heightY": 7.6,
+    "depthZ": 8.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8626,
+  "vertices": 13666,
+  "kb": 558.38
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3416",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Domenico Scarlatti #3416",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3416_real_vallart.glb",
+  "builderScript": "build_B3416.mjs",
+  "lat": 20.674496,
+  "lon": -103.419402,
+  "catedralOffsetM": [
+    -7475.3,
+    0,
+    246.2
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 7.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8816,
+  "vertices": 13706,
+  "kb": 552.48
+}

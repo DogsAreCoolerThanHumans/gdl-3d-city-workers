@@ -1,0 +1,36 @@
+{
+  "id": "B3302",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #3302",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3302_rafael_sanzi.glb",
+  "builderScript": "build_B3302.mjs",
+  "lat": 20.67516,
+  "lon": -103.431036,
+  "catedralOffsetM": [
+    -8684.8,
+    0,
+    172.7
+  ],
+  "yawDeg": 102.5,
+  "streetFrontAzimuthDeg": 102.5,
+  "dimensionsM": {
+    "widthX": 10.9,
+    "heightY": 7.6,
+    "depthZ": 6.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10208,
+  "vertices": 17727,
+  "kb": 706.22
+}

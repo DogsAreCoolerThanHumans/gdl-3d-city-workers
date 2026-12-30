@@ -1,0 +1,36 @@
+{
+  "id": "B3424",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #3424",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3424_real_vallart.glb",
+  "builderScript": "build_B3424.mjs",
+  "lat": 20.66893,
+  "lon": -103.428744,
+  "catedralOffsetM": [
+    -8446.5,
+    0,
+    862.5
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 7.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9113,
+  "vertices": 11951,
+  "kb": 495.11
+}

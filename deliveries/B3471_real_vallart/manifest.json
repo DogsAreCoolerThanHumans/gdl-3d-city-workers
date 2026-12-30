@@ -1,0 +1,36 @@
+{
+  "id": "B3471",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #3471",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3471_real_vallart.glb",
+  "builderScript": "build_B3471.mjs",
+  "lat": 20.668575,
+  "lon": -103.428209,
+  "catedralOffsetM": [
+    -8390.9,
+    0,
+    901.8
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 42.4,
+    "heightY": 7.6,
+    "depthZ": 20.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10402,
+  "vertices": 20140,
+  "kb": 791.27
+}

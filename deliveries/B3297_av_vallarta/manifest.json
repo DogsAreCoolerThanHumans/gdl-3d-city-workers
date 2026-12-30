@@ -1,0 +1,36 @@
+{
+  "id": "B3297",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Miguel Ángel #3297",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3297_av_vallarta.glb",
+  "builderScript": "build_B3297.mjs",
+  "lat": 20.67899,
+  "lon": -103.423884,
+  "catedralOffsetM": [
+    -7941.3,
+    0,
+    -251.3
+  ],
+  "yawDeg": 27.7,
+  "streetFrontAzimuthDeg": 27.7,
+  "dimensionsM": {
+    "widthX": 14.9,
+    "heightY": 11.2,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10052,
+  "vertices": 18218,
+  "kb": 721.7
+}

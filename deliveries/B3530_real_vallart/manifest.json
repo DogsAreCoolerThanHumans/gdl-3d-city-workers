@@ -1,0 +1,36 @@
+{
+  "id": "B3530",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #3530",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3530_real_vallart.glb",
+  "builderScript": "build_B3530.mjs",
+  "lat": 20.6728,
+  "lon": -103.419292,
+  "catedralOffsetM": [
+    -7463.9,
+    0,
+    434
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 4.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9953,
+  "vertices": 17164,
+  "kb": 685.76
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3431",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Velázquez #3431",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3431_av_vallarta.glb",
+  "builderScript": "build_B3431.mjs",
+  "lat": 20.679241,
+  "lon": -103.426107,
+  "catedralOffsetM": [
+    -8172.4,
+    0,
+    -279.1
+  ],
+  "yawDeg": 9.4,
+  "streetFrontAzimuthDeg": 9.4,
+  "dimensionsM": {
+    "widthX": 8.6,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8174,
+  "vertices": 11662,
+  "kb": 481.9
+}

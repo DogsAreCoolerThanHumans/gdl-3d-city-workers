@@ -1,0 +1,36 @@
+{
+  "id": "B3361",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #3361",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3361_plaza_galeri.glb",
+  "builderScript": "build_B3361.mjs",
+  "lat": 20.677532,
+  "lon": -103.429619,
+  "catedralOffsetM": [
+    -8537.5,
+    0,
+    -89.9
+  ],
+  "yawDeg": 12.2,
+  "streetFrontAzimuthDeg": 12.2,
+  "dimensionsM": {
+    "widthX": 12.5,
+    "heightY": 11.2,
+    "depthZ": 12
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9966,
+  "vertices": 17466,
+  "kb": 698.98
+}

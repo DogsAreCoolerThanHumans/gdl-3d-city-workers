@@ -1,0 +1,36 @@
+{
+  "id": "B3345",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #3345",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3345_real_vallart.glb",
+  "builderScript": "build_B3345.mjs",
+  "lat": 20.671873,
+  "lon": -103.431003,
+  "catedralOffsetM": [
+    -8681.4,
+    0,
+    536.6
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 20.3,
+    "heightY": 7.6,
+    "depthZ": 16.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9136,
+  "vertices": 16280,
+  "kb": 649
+}

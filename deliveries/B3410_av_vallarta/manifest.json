@@ -1,0 +1,36 @@
+{
+  "id": "B3410",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Millet #3410",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3410_av_vallarta.glb",
+  "builderScript": "build_B3410.mjs",
+  "lat": 20.678838,
+  "lon": -103.427642,
+  "catedralOffsetM": [
+    -8332,
+    0,
+    -234.5
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 18.4,
+    "heightY": 7.6,
+    "depthZ": 6.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10412,
+  "vertices": 17185,
+  "kb": 688.36
+}

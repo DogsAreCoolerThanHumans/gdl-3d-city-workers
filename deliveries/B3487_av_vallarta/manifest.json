@@ -1,0 +1,36 @@
+{
+  "id": "B3487",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cumbres #3487",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3487_av_vallarta.glb",
+  "builderScript": "build_B3487.mjs",
+  "lat": 20.677735,
+  "lon": -103.421129,
+  "catedralOffsetM": [
+    -7654.8,
+    0,
+    -112.4
+  ],
+  "yawDeg": 141.6,
+  "streetFrontAzimuthDeg": 141.6,
+  "dimensionsM": {
+    "widthX": 17.3,
+    "heightY": 7.6,
+    "depthZ": 9.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9072,
+  "vertices": 13129,
+  "kb": 541.49
+}

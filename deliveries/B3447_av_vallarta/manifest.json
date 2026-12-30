@@ -1,0 +1,36 @@
+{
+  "id": "B3447",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Velázquez #3447",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3447_av_vallarta.glb",
+  "builderScript": "build_B3447.mjs",
+  "lat": 20.679288,
+  "lon": -103.425685,
+  "catedralOffsetM": [
+    -8128.5,
+    0,
+    -284.3
+  ],
+  "yawDeg": 9.4,
+  "streetFrontAzimuthDeg": 9.4,
+  "dimensionsM": {
+    "widthX": 29,
+    "heightY": 7.6,
+    "depthZ": 18.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11806,
+  "vertices": 22948,
+  "kb": 898.12
+}

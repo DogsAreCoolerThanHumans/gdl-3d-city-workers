@@ -1,0 +1,36 @@
+{
+  "id": "B3346",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #3346",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3346_real_vallart.glb",
+  "builderScript": "build_B3346.mjs",
+  "lat": 20.674287,
+  "lon": -103.419445,
+  "catedralOffsetM": [
+    -7479.8,
+    0,
+    269.4
+  ],
+  "yawDeg": 90.4,
+  "streetFrontAzimuthDeg": 90.4,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7790,
+  "vertices": 14422,
+  "kb": 571.61
+}

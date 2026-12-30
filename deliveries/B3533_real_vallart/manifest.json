@@ -1,0 +1,36 @@
+{
+  "id": "B3533",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Millet #3533",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3533_real_vallart.glb",
+  "builderScript": "build_B3533.mjs",
+  "lat": 20.669466,
+  "lon": -103.429592,
+  "catedralOffsetM": [
+    -8534.7,
+    0,
+    803.1
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 14.7,
+    "heightY": 8.5,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9016,
+  "vertices": 17413,
+  "kb": 691.29
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3301",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #3301",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3301_av_vallarta.glb",
+  "builderScript": "build_B3301.mjs",
+  "lat": 20.679154,
+  "lon": -103.424867,
+  "catedralOffsetM": [
+    -8043.5,
+    0,
+    -269.5
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 24.2,
+    "heightY": 7.6,
+    "depthZ": 19.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11228,
+  "vertices": 20146,
+  "kb": 801.48
+}

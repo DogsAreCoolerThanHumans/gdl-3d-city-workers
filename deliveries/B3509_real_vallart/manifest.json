@@ -1,0 +1,36 @@
+{
+  "id": "B3509",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #3509",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3509_real_vallart.glb",
+  "builderScript": "build_B3509.mjs",
+  "lat": 20.669223,
+  "lon": -103.421427,
+  "catedralOffsetM": [
+    -7685.8,
+    0,
+    830
+  ],
+  "yawDeg": 91.1,
+  "streetFrontAzimuthDeg": 91.1,
+  "dimensionsM": {
+    "widthX": 9.6,
+    "heightY": 7.6,
+    "depthZ": 5.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8618,
+  "vertices": 14513,
+  "kb": 583.77
+}

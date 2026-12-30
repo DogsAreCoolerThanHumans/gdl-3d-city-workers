@@ -1,0 +1,36 @@
+{
+  "id": "B3511",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #3511",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3511_plaza_galeri.glb",
+  "builderScript": "build_B3511.mjs",
+  "lat": 20.677764,
+  "lon": -103.429566,
+  "catedralOffsetM": [
+    -8532,
+    0,
+    -115.6
+  ],
+  "yawDeg": 11.9,
+  "streetFrontAzimuthDeg": 11.9,
+  "dimensionsM": {
+    "widthX": 13.7,
+    "heightY": 8.2,
+    "depthZ": 13
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9072,
+  "vertices": 12958,
+  "kb": 535.4
+}

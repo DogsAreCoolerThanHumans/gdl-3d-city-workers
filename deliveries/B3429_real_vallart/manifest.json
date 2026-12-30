@@ -1,0 +1,36 @@
+{
+  "id": "B3429",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #3429",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3429_real_vallart.glb",
+  "builderScript": "build_B3429.mjs",
+  "lat": 20.672203,
+  "lon": -103.419504,
+  "catedralOffsetM": [
+    -7485.9,
+    0,
+    500.1
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 23.1,
+    "heightY": 7.6,
+    "depthZ": 9.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8984,
+  "vertices": 15786,
+  "kb": 630.75
+}

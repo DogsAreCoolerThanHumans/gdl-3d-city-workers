@@ -1,0 +1,36 @@
+{
+  "id": "B3462",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #3462",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3462_av_vallarta.glb",
+  "builderScript": "build_B3462.mjs",
+  "lat": 20.67911,
+  "lon": -103.423746,
+  "catedralOffsetM": [
+    -7926.9,
+    0,
+    -264.6
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 17.1,
+    "heightY": 8.9,
+    "depthZ": 16
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9060,
+  "vertices": 17750,
+  "kb": 698.38
+}

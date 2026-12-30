@@ -1,0 +1,36 @@
+{
+  "id": "B3377",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #3377",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3377_real_vallart.glb",
+  "builderScript": "build_B3377.mjs",
+  "lat": 20.668181,
+  "lon": -103.423816,
+  "catedralOffsetM": [
+    -7934.2,
+    0,
+    945.4
+  ],
+  "yawDeg": 1.8,
+  "streetFrontAzimuthDeg": 1.8,
+  "dimensionsM": {
+    "widthX": 54.1,
+    "heightY": 7.6,
+    "depthZ": 23.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11422,
+  "vertices": 20404,
+  "kb": 810.66
+}

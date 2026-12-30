@@ -1,0 +1,36 @@
+{
+  "id": "B3324",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Millet #3324",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3324_real_vallart.glb",
+  "builderScript": "build_B3324.mjs",
+  "lat": 20.669571,
+  "lon": -103.429438,
+  "catedralOffsetM": [
+    -8518.7,
+    0,
+    791.5
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 21,
+    "heightY": 7.6,
+    "depthZ": 9.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10324,
+  "vertices": 15620,
+  "kb": 626.89
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3444",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida de la Patria Sur #3444",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3444_av_vallarta.glb",
+  "builderScript": "build_B3444.mjs",
+  "lat": 20.678404,
+  "lon": -103.422099,
+  "catedralOffsetM": [
+    -7755.7,
+    0,
+    -186.4
+  ],
+  "yawDeg": 11.3,
+  "streetFrontAzimuthDeg": 11.3,
+  "dimensionsM": {
+    "widthX": 7.3,
+    "heightY": 7.6,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9212,
+  "vertices": 12662,
+  "kb": 516.34
+}

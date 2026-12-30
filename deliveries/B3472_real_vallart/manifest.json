@@ -1,0 +1,36 @@
+{
+  "id": "B3472",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #3472",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3472_real_vallart.glb",
+  "builderScript": "build_B3472.mjs",
+  "lat": 20.672682,
+  "lon": -103.419352,
+  "catedralOffsetM": [
+    -7470.1,
+    0,
+    447.1
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 18.6,
+    "heightY": 7.6,
+    "depthZ": 10
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9506,
+  "vertices": 13720,
+  "kb": 558.63
+}

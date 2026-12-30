@@ -1,0 +1,36 @@
+{
+  "id": "B3497",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #3497",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3497_real_vallart.glb",
+  "builderScript": "build_B3497.mjs",
+  "lat": 20.67326,
+  "lon": -103.419269,
+  "catedralOffsetM": [
+    -7461.5,
+    0,
+    383.1
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 9.3,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8580,
+  "vertices": 14135,
+  "kb": 570.32
+}

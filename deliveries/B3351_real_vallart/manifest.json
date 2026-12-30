@@ -1,0 +1,36 @@
+{
+  "id": "B3351",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #3351",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3351_real_vallart.glb",
+  "builderScript": "build_B3351.mjs",
+  "lat": 20.670581,
+  "lon": -103.430355,
+  "catedralOffsetM": [
+    -8614,
+    0,
+    679.7
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 6.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8126,
+  "vertices": 15950,
+  "kb": 627.21
+}

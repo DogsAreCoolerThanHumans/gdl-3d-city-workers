@@ -1,0 +1,36 @@
+{
+  "id": "B3430",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Johann Sebastián Bach #3430",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3430_rafael_sanzi.glb",
+  "builderScript": "build_B3430.mjs",
+  "lat": 20.67415,
+  "lon": -103.431361,
+  "catedralOffsetM": [
+    -8718.6,
+    0,
+    284.5
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 7.7,
+    "depthZ": 14.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9580,
+  "vertices": 17880,
+  "kb": 704.44
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3438",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #3438",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3438_real_vallart.glb",
+  "builderScript": "build_B3438.mjs",
+  "lat": 20.673909,
+  "lon": -103.419316,
+  "catedralOffsetM": [
+    -7466.4,
+    0,
+    311.2
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 11.6,
+    "heightY": 7.6,
+    "depthZ": 9.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8640,
+  "vertices": 16910,
+  "kb": 666.45
+}

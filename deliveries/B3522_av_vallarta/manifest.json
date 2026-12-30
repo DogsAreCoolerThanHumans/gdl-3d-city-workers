@@ -1,0 +1,36 @@
+{
+  "id": "B3522",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #3522",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3522_av_vallarta.glb",
+  "builderScript": "build_B3522.mjs",
+  "lat": 20.679205,
+  "lon": -103.426741,
+  "catedralOffsetM": [
+    -8238.3,
+    0,
+    -275.1
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 16.8,
+    "heightY": 8.1,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8988,
+  "vertices": 17606,
+  "kb": 692.91
+}

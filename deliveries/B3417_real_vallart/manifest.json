@@ -1,0 +1,36 @@
+{
+  "id": "B3417",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #3417",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3417_real_vallart.glb",
+  "builderScript": "build_B3417.mjs",
+  "lat": 20.673733,
+  "lon": -103.419327,
+  "catedralOffsetM": [
+    -7467.5,
+    0,
+    330.7
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 4.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8180,
+  "vertices": 15556,
+  "kb": 616.32
+}

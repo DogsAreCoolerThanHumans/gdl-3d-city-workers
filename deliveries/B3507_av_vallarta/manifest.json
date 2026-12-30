@@ -1,0 +1,36 @@
+{
+  "id": "B3507",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida de la Patria Sur #3507",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3507_av_vallarta.glb",
+  "builderScript": "build_B3507.mjs",
+  "lat": 20.678541,
+  "lon": -103.422238,
+  "catedralOffsetM": [
+    -7770.1,
+    0,
+    -201.6
+  ],
+  "yawDeg": 11.3,
+  "streetFrontAzimuthDeg": 11.3,
+  "dimensionsM": {
+    "widthX": 17.1,
+    "heightY": 21.3,
+    "depthZ": 15.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 15898,
+  "vertices": 31132,
+  "kb": 1209.01
+}

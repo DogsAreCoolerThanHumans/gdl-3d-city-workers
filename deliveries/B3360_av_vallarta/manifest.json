@@ -1,0 +1,36 @@
+{
+  "id": "B3360",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #3360",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3360_av_vallarta.glb",
+  "builderScript": "build_B3360.mjs",
+  "lat": 20.679124,
+  "lon": -103.426444,
+  "catedralOffsetM": [
+    -8207.4,
+    0,
+    -266.2
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 9.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9228,
+  "vertices": 12502,
+  "kb": 511.64
+}

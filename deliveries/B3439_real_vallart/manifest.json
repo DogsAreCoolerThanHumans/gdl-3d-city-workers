@@ -1,0 +1,36 @@
+{
+  "id": "B3439",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Domenico Scarlatti #3439",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3439_real_vallart.glb",
+  "builderScript": "build_B3439.mjs",
+  "lat": 20.675245,
+  "lon": -103.419562,
+  "catedralOffsetM": [
+    -7491.9,
+    0,
+    163.3
+  ],
+  "yawDeg": 141.5,
+  "streetFrontAzimuthDeg": 141.5,
+  "dimensionsM": {
+    "widthX": 15,
+    "heightY": 7.6,
+    "depthZ": 13
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8832,
+  "vertices": 13370,
+  "kb": 546.02
+}

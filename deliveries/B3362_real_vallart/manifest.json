@@ -1,0 +1,36 @@
+{
+  "id": "B3362",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #3362",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3362_real_vallart.glb",
+  "builderScript": "build_B3362.mjs",
+  "lat": 20.672012,
+  "lon": -103.431074,
+  "catedralOffsetM": [
+    -8688.8,
+    0,
+    521.2
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 12.8,
+    "heightY": 7.6,
+    "depthZ": 9.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9806,
+  "vertices": 16287,
+  "kb": 654.02
+}

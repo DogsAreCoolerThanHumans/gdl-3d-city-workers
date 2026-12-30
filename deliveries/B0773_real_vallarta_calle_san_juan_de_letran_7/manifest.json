@@ -1,0 +1,64 @@
+{
+  "id": "B0773",
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #773",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0773_real_vallarta_calle_san_juan_de_letran_7.glb",
+  "builderScript": "build_B0773.mjs",
+  "lat": 20.670224,
+  "lon": -103.422817,
+  "catedralOffsetM": [
+    -7830.3,
+    0,
+    719.2
+  ],
+  "yawDeg": 90.5,
+  "streetFrontAzimuthDeg": 90.5,
+  "dimensionsM": {
+    "widthX": 19.6,
+    "heightY": 7.6,
+    "depthZ": 17.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0773_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle San Juan de Letrán",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.85,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 858212,
+    "kb": 838.1,
+    "vertices": 21158,
+    "triangles": 12264,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -10.584,
+      0,
+      -9.558
+    ],
+    "bboxMax": [
+      10.584,
+      9.07,
+      12.0135
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0494",
+  "title": "Bloque Real Vallarta Calle Service #494",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0494_real_vallarta_calle_service_494.glb",
+  "builderScript": "build_B0494.mjs",
+  "lat": 20.670596,
+  "lon": -103.424145,
+  "catedralOffsetM": [
+    -7968.4,
+    0,
+    678
+  ],
+  "yawDeg": 110.9,
+  "streetFrontAzimuthDeg": 110.9,
+  "dimensionsM": {
+    "widthX": 7.8,
+    "heightY": 7.6,
+    "depthZ": 5.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0494_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Service",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.9,
+      "widthM": 3.276,
+      "heightM": 3.35,
+      "hollowDepthM": 3.016
+    }
+  ],
+  "stats": {
+    "bytes": 598276,
+    "kb": 584.25,
+    "vertices": 14491,
+    "triangles": 8946,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -4.6221,
+      0,
+      -3.31
+    ],
+    "bboxMax": [
+      4.554,
+      9.07,
+      5.1536
+    ]
+  }
+}

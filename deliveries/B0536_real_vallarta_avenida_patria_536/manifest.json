@@ -1,0 +1,64 @@
+{
+  "id": "B0536",
+  "title": "Bloque Real Vallarta Avenida Patria #536",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0536_real_vallarta_avenida_patria_536.glb",
+  "builderScript": "build_B0536.mjs",
+  "lat": 20.670394,
+  "lon": -103.424347,
+  "catedralOffsetM": [
+    -7989.4,
+    0,
+    700.4
+  ],
+  "yawDeg": 30,
+  "streetFrontAzimuthDeg": 30,
+  "dimensionsM": {
+    "widthX": 33.5,
+    "heightY": 7.6,
+    "depthZ": 35
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0536_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 17.5,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1129696,
+    "kb": 1103.22,
+    "vertices": 27834,
+    "triangles": 17142,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -17.7,
+      0,
+      -17.87
+    ],
+    "bboxMax": [
+      17.7,
+      8.9612,
+      22.4977
+    ]
+  }
+}

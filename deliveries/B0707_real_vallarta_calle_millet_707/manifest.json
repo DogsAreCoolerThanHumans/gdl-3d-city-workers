@@ -1,0 +1,64 @@
+{
+  "id": "B0707",
+  "title": "Bloque Real Vallarta Calle Millet #707",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0707_real_vallarta_calle_millet_707.glb",
+  "builderScript": "build_B0707.mjs",
+  "lat": 20.676838,
+  "lon": -103.427641,
+  "catedralOffsetM": [
+    -8331.9,
+    0,
+    -13.1
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 20.9,
+    "heightY": 7.6,
+    "depthZ": 15.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0707_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.95,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1068432,
+    "kb": 1043.39,
+    "vertices": 26246,
+    "triangles": 17056,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -11.62,
+      0,
+      -8.39
+    ],
+    "bboxMax": [
+      11.62,
+      8.92,
+      12.4597
+    ]
+  }
+}

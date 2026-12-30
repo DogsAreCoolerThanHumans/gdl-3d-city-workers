@@ -1,0 +1,64 @@
+{
+  "id": "B0752",
+  "title": "Bloque Av. Rafael Sanzio Calle Boticelli #752",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0752_av_rafael_sanzio_calle_boticelli_752.glb",
+  "builderScript": "build_B0752.mjs",
+  "lat": 20.676482,
+  "lon": -103.428365,
+  "catedralOffsetM": [
+    -8407.1,
+    0,
+    26.4
+  ],
+  "yawDeg": 103.5,
+  "streetFrontAzimuthDeg": 103.5,
+  "dimensionsM": {
+    "widthX": 16.7,
+    "heightY": 11.2,
+    "depthZ": 17
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0752_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Boticelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.5,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 897940,
+    "kb": 876.89,
+    "vertices": 22139,
+    "triangles": 13140,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.1516,
+      0,
+      -8.87
+    ],
+    "bboxMax": [
+      9.1516,
+      12.46,
+      10.36
+    ]
+  }
+}

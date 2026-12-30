@@ -1,0 +1,64 @@
+{
+  "id": "B0528",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #528",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0528_real_vallarta_calle_miguel_angel_528.glb",
+  "builderScript": "build_B0528.mjs",
+  "lat": 20.670374,
+  "lon": -103.426147,
+  "catedralOffsetM": [
+    -8176.5,
+    0,
+    702.6
+  ],
+  "yawDeg": 9.9,
+  "streetFrontAzimuthDeg": 9.9,
+  "dimensionsM": {
+    "widthX": 40.3,
+    "heightY": 7.6,
+    "depthZ": 22.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0528_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1085984,
+    "kb": 1060.53,
+    "vertices": 26957,
+    "triangles": 15562,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -21.0336,
+      0,
+      -12.12
+    ],
+    "bboxMax": [
+      21,
+      9.78,
+      15.1879
+    ]
+  }
+}

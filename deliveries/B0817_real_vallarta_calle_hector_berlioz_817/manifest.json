@@ -1,0 +1,64 @@
+{
+  "id": "B0817",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #817",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0817_real_vallarta_calle_hector_berlioz_817.glb",
+  "builderScript": "build_B0817.mjs",
+  "lat": 20.671475,
+  "lon": -103.421356,
+  "catedralOffsetM": [
+    -7678.4,
+    0,
+    580.7
+  ],
+  "yawDeg": 63.2,
+  "streetFrontAzimuthDeg": 63.2,
+  "dimensionsM": {
+    "widthX": 27.7,
+    "heightY": 7.6,
+    "depthZ": 28.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0817_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 14.3,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1327752,
+    "kb": 1296.63,
+    "vertices": 32704,
+    "triangles": 21508,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -15.02,
+      0,
+      -14.74
+    ],
+    "bboxMax": [
+      15.02,
+      8.92,
+      18.8597
+    ]
+  }
+}

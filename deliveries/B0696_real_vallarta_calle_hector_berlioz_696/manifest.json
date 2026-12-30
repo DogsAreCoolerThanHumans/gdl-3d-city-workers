@@ -1,0 +1,64 @@
+{
+  "id": "B0696",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #696",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0696_real_vallarta_calle_hector_berlioz_696.glb",
+  "builderScript": "build_B0696.mjs",
+  "lat": 20.671454,
+  "lon": -103.42873,
+  "catedralOffsetM": [
+    -8445.1,
+    0,
+    583
+  ],
+  "yawDeg": 103.5,
+  "streetFrontAzimuthDeg": 103.5,
+  "dimensionsM": {
+    "widthX": 6.6,
+    "heightY": 7.6,
+    "depthZ": 12.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0696_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.4,
+      "widthM": 2.772,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 531108,
+    "kb": 518.66,
+    "vertices": 12872,
+    "triangles": 7748,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -3.67,
+      0,
+      -6.77
+    ],
+    "bboxMax": [
+      3.67,
+      8.9612,
+      8.26
+    ]
+  }
+}

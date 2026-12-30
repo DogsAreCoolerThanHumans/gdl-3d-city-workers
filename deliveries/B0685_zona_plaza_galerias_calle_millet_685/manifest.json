@@ -1,0 +1,64 @@
+{
+  "id": "B0685",
+  "title": "Bloque Zona Plaza Galerias Calle Millet #685",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0685_zona_plaza_galerias_calle_millet_685.glb",
+  "builderScript": "build_B0685.mjs",
+  "lat": 20.676633,
+  "lon": -103.427806,
+  "catedralOffsetM": [
+    -8349,
+    0,
+    9.6
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 18,
+    "heightY": 7.6,
+    "depthZ": 11.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0685_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 966932,
+    "kb": 944.27,
+    "vertices": 23932,
+    "triangles": 13740,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.72,
+      0,
+      -6.102
+    ],
+    "bboxMax": [
+      9.72,
+      9.07,
+      8.163
+    ]
+  }
+}

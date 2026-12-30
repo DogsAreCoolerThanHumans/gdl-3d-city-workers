@@ -1,0 +1,64 @@
+{
+  "id": "B0524",
+  "title": "Bloque Real Vallarta Avenida Patria #524",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0524_real_vallarta_avenida_patria_524.glb",
+  "builderScript": "build_B0524.mjs",
+  "lat": 20.674962,
+  "lon": -103.422136,
+  "catedralOffsetM": [
+    -7759.5,
+    0,
+    194.6
+  ],
+  "yawDeg": 8.2,
+  "streetFrontAzimuthDeg": 8.2,
+  "dimensionsM": {
+    "widthX": 14.7,
+    "heightY": 11.2,
+    "depthZ": 11.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0524_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.95,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 903996,
+    "kb": 882.81,
+    "vertices": 22327,
+    "triangles": 13024,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -8.0556,
+      0,
+      -6.32
+    ],
+    "bboxMax": [
+      8.0556,
+      12.46,
+      7.81
+    ]
+  }
+}

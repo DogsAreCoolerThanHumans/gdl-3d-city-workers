@@ -1,0 +1,64 @@
+{
+  "id": "B0687",
+  "title": "Bloque Real Vallarta Calle Velázquez #687",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0687_real_vallarta_calle_velazquez_687.glb",
+  "builderScript": "build_B0687.mjs",
+  "lat": 20.677232,
+  "lon": -103.426605,
+  "catedralOffsetM": [
+    -8224.2,
+    0,
+    -56.7
+  ],
+  "yawDeg": 10.2,
+  "streetFrontAzimuthDeg": 10.2,
+  "dimensionsM": {
+    "widthX": 4.8,
+    "heightY": 7.6,
+    "depthZ": 9.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0687_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.75,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 4.94
+    }
+  ],
+  "stats": {
+    "bytes": 534636,
+    "kb": 522.11,
+    "vertices": 12922,
+    "triangles": 8606,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.1113,
+      0,
+      -5.19
+    ],
+    "bboxMax": [
+      3.4897,
+      8.69,
+      6.9545
+    ]
+  }
+}

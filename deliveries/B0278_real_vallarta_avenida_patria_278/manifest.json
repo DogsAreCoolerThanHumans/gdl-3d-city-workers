@@ -1,0 +1,64 @@
+{
+  "id": "B0278",
+  "title": "Bloque Real Vallarta Avenida Patria #278",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0278_real_vallarta_avenida_patria_278.glb",
+  "builderScript": "build_B0278.mjs",
+  "lat": 20.673886,
+  "lon": -103.422812,
+  "catedralOffsetM": [
+    -7829.8,
+    0,
+    313.8
+  ],
+  "yawDeg": 9.4,
+  "streetFrontAzimuthDeg": 9.4,
+  "dimensionsM": {
+    "widthX": 10.8,
+    "heightY": 7.6,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0278_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.75,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 553016,
+    "kb": 540.05,
+    "vertices": 13376,
+    "triangles": 8232,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.9184,
+      0,
+      -7.12
+    ],
+    "bboxMax": [
+      5.9184,
+      8.9612,
+      8.61
+    ]
+  }
+}

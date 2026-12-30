@@ -1,0 +1,64 @@
+{
+  "id": "B0658",
+  "title": "Bloque Av. Rafael Sanzio Calle Wolfgang Amadeus Mozart #658",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0658_av_rafael_sanzio_calle_wolfgang_amadeus.glb",
+  "builderScript": "build_B0658.mjs",
+  "lat": 20.672599,
+  "lon": -103.42916,
+  "catedralOffsetM": [
+    -8489.8,
+    0,
+    456.3
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 22.7,
+    "heightY": 7.6,
+    "depthZ": 17.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0658_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Wolfgang Amadeus Mozart",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 895900,
+    "kb": 874.9,
+    "vertices": 22104,
+    "triangles": 12868,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -12.25,
+      0,
+      -9.288
+    ],
+    "bboxMax": [
+      12.25,
+      9.07,
+      11.5809
+    ]
+  }
+}

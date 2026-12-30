@@ -1,0 +1,64 @@
+{
+  "id": "B0542",
+  "title": "Bloque Real Vallarta Calle Doctores #542",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0542_real_vallarta_calle_doctores_542.glb",
+  "builderScript": "build_B0542.mjs",
+  "lat": 20.671465,
+  "lon": -103.422578,
+  "catedralOffsetM": [
+    -7805.5,
+    0,
+    581.8
+  ],
+  "yawDeg": 31,
+  "streetFrontAzimuthDeg": 31,
+  "dimensionsM": {
+    "widthX": 32.4,
+    "heightY": 7.6,
+    "depthZ": 24.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0542_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Doctores",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 12.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1032744,
+    "kb": 1008.54,
+    "vertices": 25608,
+    "triangles": 14638,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -17.1,
+      0,
+      -13.17
+    ],
+    "bboxMax": [
+      17.1,
+      9.07,
+      15.9542
+    ]
+  }
+}

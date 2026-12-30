@@ -1,0 +1,64 @@
+{
+  "id": "B0317",
+  "title": "Bloque Real Vallarta Calle Velázquez #317",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0317_real_vallarta_calle_velazquez_317.glb",
+  "builderScript": "build_B0317.mjs",
+  "lat": 20.675827,
+  "lon": -103.426818,
+  "catedralOffsetM": [
+    -8246.3,
+    0,
+    98.9
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 11.9,
+    "heightY": 7.6,
+    "depthZ": 14.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0317_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 619384,
+    "kb": 604.87,
+    "vertices": 15055,
+    "triangles": 9218,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -6.5212,
+      0,
+      -7.77
+    ],
+    "bboxMax": [
+      6.5212,
+      8.9612,
+      9.26
+    ]
+  }
+}

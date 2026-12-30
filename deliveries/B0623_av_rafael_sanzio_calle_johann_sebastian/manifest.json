@@ -1,0 +1,64 @@
+{
+  "id": "B0623",
+  "title": "Bloque Av. Rafael Sanzio Calle Johann Sebastián Bach #623",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0623_av_rafael_sanzio_calle_johann_sebastian.glb",
+  "builderScript": "build_B0623.mjs",
+  "lat": 20.673623,
+  "lon": -103.429204,
+  "catedralOffsetM": [
+    -8494.4,
+    0,
+    342.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 10,
+    "heightY": 7.6,
+    "depthZ": 18.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0623_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Johann Sebastián Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.15,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 781936,
+    "kb": 763.61,
+    "vertices": 19234,
+    "triangles": 11244,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.8491,
+      0,
+      -9.87
+    ],
+    "bboxMax": [
+      6.2137,
+      9.07,
+      12.3503
+    ]
+  }
+}

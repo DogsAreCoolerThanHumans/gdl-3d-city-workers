@@ -1,0 +1,64 @@
+{
+  "id": "B0437",
+  "title": "Bloque Real Vallarta Calle Wolfgang Amadeus Mozart #437",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0437_real_vallarta_calle_wolfgang_amadeus_moz.glb",
+  "builderScript": "build_B0437.mjs",
+  "lat": 20.672566,
+  "lon": -103.428375,
+  "catedralOffsetM": [
+    -8408.2,
+    0,
+    459.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 7.2,
+    "heightY": 7.6,
+    "depthZ": 6.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0437_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Wolfgang Amadeus Mozart",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.15,
+      "widthM": 3.024,
+      "heightM": 3.35,
+      "hollowDepthM": 3.276
+    }
+  ],
+  "stats": {
+    "bytes": 793056,
+    "kb": 774.47,
+    "vertices": 19578,
+    "triangles": 10902,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -4.176,
+      0,
+      -3.78
+    ],
+    "bboxMax": [
+      4.176,
+      9.78,
+      5
+    ]
+  }
+}

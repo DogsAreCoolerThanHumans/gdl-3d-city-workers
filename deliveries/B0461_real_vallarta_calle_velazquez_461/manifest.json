@@ -1,0 +1,64 @@
+{
+  "id": "B0461",
+  "title": "Bloque Real Vallarta Calle Velázquez #461",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0461_real_vallarta_calle_velazquez_461.glb",
+  "builderScript": "build_B0461.mjs",
+  "lat": 20.676493,
+  "lon": -103.426621,
+  "catedralOffsetM": [
+    -8225.8,
+    0,
+    25.1
+  ],
+  "yawDeg": 11.2,
+  "streetFrontAzimuthDeg": 11.2,
+  "dimensionsM": {
+    "widthX": 6.3,
+    "heightY": 7.6,
+    "depthZ": 11.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0461_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.55,
+      "widthM": 2.646,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 573664,
+    "kb": 560.22,
+    "vertices": 14008,
+    "triangles": 7914,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.6425,
+      0,
+      -6.216
+    ],
+    "bboxMax": [
+      3.6425,
+      9.6,
+      7.326
+    ]
+  }
+}

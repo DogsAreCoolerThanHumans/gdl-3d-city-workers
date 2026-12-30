@@ -1,0 +1,64 @@
+{
+  "id": "B0775",
+  "title": "Bloque Real Vallarta Calle M. Torelli #775",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0775_real_vallarta_calle_m_torelli_775.glb",
+  "builderScript": "build_B0775.mjs",
+  "lat": 20.674917,
+  "lon": -103.421142,
+  "catedralOffsetM": [
+    -7656.2,
+    0,
+    199.6
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 10.8,
+    "heightY": 7.6,
+    "depthZ": 17.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0775_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle M. Torelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 914476,
+    "kb": 893.04,
+    "vertices": 22400,
+    "triangles": 14482,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.284,
+      0,
+      -9.34
+    ],
+    "bboxMax": [
+      6.284,
+      8.92,
+      12.0111
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0398",
+  "title": "Bloque Av. Rafael Sanzio Calle Millet #398",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0398_av_rafael_sanzio_calle_millet_398.glb",
+  "builderScript": "build_B0398.mjs",
+  "lat": 20.674344,
+  "lon": -103.428354,
+  "catedralOffsetM": [
+    -8406,
+    0,
+    263.1
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 22.1,
+    "heightY": 21.9,
+    "depthZ": 18.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0398_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1351056,
+    "kb": 1319.39,
+    "vertices": 33784,
+    "triangles": 18786,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -12.42,
+      0,
+      -10.15
+    ],
+    "bboxMax": [
+      12.42,
+      25.469,
+      13.1914
+    ]
+  }
+}

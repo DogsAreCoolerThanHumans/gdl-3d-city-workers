@@ -1,0 +1,64 @@
+{
+  "id": "B0093",
+  "title": "Bloque Real Vallarta Calle Rembrandt #93",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0093_real_vallarta_calle_rembrandt_93.glb",
+  "builderScript": "build_B0093.mjs",
+  "lat": 20.67504,
+  "lon": -103.425483,
+  "catedralOffsetM": [
+    -8107.5,
+    0,
+    186
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 9.6,
+    "heightY": 7.6,
+    "depthZ": 17.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0093_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rembrandt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 822880,
+    "kb": 803.59,
+    "vertices": 20060,
+    "triangles": 13258,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.588,
+      0,
+      -9.24
+    ],
+    "bboxMax": [
+      5.8164,
+      8.69,
+      11.9049
+    ]
+  }
+}

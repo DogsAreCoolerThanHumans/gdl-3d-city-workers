@@ -1,0 +1,64 @@
+{
+  "id": "B0900",
+  "title": "Agencia de Autos Subaru Guadalajara (Avenida Ignacio L. Vallarta)",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0900_corredor_av_vallarta_avenida_ignacio_l_v.glb",
+  "builderScript": "build_B0900.mjs",
+  "lat": 20.679996,
+  "lon": -103.42482,
+  "catedralOffsetM": [
+    -8038.6,
+    0,
+    -362.7
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 27.9,
+    "heightY": 4.3,
+    "depthZ": 34.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0900_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Ignacio L. Vallarta",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 17.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 512044,
+    "kb": 500.04,
+    "vertices": 12312,
+    "triangles": 7928,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -15.32,
+      0,
+      -18.4
+    ],
+    "bboxMax": [
+      15.32,
+      6.49,
+      20.2843
+    ]
+  }
+}

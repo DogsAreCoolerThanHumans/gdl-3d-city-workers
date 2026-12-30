@@ -1,0 +1,64 @@
+{
+  "id": "B0551",
+  "title": "Bloque Real Vallarta Calle Richard Wagner #551",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0551_real_vallarta_calle_richard_wagner_551.glb",
+  "builderScript": "build_B0551.mjs",
+  "lat": 20.670724,
+  "lon": -103.427298,
+  "catedralOffsetM": [
+    -8296.2,
+    0,
+    663.8
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 6.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0551_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Richard Wagner",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.35,
+      "widthM": 3.402,
+      "heightM": 3.35,
+      "hollowDepthM": 3.484
+    }
+  ],
+  "stats": {
+    "bytes": 615632,
+    "kb": 601.2,
+    "vertices": 14868,
+    "triangles": 10006,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.9362,
+      0,
+      -3.79
+    ],
+    "bboxMax": [
+      5.1462,
+      8.69,
+      5.9463
+    ]
+  }
+}

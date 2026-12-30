@@ -1,0 +1,64 @@
+{
+  "id": "B0392",
+  "title": "BYD ZAPOPAN - GRUPO MAG (Avenida Patria)",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0392_real_vallarta_avenida_patria_392.glb",
+  "builderScript": "build_B0392.mjs",
+  "lat": 20.675111,
+  "lon": -103.422713,
+  "catedralOffsetM": [
+    -7819.5,
+    0,
+    178.1
+  ],
+  "yawDeg": 8.2,
+  "streetFrontAzimuthDeg": 8.2,
+  "dimensionsM": {
+    "widthX": 19.4,
+    "heightY": 7.6,
+    "depthZ": 23.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0392_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.75,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 872260,
+    "kb": 851.82,
+    "vertices": 21518,
+    "triangles": 12444,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -10.5384,
+      0,
+      -12.47
+    ],
+    "bboxMax": [
+      10.476,
+      9.07,
+      15.3905
+    ]
+  }
+}

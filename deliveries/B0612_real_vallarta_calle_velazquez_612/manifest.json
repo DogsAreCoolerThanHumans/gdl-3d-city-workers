@@ -1,0 +1,64 @@
+{
+  "id": "B0612",
+  "title": "Bloque Real Vallarta Calle Velázquez #612",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0612_real_vallarta_calle_velazquez_612.glb",
+  "builderScript": "build_B0612.mjs",
+  "lat": 20.67068,
+  "lon": -103.427539,
+  "catedralOffsetM": [
+    -8321.3,
+    0,
+    668.7
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 10.5,
+    "heightY": 7.6,
+    "depthZ": 7.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0612_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.796
+    }
+  ],
+  "stats": {
+    "bytes": 674368,
+    "kb": 658.56,
+    "vertices": 16344,
+    "triangles": 10798,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.854,
+      0,
+      -4.09
+    ],
+    "bboxMax": [
+      5.854,
+      8.92,
+      5.9403
+    ]
+  }
+}

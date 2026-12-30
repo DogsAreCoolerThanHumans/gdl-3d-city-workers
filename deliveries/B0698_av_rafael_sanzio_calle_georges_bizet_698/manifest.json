@@ -1,0 +1,64 @@
+{
+  "id": "B0698",
+  "title": "Bloque Av. Rafael Sanzio Calle Georges Bizet #698",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0698_av_rafael_sanzio_calle_georges_bizet_698.glb",
+  "builderScript": "build_B0698.mjs",
+  "lat": 20.672924,
+  "lon": -103.429379,
+  "catedralOffsetM": [
+    -8512.6,
+    0,
+    420.3
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 10.6,
+    "heightY": 7.6,
+    "depthZ": 27.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0698_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 13.75,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 713336,
+    "kb": 696.62,
+    "vertices": 17456,
+    "triangles": 10464,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.8088,
+      0,
+      -14.12
+    ],
+    "bboxMax": [
+      5.8088,
+      8.9612,
+      15.61
+    ]
+  }
+}

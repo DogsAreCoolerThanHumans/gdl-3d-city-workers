@@ -1,0 +1,64 @@
+{
+  "id": "B0330",
+  "title": "Bloque Real Vallarta Calle Goya #330",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0330_real_vallarta_calle_goya_330.glb",
+  "builderScript": "build_B0330.mjs",
+  "lat": 20.671181,
+  "lon": -103.424201,
+  "catedralOffsetM": [
+    -7974.2,
+    0,
+    613.3
+  ],
+  "yawDeg": 29.6,
+  "streetFrontAzimuthDeg": 29.6,
+  "dimensionsM": {
+    "widthX": 10.2,
+    "heightY": 7.6,
+    "depthZ": 16.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0330_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.35,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 862356,
+    "kb": 842.14,
+    "vertices": 21080,
+    "triangles": 13714,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.936,
+      0,
+      -8.79
+    ],
+    "bboxMax": [
+      6.3089,
+      8.92,
+      11.6832
+    ]
+  }
+}

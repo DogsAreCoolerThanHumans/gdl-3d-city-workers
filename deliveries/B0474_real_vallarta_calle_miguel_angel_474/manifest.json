@@ -1,0 +1,64 @@
+{
+  "id": "B0474",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #474",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0474_real_vallarta_calle_miguel_angel_474.glb",
+  "builderScript": "build_B0474.mjs",
+  "lat": 20.670471,
+  "lon": -103.425352,
+  "catedralOffsetM": [
+    -8093.9,
+    0,
+    691.9
+  ],
+  "yawDeg": 9.8,
+  "streetFrontAzimuthDeg": 9.8,
+  "dimensionsM": {
+    "widthX": 9.1,
+    "heightY": 7.6,
+    "depthZ": 10.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0474_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 890324,
+    "kb": 869.46,
+    "vertices": 21988,
+    "triangles": 12514,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.4946,
+      0,
+      -6.17
+    ],
+    "bboxMax": [
+      5.278,
+      9.82,
+      9.0021
+    ]
+  }
+}

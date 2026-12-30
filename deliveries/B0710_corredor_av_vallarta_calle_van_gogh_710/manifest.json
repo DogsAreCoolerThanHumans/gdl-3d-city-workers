@@ -1,0 +1,64 @@
+{
+  "id": "B0710",
+  "title": "Bloque Corredor Av. Vallarta Calle Van Gogh #710",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0710_corredor_av_vallarta_calle_van_gogh_710.glb",
+  "builderScript": "build_B0710.mjs",
+  "lat": 20.677498,
+  "lon": -103.425282,
+  "catedralOffsetM": [
+    -8086.6,
+    0,
+    -86.1
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 18.2,
+    "heightY": 7.6,
+    "depthZ": 13.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0710_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Van Gogh",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 935772,
+    "kb": 913.84,
+    "vertices": 23130,
+    "triangles": 13374,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.95,
+      0,
+      -7.62
+    ],
+    "bboxMax": [
+      10.2043,
+      9.82,
+      10.8003
+    ]
+  }
+}

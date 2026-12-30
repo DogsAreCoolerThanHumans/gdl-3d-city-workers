@@ -1,0 +1,64 @@
+{
+  "id": "B0678",
+  "title": "Bloque Real Vallarta Calle Service #678",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0678_real_vallarta_calle_service_678.glb",
+  "builderScript": "build_B0678.mjs",
+  "lat": 20.671481,
+  "lon": -103.422018,
+  "catedralOffsetM": [
+    -7747.3,
+    0,
+    580
+  ],
+  "yawDeg": 178.9,
+  "streetFrontAzimuthDeg": 178.9,
+  "dimensionsM": {
+    "widthX": 16.8,
+    "heightY": 7.6,
+    "depthZ": 13.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0678_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Service",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 842560,
+    "kb": 822.81,
+    "vertices": 20599,
+    "triangles": 13298,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.484,
+      0,
+      -7.09
+    ],
+    "bboxMax": [
+      9.484,
+      8.92,
+      10.4065
+    ]
+  }
+}

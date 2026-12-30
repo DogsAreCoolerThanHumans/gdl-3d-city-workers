@@ -1,0 +1,64 @@
+{
+  "id": "B0899",
+  "title": "Supercito Chedraui (Calle George F. Handel)",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0899_real_vallarta_calle_george_f_handel_899.glb",
+  "builderScript": "build_B0899.mjs",
+  "lat": 20.66911,
+  "lon": -103.420697,
+  "catedralOffsetM": [
+    -7609.9,
+    0,
+    842.5
+  ],
+  "yawDeg": 0.5,
+  "streetFrontAzimuthDeg": 0.5,
+  "dimensionsM": {
+    "widthX": 28.5,
+    "heightY": 7.6,
+    "depthZ": 20.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0899_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle George F. Handel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.35,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 971852,
+    "kb": 949.07,
+    "vertices": 24048,
+    "triangles": 13858,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -15.15,
+      0,
+      -11.07
+    ],
+    "bboxMax": [
+      15.15,
+      9.07,
+      13.2175
+    ]
+  }
+}

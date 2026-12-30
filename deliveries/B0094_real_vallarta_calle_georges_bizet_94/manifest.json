@@ -1,0 +1,64 @@
+{
+  "id": "B0094",
+  "title": "Bloque Real Vallarta Calle Georges Bizet #94",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0094_real_vallarta_calle_georges_bizet_94.glb",
+  "builderScript": "build_B0094.mjs",
+  "lat": 20.672303,
+  "lon": -103.424742,
+  "catedralOffsetM": [
+    -8030.5,
+    0,
+    489
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 14.2,
+    "heightY": 7.6,
+    "depthZ": 22.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0094_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 919380,
+    "kb": 897.83,
+    "vertices": 22720,
+    "triangles": 13378,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -7.95,
+      0,
+      -11.92
+    ],
+    "bboxMax": [
+      8.0958,
+      9.78,
+      14.6837
+    ]
+  }
+}

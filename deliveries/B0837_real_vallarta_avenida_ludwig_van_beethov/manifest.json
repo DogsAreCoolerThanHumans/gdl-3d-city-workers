@@ -1,0 +1,64 @@
+{
+  "id": "B0837",
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #837",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0837_real_vallarta_avenida_ludwig_van_beethov.glb",
+  "builderScript": "build_B0837.mjs",
+  "lat": 20.669168,
+  "lon": -103.425076,
+  "catedralOffsetM": [
+    -8065.2,
+    0,
+    836.1
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 11.6,
+    "heightY": 7.6,
+    "depthZ": 20.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0837_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Ludwig Van Beethoven",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.1,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 621648,
+    "kb": 607.08,
+    "vertices": 15198,
+    "triangles": 8626,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.69,
+      0,
+      -11.05
+    ],
+    "bboxMax": [
+      6.69,
+      10.263,
+      13.6485
+    ]
+  }
+}

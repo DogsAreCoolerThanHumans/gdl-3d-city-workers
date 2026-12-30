@@ -1,0 +1,64 @@
+{
+  "id": "B0664",
+  "title": "Bloque Real Vallarta Calle Goya #664",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0664_real_vallarta_calle_goya_664.glb",
+  "builderScript": "build_B0664.mjs",
+  "lat": 20.669907,
+  "lon": -103.424853,
+  "catedralOffsetM": [
+    -8042,
+    0,
+    754.3
+  ],
+  "yawDeg": 17.9,
+  "streetFrontAzimuthDeg": 17.9,
+  "dimensionsM": {
+    "widthX": 16.3,
+    "heightY": 7.6,
+    "depthZ": 25.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0664_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 12.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 820768,
+    "kb": 801.53,
+    "vertices": 20198,
+    "triangles": 11784,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -8.802,
+      0,
+      -13.42
+    ],
+    "bboxMax": [
+      8.802,
+      9.07,
+      15.8615
+    ]
+  }
+}

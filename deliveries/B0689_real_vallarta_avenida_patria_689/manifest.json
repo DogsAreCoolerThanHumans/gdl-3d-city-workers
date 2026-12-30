@@ -1,0 +1,64 @@
+{
+  "id": "B0689",
+  "title": "Bloque Real Vallarta Avenida Patria #689",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0689_real_vallarta_avenida_patria_689.glb",
+  "builderScript": "build_B0689.mjs",
+  "lat": 20.675571,
+  "lon": -103.421862,
+  "catedralOffsetM": [
+    -7731,
+    0,
+    127.2
+  ],
+  "yawDeg": 6.3,
+  "streetFrontAzimuthDeg": 6.3,
+  "dimensionsM": {
+    "widthX": 10.1,
+    "heightY": 7.6,
+    "depthZ": 28.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0689_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 14.15,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 799928,
+    "kb": 781.18,
+    "vertices": 19696,
+    "triangles": 11460,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -6.1272,
+      0,
+      -14.87
+    ],
+    "bboxMax": [
+      6.2212,
+      9.07,
+      17.554
+    ]
+  }
+}

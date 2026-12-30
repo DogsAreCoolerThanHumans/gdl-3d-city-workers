@@ -1,0 +1,64 @@
+{
+  "id": "B0588",
+  "title": "Bloque Av. Rafael Sanzio Calle Millet #588",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0588_av_rafael_sanzio_calle_millet_588.glb",
+  "builderScript": "build_B0588.mjs",
+  "lat": 20.673506,
+  "lon": -103.429109,
+  "catedralOffsetM": [
+    -8484.5,
+    0,
+    355.8
+  ],
+  "yawDeg": 11.8,
+  "streetFrontAzimuthDeg": 11.8,
+  "dimensionsM": {
+    "widthX": 20.5,
+    "heightY": 7.6,
+    "depthZ": 11.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0588_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 956188,
+    "kb": 933.78,
+    "vertices": 23460,
+    "triangles": 15068,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -11.166,
+      0,
+      -6.04
+    ],
+    "bboxMax": [
+      11.166,
+      8.69,
+      9.8007
+    ]
+  }
+}

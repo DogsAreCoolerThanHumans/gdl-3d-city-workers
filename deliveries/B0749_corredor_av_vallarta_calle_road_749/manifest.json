@@ -1,0 +1,64 @@
+{
+  "id": "B0749",
+  "title": "Bloque Corredor Av. Vallarta Calle Road #749",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0749_corredor_av_vallarta_calle_road_749.glb",
+  "builderScript": "build_B0749.mjs",
+  "lat": 20.6775,
+  "lon": -103.424271,
+  "catedralOffsetM": [
+    -7981.5,
+    0,
+    -86.4
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 13.5,
+    "heightY": 17.8,
+    "depthZ": 14.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0749_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Road",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.05,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 956052,
+    "kb": 933.64,
+    "vertices": 23768,
+    "triangles": 13060,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.7825,
+      0,
+      -7.896
+    ],
+    "bboxMax": [
+      7.7825,
+      21.369,
+      10.5506
+    ]
+  }
+}

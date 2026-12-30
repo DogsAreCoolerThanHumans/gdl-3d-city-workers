@@ -1,0 +1,64 @@
+{
+  "id": "B0635",
+  "title": "Bloque Real Vallarta Calle Velázquez #635",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0635_real_vallarta_calle_velazquez_635.glb",
+  "builderScript": "build_B0635.mjs",
+  "lat": 20.670918,
+  "lon": -103.427982,
+  "catedralOffsetM": [
+    -8367.3,
+    0,
+    642.4
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 12.1,
+    "heightY": 7.6,
+    "depthZ": 46.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0635_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 23.15,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 723676,
+    "kb": 706.71,
+    "vertices": 17719,
+    "triangles": 10742,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -6.6308,
+      0,
+      -23.52
+    ],
+    "bboxMax": [
+      6.6308,
+      8.9612,
+      25.01
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0725",
+  "title": "Bloque Av. Rafael Sanzio Calle Service #725",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0725_av_rafael_sanzio_calle_service_725.glb",
+  "builderScript": "build_B0725.mjs",
+  "lat": 20.676332,
+  "lon": -103.428375,
+  "catedralOffsetM": [
+    -8408.2,
+    0,
+    43
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 6.3,
+    "heightY": 7.6,
+    "depthZ": 9.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0725_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Service",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.7,
+      "widthM": 2.646,
+      "heightM": 3.35,
+      "hollowDepthM": 4.888
+    }
+  ],
+  "stats": {
+    "bytes": 581620,
+    "kb": 567.99,
+    "vertices": 14012,
+    "triangles": 9334,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.8303,
+      0,
+      -5.14
+    ],
+    "bboxMax": [
+      3.9739,
+      8.69,
+      7.0425
+    ]
+  }
+}

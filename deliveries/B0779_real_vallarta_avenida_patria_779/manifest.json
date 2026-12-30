@@ -1,0 +1,64 @@
+{
+  "id": "B0779",
+  "title": "Bloque Real Vallarta Avenida Patria #779",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0779_real_vallarta_avenida_patria_779.glb",
+  "builderScript": "build_B0779.mjs",
+  "lat": 20.669681,
+  "lon": -103.423847,
+  "catedralOffsetM": [
+    -7937.4,
+    0,
+    779.3
+  ],
+  "yawDeg": 25.4,
+  "streetFrontAzimuthDeg": 25.4,
+  "dimensionsM": {
+    "widthX": 30,
+    "heightY": 7.6,
+    "depthZ": 44.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0779_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 22.15,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1032224,
+    "kb": 1008.03,
+    "vertices": 25334,
+    "triangles": 15900,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -15.95,
+      0,
+      -22.52
+    ],
+    "bboxMax": [
+      15.95,
+      8.9612,
+      27.0939
+    ]
+  }
+}

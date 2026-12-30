@@ -1,0 +1,64 @@
+{
+  "id": "B0076",
+  "title": "Bloque Real Vallarta Calle Durero #76",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0076_real_vallarta_calle_durero_76.glb",
+  "builderScript": "build_B0076.mjs",
+  "lat": 20.67365,
+  "lon": -103.423984,
+  "catedralOffsetM": [
+    -7951.7,
+    0,
+    339.9
+  ],
+  "yawDeg": 106.9,
+  "streetFrontAzimuthDeg": 106.9,
+  "dimensionsM": {
+    "widthX": 11.1,
+    "heightY": 7.6,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0076_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.1,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 951364,
+    "kb": 929.07,
+    "vertices": 23540,
+    "triangles": 13374,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -6.4,
+      0,
+      -7.82
+    ],
+    "bboxMax": [
+      6.4,
+      9.78,
+      10.9256
+    ]
+  }
+}

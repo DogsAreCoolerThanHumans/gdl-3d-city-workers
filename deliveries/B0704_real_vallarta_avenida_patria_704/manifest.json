@@ -1,0 +1,64 @@
+{
+  "id": "B0704",
+  "title": "Bloque Real Vallarta Avenida Patria #704",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0704_real_vallarta_avenida_patria_704.glb",
+  "builderScript": "build_B0704.mjs",
+  "lat": 20.670011,
+  "lon": -103.423851,
+  "catedralOffsetM": [
+    -7937.8,
+    0,
+    742.8
+  ],
+  "yawDeg": 25.4,
+  "streetFrontAzimuthDeg": 25.4,
+  "dimensionsM": {
+    "widthX": 13.4,
+    "heightY": 8.7,
+    "depthZ": 13.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0704_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 558804,
+    "kb": 545.71,
+    "vertices": 13568,
+    "triangles": 7932,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.725,
+      0,
+      -7.728
+    ],
+    "bboxMax": [
+      7.725,
+      10.89,
+      10.8468
+    ]
+  }
+}

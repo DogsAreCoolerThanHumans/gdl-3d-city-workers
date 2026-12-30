@@ -1,0 +1,64 @@
+{
+  "id": "B0826",
+  "title": "Bloque Real Vallarta Calle Millet #826",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0826_real_vallarta_calle_millet_826.glb",
+  "builderScript": "build_B0826.mjs",
+  "lat": 20.671464,
+  "lon": -103.429425,
+  "catedralOffsetM": [
+    -8517.3,
+    0,
+    581.9
+  ],
+  "yawDeg": 13.1,
+  "streetFrontAzimuthDeg": 13.1,
+  "dimensionsM": {
+    "widthX": 18,
+    "heightY": 7.6,
+    "depthZ": 22.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0826_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 783824,
+    "kb": 765.45,
+    "vertices": 19231,
+    "triangles": 11566,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.864,
+      0,
+      -11.62
+    ],
+    "bboxMax": [
+      9.864,
+      8.9612,
+      13.11
+    ]
+  }
+}

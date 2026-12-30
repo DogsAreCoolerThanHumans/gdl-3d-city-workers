@@ -1,0 +1,64 @@
+{
+  "id": "B0778",
+  "title": "Bloque Corredor Av. Vallarta Calle Goya #778",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0778_corredor_av_vallarta_calle_goya_778.glb",
+  "builderScript": "build_B0778.mjs",
+  "lat": 20.677035,
+  "lon": -103.422809,
+  "catedralOffsetM": [
+    -7829.5,
+    0,
+    -34.9
+  ],
+  "yawDeg": 7.4,
+  "streetFrontAzimuthDeg": 7.4,
+  "dimensionsM": {
+    "widthX": 32.5,
+    "heightY": 7.6,
+    "depthZ": 29
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0778_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 14.5,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1032748,
+    "kb": 1008.54,
+    "vertices": 25608,
+    "triangles": 14638,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -17.15,
+      0,
+      -15.22
+    ],
+    "bboxMax": [
+      17.15,
+      9.07,
+      17.6713
+    ]
+  }
+}

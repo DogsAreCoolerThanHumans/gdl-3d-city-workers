@@ -1,0 +1,64 @@
+{
+  "id": "B0680",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #680",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0680_real_vallarta_calle_miguel_angel_680.glb",
+  "builderScript": "build_B0680.mjs",
+  "lat": 20.669911,
+  "lon": -103.426223,
+  "catedralOffsetM": [
+    -8184.4,
+    0,
+    753.9
+  ],
+  "yawDeg": 10.7,
+  "streetFrontAzimuthDeg": 10.7,
+  "dimensionsM": {
+    "widthX": 26.9,
+    "heightY": 7.6,
+    "depthZ": 20.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0680_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.05,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1001520,
+    "kb": 978.05,
+    "vertices": 24691,
+    "triangles": 15218,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -14.4,
+      0,
+      -10.42
+    ],
+    "bboxMax": [
+      14.4,
+      8.9612,
+      14.4141
+    ]
+  }
+}

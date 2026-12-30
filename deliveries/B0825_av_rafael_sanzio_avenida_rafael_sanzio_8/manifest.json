@@ -1,0 +1,64 @@
+{
+  "id": "B0825",
+  "title": "Bloque Av. Rafael Sanzio Avenida Rafael Sanzio #825",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0825_av_rafael_sanzio_avenida_rafael_sanzio_8.glb",
+  "builderScript": "build_B0825.mjs",
+  "lat": 20.673793,
+  "lon": -103.430019,
+  "catedralOffsetM": [
+    -8579.1,
+    0,
+    324.1
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 10.8,
+    "heightY": 7.6,
+    "depthZ": 20.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0825_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Rafael Sanzio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 690472,
+    "kb": 674.29,
+    "vertices": 16880,
+    "triangles": 10112,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.9184,
+      0,
+      -10.57
+    ],
+    "bboxMax": [
+      5.9184,
+      8.9612,
+      12.06
+    ]
+  }
+}

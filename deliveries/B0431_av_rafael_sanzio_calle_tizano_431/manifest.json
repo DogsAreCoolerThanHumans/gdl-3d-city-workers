@@ -1,0 +1,64 @@
+{
+  "id": "B0431",
+  "title": "Bloque Av. Rafael Sanzio Calle Tizano #431",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0431_av_rafael_sanzio_calle_tizano_431.glb",
+  "builderScript": "build_B0431.mjs",
+  "lat": 20.675353,
+  "lon": -103.427954,
+  "catedralOffsetM": [
+    -8364.4,
+    0,
+    151.3
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 5.5,
+    "heightY": 7.6,
+    "depthZ": 11.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0431_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Tizano",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.85,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 520672,
+    "kb": 508.47,
+    "vertices": 12619,
+    "triangles": 7530,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -3.12,
+      0,
+      -6.22
+    ],
+    "bboxMax": [
+      3.12,
+      8.9612,
+      7.71
+    ]
+  }
+}

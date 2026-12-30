@@ -1,0 +1,64 @@
+{
+  "id": "B0854",
+  "title": "Bloque Corredor Av. Vallarta Calle Rubens #854",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0854_corredor_av_vallarta_calle_rubens_854.glb",
+  "builderScript": "build_B0854.mjs",
+  "lat": 20.678136,
+  "lon": -103.42474,
+  "catedralOffsetM": [
+    -8030.3,
+    0,
+    -156.8
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 28.4,
+    "heightY": 7.6,
+    "depthZ": 19.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0854_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rubens",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 694876,
+    "kb": 678.59,
+    "vertices": 17010,
+    "triangles": 10088,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -15.57,
+      0,
+      -10.65
+    ],
+    "bboxMax": [
+      15.57,
+      9.79,
+      13.4213
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0761",
+  "title": "Bloque Real Vallarta Avenida de la Patria Sur #761",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0761_real_vallarta_avenida_de_la_patria_sur_7.glb",
+  "builderScript": "build_B0761.mjs",
+  "lat": 20.676588,
+  "lon": -103.422402,
+  "catedralOffsetM": [
+    -7787.2,
+    0,
+    14.6
+  ],
+  "yawDeg": 12.1,
+  "streetFrontAzimuthDeg": 12.1,
+  "dimensionsM": {
+    "widthX": 8.7,
+    "heightY": 7.6,
+    "depthZ": 7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0761_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida de la Patria Sur",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.5,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.64
+    }
+  ],
+  "stats": {
+    "bytes": 625636,
+    "kb": 610.97,
+    "vertices": 15226,
+    "triangles": 9240,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.1801,
+      0,
+      -3.91
+    ],
+    "bboxMax": [
+      5.1104,
+      9.07,
+      5.6659
+    ]
+  }
+}

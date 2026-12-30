@@ -1,0 +1,64 @@
+{
+  "id": "B0622",
+  "title": "Bloque Real Vallarta Calle Velázquez #622",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0622_real_vallarta_calle_velazquez_622.glb",
+  "builderScript": "build_B0622.mjs",
+  "lat": 20.677064,
+  "lon": -103.426503,
+  "catedralOffsetM": [
+    -8213.5,
+    0,
+    -38.1
+  ],
+  "yawDeg": 10.2,
+  "streetFrontAzimuthDeg": 10.2,
+  "dimensionsM": {
+    "widthX": 9.8,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0622_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.75,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.9
+    }
+  ],
+  "stats": {
+    "bytes": 911124,
+    "kb": 889.77,
+    "vertices": 22508,
+    "triangles": 12858,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -6.3522,
+      0,
+      -4.47
+    ],
+    "bboxMax": [
+      5.684,
+      9.82,
+      6.6984
+    ]
+  }
+}

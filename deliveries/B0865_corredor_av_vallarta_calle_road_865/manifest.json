@@ -1,0 +1,64 @@
+{
+  "id": "B0865",
+  "title": "Bloque Corredor Av. Vallarta Calle Road #865",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0865_corredor_av_vallarta_calle_road_865.glb",
+  "builderScript": "build_B0865.mjs",
+  "lat": 20.677999,
+  "lon": -103.423819,
+  "catedralOffsetM": [
+    -7934.5,
+    0,
+    -141.6
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 30.5,
+    "heightY": 7.6,
+    "depthZ": 10.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0865_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Road",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.05,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 604616,
+    "kb": 590.45,
+    "vertices": 14658,
+    "triangles": 9020,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -16.62,
+      0,
+      -5.656
+    ],
+    "bboxMax": [
+      16.62,
+      9.79,
+      8.0476
+    ]
+  }
+}

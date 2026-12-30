@@ -1,0 +1,64 @@
+{
+  "id": "B0668",
+  "title": "Bloque Real Vallarta Avenida Patria #668",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0668_real_vallarta_avenida_patria_668.glb",
+  "builderScript": "build_B0668.mjs",
+  "lat": 20.670276,
+  "lon": -103.423482,
+  "catedralOffsetM": [
+    -7899.5,
+    0,
+    713.4
+  ],
+  "yawDeg": 31.6,
+  "streetFrontAzimuthDeg": 31.6,
+  "dimensionsM": {
+    "widthX": 19.3,
+    "heightY": 7.6,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0668_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.5,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 815632,
+    "kb": 796.52,
+    "vertices": 20063,
+    "triangles": 12014,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -10.5764,
+      0,
+      -9.87
+    ],
+    "bboxMax": [
+      10.5764,
+      8.9612,
+      11.36
+    ]
+  }
+}

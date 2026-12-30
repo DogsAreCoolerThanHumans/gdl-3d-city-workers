@@ -1,0 +1,64 @@
+{
+  "id": "B0042",
+  "title": "Bloque Real Vallarta Calle Durero #42",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0042_real_vallarta_calle_durero_42.glb",
+  "builderScript": "build_B0042.mjs",
+  "lat": 20.673403,
+  "lon": -103.424265,
+  "catedralOffsetM": [
+    -7980.9,
+    0,
+    367.2
+  ],
+  "yawDeg": 106.9,
+  "streetFrontAzimuthDeg": 106.9,
+  "dimensionsM": {
+    "widthX": 10.1,
+    "heightY": 7.6,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0042_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.536
+    }
+  ],
+  "stats": {
+    "bytes": 895232,
+    "kb": 874.25,
+    "vertices": 22100,
+    "triangles": 12654,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.858,
+      0,
+      -4.08
+    ],
+    "bboxMax": [
+      5.9174,
+      9.78,
+      6.2687
+    ]
+  }
+}

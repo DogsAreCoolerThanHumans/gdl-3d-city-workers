@@ -1,0 +1,64 @@
+{
+  "id": "B0546",
+  "title": "Bloque Real Vallarta Calle a las Montañas #546",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0546_real_vallarta_calle_a_las_montanas_546.glb",
+  "builderScript": "build_B0546.mjs",
+  "lat": 20.674109,
+  "lon": -103.421767,
+  "catedralOffsetM": [
+    -7721.2,
+    0,
+    289.1
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 10.6,
+    "heightY": 7.6,
+    "depthZ": 8.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0546_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.15,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.316
+    }
+  ],
+  "stats": {
+    "bytes": 511468,
+    "kb": 499.48,
+    "vertices": 12320,
+    "triangles": 7640,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.8088,
+      0,
+      -4.52
+    ],
+    "bboxMax": [
+      5.8088,
+      8.9612,
+      6.01
+    ]
+  }
+}

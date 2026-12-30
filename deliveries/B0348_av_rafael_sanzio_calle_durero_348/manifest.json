@@ -1,0 +1,64 @@
+{
+  "id": "B0348",
+  "title": "Bloque Av. Rafael Sanzio Calle Durero #348",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0348_av_rafael_sanzio_calle_durero_348.glb",
+  "builderScript": "build_B0348.mjs",
+  "lat": 20.674429,
+  "lon": -103.428118,
+  "catedralOffsetM": [
+    -8381.5,
+    0,
+    253.6
+  ],
+  "yawDeg": 105.1,
+  "streetFrontAzimuthDeg": 105.1,
+  "dimensionsM": {
+    "widthX": 16.2,
+    "heightY": 8.5,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0348_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 954680,
+    "kb": 932.3,
+    "vertices": 23702,
+    "triangles": 13374,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.201,
+      0,
+      -9.42
+    ],
+    "bboxMax": [
+      8.95,
+      10.72,
+      12.7918
+    ]
+  }
+}

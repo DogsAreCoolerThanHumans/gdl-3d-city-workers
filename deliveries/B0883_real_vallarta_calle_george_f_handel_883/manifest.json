@@ -1,0 +1,64 @@
+{
+  "id": "B0883",
+  "title": "Bloque Real Vallarta Calle George F. Handel #883",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0883_real_vallarta_calle_george_f_handel_883.glb",
+  "builderScript": "build_B0883.mjs",
+  "lat": 20.675395,
+  "lon": -103.420632,
+  "catedralOffsetM": [
+    -7603.2,
+    0,
+    146.7
+  ],
+  "yawDeg": 142.5,
+  "streetFrontAzimuthDeg": 142.5,
+  "dimensionsM": {
+    "widthX": 49.2,
+    "heightY": 7.6,
+    "depthZ": 18.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0883_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle George F. Handel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1002752,
+    "kb": 979.25,
+    "vertices": 24840,
+    "triangles": 14254,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -25.5,
+      0,
+      -9.92
+    ],
+    "bboxMax": [
+      25.5,
+      9.07,
+      12.4306
+    ]
+  }
+}

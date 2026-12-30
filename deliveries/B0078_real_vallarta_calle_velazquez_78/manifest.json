@@ -1,0 +1,64 @@
+{
+  "id": "B0078",
+  "title": "Bloque Real Vallarta Calle Velázquez #78",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0078_real_vallarta_calle_velazquez_78.glb",
+  "builderScript": "build_B0078.mjs",
+  "lat": 20.673859,
+  "lon": -103.426718,
+  "catedralOffsetM": [
+    -8235.9,
+    0,
+    316.8
+  ],
+  "yawDeg": 12.2,
+  "streetFrontAzimuthDeg": 12.2,
+  "dimensionsM": {
+    "widthX": 13.9,
+    "heightY": 7.6,
+    "depthZ": 21.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0078_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 959108,
+    "kb": 936.63,
+    "vertices": 23824,
+    "triangles": 13378,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -7.8,
+      0,
+      -11.62
+    ],
+    "bboxMax": [
+      7.8,
+      9.82,
+      14.3943
+    ]
+  }
+}

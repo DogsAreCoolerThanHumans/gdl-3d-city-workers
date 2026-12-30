@@ -1,0 +1,64 @@
+{
+  "id": "B0675",
+  "title": "Bloque Corredor Av. Vallarta Calle Van Gogh #675",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0675_corredor_av_vallarta_calle_van_gogh_675.glb",
+  "builderScript": "build_B0675.mjs",
+  "lat": 20.677366,
+  "lon": -103.424804,
+  "catedralOffsetM": [
+    -8036.9,
+    0,
+    -71.5
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 13.1,
+    "heightY": 7.6,
+    "depthZ": 11.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0675_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Van Gogh",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 742272,
+    "kb": 724.88,
+    "vertices": 18060,
+    "triangles": 11818,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.466,
+      0,
+      -6.04
+    ],
+    "bboxMax": [
+      7.665,
+      8.92,
+      9.1441
+    ]
+  }
+}

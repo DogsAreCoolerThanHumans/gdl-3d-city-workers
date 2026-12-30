@@ -1,0 +1,64 @@
+{
+  "id": "B0810",
+  "title": "Bloque Real Vallarta Calle Service #810",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0810_real_vallarta_calle_service_810.glb",
+  "builderScript": "build_B0810.mjs",
+  "lat": 20.670716,
+  "lon": -103.421967,
+  "catedralOffsetM": [
+    -7742,
+    0,
+    664.7
+  ],
+  "yawDeg": 32.3,
+  "streetFrontAzimuthDeg": 32.3,
+  "dimensionsM": {
+    "widthX": 30.6,
+    "heightY": 7.6,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0810_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Service",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.1,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 957796,
+    "kb": 935.35,
+    "vertices": 23688,
+    "triangles": 13678,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -16.2,
+      0,
+      -7.668
+    ],
+    "bboxMax": [
+      16.2,
+      9.07,
+      10.2761
+    ]
+  }
+}

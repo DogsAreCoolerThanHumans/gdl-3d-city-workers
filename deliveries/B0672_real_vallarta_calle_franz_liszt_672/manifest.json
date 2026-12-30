@@ -1,0 +1,64 @@
+{
+  "id": "B0672",
+  "title": "Bloque Real Vallarta Calle Franz Liszt #672",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0672_real_vallarta_calle_franz_liszt_672.glb",
+  "builderScript": "build_B0672.mjs",
+  "lat": 20.670968,
+  "lon": -103.428228,
+  "catedralOffsetM": [
+    -8392.9,
+    0,
+    636.8
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 20.8,
+    "heightY": 11.2,
+    "depthZ": 15.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0672_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Franz Liszt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.55,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 920208,
+    "kb": 898.64,
+    "vertices": 22719,
+    "triangles": 13508,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -11.35,
+      0,
+      -7.92
+    ],
+    "bboxMax": [
+      11.35,
+      12.46,
+      9.536
+    ]
+  }
+}

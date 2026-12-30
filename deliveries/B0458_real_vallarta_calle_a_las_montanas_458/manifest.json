@@ -1,0 +1,64 @@
+{
+  "id": "B0458",
+  "title": "Bloque Real Vallarta Calle a las Montañas #458",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0458_real_vallarta_calle_a_las_montanas_458.glb",
+  "builderScript": "build_B0458.mjs",
+  "lat": 20.673795,
+  "lon": -103.422046,
+  "catedralOffsetM": [
+    -7750.2,
+    0,
+    323.8
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 15.9,
+    "heightY": 18.2,
+    "depthZ": 17.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0458_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1357240,
+    "kb": 1325.43,
+    "vertices": 33896,
+    "triangles": 18852,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.9771,
+      0,
+      -9.288
+    ],
+    "bboxMax": [
+      9.0537,
+      19.55,
+      12.1732
+    ]
+  }
+}

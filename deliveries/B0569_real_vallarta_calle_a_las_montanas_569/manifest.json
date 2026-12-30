@@ -1,0 +1,64 @@
+{
+  "id": "B0569",
+  "title": "Bloque Real Vallarta Calle a las Montañas #569",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0569_real_vallarta_calle_a_las_montanas_569.glb",
+  "builderScript": "build_B0569.mjs",
+  "lat": 20.674491,
+  "lon": -103.421774,
+  "catedralOffsetM": [
+    -7721.9,
+    0,
+    246.8
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 18.8,
+    "heightY": 7.6,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0569_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 939916,
+    "kb": 917.89,
+    "vertices": 23292,
+    "triangles": 13374,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -10.3124,
+      0,
+      -9.72
+    ],
+    "bboxMax": [
+      10.25,
+      9.82,
+      12.5033
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0050",
+  "title": "Bloque Real Vallarta Calle Durero #50",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0050_real_vallarta_calle_durero_50.glb",
+  "builderScript": "build_B0050.mjs",
+  "lat": 20.673268,
+  "lon": -103.424237,
+  "catedralOffsetM": [
+    -7978,
+    0,
+    382.2
+  ],
+  "yawDeg": 106.9,
+  "streetFrontAzimuthDeg": 106.9,
+  "dimensionsM": {
+    "widthX": 10.8,
+    "heightY": 7.6,
+    "depthZ": 13.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0050_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 767672,
+    "kb": 749.68,
+    "vertices": 18720,
+    "triangles": 12094,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.284,
+      0,
+      -7.14
+    ],
+    "bboxMax": [
+      6.284,
+      8.92,
+      9.8035
+    ]
+  }
+}

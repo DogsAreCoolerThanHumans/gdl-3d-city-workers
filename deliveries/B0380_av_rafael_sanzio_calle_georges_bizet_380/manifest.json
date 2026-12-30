@@ -1,0 +1,64 @@
+{
+  "id": "B0380",
+  "title": "Bloque Av. Rafael Sanzio Calle Georges Bizet #380",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0380_av_rafael_sanzio_calle_georges_bizet_380.glb",
+  "builderScript": "build_B0380.mjs",
+  "lat": 20.673139,
+  "lon": -103.428333,
+  "catedralOffsetM": [
+    -8403.8,
+    0,
+    396.5
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 7.4,
+    "heightY": 7.6,
+    "depthZ": 9.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0380_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.8,
+      "widthM": 3.108,
+      "heightM": 3.35,
+      "hollowDepthM": 4.992
+    }
+  ],
+  "stats": {
+    "bytes": 521672,
+    "kb": 509.45,
+    "vertices": 12618,
+    "triangles": 7556,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -4.07,
+      0,
+      -5.17
+    ],
+    "bboxMax": [
+      4.07,
+      8.9612,
+      6.66
+    ]
+  }
+}

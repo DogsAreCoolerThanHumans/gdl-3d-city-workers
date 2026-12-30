@@ -1,0 +1,64 @@
+{
+  "id": "B0754",
+  "title": "Bloque Real Vallarta Calle del Greco #754",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0754_real_vallarta_calle_del_greco_754.glb",
+  "builderScript": "build_B0754.mjs",
+  "lat": 20.677225,
+  "lon": -103.42726,
+  "catedralOffsetM": [
+    -8292.2,
+    0,
+    -55.9
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 20.8,
+    "heightY": 7.6,
+    "depthZ": 16.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0754_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle del Greco",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.3,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 946512,
+    "kb": 924.33,
+    "vertices": 23410,
+    "triangles": 13464,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -11.232,
+      0,
+      -8.964
+    ],
+    "bboxMax": [
+      11.232,
+      9.07,
+      11.4267
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0835",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #835",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0835_real_vallarta_calle_miguel_angel_835.glb",
+  "builderScript": "build_B0835.mjs",
+  "lat": 20.669207,
+  "lon": -103.425648,
+  "catedralOffsetM": [
+    -8124.7,
+    0,
+    831.8
+  ],
+  "yawDeg": 9.9,
+  "streetFrontAzimuthDeg": 9.9,
+  "dimensionsM": {
+    "widthX": 7.6,
+    "heightY": 7.6,
+    "depthZ": 11.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0835_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.6,
+      "widthM": 3.192,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 516144,
+    "kb": 504.05,
+    "vertices": 12488,
+    "triangles": 7556,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -4.17,
+      0,
+      -5.97
+    ],
+    "bboxMax": [
+      4.17,
+      8.9612,
+      7.46
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0215",
+  "title": "Bloque Real Vallarta Calle Wolfgang Amadeus Mozart #215",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0215_real_vallarta_calle_wolfgang_amadeus_moz.glb",
+  "builderScript": "build_B0215.mjs",
+  "lat": 20.671579,
+  "lon": -103.425946,
+  "catedralOffsetM": [
+    -8155.6,
+    0,
+    569.2
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 28.4,
+    "heightY": 7.6,
+    "depthZ": 24.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0215_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Wolfgang Amadeus Mozart",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 12.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1323048,
+    "kb": 1292.04,
+    "vertices": 32584,
+    "triangles": 21448,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -15.37,
+      0,
+      -12.69
+    ],
+    "bboxMax": [
+      15.37,
+      8.69,
+      16.5402
+    ]
+  }
+}

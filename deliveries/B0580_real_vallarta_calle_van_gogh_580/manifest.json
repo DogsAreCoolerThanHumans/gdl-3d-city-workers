@@ -1,0 +1,64 @@
+{
+  "id": "B0580",
+  "title": "Bloque Real Vallarta Calle Van Gogh #580",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0580_real_vallarta_calle_van_gogh_580.glb",
+  "builderScript": "build_B0580.mjs",
+  "lat": 20.677115,
+  "lon": -103.425111,
+  "catedralOffsetM": [
+    -8068.8,
+    0,
+    -43.7
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 12.8,
+    "heightY": 7.6,
+    "depthZ": 21.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0580_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Van Gogh",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 922520,
+    "kb": 900.9,
+    "vertices": 22801,
+    "triangles": 13122,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -7.1831,
+      0,
+      -11.52
+    ],
+    "bboxMax": [
+      7.2931,
+      9.07,
+      13.7963
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0764",
+  "title": "Bloque Real Vallarta Calle Velázquez #764",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0764_real_vallarta_calle_velazquez_764.glb",
+  "builderScript": "build_B0764.mjs",
+  "lat": 20.670119,
+  "lon": -103.42759,
+  "catedralOffsetM": [
+    -8326.6,
+    0,
+    730.8
+  ],
+  "yawDeg": 176.4,
+  "streetFrontAzimuthDeg": 176.4,
+  "dimensionsM": {
+    "widthX": 31.9,
+    "heightY": 7.6,
+    "depthZ": 19.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0764_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.85,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 972796,
+    "kb": 950,
+    "vertices": 24072,
+    "triangles": 13870,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -16.85,
+      0,
+      -10.57
+    ],
+    "bboxMax": [
+      16.85,
+      9.07,
+      12.9317
+    ]
+  }
+}

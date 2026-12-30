@@ -1,0 +1,64 @@
+{
+  "id": "B0819",
+  "title": "Bloque Corredor Av. Vallarta Calle Goya #819",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0819_corredor_av_vallarta_calle_goya_819.glb",
+  "builderScript": "build_B0819.mjs",
+  "lat": 20.677402,
+  "lon": -103.423118,
+  "catedralOffsetM": [
+    -7861.6,
+    0,
+    -75.5
+  ],
+  "yawDeg": 6.8,
+  "streetFrontAzimuthDeg": 6.8,
+  "dimensionsM": {
+    "widthX": 22.6,
+    "heightY": 7.6,
+    "depthZ": 7.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0819_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.848
+    }
+  ],
+  "stats": {
+    "bytes": 938392,
+    "kb": 916.4,
+    "vertices": 23178,
+    "triangles": 13370,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -12.4449,
+      0,
+      -4.42
+    ],
+    "bboxMax": [
+      12.15,
+      9.78,
+      6.7163
+    ]
+  }
+}

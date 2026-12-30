@@ -1,0 +1,64 @@
+{
+  "id": "B0795",
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #795",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0795_real_vallarta_calle_frederick_chopin_795.glb",
+  "builderScript": "build_B0795.mjs",
+  "lat": 20.669581,
+  "lon": -103.4268,
+  "catedralOffsetM": [
+    -8244.4,
+    0,
+    790.4
+  ],
+  "yawDeg": 98,
+  "streetFrontAzimuthDeg": 98,
+  "dimensionsM": {
+    "widthX": 22.7,
+    "heightY": 9.2,
+    "depthZ": 16.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0795_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Frederick Chopin",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.1,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 613372,
+    "kb": 599,
+    "vertices": 14944,
+    "triangles": 9042,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -12.72,
+      0,
+      -9.05
+    ],
+    "bboxMax": [
+      12.72,
+      12.167,
+      12.3195
+    ]
+  }
+}

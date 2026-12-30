@@ -1,0 +1,64 @@
+{
+  "id": "B0473",
+  "title": "Bloque Real Vallarta Calle del Greco #473",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0473_real_vallarta_calle_del_greco_473.glb",
+  "builderScript": "build_B0473.mjs",
+  "lat": 20.676665,
+  "lon": -103.426143,
+  "catedralOffsetM": [
+    -8176.1,
+    0,
+    6.1
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 8.3,
+    "heightY": 7.6,
+    "depthZ": 16.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0473_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle del Greco",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.45,
+      "widthM": 3.486,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 957744,
+    "kb": 935.3,
+    "vertices": 23716,
+    "triangles": 13378,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.0379,
+      0,
+      -9.17
+    ],
+    "bboxMax": [
+      5.0426,
+      9.78,
+      11.5797
+    ]
+  }
+}

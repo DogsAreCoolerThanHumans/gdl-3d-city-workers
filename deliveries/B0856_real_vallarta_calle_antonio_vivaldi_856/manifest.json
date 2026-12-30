@@ -1,0 +1,64 @@
+{
+  "id": "B0856",
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #856",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0856_real_vallarta_calle_antonio_vivaldi_856.glb",
+  "builderScript": "build_B0856.mjs",
+  "lat": 20.674018,
+  "lon": -103.420512,
+  "catedralOffsetM": [
+    -7590.7,
+    0,
+    299.2
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 8.2,
+    "heightY": 7.6,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0856_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Antonio Vivaldi",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9,
+      "widthM": 3.444,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 826624,
+    "kb": 807.25,
+    "vertices": 20156,
+    "triangles": 13306,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.8762,
+      0,
+      -9.44
+    ],
+    "bboxMax": [
+      5.2099,
+      8.92,
+      12.1214
+    ]
+  }
+}

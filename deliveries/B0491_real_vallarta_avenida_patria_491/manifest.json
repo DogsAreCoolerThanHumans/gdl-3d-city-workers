@@ -1,0 +1,64 @@
+{
+  "id": "B0491",
+  "title": "Bloque Real Vallarta Avenida Patria #491",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0491_real_vallarta_avenida_patria_491.glb",
+  "builderScript": "build_B0491.mjs",
+  "lat": 20.67476,
+  "lon": -103.422149,
+  "catedralOffsetM": [
+    -7760.9,
+    0,
+    217
+  ],
+  "yawDeg": 8.2,
+  "streetFrontAzimuthDeg": 8.2,
+  "dimensionsM": {
+    "widthX": 18.9,
+    "heightY": 7.8,
+    "depthZ": 15.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0491_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.85,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 951196,
+    "kb": 928.9,
+    "vertices": 23530,
+    "triangles": 13524,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -10.206,
+      0,
+      -8.478
+    ],
+    "bboxMax": [
+      10.206,
+      9.27,
+      10.6118
+    ]
+  }
+}

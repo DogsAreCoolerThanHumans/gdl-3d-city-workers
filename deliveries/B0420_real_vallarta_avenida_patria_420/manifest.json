@@ -1,0 +1,64 @@
+{
+  "id": "B0420",
+  "title": "Bloque Real Vallarta Avenida Patria #420",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0420_real_vallarta_avenida_patria_420.glb",
+  "builderScript": "build_B0420.mjs",
+  "lat": 20.672016,
+  "lon": -103.422688,
+  "catedralOffsetM": [
+    -7816.9,
+    0,
+    520.8
+  ],
+  "yawDeg": 18.5,
+  "streetFrontAzimuthDeg": 18.5,
+  "dimensionsM": {
+    "widthX": 14.7,
+    "heightY": 11.2,
+    "depthZ": 11.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0420_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1051384,
+    "kb": 1026.74,
+    "vertices": 26085,
+    "triangles": 14890,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -8.4187,
+      0,
+      -6.048
+    ],
+    "bboxMax": [
+      8.4215,
+      12.63,
+      8.2069
+    ]
+  }
+}

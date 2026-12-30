@@ -1,0 +1,64 @@
+{
+  "id": "B0790",
+  "title": "Bloque Real Vallarta Calle Franz Liszt #790",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0790_real_vallarta_calle_franz_liszt_790.glb",
+  "builderScript": "build_B0790.mjs",
+  "lat": 20.670745,
+  "lon": -103.428673,
+  "catedralOffsetM": [
+    -8439.2,
+    0,
+    661.5
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 15.2,
+    "heightY": 11.2,
+    "depthZ": 13.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0790_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Franz Liszt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1227052,
+    "kb": 1198.29,
+    "vertices": 30248,
+    "triangles": 19474,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.708,
+      0,
+      -7.24
+    ],
+    "bboxMax": [
+      8.708,
+      12.23,
+      11.1393
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0575",
+  "title": "Bloque Real Vallarta Calle Velázquez #575",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0575_real_vallarta_calle_velazquez_575.glb",
+  "builderScript": "build_B0575.mjs",
+  "lat": 20.670816,
+  "lon": -103.427568,
+  "catedralOffsetM": [
+    -8324.3,
+    0,
+    653.7
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 16,
+    "heightY": 11.2,
+    "depthZ": 16.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0575_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1265272,
+    "kb": 1235.62,
+    "vertices": 31179,
+    "triangles": 20258,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.17,
+      0,
+      -8.69
+    ],
+    "bboxMax": [
+      9.17,
+      12.46,
+      12.6983
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0044",
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #44",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0044_real_vallarta_calle_johann_sebastian_bac.glb",
+  "builderScript": "build_B0044.mjs",
+  "lat": 20.672636,
+  "lon": -103.424912,
+  "catedralOffsetM": [
+    -8048.1,
+    0,
+    452.2
+  ],
+  "yawDeg": 106,
+  "streetFrontAzimuthDeg": 106,
+  "dimensionsM": {
+    "widthX": 12.8,
+    "heightY": 7.6,
+    "depthZ": 26
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0044_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Johann Sebastián Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 13,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 753456,
+    "kb": 735.8,
+    "vertices": 18429,
+    "triangles": 11474,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.444,
+      0,
+      -13.44
+    ],
+    "bboxMax": [
+      8.0465,
+      8.69,
+      17.9111
+    ]
+  }
+}

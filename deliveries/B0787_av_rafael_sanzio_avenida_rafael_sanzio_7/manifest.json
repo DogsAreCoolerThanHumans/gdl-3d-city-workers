@@ -1,0 +1,64 @@
+{
+  "id": "B0787",
+  "title": "Bloque Av. Rafael Sanzio Avenida Rafael Sanzio #787",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0787_av_rafael_sanzio_avenida_rafael_sanzio_7.glb",
+  "builderScript": "build_B0787.mjs",
+  "lat": 20.674652,
+  "lon": -103.429719,
+  "catedralOffsetM": [
+    -8547.9,
+    0,
+    229
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 8,
+    "heightY": 7.6,
+    "depthZ": 13.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0787_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Rafael Sanzio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.8,
+      "widthM": 3.36,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 872792,
+    "kb": 852.34,
+    "vertices": 21589,
+    "triangles": 11994,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -4.9142,
+      0,
+      -7.52
+    ],
+    "bboxMax": [
+      4.64,
+      9.78,
+      9.9313
+    ]
+  }
+}

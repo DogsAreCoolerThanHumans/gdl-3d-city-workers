@@ -1,0 +1,64 @@
+{
+  "id": "B0454",
+  "title": "Bloque Real Vallarta Calle Goya #454",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0454_real_vallarta_calle_goya_454.glb",
+  "builderScript": "build_B0454.mjs",
+  "lat": 20.670594,
+  "lon": -103.4246,
+  "catedralOffsetM": [
+    -8015.7,
+    0,
+    678.2
+  ],
+  "yawDeg": 28.4,
+  "streetFrontAzimuthDeg": 28.4,
+  "dimensionsM": {
+    "widthX": 17.4,
+    "heightY": 7.6,
+    "depthZ": 17.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0454_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 919352,
+    "kb": 897.8,
+    "vertices": 22714,
+    "triangles": 13116,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.396,
+      0,
+      -9.504
+    ],
+    "bboxMax": [
+      9.396,
+      9.07,
+      12.0175
+    ]
+  }
+}

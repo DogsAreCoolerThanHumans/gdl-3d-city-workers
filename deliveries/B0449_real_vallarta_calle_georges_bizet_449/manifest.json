@@ -1,0 +1,64 @@
+{
+  "id": "B0449",
+  "title": "Bloque Real Vallarta Calle Georges Bizet #449",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0449_real_vallarta_calle_georges_bizet_449.glb",
+  "builderScript": "build_B0449.mjs",
+  "lat": 20.672729,
+  "lon": -103.428491,
+  "catedralOffsetM": [
+    -8420.2,
+    0,
+    441.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 9.6,
+    "heightY": 7.6,
+    "depthZ": 17.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0449_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 791364,
+    "kb": 772.82,
+    "vertices": 19268,
+    "triangles": 12754,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.588,
+      0,
+      -9.09
+    ],
+    "bboxMax": [
+      5.6594,
+      8.92,
+      11.7264
+    ]
+  }
+}

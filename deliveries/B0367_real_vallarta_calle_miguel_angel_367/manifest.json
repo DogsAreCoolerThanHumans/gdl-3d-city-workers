@@ -1,0 +1,64 @@
+{
+  "id": "B0367",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #367",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0367_real_vallarta_calle_miguel_angel_367.glb",
+  "builderScript": "build_B0367.mjs",
+  "lat": 20.676151,
+  "lon": -103.424098,
+  "catedralOffsetM": [
+    -7963.5,
+    0,
+    63
+  ],
+  "yawDeg": 172.5,
+  "streetFrontAzimuthDeg": 172.5,
+  "dimensionsM": {
+    "widthX": 15.3,
+    "heightY": 7.6,
+    "depthZ": 10.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0367_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 762856,
+    "kb": 744.98,
+    "vertices": 18588,
+    "triangles": 12082,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.542,
+      0,
+      -5.89
+    ],
+    "bboxMax": [
+      8.6111,
+      8.69,
+      9.7838
+    ]
+  }
+}

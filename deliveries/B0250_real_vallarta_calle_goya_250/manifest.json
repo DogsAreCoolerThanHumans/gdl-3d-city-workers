@@ -1,0 +1,64 @@
+{
+  "id": "B0250",
+  "title": "Bloque Real Vallarta Calle Goya #250",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0250_real_vallarta_calle_goya_250.glb",
+  "builderScript": "build_B0250.mjs",
+  "lat": 20.675018,
+  "lon": -103.423451,
+  "catedralOffsetM": [
+    -7896.2,
+    0,
+    188.4
+  ],
+  "yawDeg": 7.8,
+  "streetFrontAzimuthDeg": 7.8,
+  "dimensionsM": {
+    "widthX": 8.7,
+    "heightY": 7.6,
+    "depthZ": 7.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0250_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.744
+    }
+  ],
+  "stats": {
+    "bytes": 611788,
+    "kb": 597.45,
+    "vertices": 14748,
+    "triangles": 9946,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.1449,
+      0,
+      -4.04
+    ],
+    "bboxMax": [
+      5.6603,
+      8.92,
+      6.0406
+    ]
+  }
+}

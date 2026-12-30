@@ -1,0 +1,64 @@
+{
+  "id": "B0777",
+  "title": "Bloque Real Vallarta Calle Velázquez #777",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0777_real_vallarta_calle_velazquez_777.glb",
+  "builderScript": "build_B0777.mjs",
+  "lat": 20.670229,
+  "lon": -103.427936,
+  "catedralOffsetM": [
+    -8362.5,
+    0,
+    718.7
+  ],
+  "yawDeg": 176.4,
+  "streetFrontAzimuthDeg": 176.4,
+  "dimensionsM": {
+    "widthX": 16,
+    "heightY": 7.6,
+    "depthZ": 13.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0777_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.55,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 916372,
+    "kb": 894.89,
+    "vertices": 22636,
+    "triangles": 13092,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -8.64,
+      0,
+      -7.074
+    ],
+    "bboxMax": [
+      8.64,
+      9.07,
+      9.0903
+    ]
+  }
+}

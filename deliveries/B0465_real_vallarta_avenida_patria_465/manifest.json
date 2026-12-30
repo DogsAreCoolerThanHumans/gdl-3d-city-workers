@@ -1,0 +1,64 @@
+{
+  "id": "B0465",
+  "title": "Bloque Real Vallarta Avenida Patria #465",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0465_real_vallarta_avenida_patria_465.glb",
+  "builderScript": "build_B0465.mjs",
+  "lat": 20.670733,
+  "lon": -103.424056,
+  "catedralOffsetM": [
+    -7959.1,
+    0,
+    662.9
+  ],
+  "yawDeg": 30.7,
+  "streetFrontAzimuthDeg": 30.7,
+  "dimensionsM": {
+    "widthX": 25.1,
+    "heightY": 7.6,
+    "depthZ": 12.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0465_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 927800,
+    "kb": 906.05,
+    "vertices": 22885,
+    "triangles": 13370,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -13.4491,
+      0,
+      -6.97
+    ],
+    "bboxMax": [
+      13.4108,
+      9.78,
+      9.8973
+    ]
+  }
+}

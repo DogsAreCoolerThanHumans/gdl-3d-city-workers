@@ -1,0 +1,64 @@
+{
+  "id": "B0726",
+  "title": "Bloque Real Vallarta Calle Doctores #726",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0726_real_vallarta_calle_doctores_726.glb",
+  "builderScript": "build_B0726.mjs",
+  "lat": 20.670091,
+  "lon": -103.42349,
+  "catedralOffsetM": [
+    -7900.3,
+    0,
+    733.9
+  ],
+  "yawDeg": 22.3,
+  "streetFrontAzimuthDeg": 22.3,
+  "dimensionsM": {
+    "widthX": 94.4,
+    "heightY": 7.6,
+    "depthZ": 64.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0726_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Doctores",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 32.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 855724,
+    "kb": 835.67,
+    "vertices": 21078,
+    "triangles": 12588,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -48.57,
+      0,
+      -33.4
+    ],
+    "bboxMax": [
+      48.57,
+      9.79,
+      36.1554
+    ]
+  }
+}

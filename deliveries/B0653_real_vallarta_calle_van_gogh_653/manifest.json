@@ -1,0 +1,64 @@
+{
+  "id": "B0653",
+  "title": "Bloque Real Vallarta Calle Van Gogh #653",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0653_real_vallarta_calle_van_gogh_653.glb",
+  "builderScript": "build_B0653.mjs",
+  "lat": 20.677312,
+  "lon": -103.425543,
+  "catedralOffsetM": [
+    -8113.7,
+    0,
+    -65.5
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 8.7,
+    "heightY": 7.6,
+    "depthZ": 6.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0653_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Van Gogh",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.38
+    }
+  ],
+  "stats": {
+    "bytes": 596900,
+    "kb": 582.91,
+    "vertices": 14388,
+    "triangles": 9766,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.1494,
+      0,
+      -3.69
+    ],
+    "bboxMax": [
+      4.9515,
+      8.69,
+      5.6653
+    ]
+  }
+}

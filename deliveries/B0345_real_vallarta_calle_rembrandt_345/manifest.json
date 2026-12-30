@@ -1,0 +1,64 @@
+{
+  "id": "B0345",
+  "title": "Bloque Real Vallarta Calle Rembrandt #345",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0345_real_vallarta_calle_rembrandt_345.glb",
+  "builderScript": "build_B0345.mjs",
+  "lat": 20.675707,
+  "lon": -103.427184,
+  "catedralOffsetM": [
+    -8284.3,
+    0,
+    112.2
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 10.2,
+    "heightY": 7.6,
+    "depthZ": 4.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0345_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rembrandt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.3,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.392
+    }
+  ],
+  "stats": {
+    "bytes": 545468,
+    "kb": 532.68,
+    "vertices": 13224,
+    "triangles": 7920,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.2158,
+      0,
+      -2.65
+    ],
+    "bboxMax": [
+      6.0446,
+      9.6,
+      5.4581
+    ]
+  }
+}

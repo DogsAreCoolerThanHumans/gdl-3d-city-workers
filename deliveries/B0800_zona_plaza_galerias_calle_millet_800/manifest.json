@@ -1,0 +1,64 @@
+{
+  "id": "B0800",
+  "title": "Bloque Zona Plaza Galerias Calle Millet #800",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0800_zona_plaza_galerias_calle_millet_800.glb",
+  "builderScript": "build_B0800.mjs",
+  "lat": 20.67705,
+  "lon": -103.428044,
+  "catedralOffsetM": [
+    -8373.8,
+    0,
+    -36.5
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 14.9,
+    "heightY": 7.6,
+    "depthZ": 11.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0800_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.55,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 878224,
+    "kb": 857.64,
+    "vertices": 21652,
+    "triangles": 12636,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -8.7841,
+      0,
+      -5.994
+    ],
+    "bboxMax": [
+      8.2786,
+      9.07,
+      8.2888
+    ]
+  }
+}

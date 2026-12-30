@@ -1,0 +1,64 @@
+{
+  "id": "B0868",
+  "title": "Bloque Real Vallarta Calle Richard Wagner #868",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0868_real_vallarta_calle_richard_wagner_868.glb",
+  "builderScript": "build_B0868.mjs",
+  "lat": 20.671199,
+  "lon": -103.429566,
+  "catedralOffsetM": [
+    -8532,
+    0,
+    611.3
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 9.2,
+    "heightY": 7.6,
+    "depthZ": 16.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0868_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Richard Wagner",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 551876,
+    "kb": 538.94,
+    "vertices": 13362,
+    "triangles": 8268,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.0416,
+      0,
+      -8.57
+    ],
+    "bboxMax": [
+      5.0416,
+      8.9612,
+      10.06
+    ]
+  }
+}

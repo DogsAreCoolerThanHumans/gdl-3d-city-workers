@@ -1,0 +1,64 @@
+{
+  "id": "B0620",
+  "title": "Bloque Av. Rafael Sanzio Calle Millet #620",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0620_av_rafael_sanzio_calle_millet_620.glb",
+  "builderScript": "build_B0620.mjs",
+  "lat": 20.675826,
+  "lon": -103.428389,
+  "catedralOffsetM": [
+    -8409.6,
+    0,
+    99
+  ],
+  "yawDeg": 13.6,
+  "streetFrontAzimuthDeg": 13.6,
+  "dimensionsM": {
+    "widthX": 18,
+    "heightY": 7.6,
+    "depthZ": 23.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0620_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.75,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 875048,
+    "kb": 854.54,
+    "vertices": 21590,
+    "triangles": 12480,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.72,
+      0,
+      -12.47
+    ],
+    "bboxMax": [
+      9.72,
+      9.07,
+      14.4931
+    ]
+  }
+}

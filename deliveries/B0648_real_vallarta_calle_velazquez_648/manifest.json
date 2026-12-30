@@ -1,0 +1,64 @@
+{
+  "id": "B0648",
+  "title": "Bloque Real Vallarta Calle Velázquez #648",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0648_real_vallarta_calle_velazquez_648.glb",
+  "builderScript": "build_B0648.mjs",
+  "lat": 20.677233,
+  "lon": -103.426105,
+  "catedralOffsetM": [
+    -8172.2,
+    0,
+    -56.8
+  ],
+  "yawDeg": 10.2,
+  "streetFrontAzimuthDeg": 10.2,
+  "dimensionsM": {
+    "widthX": 11.9,
+    "heightY": 7.6,
+    "depthZ": 15.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0648_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.95,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 627648,
+    "kb": 612.94,
+    "vertices": 15257,
+    "triangles": 9382,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -6.5212,
+      0,
+      -8.32
+    ],
+    "bboxMax": [
+      6.5212,
+      8.9612,
+      9.81
+    ]
+  }
+}

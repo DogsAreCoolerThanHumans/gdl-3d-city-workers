@@ -1,0 +1,64 @@
+{
+  "id": "B0571",
+  "title": "Bloque Real Vallarta Calle a las Montañas #571",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0571_real_vallarta_calle_a_las_montanas_571.glb",
+  "builderScript": "build_B0571.mjs",
+  "lat": 20.674338,
+  "lon": -103.421723,
+  "catedralOffsetM": [
+    -7716.6,
+    0,
+    263.7
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 14.8,
+    "heightY": 7.6,
+    "depthZ": 8.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0571_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.15,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.316
+    }
+  ],
+  "stats": {
+    "bytes": 749160,
+    "kb": 731.6,
+    "vertices": 18240,
+    "triangles": 11890,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.084,
+      0,
+      -4.59
+    ],
+    "bboxMax": [
+      8.084,
+      8.69,
+      7.0153
+    ]
+  }
+}

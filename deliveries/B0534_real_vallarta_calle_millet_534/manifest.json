@@ -1,0 +1,64 @@
+{
+  "id": "B0534",
+  "title": "Bloque Real Vallarta Calle Millet #534",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0534_real_vallarta_calle_millet_534.glb",
+  "builderScript": "build_B0534.mjs",
+  "lat": 20.672651,
+  "lon": -103.428769,
+  "catedralOffsetM": [
+    -8449.1,
+    0,
+    450.5
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 46.6,
+    "heightY": 7.6,
+    "depthZ": 24.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0534_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 12.3,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1242448,
+    "kb": 1213.33,
+    "vertices": 30752,
+    "triangles": 18990,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -24.25,
+      0,
+      -12.67
+    ],
+    "bboxMax": [
+      24.25,
+      8.9612,
+      17.097
+    ]
+  }
+}

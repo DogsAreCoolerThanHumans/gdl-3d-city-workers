@@ -1,0 +1,64 @@
+{
+  "id": "B0766",
+  "title": "Bloque Av. Rafael Sanzio Calle Johann Sebastián Bach #766",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0766_av_rafael_sanzio_calle_johann_sebastian.glb",
+  "builderScript": "build_B0766.mjs",
+  "lat": 20.67419,
+  "lon": -103.429662,
+  "catedralOffsetM": [
+    -8542,
+    0,
+    280.1
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 13.2,
+    "heightY": 7.6,
+    "depthZ": 17.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0766_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Johann Sebastián Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 822148,
+    "kb": 802.88,
+    "vertices": 20233,
+    "triangles": 11802,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -7.3578,
+      0,
+      -9.342
+    ],
+    "bboxMax": [
+      7.7768,
+      9.07,
+      11.79
+    ]
+  }
+}

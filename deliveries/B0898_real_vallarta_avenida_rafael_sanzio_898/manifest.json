@@ -1,0 +1,64 @@
+{
+  "id": "B0898",
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #898",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0898_real_vallarta_avenida_rafael_sanzio_898.glb",
+  "builderScript": "build_B0898.mjs",
+  "lat": 20.671799,
+  "lon": -103.43048,
+  "catedralOffsetM": [
+    -8627,
+    0,
+    544.8
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 50.1,
+    "heightY": 7.6,
+    "depthZ": 41.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0898_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Rafael Sanzio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 20.95,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 729608,
+    "kb": 712.51,
+    "vertices": 17788,
+    "triangles": 11038,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -26.42,
+      0,
+      -21.9
+    ],
+    "bboxMax": [
+      26.42,
+      10.263,
+      24.7141
+    ]
+  }
+}

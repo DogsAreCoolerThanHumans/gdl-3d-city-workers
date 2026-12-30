@@ -1,0 +1,64 @@
+{
+  "id": "B0849",
+  "title": "Bloque Real Vallarta Calle Richard Wagner #849",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0849_real_vallarta_calle_richard_wagner_849.glb",
+  "builderScript": "build_B0849.mjs",
+  "lat": 20.671519,
+  "lon": -103.429594,
+  "catedralOffsetM": [
+    -8534.9,
+    0,
+    575.8
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 17.8,
+    "heightY": 7.6,
+    "depthZ": 20.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0849_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Richard Wagner",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 955560,
+    "kb": 933.16,
+    "vertices": 23702,
+    "triangles": 13374,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.75,
+      0,
+      -10.92
+    ],
+    "bboxMax": [
+      9.75,
+      9.82,
+      13.8293
+    ]
+  }
+}

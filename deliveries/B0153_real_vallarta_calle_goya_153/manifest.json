@@ -1,0 +1,64 @@
+{
+  "id": "B0153",
+  "title": "Bloque Real Vallarta Calle Goya #153",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0153_real_vallarta_calle_goya_153.glb",
+  "builderScript": "build_B0153.mjs",
+  "lat": 20.674397,
+  "lon": -103.423611,
+  "catedralOffsetM": [
+    -7912.9,
+    0,
+    257.2
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 14.4,
+    "heightY": 7.6,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0153_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 945640,
+    "kb": 923.48,
+    "vertices": 23428,
+    "triangles": 13234,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -8.05,
+      0,
+      -6.62
+    ],
+    "bboxMax": [
+      8.05,
+      9.82,
+      9.3372
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0411",
+  "title": "Bloque Real Vallarta Avenida Patria #411",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0411_real_vallarta_avenida_patria_411.glb",
+  "builderScript": "build_B0411.mjs",
+  "lat": 20.673559,
+  "lon": -103.422219,
+  "catedralOffsetM": [
+    -7768.2,
+    0,
+    350
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 72.9,
+    "heightY": 7.6,
+    "depthZ": 40.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0411_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 20.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 745984,
+    "kb": 728.5,
+    "vertices": 18268,
+    "triangles": 11170,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -37.82,
+      0,
+      -21.2
+    ],
+    "bboxMax": [
+      37.82,
+      10.263,
+      23.6298
+    ]
+  }
+}

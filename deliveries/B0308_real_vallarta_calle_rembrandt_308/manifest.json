@@ -1,0 +1,64 @@
+{
+  "id": "B0308",
+  "title": "Bloque Real Vallarta Calle Rembrandt #308",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0308_real_vallarta_calle_rembrandt_308.glb",
+  "builderScript": "build_B0308.mjs",
+  "lat": 20.675361,
+  "lon": -103.427313,
+  "catedralOffsetM": [
+    -8297.8,
+    0,
+    150.5
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 9.1,
+    "heightY": 7.6,
+    "depthZ": 14.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0308_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rembrandt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 787324,
+    "kb": 768.87,
+    "vertices": 19339,
+    "triangles": 11370,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.635,
+      0,
+      -7.776
+    ],
+    "bboxMax": [
+      5.2194,
+      9.07,
+      9.7399
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0484",
+  "title": "Bloque Real Vallarta Calle a las Montañas #484",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0484_real_vallarta_calle_a_las_montanas_484.glb",
+  "builderScript": "build_B0484.mjs",
+  "lat": 20.672724,
+  "lon": -103.422093,
+  "catedralOffsetM": [
+    -7755.1,
+    0,
+    442.4
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 31.1,
+    "heightY": 7.6,
+    "depthZ": 23.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0484_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1025180,
+    "kb": 1001.15,
+    "vertices": 25381,
+    "triangles": 14618,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -16.4,
+      0,
+      -12.32
+    ],
+    "bboxMax": [
+      16.4,
+      9.78,
+      15.0388
+    ]
+  }
+}

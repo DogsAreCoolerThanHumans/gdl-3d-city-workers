@@ -1,0 +1,64 @@
+{
+  "id": "B0772",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #772",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0772_real_vallarta_calle_hector_berlioz_772.glb",
+  "builderScript": "build_B0772.mjs",
+  "lat": 20.670822,
+  "lon": -103.422099,
+  "catedralOffsetM": [
+    -7755.7,
+    0,
+    653
+  ],
+  "yawDeg": 71.6,
+  "streetFrontAzimuthDeg": 71.6,
+  "dimensionsM": {
+    "widthX": 15.4,
+    "heightY": 7.6,
+    "depthZ": 5.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0772_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.912
+    }
+  ],
+  "stats": {
+    "bytes": 719364,
+    "kb": 702.5,
+    "vertices": 17512,
+    "triangles": 11434,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.28,
+      0,
+      -3.24
+    ],
+    "bboxMax": [
+      8.28,
+      8.69,
+      5.5598
+    ]
+  }
+}

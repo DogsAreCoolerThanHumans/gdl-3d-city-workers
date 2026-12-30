@@ -1,0 +1,64 @@
+{
+  "id": "B0805",
+  "title": "Bloque Real Vallarta Calle Millet #805",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0805_real_vallarta_calle_millet_805.glb",
+  "builderScript": "build_B0805.mjs",
+  "lat": 20.671205,
+  "lon": -103.429125,
+  "catedralOffsetM": [
+    -8486.1,
+    0,
+    610.6
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 20.3,
+    "heightY": 7.6,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0805_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 835744,
+    "kb": 816.16,
+    "vertices": 20582,
+    "triangles": 11976,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -10.962,
+      0,
+      -9.396
+    ],
+    "bboxMax": [
+      10.962,
+      9.07,
+      11.8783
+    ]
+  }
+}

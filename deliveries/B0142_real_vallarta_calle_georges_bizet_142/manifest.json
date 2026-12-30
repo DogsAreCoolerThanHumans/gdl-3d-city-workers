@@ -1,0 +1,64 @@
+{
+  "id": "B0142",
+  "title": "Bloque Real Vallarta Calle Georges Bizet #142",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0142_real_vallarta_calle_georges_bizet_142.glb",
+  "builderScript": "build_B0142.mjs",
+  "lat": 20.672167,
+  "lon": -103.424251,
+  "catedralOffsetM": [
+    -7979.4,
+    0,
+    504.1
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 8.6,
+    "heightY": 7.6,
+    "depthZ": 17.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0142_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.75,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 834144,
+    "kb": 814.59,
+    "vertices": 20539,
+    "triangles": 11970,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -4.9872,
+      0,
+      -9.45
+    ],
+    "bboxMax": [
+      5.1038,
+      9.07,
+      11.738
+    ]
+  }
+}

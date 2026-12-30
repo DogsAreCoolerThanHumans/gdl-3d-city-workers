@@ -1,0 +1,64 @@
+{
+  "id": "B0824",
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #824",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0824_real_vallarta_calle_frederick_chopin_824.glb",
+  "builderScript": "build_B0824.mjs",
+  "lat": 20.66944,
+  "lon": -103.42669,
+  "catedralOffsetM": [
+    -8233,
+    0,
+    806
+  ],
+  "yawDeg": 98,
+  "streetFrontAzimuthDeg": 98,
+  "dimensionsM": {
+    "widthX": 15.1,
+    "heightY": 7.6,
+    "depthZ": 17.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0824_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Frederick Chopin",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 959940,
+    "kb": 937.44,
+    "vertices": 23824,
+    "triangles": 13378,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -8.4176,
+      0,
+      -9.52
+    ],
+    "bboxMax": [
+      8.6233,
+      9.78,
+      12.4807
+    ]
+  }
+}

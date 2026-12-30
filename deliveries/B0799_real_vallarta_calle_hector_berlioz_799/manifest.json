@@ -1,0 +1,64 @@
+{
+  "id": "B0799",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #799",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0799_real_vallarta_calle_hector_berlioz_799.glb",
+  "builderScript": "build_B0799.mjs",
+  "lat": 20.671759,
+  "lon": -103.42944,
+  "catedralOffsetM": [
+    -8518.9,
+    0,
+    549.3
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 9.3,
+    "heightY": 7.6,
+    "depthZ": 16.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0799_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.3,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 564352,
+    "kb": 551.13,
+    "vertices": 13660,
+    "triangles": 8416,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.0964,
+      0,
+      -8.67
+    ],
+    "bboxMax": [
+      5.0964,
+      8.9612,
+      10.16
+    ]
+  }
+}

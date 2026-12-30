@@ -1,0 +1,64 @@
+{
+  "id": "B0594",
+  "title": "Bloque Av. Rafael Sanzio Calle Johann Sebastián Bach #594",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0594_av_rafael_sanzio_calle_johann_sebastian.glb",
+  "builderScript": "build_B0594.mjs",
+  "lat": 20.674055,
+  "lon": -103.429093,
+  "catedralOffsetM": [
+    -8482.8,
+    0,
+    295.1
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 10.6,
+    "heightY": 7.6,
+    "depthZ": 14.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0594_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Johann Sebastián Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 524392,
+    "kb": 512.1,
+    "vertices": 12642,
+    "triangles": 7864,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.8088,
+      0,
+      -7.62
+    ],
+    "bboxMax": [
+      5.8088,
+      8.9612,
+      9.11
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0877",
+  "title": "Bloque Corredor Av. Vallarta Calle Miguel Ángel #877",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0877_corredor_av_vallarta_calle_miguel_angel.glb",
+  "builderScript": "build_B0877.mjs",
+  "lat": 20.678253,
+  "lon": -103.42453,
+  "catedralOffsetM": [
+    -8008.4,
+    0,
+    -169.7
+  ],
+  "yawDeg": 9,
+  "streetFrontAzimuthDeg": 9,
+  "dimensionsM": {
+    "widthX": 16.8,
+    "heightY": 9.3,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0877_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.1,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 667536,
+    "kb": 651.89,
+    "vertices": 16291,
+    "triangles": 9968,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.2064,
+      0,
+      -7.47
+    ],
+    "bboxMax": [
+      9.2064,
+      10.6116,
+      8.96
+    ]
+  }
+}

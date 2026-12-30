@@ -1,0 +1,64 @@
+{
+  "id": "B0495",
+  "title": "Bloque Real Vallarta Calle del Greco #495",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0495_real_vallarta_calle_del_greco_495.glb",
+  "builderScript": "build_B0495.mjs",
+  "lat": 20.676837,
+  "lon": -103.425476,
+  "catedralOffsetM": [
+    -8106.8,
+    0,
+    -13
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 16.3,
+    "heightY": 7.6,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0495_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle del Greco",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.3,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 887748,
+    "kb": 866.94,
+    "vertices": 21898,
+    "triangles": 12744,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -8.802,
+      0,
+      -11.02
+    ],
+    "bboxMax": [
+      8.802,
+      9.07,
+      13.6628
+    ]
+  }
+}

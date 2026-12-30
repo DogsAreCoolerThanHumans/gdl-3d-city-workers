@@ -1,0 +1,64 @@
+{
+  "id": "B0798",
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #798",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0798_real_vallarta_calle_san_juan_de_letran_7.glb",
+  "builderScript": "build_B0798.mjs",
+  "lat": 20.670228,
+  "lon": -103.422596,
+  "catedralOffsetM": [
+    -7807.4,
+    0,
+    718.8
+  ],
+  "yawDeg": 90.5,
+  "streetFrontAzimuthDeg": 90.5,
+  "dimensionsM": {
+    "widthX": 9.2,
+    "heightY": 7.6,
+    "depthZ": 20.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0798_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle San Juan de Letrán",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.1,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 874392,
+    "kb": 853.9,
+    "vertices": 21380,
+    "triangles": 13918,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.4966,
+      0,
+      -10.54
+    ],
+    "bboxMax": [
+      5.7352,
+      8.92,
+      13.1641
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0224",
+  "title": "Bloque Real Vallarta Calle Goya #224",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0224_real_vallarta_calle_goya_224.glb",
+  "builderScript": "build_B0224.mjs",
+  "lat": 20.671699,
+  "lon": -103.424315,
+  "catedralOffsetM": [
+    -7986.1,
+    0,
+    555.9
+  ],
+  "yawDeg": 28,
+  "streetFrontAzimuthDeg": 28,
+  "dimensionsM": {
+    "widthX": 12.4,
+    "heightY": 7.6,
+    "depthZ": 18.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0224_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.1,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 805272,
+    "kb": 786.4,
+    "vertices": 19801,
+    "triangles": 11586,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -6.9174,
+      0,
+      -9.82
+    ],
+    "bboxMax": [
+      6.83,
+      9.07,
+      11.9976
+    ]
+  }
+}

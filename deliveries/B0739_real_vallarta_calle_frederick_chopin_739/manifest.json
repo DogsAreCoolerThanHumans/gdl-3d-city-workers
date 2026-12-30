@@ -1,0 +1,64 @@
+{
+  "id": "B0739",
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #739",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0739_real_vallarta_calle_frederick_chopin_739.glb",
+  "builderScript": "build_B0739.mjs",
+  "lat": 20.669693,
+  "lon": -103.424674,
+  "catedralOffsetM": [
+    -8023.4,
+    0,
+    778
+  ],
+  "yawDeg": 88.8,
+  "streetFrontAzimuthDeg": 88.8,
+  "dimensionsM": {
+    "widthX": 26.3,
+    "heightY": 7.6,
+    "depthZ": 17.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0739_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Frederick Chopin",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 927808,
+    "kb": 906.06,
+    "vertices": 22885,
+    "triangles": 13370,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -14.1115,
+      0,
+      -9.37
+    ],
+    "bboxMax": [
+      14,
+      9.78,
+      12.4352
+    ]
+  }
+}

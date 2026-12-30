@@ -1,0 +1,64 @@
+{
+  "id": "B0634",
+  "title": "Bloque Real Vallarta Calle Boticelli #634",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0634_real_vallarta_calle_boticelli_634.glb",
+  "builderScript": "build_B0634.mjs",
+  "lat": 20.676701,
+  "lon": -103.42744,
+  "catedralOffsetM": [
+    -8311,
+    0,
+    2.1
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 8.9,
+    "heightY": 7.6,
+    "depthZ": 6.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0634_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Boticelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.588
+    }
+  ],
+  "stats": {
+    "bytes": 637164,
+    "kb": 622.23,
+    "vertices": 15420,
+    "triangles": 10282,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.6598,
+      0,
+      -3.89
+    ],
+    "bboxMax": [
+      5.1422,
+      8.92,
+      6.2856
+    ]
+  }
+}

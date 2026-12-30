@@ -1,0 +1,64 @@
+{
+  "id": "B0822",
+  "title": "Bloque Av. Rafael Sanzio Avenida Rafael Sanzio #822",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0822_av_rafael_sanzio_avenida_rafael_sanzio_8.glb",
+  "builderScript": "build_B0822.mjs",
+  "lat": 20.673678,
+  "lon": -103.429978,
+  "catedralOffsetM": [
+    -8574.8,
+    0,
+    336.8
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 9.3,
+    "heightY": 7.6,
+    "depthZ": 7.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0822_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Rafael Sanzio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.796
+    }
+  ],
+  "stats": {
+    "bytes": 690916,
+    "kb": 674.72,
+    "vertices": 16867,
+    "triangles": 10134,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.5217,
+      0,
+      -4.06
+    ],
+    "bboxMax": [
+      5.3377,
+      9.07,
+      6.1142
+    ]
+  }
+}

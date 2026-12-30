@@ -1,0 +1,64 @@
+{
+  "id": "B0087",
+  "title": "Bloque Real Vallarta Calle Durero #87",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0087_real_vallarta_calle_durero_87.glb",
+  "builderScript": "build_B0087.mjs",
+  "lat": 20.674345,
+  "lon": -103.426607,
+  "catedralOffsetM": [
+    -8224.4,
+    0,
+    262.9
+  ],
+  "yawDeg": 107.2,
+  "streetFrontAzimuthDeg": 107.2,
+  "dimensionsM": {
+    "widthX": 25.4,
+    "heightY": 7.6,
+    "depthZ": 12.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0087_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.15,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 917528,
+    "kb": 896.02,
+    "vertices": 22656,
+    "triangles": 13162,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -13.6,
+      0,
+      -6.642
+    ],
+    "bboxMax": [
+      13.6,
+      9.07,
+      9.3637
+    ]
+  }
+}

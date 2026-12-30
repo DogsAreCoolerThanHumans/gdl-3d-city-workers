@@ -1,0 +1,64 @@
+{
+  "id": "B0388",
+  "title": "Bloque Real Vallarta Calle del Greco #388",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0388_real_vallarta_calle_del_greco_388.glb",
+  "builderScript": "build_B0388.mjs",
+  "lat": 20.676458,
+  "lon": -103.425877,
+  "catedralOffsetM": [
+    -8148.5,
+    0,
+    29
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 19.4,
+    "heightY": 7.6,
+    "depthZ": 9.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0388_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle del Greco",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.95,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.148
+    }
+  ],
+  "stats": {
+    "bytes": 593264,
+    "kb": 579.36,
+    "vertices": 14378,
+    "triangles": 8812,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -11.07,
+      0,
+      -5.544
+    ],
+    "bboxMax": [
+      11.07,
+      9.79,
+      7.4947
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0561",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #561",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0561_real_vallarta_calle_hector_berlioz_561.glb",
+  "builderScript": "build_B0561.mjs",
+  "lat": 20.671895,
+  "lon": -103.428541,
+  "catedralOffsetM": [
+    -8425.4,
+    0,
+    534.2
+  ],
+  "yawDeg": 103.5,
+  "streetFrontAzimuthDeg": 103.5,
+  "dimensionsM": {
+    "widthX": 23.8,
+    "heightY": 7.6,
+    "depthZ": 24
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0561_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 12,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1294324,
+    "kb": 1263.99,
+    "vertices": 31864,
+    "triangles": 20980,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -13.07,
+      0,
+      -12.44
+    ],
+    "bboxMax": [
+      13.07,
+      8.92,
+      16.6636
+    ]
+  }
+}

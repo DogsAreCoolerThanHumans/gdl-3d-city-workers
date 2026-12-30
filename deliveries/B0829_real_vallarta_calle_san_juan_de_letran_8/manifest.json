@@ -1,0 +1,64 @@
+{
+  "id": "B0829",
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #829",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0829_real_vallarta_calle_san_juan_de_letran_8.glb",
+  "builderScript": "build_B0829.mjs",
+  "lat": 20.670259,
+  "lon": -103.422332,
+  "catedralOffsetM": [
+    -7779.9,
+    0,
+    715.3
+  ],
+  "yawDeg": 90.5,
+  "streetFrontAzimuthDeg": 90.5,
+  "dimensionsM": {
+    "widthX": 26.5,
+    "heightY": 7.6,
+    "depthZ": 20.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0829_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle San Juan de Letrán",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1014348,
+    "kb": 990.57,
+    "vertices": 25003,
+    "triangles": 15342,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -14.2,
+      0,
+      -10.82
+    ],
+    "bboxMax": [
+      14.2,
+      8.9612,
+      14.1922
+    ]
+  }
+}

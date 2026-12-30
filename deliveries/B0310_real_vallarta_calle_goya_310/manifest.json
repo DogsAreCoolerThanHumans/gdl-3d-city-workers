@@ -1,0 +1,64 @@
+{
+  "id": "B0310",
+  "title": "Bloque Real Vallarta Calle Goya #310",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0310_real_vallarta_calle_goya_310.glb",
+  "builderScript": "build_B0310.mjs",
+  "lat": 20.675019,
+  "lon": -103.42307,
+  "catedralOffsetM": [
+    -7856.6,
+    0,
+    188.3
+  ],
+  "yawDeg": 7.7,
+  "streetFrontAzimuthDeg": 7.7,
+  "dimensionsM": {
+    "widthX": 37.2,
+    "heightY": 7.6,
+    "depthZ": 22
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0310_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1328668,
+    "kb": 1297.53,
+    "vertices": 32728,
+    "triangles": 21520,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -19.77,
+      0,
+      -11.44
+    ],
+    "bboxMax": [
+      19.77,
+      8.69,
+      15.4474
+    ]
+  }
+}

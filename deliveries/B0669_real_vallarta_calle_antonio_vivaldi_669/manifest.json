@@ -1,0 +1,64 @@
+{
+  "id": "B0669",
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #669",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0669_real_vallarta_calle_antonio_vivaldi_669.glb",
+  "builderScript": "build_B0669.mjs",
+  "lat": 20.674343,
+  "lon": -103.421409,
+  "catedralOffsetM": [
+    -7683.9,
+    0,
+    263.2
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 20.3,
+    "heightY": 7.6,
+    "depthZ": 12.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0669_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Antonio Vivaldi",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 937176,
+    "kb": 915.21,
+    "vertices": 22956,
+    "triangles": 14924,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -11.194,
+      0,
+      -6.84
+    ],
+    "bboxMax": [
+      11.194,
+      8.69,
+      10.3459
+    ]
+  }
+}

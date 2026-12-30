@@ -1,0 +1,64 @@
+{
+  "id": "B0679",
+  "title": "Bloque Real Vallarta Calle Franz Liszt #679",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0679_real_vallarta_calle_franz_liszt_679.glb",
+  "builderScript": "build_B0679.mjs",
+  "lat": 20.669953,
+  "lon": -103.426394,
+  "catedralOffsetM": [
+    -8202.2,
+    0,
+    749.2
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 9.3,
+    "heightY": 7.6,
+    "depthZ": 17
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0679_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Franz Liszt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.5,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 592344,
+    "kb": 578.46,
+    "vertices": 14356,
+    "triangles": 8764,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.0964,
+      0,
+      -8.87
+    ],
+    "bboxMax": [
+      5.0964,
+      8.9612,
+      10.36
+    ]
+  }
+}

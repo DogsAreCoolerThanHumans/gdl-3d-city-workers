@@ -1,0 +1,64 @@
+{
+  "id": "B0686",
+  "title": "Bloque Real Vallarta Calle Goya #686",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0686_real_vallarta_calle_goya_686.glb",
+  "builderScript": "build_B0686.mjs",
+  "lat": 20.676652,
+  "lon": -103.422921,
+  "catedralOffsetM": [
+    -7841.1,
+    0,
+    7.5
+  ],
+  "yawDeg": 7.4,
+  "streetFrontAzimuthDeg": 7.4,
+  "dimensionsM": {
+    "widthX": 23.3,
+    "heightY": 7.6,
+    "depthZ": 21.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0686_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.85,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 924472,
+    "kb": 902.8,
+    "vertices": 22711,
+    "triangles": 13976,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -12.6,
+      0,
+      -11.22
+    ],
+    "bboxMax": [
+      12.6,
+      8.9612,
+      14.6431
+    ]
+  }
+}

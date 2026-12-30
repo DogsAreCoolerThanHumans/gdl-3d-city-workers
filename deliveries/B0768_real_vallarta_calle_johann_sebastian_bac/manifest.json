@@ -1,0 +1,64 @@
+{
+  "id": "B0768",
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #768",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0768_real_vallarta_calle_johann_sebastian_bac.glb",
+  "builderScript": "build_B0768.mjs",
+  "lat": 20.672221,
+  "lon": -103.421255,
+  "catedralOffsetM": [
+    -7667.9,
+    0,
+    498.1
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 19.3,
+    "heightY": 7.6,
+    "depthZ": 13.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0768_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Johann Sebastián Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 550696,
+    "kb": 537.79,
+    "vertices": 13346,
+    "triangles": 8188,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -11.02,
+      0,
+      -7.728
+    ],
+    "bboxMax": [
+      11.02,
+      9.79,
+      10.1952
+    ]
+  }
+}

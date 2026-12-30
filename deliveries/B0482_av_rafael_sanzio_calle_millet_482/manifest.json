@@ -1,0 +1,64 @@
+{
+  "id": "B0482",
+  "title": "Bloque Av. Rafael Sanzio Calle Millet #482",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0482_av_rafael_sanzio_calle_millet_482.glb",
+  "builderScript": "build_B0482.mjs",
+  "lat": 20.675261,
+  "lon": -103.42824,
+  "catedralOffsetM": [
+    -8394.1,
+    0,
+    161.5
+  ],
+  "yawDeg": 13.6,
+  "streetFrontAzimuthDeg": 13.6,
+  "dimensionsM": {
+    "widthX": 18.2,
+    "heightY": 14.7,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0482_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.1,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1182448,
+    "kb": 1154.73,
+    "vertices": 29426,
+    "triangles": 16544,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.8608,
+      0,
+      -7.668
+    ],
+    "bboxMax": [
+      10.2376,
+      16.09,
+      11.2974
+    ]
+  }
+}

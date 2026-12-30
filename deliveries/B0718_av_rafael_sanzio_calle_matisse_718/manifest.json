@@ -1,0 +1,64 @@
+{
+  "id": "B0718",
+  "title": "Bloque Av. Rafael Sanzio Calle Matisse #718",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0718_av_rafael_sanzio_calle_matisse_718.glb",
+  "builderScript": "build_B0718.mjs",
+  "lat": 20.67454,
+  "lon": -103.429395,
+  "catedralOffsetM": [
+    -8514.2,
+    0,
+    241.4
+  ],
+  "yawDeg": 14,
+  "streetFrontAzimuthDeg": 14,
+  "dimensionsM": {
+    "widthX": 14.7,
+    "heightY": 7.6,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0718_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Matisse",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 556400,
+    "kb": 543.36,
+    "vertices": 13502,
+    "triangles": 7928,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.4725,
+      0,
+      -9.95
+    ],
+    "bboxMax": [
+      8.4725,
+      9.79,
+      12.8707
+    ]
+  }
+}

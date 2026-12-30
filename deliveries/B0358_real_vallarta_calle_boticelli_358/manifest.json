@@ -1,0 +1,64 @@
+{
+  "id": "B0358",
+  "title": "Bloque Real Vallarta Calle Boticelli #358",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0358_real_vallarta_calle_boticelli_358.glb",
+  "builderScript": "build_B0358.mjs",
+  "lat": 20.676034,
+  "lon": -103.4268,
+  "catedralOffsetM": [
+    -8244.4,
+    0,
+    76
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 13.1,
+    "heightY": 7.6,
+    "depthZ": 10.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0358_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Boticelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 957716,
+    "kb": 935.27,
+    "vertices": 23716,
+    "triangles": 13378,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -7.4,
+      0,
+      -6.12
+    ],
+    "bboxMax": [
+      7.4,
+      9.82,
+      9.0342
+    ]
+  }
+}

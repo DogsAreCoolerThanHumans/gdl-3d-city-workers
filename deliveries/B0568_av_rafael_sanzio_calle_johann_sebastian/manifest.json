@@ -1,0 +1,64 @@
+{
+  "id": "B0568",
+  "title": "Bloque Av. Rafael Sanzio Calle Johann Sebastián Bach #568",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0568_av_rafael_sanzio_calle_johann_sebastian.glb",
+  "builderScript": "build_B0568.mjs",
+  "lat": 20.673623,
+  "lon": -103.429047,
+  "catedralOffsetM": [
+    -8478,
+    0,
+    342.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 11.4,
+    "heightY": 7.6,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0568_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Johann Sebastián Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.056
+    }
+  ],
+  "stats": {
+    "bytes": 538468,
+    "kb": 525.85,
+    "vertices": 12970,
+    "triangles": 7962,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -6.2472,
+      0,
+      -4.27
+    ],
+    "bboxMax": [
+      6.2472,
+      8.9612,
+      5.76
+    ]
+  }
+}

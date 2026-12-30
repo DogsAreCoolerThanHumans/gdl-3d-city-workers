@@ -1,0 +1,64 @@
+{
+  "id": "B0171",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #171",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0171_real_vallarta_calle_miguel_angel_171.glb",
+  "builderScript": "build_B0171.mjs",
+  "lat": 20.675231,
+  "lon": -103.424317,
+  "catedralOffsetM": [
+    -7986.3,
+    0,
+    164.9
+  ],
+  "yawDeg": 30.3,
+  "streetFrontAzimuthDeg": 30.3,
+  "dimensionsM": {
+    "widthX": 9,
+    "heightY": 7.6,
+    "depthZ": 10.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0171_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 677020,
+    "kb": 661.15,
+    "vertices": 16404,
+    "triangles": 10882,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.3508,
+      0,
+      -5.69
+    ],
+    "bboxMax": [
+      5.24,
+      8.92,
+      7.9214
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0850",
+  "title": "Bloque Corredor Av. Vallarta Calle Road #850",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0850_corredor_av_vallarta_calle_road_850.glb",
+  "builderScript": "build_B0850.mjs",
+  "lat": 20.677974,
+  "lon": -103.424095,
+  "catedralOffsetM": [
+    -7963.2,
+    0,
+    -138.8
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 21.5,
+    "heightY": 7.6,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0850_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Road",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.3,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 937264,
+    "kb": 915.3,
+    "vertices": 23194,
+    "triangles": 13374,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -11.8627,
+      0,
+      -7.02
+    ],
+    "bboxMax": [
+      11.6,
+      9.78,
+      9.9126
+    ]
+  }
+}

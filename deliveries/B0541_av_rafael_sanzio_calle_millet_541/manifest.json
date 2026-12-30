@@ -1,0 +1,64 @@
+{
+  "id": "B0541",
+  "title": "Bloque Av. Rafael Sanzio Calle Millet #541",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0541_av_rafael_sanzio_calle_millet_541.glb",
+  "builderScript": "build_B0541.mjs",
+  "lat": 20.674032,
+  "lon": -103.428919,
+  "catedralOffsetM": [
+    -8464.7,
+    0,
+    297.6
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 5.7,
+    "heightY": 7.6,
+    "depthZ": 9.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0541_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.7,
+      "widthM": 2.4,
+      "heightM": 3.35,
+      "hollowDepthM": 4.888
+    }
+  ],
+  "stats": {
+    "bytes": 540524,
+    "kb": 527.86,
+    "vertices": 13018,
+    "triangles": 8594,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.4725,
+      0,
+      -5.14
+    ],
+    "bboxMax": [
+      3.7898,
+      8.69,
+      6.8148
+    ]
+  }
+}

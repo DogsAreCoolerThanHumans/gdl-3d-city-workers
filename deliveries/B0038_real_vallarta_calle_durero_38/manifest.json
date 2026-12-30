@@ -1,0 +1,64 @@
+{
+  "id": "B0038",
+  "title": "Bloque Real Vallarta Calle Durero #38",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0038_real_vallarta_calle_durero_38.glb",
+  "builderScript": "build_B0038.mjs",
+  "lat": 20.673831,
+  "lon": -103.424285,
+  "catedralOffsetM": [
+    -7983,
+    0,
+    319.9
+  ],
+  "yawDeg": 106.9,
+  "streetFrontAzimuthDeg": 106.9,
+  "dimensionsM": {
+    "widthX": 19.5,
+    "heightY": 7.6,
+    "depthZ": 21.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0038_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 940816,
+    "kb": 918.77,
+    "vertices": 23292,
+    "triangles": 13374,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -10.6,
+      0,
+      -11.52
+    ],
+    "bboxMax": [
+      10.6,
+      9.78,
+      14.304
+    ]
+  }
+}

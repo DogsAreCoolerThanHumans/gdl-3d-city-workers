@@ -1,0 +1,64 @@
+{
+  "id": "B0815",
+  "title": "Bloque Real Vallarta Calle Velázquez #815",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0815_real_vallarta_calle_velazquez_815.glb",
+  "builderScript": "build_B0815.mjs",
+  "lat": 20.670029,
+  "lon": -103.427903,
+  "catedralOffsetM": [
+    -8359.1,
+    0,
+    740.8
+  ],
+  "yawDeg": 176.4,
+  "streetFrontAzimuthDeg": 176.4,
+  "dimensionsM": {
+    "widthX": 11.6,
+    "heightY": 7.6,
+    "depthZ": 12.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0815_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.35,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 762608,
+    "kb": 744.73,
+    "vertices": 18768,
+    "triangles": 10830,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.4369,
+      0,
+      -6.72
+    ],
+    "bboxMax": [
+      7.7405,
+      9.2075,
+      10.3754
+    ]
+  }
+}

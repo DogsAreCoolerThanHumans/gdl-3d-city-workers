@@ -1,0 +1,64 @@
+{
+  "id": "B0605",
+  "title": "Bloque Real Vallarta Calle Doctores #605",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0605_real_vallarta_calle_doctores_605.glb",
+  "builderScript": "build_B0605.mjs",
+  "lat": 20.671017,
+  "lon": -103.422755,
+  "catedralOffsetM": [
+    -7823.9,
+    0,
+    631.4
+  ],
+  "yawDeg": 31,
+  "streetFrontAzimuthDeg": 31,
+  "dimensionsM": {
+    "widthX": 31,
+    "heightY": 7.6,
+    "depthZ": 14.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0605_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Doctores",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 947596,
+    "kb": 925.39,
+    "vertices": 23340,
+    "triangles": 14360,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -16.4303,
+      0,
+      -7.82
+    ],
+    "bboxMax": [
+      16.5785,
+      9.2075,
+      10.9625
+    ]
+  }
+}

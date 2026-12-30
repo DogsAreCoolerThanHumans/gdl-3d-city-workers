@@ -1,0 +1,64 @@
+{
+  "id": "B0848",
+  "title": "Bloque Real Vallarta Calle Franz Liszt #848",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0848_real_vallarta_calle_franz_liszt_848.glb",
+  "builderScript": "build_B0848.mjs",
+  "lat": 20.670369,
+  "lon": -103.428655,
+  "catedralOffsetM": [
+    -8437.3,
+    0,
+    703.2
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 23,
+    "heightY": 7.6,
+    "depthZ": 20.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0848_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Franz Liszt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.1,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 741984,
+    "kb": 724.59,
+    "vertices": 18095,
+    "triangles": 11014,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -12.22,
+      0,
+      -10.65
+    ],
+    "bboxMax": [
+      12.22,
+      10.13,
+      13.3752
+    ]
+  }
+}

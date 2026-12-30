@@ -1,0 +1,64 @@
+{
+  "id": "B0741",
+  "title": "Bloque Av. Rafael Sanzio Calle Matisse #741",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0741_av_rafael_sanzio_calle_matisse_741.glb",
+  "builderScript": "build_B0741.mjs",
+  "lat": 20.674697,
+  "lon": -103.429449,
+  "catedralOffsetM": [
+    -8519.8,
+    0,
+    224
+  ],
+  "yawDeg": 14,
+  "streetFrontAzimuthDeg": 14,
+  "dimensionsM": {
+    "widthX": 26.6,
+    "heightY": 7.6,
+    "depthZ": 29.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0741_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Matisse",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 14.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1039584,
+    "kb": 1015.22,
+    "vertices": 25726,
+    "triangles": 15228,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -14.23,
+      0,
+      -15.27
+    ],
+    "bboxMax": [
+      14.2737,
+      9.2075,
+      18.2372
+    ]
+  }
+}

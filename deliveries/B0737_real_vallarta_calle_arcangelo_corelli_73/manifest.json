@@ -1,0 +1,64 @@
+{
+  "id": "B0737",
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #737",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0737_real_vallarta_calle_arcangelo_corelli_73.glb",
+  "builderScript": "build_B0737.mjs",
+  "lat": 20.673797,
+  "lon": -103.421127,
+  "catedralOffsetM": [
+    -7654.6,
+    0,
+    323.6
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 7.1,
+    "heightY": 7.6,
+    "depthZ": 8.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0737_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Arcángelo Corelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.15,
+      "widthM": 2.982,
+      "heightM": 3.35,
+      "hollowDepthM": 4.316
+    }
+  ],
+  "stats": {
+    "bytes": 484528,
+    "kb": 473.17,
+    "vertices": 11541,
+    "triangles": 7722,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.5379,
+      0,
+      -4.55
+    ],
+    "bboxMax": [
+      3.95,
+      9.95,
+      7.0686
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0285",
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #285",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0285_real_vallarta_calle_johann_sebastian_bac.glb",
+  "builderScript": "build_B0285.mjs",
+  "lat": 20.673264,
+  "lon": -103.427908,
+  "catedralOffsetM": [
+    -8359.6,
+    0,
+    382.6
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 9.5,
+    "heightY": 7.6,
+    "depthZ": 18.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0285_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Johann Sebastián Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 518748,
+    "kb": 506.59,
+    "vertices": 12468,
+    "triangles": 7726,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -5.365,
+      0,
+      -10
+    ],
+    "bboxMax": [
+      5.365,
+      10.13,
+      13.1536
+    ]
+  }
+}

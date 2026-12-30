@@ -1,0 +1,64 @@
+{
+  "id": "B0490",
+  "title": "Bloque Real Vallarta Calle Road #490",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0490_real_vallarta_calle_road_490.glb",
+  "builderScript": "build_B0490.mjs",
+  "lat": 20.676624,
+  "lon": -103.424149,
+  "catedralOffsetM": [
+    -7968.8,
+    0,
+    10.6
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 24.7,
+    "heightY": 7.6,
+    "depthZ": 37.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0490_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Road",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 18.85,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 942560,
+    "kb": 920.47,
+    "vertices": 23264,
+    "triangles": 13968,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -13.28,
+      0,
+      -19.22
+    ],
+    "bboxMax": [
+      13.6824,
+      9.2075,
+      22.2526
+    ]
+  }
+}

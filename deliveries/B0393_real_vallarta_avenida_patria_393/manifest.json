@@ -1,0 +1,64 @@
+{
+  "id": "B0393",
+  "title": "Bloque Real Vallarta Avenida Patria #393",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0393_real_vallarta_avenida_patria_393.glb",
+  "builderScript": "build_B0393.mjs",
+  "lat": 20.672253,
+  "lon": -103.42263,
+  "catedralOffsetM": [
+    -7810.9,
+    0,
+    494.6
+  ],
+  "yawDeg": 14.8,
+  "streetFrontAzimuthDeg": 14.8,
+  "dimensionsM": {
+    "widthX": 12.6,
+    "heightY": 7.6,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0393_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.056
+    }
+  ],
+  "stats": {
+    "bytes": 867364,
+    "kb": 847.04,
+    "vertices": 21410,
+    "triangles": 12158,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -7.6651,
+      0,
+      -4.62
+    ],
+    "bboxMax": [
+      7.15,
+      9.78,
+      7.1993
+    ]
+  }
+}

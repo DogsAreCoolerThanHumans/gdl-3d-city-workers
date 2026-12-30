@@ -1,0 +1,64 @@
+{
+  "id": "B0867",
+  "title": "Bloque Zona Plaza Galerias Calle Millet #867",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0867_zona_plaza_galerias_calle_millet_867.glb",
+  "builderScript": "build_B0867.mjs",
+  "lat": 20.677564,
+  "lon": -103.427928,
+  "catedralOffsetM": [
+    -8361.7,
+    0,
+    -93.4
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 17.7,
+    "heightY": 7.6,
+    "depthZ": 13.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0867_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.95,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 793068,
+    "kb": 774.48,
+    "vertices": 19552,
+    "triangles": 11342,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.78,
+      0,
+      -7.32
+    ],
+    "bboxMax": [
+      9.78,
+      9.2075,
+      10.5483
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0557",
+  "title": "Bloque Real Vallarta Calle a las Montañas #557",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0557_real_vallarta_calle_a_las_montanas_557.glb",
+  "builderScript": "build_B0557.mjs",
+  "lat": 20.672613,
+  "lon": -103.421834,
+  "catedralOffsetM": [
+    -7728.1,
+    0,
+    454.7
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 14.8,
+    "heightY": 15.6,
+    "depthZ": 18.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0557_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.1,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1042548,
+    "kb": 1018.11,
+    "vertices": 25908,
+    "triangles": 14630,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.294,
+      0,
+      -9.47
+    ],
+    "bboxMax": [
+      8.294,
+      17.0675,
+      13.5511
+    ]
+  }
+}

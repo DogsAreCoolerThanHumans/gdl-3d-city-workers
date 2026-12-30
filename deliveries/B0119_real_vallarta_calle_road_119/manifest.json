@@ -1,0 +1,64 @@
+{
+  "id": "B0119",
+  "title": "Bloque Real Vallarta Calle Road #119",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0119_real_vallarta_calle_road_119.glb",
+  "builderScript": "build_B0119.mjs",
+  "lat": 20.6721,
+  "lon": -103.425806,
+  "catedralOffsetM": [
+    -8141.1,
+    0,
+    511.5
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 38,
+    "heightY": 7.6,
+    "depthZ": 26.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0119_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Road",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 13.05,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 847092,
+    "kb": 827.24,
+    "vertices": 20732,
+    "triangles": 12700,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -19.72,
+      0,
+      -13.6
+    ],
+    "bboxMax": [
+      19.72,
+      10.13,
+      16.3233
+    ]
+  }
+}

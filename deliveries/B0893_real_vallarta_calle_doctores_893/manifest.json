@@ -1,0 +1,64 @@
+{
+  "id": "B0893",
+  "title": "Bloque Real Vallarta Calle Doctores #893",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0893_real_vallarta_calle_doctores_893.glb",
+  "builderScript": "build_B0893.mjs",
+  "lat": 20.669081,
+  "lon": -103.423273,
+  "catedralOffsetM": [
+    -7877.7,
+    0,
+    845.8
+  ],
+  "yawDeg": 22.3,
+  "streetFrontAzimuthDeg": 22.3,
+  "dimensionsM": {
+    "widthX": 44.7,
+    "heightY": 7.6,
+    "depthZ": 27.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0893_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Doctores",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 13.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1163324,
+    "kb": 1136.06,
+    "vertices": 28606,
+    "triangles": 18268,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -24.7415,
+      0,
+      -13.96
+    ],
+    "bboxMax": [
+      24.3991,
+      9.63,
+      17.842
+    ]
+  }
+}

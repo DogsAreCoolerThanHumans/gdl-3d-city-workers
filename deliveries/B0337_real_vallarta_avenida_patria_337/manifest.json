@@ -1,0 +1,64 @@
+{
+  "id": "B0337",
+  "title": "Bloque Real Vallarta Avenida Patria #337",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0337_real_vallarta_avenida_patria_337.glb",
+  "builderScript": "build_B0337.mjs",
+  "lat": 20.674574,
+  "lon": -103.422683,
+  "catedralOffsetM": [
+    -7816.4,
+    0,
+    237.6
+  ],
+  "yawDeg": 9.4,
+  "streetFrontAzimuthDeg": 9.4,
+  "dimensionsM": {
+    "widthX": 11.7,
+    "heightY": 18.2,
+    "depthZ": 14.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0337_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.15,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1136984,
+    "kb": 1110.34,
+    "vertices": 28356,
+    "triangles": 15678,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.7037,
+      0,
+      -7.52
+    ],
+    "bboxMax": [
+      6.9208,
+      19.6675,
+      10.4691
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0322",
+  "title": "Bloque Real Vallarta Calle Road #322",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0322_real_vallarta_calle_road_322.glb",
+  "builderScript": "build_B0322.mjs",
+  "lat": 20.67615,
+  "lon": -103.424622,
+  "catedralOffsetM": [
+    -8018,
+    0,
+    63.1
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 14,
+    "heightY": 7.6,
+    "depthZ": 19.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0322_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Road",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 785612,
+    "kb": 767.2,
+    "vertices": 19378,
+    "triangles": 11282,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.85,
+      0,
+      -10.17
+    ],
+    "bboxMax": [
+      8.2923,
+      9.1275,
+      13.4748
+    ]
+  }
+}

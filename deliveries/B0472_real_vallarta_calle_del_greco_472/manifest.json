@@ -1,0 +1,64 @@
+{
+  "id": "B0472",
+  "title": "Bloque Real Vallarta Calle del Greco #472",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0472_real_vallarta_calle_del_greco_472.glb",
+  "builderScript": "build_B0472.mjs",
+  "lat": 20.676742,
+  "lon": -103.425095,
+  "catedralOffsetM": [
+    -8067.2,
+    0,
+    -2.4
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 13.9,
+    "heightY": 7.6,
+    "depthZ": 17.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0472_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle del Greco",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.85,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 731036,
+    "kb": 713.9,
+    "vertices": 17980,
+    "triangles": 10434,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.1038,
+      0,
+      -9.22
+    ],
+    "bboxMax": [
+      7.9443,
+      9.2075,
+      11.9604
+    ]
+  }
+}

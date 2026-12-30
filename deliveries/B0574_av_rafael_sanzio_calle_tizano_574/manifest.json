@@ -1,0 +1,64 @@
+{
+  "id": "B0574",
+  "title": "Bloque Av. Rafael Sanzio Calle Tizano #574",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0574_av_rafael_sanzio_calle_tizano_574.glb",
+  "builderScript": "build_B0574.mjs",
+  "lat": 20.675029,
+  "lon": -103.428746,
+  "catedralOffsetM": [
+    -8446.7,
+    0,
+    187.2
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 18.4,
+    "heightY": 7.6,
+    "depthZ": 19.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0574_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Tizano",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.75,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 732964,
+    "kb": 715.79,
+    "vertices": 18006,
+    "triangles": 10598,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.13,
+      0,
+      -10.12
+    ],
+    "bboxMax": [
+      10.13,
+      9.2075,
+      13.052
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0554",
+  "title": "Bloque Av. Rafael Sanzio Calle Millet #554",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0554_av_rafael_sanzio_calle_millet_554.glb",
+  "builderScript": "build_B0554.mjs",
+  "lat": 20.676062,
+  "lon": -103.427928,
+  "catedralOffsetM": [
+    -8361.7,
+    0,
+    72.9
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 11.4,
+    "heightY": 7.6,
+    "depthZ": 20.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0554_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.35,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 729852,
+    "kb": 712.75,
+    "vertices": 17928,
+    "triangles": 10410,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.407,
+      0,
+      -10.72
+    ],
+    "bboxMax": [
+      7.2027,
+      8.99,
+      13.7008
+    ]
+  }
+}

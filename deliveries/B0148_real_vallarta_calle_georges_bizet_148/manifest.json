@@ -1,0 +1,64 @@
+{
+  "id": "B0148",
+  "title": "Bloque Real Vallarta Calle Georges Bizet #148",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0148_real_vallarta_calle_georges_bizet_148.glb",
+  "builderScript": "build_B0148.mjs",
+  "lat": 20.671892,
+  "lon": -103.424767,
+  "catedralOffsetM": [
+    -8033.1,
+    0,
+    534.5
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 14.9,
+    "heightY": 7.6,
+    "depthZ": 17.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0148_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 651744,
+    "kb": 636.47,
+    "vertices": 15928,
+    "triangles": 9530,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.3495,
+      0,
+      -9.02
+    ],
+    "bboxMax": [
+      8.3495,
+      9.2075,
+      11.6313
+    ]
+  }
+}

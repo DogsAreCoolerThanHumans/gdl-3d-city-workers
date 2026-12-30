@@ -1,0 +1,64 @@
+{
+  "id": "B0443",
+  "title": "Bloque Real Vallarta Calle Velázquez #443",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0443_real_vallarta_calle_velazquez_443.glb",
+  "builderScript": "build_B0443.mjs",
+  "lat": 20.676547,
+  "lon": -103.426209,
+  "catedralOffsetM": [
+    -8183,
+    0,
+    19.2
+  ],
+  "yawDeg": 11.1,
+  "streetFrontAzimuthDeg": 11.1,
+  "dimensionsM": {
+    "widthX": 11.8,
+    "heightY": 7.6,
+    "depthZ": 10.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0443_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 505472,
+    "kb": 493.63,
+    "vertices": 12100,
+    "triangles": 7722,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.364,
+      0,
+      -5.832
+    ],
+    "bboxMax": [
+      6.364,
+      10.13,
+      8.2987
+    ]
+  }
+}

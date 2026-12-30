@@ -1,0 +1,64 @@
+{
+  "id": "B0659",
+  "title": "Bloque Real Vallarta Calle Velázquez #659",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0659_real_vallarta_calle_velazquez_659.glb",
+  "builderScript": "build_B0659.mjs",
+  "lat": 20.677191,
+  "lon": -103.426461,
+  "catedralOffsetM": [
+    -8209.2,
+    0,
+    -52.1
+  ],
+  "yawDeg": 10.2,
+  "streetFrontAzimuthDeg": 10.2,
+  "dimensionsM": {
+    "widthX": 11.7,
+    "heightY": 7.6,
+    "depthZ": 14.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0659_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 711224,
+    "kb": 694.55,
+    "vertices": 17472,
+    "triangles": 10182,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.5735,
+      0,
+      -7.77
+    ],
+    "bboxMax": [
+      6.9797,
+      9.2075,
+      10.4939
+    ]
+  }
+}

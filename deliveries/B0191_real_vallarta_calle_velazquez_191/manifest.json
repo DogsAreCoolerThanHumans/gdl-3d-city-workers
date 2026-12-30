@@ -1,0 +1,64 @@
+{
+  "id": "B0191",
+  "title": "Bloque Real Vallarta Calle Velázquez #191",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0191_real_vallarta_calle_velazquez_191.glb",
+  "builderScript": "build_B0191.mjs",
+  "lat": 20.675292,
+  "lon": -103.426511,
+  "catedralOffsetM": [
+    -8214.4,
+    0,
+    158.1
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 13.2,
+    "heightY": 7.6,
+    "depthZ": 8.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0191_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.576
+    }
+  ],
+  "stats": {
+    "bytes": 500572,
+    "kb": 488.84,
+    "vertices": 11987,
+    "triangles": 7722,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.215,
+      0,
+      -4.8
+    ],
+    "bboxMax": [
+      7.215,
+      9.95,
+      6.9357
+    ]
+  }
+}

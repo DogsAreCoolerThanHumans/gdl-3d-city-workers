@@ -1,0 +1,64 @@
+{
+  "id": "B0471",
+  "title": "Bloque Av. Rafael Sanzio Calle Georges Bizet #471",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0471_av_rafael_sanzio_calle_georges_bizet_471.glb",
+  "builderScript": "build_B0471.mjs",
+  "lat": 20.673087,
+  "lon": -103.428643,
+  "catedralOffsetM": [
+    -8436,
+    0,
+    402.2
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 18.1,
+    "heightY": 7.6,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0471_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 557676,
+    "kb": 544.61,
+    "vertices": 13399,
+    "triangles": 8486,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.6835,
+      0,
+      -6.156
+    ],
+    "bboxMax": [
+      9.6835,
+      10.13,
+      8.78
+    ]
+  }
+}

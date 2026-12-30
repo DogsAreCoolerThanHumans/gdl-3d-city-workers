@@ -1,0 +1,64 @@
+{
+  "id": "B0890",
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #890",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0890_real_vallarta_avenida_ludwig_van_beethov.glb",
+  "builderScript": "build_B0890.mjs",
+  "lat": 20.668736,
+  "lon": -103.425493,
+  "catedralOffsetM": [
+    -8108.5,
+    0,
+    883.9
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 16.7,
+    "heightY": 11.2,
+    "depthZ": 12
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0890_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Ludwig Van Beethoven",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 865088,
+    "kb": 844.81,
+    "vertices": 21180,
+    "triangles": 12890,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.949,
+      0,
+      -6.48
+    ],
+    "bboxMax": [
+      8.9345,
+      13.73,
+      9.7777
+    ]
+  }
+}

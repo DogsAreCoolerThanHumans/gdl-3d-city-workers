@@ -1,0 +1,64 @@
+{
+  "id": "B0781",
+  "title": "Bloque Corredor Av. Vallarta Calle Rubens #781",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0781_corredor_av_vallarta_calle_rubens_781.glb",
+  "builderScript": "build_B0781.mjs",
+  "lat": 20.677803,
+  "lon": -103.42538,
+  "catedralOffsetM": [
+    -8096.8,
+    0,
+    -119.9
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 10.1,
+    "heightY": 7.6,
+    "depthZ": 17.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0781_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rubens",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 734600,
+    "kb": 717.38,
+    "vertices": 18054,
+    "triangles": 10446,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.2371,
+      0,
+      -9.02
+    ],
+    "bboxMax": [
+      6.6735,
+      8.99,
+      12.517
+    ]
+  }
+}

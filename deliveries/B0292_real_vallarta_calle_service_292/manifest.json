@@ -1,0 +1,64 @@
+{
+  "id": "B0292",
+  "title": "Bloque Real Vallarta Calle Service #292",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0292_real_vallarta_calle_service_292.glb",
+  "builderScript": "build_B0292.mjs",
+  "lat": 20.674441,
+  "lon": -103.422889,
+  "catedralOffsetM": [
+    -7837.8,
+    0,
+    252.3
+  ],
+  "yawDeg": 100.1,
+  "streetFrontAzimuthDeg": 100.1,
+  "dimensionsM": {
+    "widthX": 33.1,
+    "heightY": 7.6,
+    "depthZ": 22.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0292_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Service",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1092440,
+    "kb": 1066.84,
+    "vertices": 26978,
+    "triangles": 16792,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -17.48,
+      0,
+      -11.77
+    ],
+    "bboxMax": [
+      17.8648,
+      9.1275,
+      15.0424
+    ]
+  }
+}

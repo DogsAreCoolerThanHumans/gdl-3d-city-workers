@@ -1,0 +1,64 @@
+{
+  "id": "B0762",
+  "title": "Bloque Real Vallarta Calle Millet #762",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0762_real_vallarta_calle_millet_762.glb",
+  "builderScript": "build_B0762.mjs",
+  "lat": 20.671325,
+  "lon": -103.428939,
+  "catedralOffsetM": [
+    -8466.8,
+    0,
+    597.3
+  ],
+  "yawDeg": 13.1,
+  "streetFrontAzimuthDeg": 13.1,
+  "dimensionsM": {
+    "widthX": 14.3,
+    "heightY": 7.6,
+    "depthZ": 44.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0762_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Millet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 22.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 793516,
+    "kb": 774.92,
+    "vertices": 19311,
+    "triangles": 12424,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.1662,
+      0,
+      -22.81
+    ],
+    "bboxMax": [
+      9.3513,
+      9.63,
+      26.7122
+    ]
+  }
+}

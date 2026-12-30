@@ -1,0 +1,64 @@
+{
+  "id": "B0309",
+  "title": "Bloque Av. Rafael Sanzio Calle Durero #309",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0309_av_rafael_sanzio_calle_durero_309.glb",
+  "builderScript": "build_B0309.mjs",
+  "lat": 20.674676,
+  "lon": -103.427816,
+  "catedralOffsetM": [
+    -8350.1,
+    0,
+    226.3
+  ],
+  "yawDeg": 105.1,
+  "streetFrontAzimuthDeg": 105.1,
+  "dimensionsM": {
+    "widthX": 19.8,
+    "heightY": 7.6,
+    "depthZ": 14.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0309_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.35,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 660504,
+    "kb": 645.02,
+    "vertices": 16007,
+    "triangles": 9970,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.593,
+      0,
+      -7.9
+    ],
+    "bboxMax": [
+      10.593,
+      10.13,
+      10.5715
+    ]
+  }
+}

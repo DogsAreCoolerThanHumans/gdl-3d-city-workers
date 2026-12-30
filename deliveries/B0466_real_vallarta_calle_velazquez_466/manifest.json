@@ -1,0 +1,64 @@
+{
+  "id": "B0466",
+  "title": "Bloque Real Vallarta Calle Velázquez #466",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0466_real_vallarta_calle_velazquez_466.glb",
+  "builderScript": "build_B0466.mjs",
+  "lat": 20.671151,
+  "lon": -103.427405,
+  "catedralOffsetM": [
+    -8307.3,
+    0,
+    616.6
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 11.8,
+    "heightY": 7.6,
+    "depthZ": 22.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0466_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 762732,
+    "kb": 744.86,
+    "vertices": 18792,
+    "triangles": 10842,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.8229,
+      0,
+      -11.77
+    ],
+    "bboxMax": [
+      7.6264,
+      9.2075,
+      15.1433
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0371",
+  "title": "Bloque Real Vallarta Avenida Patria #371",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0371_real_vallarta_avenida_patria_371.glb",
+  "builderScript": "build_B0371.mjs",
+  "lat": 20.673358,
+  "lon": -103.422376,
+  "catedralOffsetM": [
+    -7784.5,
+    0,
+    372.2
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 17,
+    "heightY": 11.2,
+    "depthZ": 17.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0371_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 898100,
+    "kb": 877.05,
+    "vertices": 22117,
+    "triangles": 12910,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.115,
+      0,
+      -9.15
+    ],
+    "bboxMax": [
+      9.095,
+      13.73,
+      12.2819
+    ]
+  }
+}

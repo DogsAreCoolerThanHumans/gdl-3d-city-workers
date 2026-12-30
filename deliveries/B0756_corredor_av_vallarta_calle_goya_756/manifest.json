@@ -1,0 +1,64 @@
+{
+  "id": "B0756",
+  "title": "Bloque Corredor Av. Vallarta Calle Goya #756",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0756_corredor_av_vallarta_calle_goya_756.glb",
+  "builderScript": "build_B0756.mjs",
+  "lat": 20.677104,
+  "lon": -103.423173,
+  "catedralOffsetM": [
+    -7867.3,
+    0,
+    -42.5
+  ],
+  "yawDeg": 7.4,
+  "streetFrontAzimuthDeg": 7.4,
+  "dimensionsM": {
+    "widthX": 32.5,
+    "heightY": 7.6,
+    "depthZ": 13.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0756_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.95,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1006328,
+    "kb": 982.74,
+    "vertices": 24742,
+    "triangles": 15590,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -17.4226,
+      0,
+      -7.32
+    ],
+    "bboxMax": [
+      17.5188,
+      9.2075,
+      10.3478
+    ]
+  }
+}

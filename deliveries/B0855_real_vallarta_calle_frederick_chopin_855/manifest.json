@@ -1,0 +1,64 @@
+{
+  "id": "B0855",
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #855",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0855_real_vallarta_calle_frederick_chopin_855.glb",
+  "builderScript": "build_B0855.mjs",
+  "lat": 20.669902,
+  "lon": -103.428173,
+  "catedralOffsetM": [
+    -8387.2,
+    0,
+    754.9
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 15.7,
+    "heightY": 9.3,
+    "depthZ": 13.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0855_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Frederick Chopin",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.95,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 549784,
+    "kb": 536.9,
+    "vertices": 13219,
+    "triangles": 8254,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.3995,
+      0,
+      -7.5
+    ],
+    "bboxMax": [
+      8.3995,
+      11.83,
+      10.771
+    ]
+  }
+}

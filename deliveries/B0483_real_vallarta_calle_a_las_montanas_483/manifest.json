@@ -1,0 +1,64 @@
+{
+  "id": "B0483",
+  "title": "Bloque Real Vallarta Calle a las Montañas #483",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0483_real_vallarta_calle_a_las_montanas_483.glb",
+  "builderScript": "build_B0483.mjs",
+  "lat": 20.673335,
+  "lon": -103.421978,
+  "catedralOffsetM": [
+    -7743.1,
+    0,
+    374.8
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 7,
+    "heightY": 7.6,
+    "depthZ": 17
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0483_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.5,
+      "widthM": 2.94,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 515088,
+    "kb": 503.02,
+    "vertices": 12414,
+    "triangles": 7722,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.5684,
+      0,
+      -9.05
+    ],
+    "bboxMax": [
+      3.9,
+      9.95,
+      11.6917
+    ]
+  }
+}

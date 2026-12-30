@@ -1,0 +1,64 @@
+{
+  "id": "B0740",
+  "title": "Bloque Av. Rafael Sanzio Calle Georges Bizet #740",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0740_av_rafael_sanzio_calle_georges_bizet_740.glb",
+  "builderScript": "build_B0740.mjs",
+  "lat": 20.673327,
+  "lon": -103.429573,
+  "catedralOffsetM": [
+    -8532.7,
+    0,
+    375.7
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 30.7,
+    "heightY": 7.6,
+    "depthZ": 19.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0740_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.95,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 994420,
+    "kb": 971.11,
+    "vertices": 24540,
+    "triangles": 14960,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -17.0811,
+      0,
+      -10.32
+    ],
+    "bboxMax": [
+      16.3042,
+      9.2075,
+      13.7046
+    ]
+  }
+}

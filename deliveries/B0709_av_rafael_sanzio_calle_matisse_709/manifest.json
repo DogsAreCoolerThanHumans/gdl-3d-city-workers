@@ -1,0 +1,64 @@
+{
+  "id": "B0709",
+  "title": "Bloque Av. Rafael Sanzio Calle Matisse #709",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0709_av_rafael_sanzio_calle_matisse_709.glb",
+  "builderScript": "build_B0709.mjs",
+  "lat": 20.674126,
+  "lon": -103.429448,
+  "catedralOffsetM": [
+    -8519.7,
+    0,
+    287.2
+  ],
+  "yawDeg": 14,
+  "streetFrontAzimuthDeg": 14,
+  "dimensionsM": {
+    "widthX": 15.7,
+    "heightY": 7.6,
+    "depthZ": 13.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0709_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Matisse",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.55,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 508620,
+    "kb": 496.7,
+    "vertices": 12163,
+    "triangles": 7726,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.3995,
+      0,
+      -7.074
+    ],
+    "bboxMax": [
+      8.3995,
+      10.13,
+      10.0618
+    ]
+  }
+}

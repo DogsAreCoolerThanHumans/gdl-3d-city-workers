@@ -1,0 +1,64 @@
+{
+  "id": "B0650",
+  "title": "Bloque Real Vallarta Calle Goya #650",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0650_real_vallarta_calle_goya_650.glb",
+  "builderScript": "build_B0650.mjs",
+  "lat": 20.676482,
+  "lon": -103.422882,
+  "catedralOffsetM": [
+    -7837.1,
+    0,
+    26.4
+  ],
+  "yawDeg": 7.4,
+  "streetFrontAzimuthDeg": 7.4,
+  "dimensionsM": {
+    "widthX": 8.7,
+    "heightY": 7.6,
+    "depthZ": 17.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0650_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.55,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 646948,
+    "kb": 631.79,
+    "vertices": 15898,
+    "triangles": 8918,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.9085,
+      0,
+      -8.92
+    ],
+    "bboxMax": [
+      4.9085,
+      8.99,
+      11.37
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0596",
+  "title": "Bloque Real Vallarta Calle del Greco #596",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0596_real_vallarta_calle_del_greco_596.glb",
+  "builderScript": "build_B0596.mjs",
+  "lat": 20.67712,
+  "lon": -103.425904,
+  "catedralOffsetM": [
+    -8151.3,
+    0,
+    -44.3
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 9.5,
+    "heightY": 7.6,
+    "depthZ": 9.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0596_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle del Greco",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.85,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.044
+    }
+  ],
+  "stats": {
+    "bytes": 923100,
+    "kb": 901.46,
+    "vertices": 22828,
+    "triangles": 12934,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.5772,
+      0,
+      -5.57
+    ],
+    "bboxMax": [
+      5.51,
+      9.78,
+      8.2841
+    ]
+  }
+}

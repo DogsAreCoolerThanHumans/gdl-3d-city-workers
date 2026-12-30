@@ -1,0 +1,64 @@
+{
+  "id": "B0414",
+  "title": "Bloque Real Vallarta Calle Richard Wagner #414",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0414_real_vallarta_calle_richard_wagner_414.glb",
+  "builderScript": "build_B0414.mjs",
+  "lat": 20.670995,
+  "lon": -103.426803,
+  "catedralOffsetM": [
+    -8244.7,
+    0,
+    633.8
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 23.7,
+    "heightY": 7.6,
+    "depthZ": 12.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0414_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Richard Wagner",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 774764,
+    "kb": 756.61,
+    "vertices": 18984,
+    "triangles": 11698,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -13.2102,
+      0,
+      -6.57
+    ],
+    "bboxMax": [
+      13.2683,
+      9.2075,
+      9.7456
+    ]
+  }
+}

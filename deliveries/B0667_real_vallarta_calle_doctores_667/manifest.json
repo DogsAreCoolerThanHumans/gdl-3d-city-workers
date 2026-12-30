@@ -1,0 +1,64 @@
+{
+  "id": "B0667",
+  "title": "Bloque Real Vallarta Calle Doctores #667",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0667_real_vallarta_calle_doctores_667.glb",
+  "builderScript": "build_B0667.mjs",
+  "lat": 20.670937,
+  "lon": -103.42253,
+  "catedralOffsetM": [
+    -7800.5,
+    0,
+    640.3
+  ],
+  "yawDeg": 30.9,
+  "streetFrontAzimuthDeg": 30.9,
+  "dimensionsM": {
+    "widthX": 24.1,
+    "heightY": 11.2,
+    "depthZ": 24.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0667_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Doctores",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 12.1,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1124148,
+    "kb": 1097.8,
+    "vertices": 27920,
+    "triangles": 16296,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -13.125,
+      0,
+      -12.47
+    ],
+    "bboxMax": [
+      12.98,
+      12.8075,
+      15.4605
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0377",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #377",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0377_real_vallarta_calle_hector_berlioz_377.glb",
+  "builderScript": "build_B0377.mjs",
+  "lat": 20.670799,
+  "lon": -103.425064,
+  "catedralOffsetM": [
+    -8063.9,
+    0,
+    655.5
+  ],
+  "yawDeg": 97.4,
+  "streetFrontAzimuthDeg": 97.4,
+  "dimensionsM": {
+    "widthX": 7.5,
+    "heightY": 7.6,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0377_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.1,
+      "widthM": 3.15,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 888508,
+    "kb": 867.68,
+    "vertices": 22026,
+    "triangles": 12126,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -4.35,
+      0,
+      -7.82
+    ],
+    "bboxMax": [
+      4.35,
+      9.82,
+      9.95
+    ]
+  }
+}

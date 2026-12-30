@@ -1,0 +1,64 @@
+{
+  "id": "B0645",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #645",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0645_real_vallarta_calle_hector_berlioz_645.glb",
+  "builderScript": "build_B0645.mjs",
+  "lat": 20.671558,
+  "lon": -103.428598,
+  "catedralOffsetM": [
+    -8431.4,
+    0,
+    571.5
+  ],
+  "yawDeg": 103.5,
+  "streetFrontAzimuthDeg": 103.5,
+  "dimensionsM": {
+    "widthX": 8.2,
+    "heightY": 7.6,
+    "depthZ": 9.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0645_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.7,
+      "widthM": 3.444,
+      "heightM": 3.35,
+      "hollowDepthM": 4.888
+    }
+  ],
+  "stats": {
+    "bytes": 497020,
+    "kb": 485.37,
+    "vertices": 11912,
+    "triangles": 7718,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.7441,
+      0,
+      -5.1
+    ],
+    "bboxMax": [
+      4.528,
+      9.95,
+      7.3763
+    ]
+  }
+}

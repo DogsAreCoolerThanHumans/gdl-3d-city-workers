@@ -1,0 +1,64 @@
+{
+  "id": "B0149",
+  "title": "Bloque Real Vallarta Calle Velázquez #149",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0149_real_vallarta_calle_velazquez_149.glb",
+  "builderScript": "build_B0149.mjs",
+  "lat": 20.674602,
+  "lon": -103.426965,
+  "catedralOffsetM": [
+    -8261.6,
+    0,
+    234.5
+  ],
+  "yawDeg": 8.9,
+  "streetFrontAzimuthDeg": 8.9,
+  "dimensionsM": {
+    "widthX": 12.4,
+    "heightY": 7.6,
+    "depthZ": 26.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0149_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 13.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 713128,
+    "kb": 696.41,
+    "vertices": 17520,
+    "triangles": 10206,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.9726,
+      0,
+      -13.77
+    ],
+    "bboxMax": [
+      7.6808,
+      9.2075,
+      17.404
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0654",
+  "title": "Bloque Real Vallarta Calle Doctores #654",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0654_real_vallarta_calle_doctores_654.glb",
+  "builderScript": "build_B0654.mjs",
+  "lat": 20.670602,
+  "lon": -103.42305,
+  "catedralOffsetM": [
+    -7854.6,
+    0,
+    677.4
+  ],
+  "yawDeg": 31,
+  "streetFrontAzimuthDeg": 31,
+  "dimensionsM": {
+    "widthX": 24.4,
+    "heightY": 7.6,
+    "depthZ": 12.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0654_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Doctores",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 801380,
+    "kb": 782.6,
+    "vertices": 19418,
+    "triangles": 13244,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -13.8122,
+      0,
+      -6.76
+    ],
+    "bboxMax": [
+      13.7884,
+      9.48,
+      9.8184
+    ]
+  }
+}

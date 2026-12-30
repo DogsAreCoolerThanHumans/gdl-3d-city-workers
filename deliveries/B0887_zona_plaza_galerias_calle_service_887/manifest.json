@@ -1,0 +1,64 @@
+{
+  "id": "B0887",
+  "title": "Bloque Zona Plaza Galerias Calle Service #887",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0887_zona_plaza_galerias_calle_service_887.glb",
+  "builderScript": "build_B0887.mjs",
+  "lat": 20.677701,
+  "lon": -103.428031,
+  "catedralOffsetM": [
+    -8372.4,
+    0,
+    -108.6
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 30.9,
+    "heightY": 7.6,
+    "depthZ": 10.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0887_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Service",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.2,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 932096,
+    "kb": 910.25,
+    "vertices": 22956,
+    "triangles": 14082,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -16.5811,
+      0,
+      -5.57
+    ],
+    "bboxMax": [
+      16.4603,
+      9.2075,
+      8.7932
+    ]
+  }
+}

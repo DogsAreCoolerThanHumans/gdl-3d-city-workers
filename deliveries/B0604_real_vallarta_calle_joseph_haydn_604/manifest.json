@@ -1,0 +1,64 @@
+{
+  "id": "B0604",
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #604",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0604_real_vallarta_calle_joseph_haydn_604.glb",
+  "builderScript": "build_B0604.mjs",
+  "lat": 20.672956,
+  "lon": -103.421624,
+  "catedralOffsetM": [
+    -7706.3,
+    0,
+    416.7
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 5.9,
+    "heightY": 7.6,
+    "depthZ": 15.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0604_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Joseph Haydn",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.8,
+      "widthM": 2.478,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 509596,
+    "kb": 497.65,
+    "vertices": 12308,
+    "triangles": 7726,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -3.8886,
+      0,
+      -8.35
+    ],
+    "bboxMax": [
+      3.35,
+      9.95,
+      10.841
+    ]
+  }
+}

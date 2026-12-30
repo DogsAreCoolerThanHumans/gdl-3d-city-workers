@@ -1,0 +1,64 @@
+{
+  "id": "B0662",
+  "title": "Bloque Real Vallarta Avenida Patria #662",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0662_real_vallarta_avenida_patria_662.glb",
+  "builderScript": "build_B0662.mjs",
+  "lat": 20.670213,
+  "lon": -103.423727,
+  "catedralOffsetM": [
+    -7924.9,
+    0,
+    720.4
+  ],
+  "yawDeg": 31.6,
+  "streetFrontAzimuthDeg": 31.6,
+  "dimensionsM": {
+    "widthX": 12.1,
+    "heightY": 17.8,
+    "depthZ": 14.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0662_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1106020,
+    "kb": 1080.1,
+    "vertices": 27540,
+    "triangles": 15270,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.3156,
+      0,
+      -7.82
+    ],
+    "bboxMax": [
+      7.107,
+      19.2675,
+      11.0241
+    ]
+  }
+}

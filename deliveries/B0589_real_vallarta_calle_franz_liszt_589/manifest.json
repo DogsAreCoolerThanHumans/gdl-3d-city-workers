@@ -1,0 +1,64 @@
+{
+  "id": "B0589",
+  "title": "Bloque Real Vallarta Calle Franz Liszt #589",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0589_real_vallarta_calle_franz_liszt_589.glb",
+  "builderScript": "build_B0589.mjs",
+  "lat": 20.670406,
+  "lon": -103.426928,
+  "catedralOffsetM": [
+    -8257.7,
+    0,
+    699.1
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 8.6,
+    "heightY": 7.6,
+    "depthZ": 21.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0589_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Franz Liszt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 754456,
+    "kb": 736.77,
+    "vertices": 18654,
+    "triangles": 10298,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.853,
+      0,
+      -11.07
+    ],
+    "bboxMax": [
+      4.853,
+      8.99,
+      13.52
+    ]
+  }
+}

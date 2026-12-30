@@ -1,0 +1,64 @@
+{
+  "id": "B0406",
+  "title": "Bloque Real Vallarta Calle Richard Wagner #406",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0406_real_vallarta_calle_richard_wagner_406.glb",
+  "builderScript": "build_B0406.mjs",
+  "lat": 20.670836,
+  "lon": -103.426349,
+  "catedralOffsetM": [
+    -8197.5,
+    0,
+    651.4
+  ],
+  "yawDeg": 100,
+  "streetFrontAzimuthDeg": 100,
+  "dimensionsM": {
+    "widthX": 7.6,
+    "heightY": 7.6,
+    "depthZ": 12.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0406_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Richard Wagner",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.1,
+      "widthM": 3.192,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 499576,
+    "kb": 487.87,
+    "vertices": 11984,
+    "triangles": 7718,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.804,
+      0,
+      -6.588
+    ],
+    "bboxMax": [
+      4.2,
+      9.95,
+      9.9283
+    ]
+  }
+}

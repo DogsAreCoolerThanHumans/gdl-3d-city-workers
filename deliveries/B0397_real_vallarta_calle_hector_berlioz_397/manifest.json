@@ -1,0 +1,64 @@
+{
+  "id": "B0397",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #397",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0397_real_vallarta_calle_hector_berlioz_397.glb",
+  "builderScript": "build_B0397.mjs",
+  "lat": 20.671233,
+  "lon": -103.427127,
+  "catedralOffsetM": [
+    -8278.4,
+    0,
+    607.5
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 22.9,
+    "heightY": 7.6,
+    "depthZ": 17
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0397_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.5,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 695148,
+    "kb": 678.86,
+    "vertices": 16895,
+    "triangles": 10414,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -12.17,
+      0,
+      -9.05
+    ],
+    "bboxMax": [
+      12.17,
+      10.13,
+      11.6103
+    ]
+  }
+}

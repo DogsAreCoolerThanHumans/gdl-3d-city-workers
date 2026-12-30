@@ -1,0 +1,64 @@
+{
+  "id": "B0755",
+  "title": "Bloque Corredor Av. Vallarta Calle Miguel Ángel #755",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0755_corredor_av_vallarta_calle_miguel_angel.glb",
+  "builderScript": "build_B0755.mjs",
+  "lat": 20.677621,
+  "lon": -103.424838,
+  "catedralOffsetM": [
+    -8040.4,
+    0,
+    -99.8
+  ],
+  "yawDeg": 10.6,
+  "streetFrontAzimuthDeg": 10.6,
+  "dimensionsM": {
+    "widthX": 46.2,
+    "heightY": 7.6,
+    "depthZ": 28.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0755_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 14.45,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1198440,
+    "kb": 1170.35,
+    "vertices": 29646,
+    "triangles": 18304,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -24.2479,
+      0,
+      -14.82
+    ],
+    "bboxMax": [
+      24.3032,
+      9.2075,
+      18.3178
+    ]
+  }
+}

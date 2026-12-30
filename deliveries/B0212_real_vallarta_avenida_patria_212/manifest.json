@@ -1,0 +1,64 @@
+{
+  "id": "B0212",
+  "title": "Bloque Real Vallarta Avenida Patria #212",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0212_real_vallarta_avenida_patria_212.glb",
+  "builderScript": "build_B0212.mjs",
+  "lat": 20.67285,
+  "lon": -103.423263,
+  "catedralOffsetM": [
+    -7876.7,
+    0,
+    428.5
+  ],
+  "yawDeg": 7.5,
+  "streetFrontAzimuthDeg": 7.5,
+  "dimensionsM": {
+    "widthX": 14.8,
+    "heightY": 7.6,
+    "depthZ": 7.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0212_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.85,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.004
+    }
+  ],
+  "stats": {
+    "bytes": 500580,
+    "kb": 488.85,
+    "vertices": 11987,
+    "triangles": 7722,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.015,
+      0,
+      -4.25
+    ],
+    "bboxMax": [
+      8.015,
+      9.95,
+      6.1907
+    ]
+  }
+}

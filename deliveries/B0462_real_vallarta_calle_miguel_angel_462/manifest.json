@@ -1,0 +1,64 @@
+{
+  "id": "B0462",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #462",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0462_real_vallarta_calle_miguel_angel_462.glb",
+  "builderScript": "build_B0462.mjs",
+  "lat": 20.676658,
+  "lon": -103.424635,
+  "catedralOffsetM": [
+    -8019.3,
+    0,
+    6.9
+  ],
+  "yawDeg": 173.6,
+  "streetFrontAzimuthDeg": 173.6,
+  "dimensionsM": {
+    "widthX": 10.9,
+    "heightY": 7.6,
+    "depthZ": 11.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0462_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.9,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 706544,
+    "kb": 689.98,
+    "vertices": 17352,
+    "triangles": 10122,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.858,
+      0,
+      -6.27
+    ],
+    "bboxMax": [
+      7.326,
+      9.2075,
+      9.9791
+    ]
+  }
+}

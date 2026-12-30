@@ -1,0 +1,64 @@
+{
+  "id": "B0470",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #470",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0470_real_vallarta_calle_hector_berlioz_470.glb",
+  "builderScript": "build_B0470.mjs",
+  "lat": 20.671816,
+  "lon": -103.428087,
+  "catedralOffsetM": [
+    -8378.2,
+    0,
+    542.9
+  ],
+  "yawDeg": 103.5,
+  "streetFrontAzimuthDeg": 103.5,
+  "dimensionsM": {
+    "widthX": 8.4,
+    "heightY": 7.6,
+    "depthZ": 17.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0470_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.9,
+      "widthM": 3.528,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 736792,
+    "kb": 719.52,
+    "vertices": 18202,
+    "triangles": 10070,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.742,
+      0,
+      -9.27
+    ],
+    "bboxMax": [
+      4.742,
+      8.99,
+      11.72
+    ]
+  }
+}

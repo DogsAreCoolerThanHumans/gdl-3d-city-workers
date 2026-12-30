@@ -1,0 +1,64 @@
+{
+  "id": "B0556",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #556",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0556_real_vallarta_calle_miguel_angel_556.glb",
+  "builderScript": "build_B0556.mjs",
+  "lat": 20.670171,
+  "lon": -103.42552,
+  "catedralOffsetM": [
+    -8111.3,
+    0,
+    725.1
+  ],
+  "yawDeg": 9.8,
+  "streetFrontAzimuthDeg": 9.8,
+  "dimensionsM": {
+    "widthX": 63.8,
+    "heightY": 7.6,
+    "depthZ": 23.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0556_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1199528,
+    "kb": 1171.41,
+    "vertices": 29646,
+    "triangles": 18484,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -33.2652,
+      0,
+      -12.17
+    ],
+    "bboxMax": [
+      33.7121,
+      9.2075,
+      15.6112
+    ]
+  }
+}

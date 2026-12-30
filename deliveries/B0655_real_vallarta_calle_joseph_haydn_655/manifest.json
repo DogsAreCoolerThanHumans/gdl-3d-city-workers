@@ -1,0 +1,64 @@
+{
+  "id": "B0655",
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #655",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0655_real_vallarta_calle_joseph_haydn_655.glb",
+  "builderScript": "build_B0655.mjs",
+  "lat": 20.673297,
+  "lon": -103.421413,
+  "catedralOffsetM": [
+    -7684.4,
+    0,
+    379
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 16.7,
+    "heightY": 7.6,
+    "depthZ": 21.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0655_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Joseph Haydn",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 746008,
+    "kb": 728.52,
+    "vertices": 18120,
+    "triangles": 11670,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.4717,
+      0,
+      -11.16
+    ],
+    "bboxMax": [
+      10.1697,
+      9.63,
+      14.7917
+    ]
+  }
+}

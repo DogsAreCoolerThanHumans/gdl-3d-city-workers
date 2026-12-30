@@ -1,0 +1,64 @@
+{
+  "id": "B0652",
+  "title": "Bloque Av. Rafael Sanzio Calle Georges Bizet #652",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0652_av_rafael_sanzio_calle_georges_bizet_652.glb",
+  "builderScript": "build_B0652.mjs",
+  "lat": 20.67289,
+  "lon": -103.429204,
+  "catedralOffsetM": [
+    -8494.4,
+    0,
+    424
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 15.8,
+    "heightY": 7.6,
+    "depthZ": 21.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0652_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.85,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 596644,
+    "kb": 582.66,
+    "vertices": 14419,
+    "triangles": 8854,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.453,
+      0,
+      -11.4
+    ],
+    "bboxMax": [
+      8.453,
+      10.13,
+      14.5447
+    ]
+  }
+}

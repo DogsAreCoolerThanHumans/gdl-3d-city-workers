@@ -1,0 +1,64 @@
+{
+  "id": "B0714",
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #714",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0714_real_vallarta_calle_antonio_vivaldi_714.glb",
+  "builderScript": "build_B0714.mjs",
+  "lat": 20.674378,
+  "lon": -103.421284,
+  "catedralOffsetM": [
+    -7671,
+    0,
+    259.3
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 6.9,
+    "heightY": 7.6,
+    "depthZ": 15.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0714_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Antonio Vivaldi",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.55,
+      "widthM": 2.9,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 511376,
+    "kb": 499.39,
+    "vertices": 12213,
+    "triangles": 8294,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.2445,
+      0,
+      -7.91
+    ],
+    "bboxMax": [
+      4.3273,
+      9.48,
+      10.7081
+    ]
+  }
+}

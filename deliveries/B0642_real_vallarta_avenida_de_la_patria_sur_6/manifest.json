@@ -1,0 +1,64 @@
+{
+  "id": "B0642",
+  "title": "Bloque Real Vallarta Avenida de la Patria Sur #642",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0642_real_vallarta_avenida_de_la_patria_sur_6.glb",
+  "builderScript": "build_B0642.mjs",
+  "lat": 20.67623,
+  "lon": -103.422607,
+  "catedralOffsetM": [
+    -7808.5,
+    0,
+    54.3
+  ],
+  "yawDeg": 2.9,
+  "streetFrontAzimuthDeg": 2.9,
+  "dimensionsM": {
+    "widthX": 87.7,
+    "heightY": 7.6,
+    "depthZ": 33.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0642_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida de la Patria Sur",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 16.8,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 960424,
+    "kb": 937.91,
+    "vertices": 23630,
+    "triangles": 14732,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -46.613,
+      0,
+      -17.16
+    ],
+    "bboxMax": [
+      45.8688,
+      9.48,
+      21.1457
+    ]
+  }
+}

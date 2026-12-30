@@ -1,0 +1,64 @@
+{
+  "id": "B0240",
+  "title": "Bloque Real Vallarta Calle Goya #240",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0240_real_vallarta_calle_goya_240.glb",
+  "builderScript": "build_B0240.mjs",
+  "lat": 20.675153,
+  "lon": -103.423633,
+  "catedralOffsetM": [
+    -7915.2,
+    0,
+    173.5
+  ],
+  "yawDeg": 7.8,
+  "streetFrontAzimuthDeg": 7.8,
+  "dimensionsM": {
+    "widthX": 8.6,
+    "heightY": 7.6,
+    "depthZ": 7.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0240_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 3.744
+    }
+  ],
+  "stats": {
+    "bytes": 810720,
+    "kb": 791.72,
+    "vertices": 20098,
+    "triangles": 11018,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.853,
+      0,
+      -3.97
+    ],
+    "bboxMax": [
+      4.853,
+      9.2075,
+      5.454
+    ]
+  }
+}

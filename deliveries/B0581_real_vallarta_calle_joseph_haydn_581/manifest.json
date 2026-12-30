@@ -1,0 +1,64 @@
+{
+  "id": "B0581",
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #581",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0581_real_vallarta_calle_joseph_haydn_581.glb",
+  "builderScript": "build_B0581.mjs",
+  "lat": 20.673279,
+  "lon": -103.421629,
+  "catedralOffsetM": [
+    -7706.8,
+    0,
+    381
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 17.5,
+    "heightY": 7.6,
+    "depthZ": 20.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0581_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Joseph Haydn",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.3,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 710572,
+    "kb": 693.92,
+    "vertices": 17436,
+    "triangles": 10286,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.68,
+      0,
+      -10.67
+    ],
+    "bboxMax": [
+      9.68,
+      9.2075,
+      13.5313
+    ]
+  }
+}

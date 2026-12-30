@@ -1,0 +1,64 @@
+{
+  "id": "B0439",
+  "title": "Bloque Real Vallarta Calle Boticelli #439",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0439_real_vallarta_calle_boticelli_439.glb",
+  "builderScript": "build_B0439.mjs",
+  "lat": 20.676359,
+  "lon": -103.426724,
+  "catedralOffsetM": [
+    -8236.5,
+    0,
+    40
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 14.4,
+    "heightY": 7.6,
+    "depthZ": 9.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0439_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Boticelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.75,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.94
+    }
+  ],
+  "stats": {
+    "bytes": 660956,
+    "kb": 645.46,
+    "vertices": 16164,
+    "triangles": 9650,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.3263,
+      0,
+      -5.12
+    ],
+    "bboxMax": [
+      8.7131,
+      9.2075,
+      8.2318
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0625",
+  "title": "Bloque Real Vallarta Avenida Patria #625",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0625_real_vallarta_avenida_patria_625.glb",
+  "builderScript": "build_B0625.mjs",
+  "lat": 20.670379,
+  "lon": -103.423606,
+  "catedralOffsetM": [
+    -7912.4,
+    0,
+    702
+  ],
+  "yawDeg": 31.6,
+  "streetFrontAzimuthDeg": 31.6,
+  "dimensionsM": {
+    "widthX": 19.2,
+    "heightY": 7.6,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0625_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 623068,
+    "kb": 608.46,
+    "vertices": 15047,
+    "triangles": 9490,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -10.272,
+      0,
+      -9.25
+    ],
+    "bboxMax": [
+      10.272,
+      10.13,
+      12.3458
+    ]
+  }
+}

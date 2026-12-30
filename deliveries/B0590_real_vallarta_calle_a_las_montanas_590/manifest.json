@@ -1,0 +1,64 @@
+{
+  "id": "B0590",
+  "title": "Bloque Real Vallarta Calle a las Montañas #590",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0590_real_vallarta_calle_a_las_montanas_590.glb",
+  "builderScript": "build_B0590.mjs",
+  "lat": 20.672728,
+  "lon": -103.421707,
+  "catedralOffsetM": [
+    -7714.9,
+    0,
+    442
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 28.3,
+    "heightY": 7.6,
+    "depthZ": 21.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0590_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.6,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 938104,
+    "kb": 916.12,
+    "vertices": 23149,
+    "triangles": 13502,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -15,
+      0,
+      -11.32
+    ],
+    "bboxMax": [
+      15.0257,
+      9.78,
+      14.0817
+    ]
+  }
+}

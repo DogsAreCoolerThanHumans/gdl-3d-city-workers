@@ -1,0 +1,64 @@
+{
+  "id": "B0479",
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #479",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0479_real_vallarta_calle_antonio_vivaldi_479.glb",
+  "builderScript": "build_B0479.mjs",
+  "lat": 20.673996,
+  "lon": -103.422002,
+  "catedralOffsetM": [
+    -7745.6,
+    0,
+    301.6
+  ],
+  "yawDeg": 83.2,
+  "streetFrontAzimuthDeg": 83.2,
+  "dimensionsM": {
+    "widthX": 13.1,
+    "heightY": 7.6,
+    "depthZ": 20.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0479_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Antonio Vivaldi",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.15,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 778660,
+    "kb": 760.41,
+    "vertices": 19200,
+    "triangles": 11046,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -8.2153,
+      0,
+      -10.52
+    ],
+    "bboxMax": [
+      8.2234,
+      9.2075,
+      13.9982
+    ]
+  }
+}

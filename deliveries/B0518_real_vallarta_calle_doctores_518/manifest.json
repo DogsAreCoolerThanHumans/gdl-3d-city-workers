@@ -1,0 +1,64 @@
+{
+  "id": "B0518",
+  "title": "Bloque Real Vallarta Calle Doctores #518",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0518_real_vallarta_calle_doctores_518.glb",
+  "builderScript": "build_B0518.mjs",
+  "lat": 20.67221,
+  "lon": -103.422171,
+  "catedralOffsetM": [
+    -7763.2,
+    0,
+    499.3
+  ],
+  "yawDeg": 9.8,
+  "streetFrontAzimuthDeg": 9.8,
+  "dimensionsM": {
+    "widthX": 17.7,
+    "heightY": 7.6,
+    "depthZ": 16.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0518_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Doctores",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.4,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 561032,
+    "kb": 547.88,
+    "vertices": 13507,
+    "triangles": 8398,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -9.4695,
+      0,
+      -8.95
+    ],
+    "bboxMax": [
+      9.4695,
+      10.13,
+      11.291
+    ]
+  }
+}

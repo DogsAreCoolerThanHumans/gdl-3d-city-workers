@@ -1,0 +1,64 @@
+{
+  "id": "B0394",
+  "title": "Bloque Real Vallarta Calle Velázquez #394",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0394_real_vallarta_calle_velazquez_394.glb",
+  "builderScript": "build_B0394.mjs",
+  "lat": 20.67166,
+  "lon": -103.427629,
+  "catedralOffsetM": [
+    -8330.6,
+    0,
+    560.2
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 11.1,
+    "heightY": 7.6,
+    "depthZ": 13.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0394_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.65,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 518736,
+    "kb": 506.58,
+    "vertices": 12468,
+    "triangles": 7726,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -6.165,
+      0,
+      -7.182
+    ],
+    "bboxMax": [
+      6.165,
+      10.13,
+      9.8959
+    ]
+  }
+}

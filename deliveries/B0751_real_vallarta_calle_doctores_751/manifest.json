@@ -1,0 +1,64 @@
+{
+  "id": "B0751",
+  "title": "Bloque Real Vallarta Calle Doctores #751",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0751_real_vallarta_calle_doctores_751.glb",
+  "builderScript": "build_B0751.mjs",
+  "lat": 20.670356,
+  "lon": -103.422835,
+  "catedralOffsetM": [
+    -7832.2,
+    0,
+    704.6
+  ],
+  "yawDeg": 20.1,
+  "streetFrontAzimuthDeg": 20.1,
+  "dimensionsM": {
+    "widthX": 13.4,
+    "heightY": 7.6,
+    "depthZ": 9.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0751_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Doctores",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.55,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 4.732
+    }
+  ],
+  "stats": {
+    "bytes": 957728,
+    "kb": 935.28,
+    "vertices": 23716,
+    "triangles": 13378,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -7.7701,
+      0,
+      -5.27
+    ],
+    "bboxMax": [
+      7.55,
+      9.82,
+      7.896
+    ]
+  }
+}

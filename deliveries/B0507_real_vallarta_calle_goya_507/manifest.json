@@ -1,0 +1,64 @@
+{
+  "id": "B0507",
+  "title": "Bloque Real Vallarta Calle Goya #507",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0507_real_vallarta_calle_goya_507.glb",
+  "builderScript": "build_B0507.mjs",
+  "lat": 20.670359,
+  "lon": -103.425104,
+  "catedralOffsetM": [
+    -8068.1,
+    0,
+    704.3
+  ],
+  "yawDeg": 23.6,
+  "streetFrontAzimuthDeg": 23.6,
+  "dimensionsM": {
+    "widthX": 26.8,
+    "heightY": 7.6,
+    "depthZ": 24.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0507_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 12.25,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 847044,
+    "kb": 827.19,
+    "vertices": 20732,
+    "triangles": 12700,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -14.12,
+      0,
+      -12.8
+    ],
+    "bboxMax": [
+      14.12,
+      10.13,
+      15.5164
+    ]
+  }
+}

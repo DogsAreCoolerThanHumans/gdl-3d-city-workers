@@ -1,0 +1,54 @@
+{
+  "id": "C138",
+  "title": "Puerta de Hierro Corredor Av Patria Tramo Andares",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C138_puerta_de_hierro_corredor_av_patria_tramo_anda.glb",
+  "builderScript": "build_C138.mjs",
+  "lat": 20.7068,
+  "lon": -103.4112,
+  "catedralOffsetM": [
+    -6622.6,
+    0,
+    -3330.3
+  ],
+  "yawDeg": 92,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "C138_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 2492904,
+    "kb": 2434.48,
+    "vertices": 56508,
+    "triangles": 73118,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.51,
+      46
+    ]
+  }
+}

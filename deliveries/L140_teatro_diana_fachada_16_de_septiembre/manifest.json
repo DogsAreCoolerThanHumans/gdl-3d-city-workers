@@ -1,0 +1,67 @@
+{
+  "id": "L140",
+  "title": "Teatro Diana Fachada 16 de Septiembre",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L140_teatro_diana_fachada_16_de_septiembre.glb",
+  "builderScript": "build_L140.mjs",
+  "lat": 20.6648,
+  "lon": -103.3522,
+  "catedralOffsetM": [
+    -488.6,
+    0,
+    1319.7
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 22,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L140_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. 16 de Septiembre",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 14,
+      "widthM": 7.2,
+      "heightM": 4.6,
+      "hollowDepthM": 6.6
+    }
+  ],
+  "stats": {
+    "bytes": 2458408,
+    "kb": 2400.79,
+    "vertices": 57956,
+    "triangles": 57096,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -27.2207,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      26.4048,
+      22.52,
+      22.3938
+    ]
+  }
+}

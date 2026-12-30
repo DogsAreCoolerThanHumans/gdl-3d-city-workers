@@ -1,0 +1,54 @@
+{
+  "id": "V50",
+  "title": "Camion Volteo Obra Publica Jalisco",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V50_camion_volteo_obra_publica_jalisco.glb",
+  "builderScript": "build_V50.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.5,
+    "heightY": 3.15,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V50_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 1650928,
+    "kb": 1612.23,
+    "vertices": 39395,
+    "triangles": 32692,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 11,
+    "bboxMin": [
+      -1.255,
+      -0.0005,
+      -3.96
+    ],
+    "bboxMax": [
+      1.255,
+      3.0779,
+      3.95
+    ]
+  }
+}

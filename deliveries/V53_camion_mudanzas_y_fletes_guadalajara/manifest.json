@@ -1,0 +1,54 @@
+{
+  "id": "V53",
+  "title": "Camion Mudanzas y Fletes Guadalajara",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V53_camion_mudanzas_y_fletes_guadalajara.glb",
+  "builderScript": "build_V53.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.45,
+    "heightY": 3.35,
+    "depthZ": 7.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V53_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 888920,
+    "kb": 868.09,
+    "vertices": 19657,
+    "triangles": 26992,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.278,
+      0,
+      -3.8
+    ],
+    "bboxMax": [
+      1.278,
+      3.31,
+      3.85
+    ]
+  }
+}

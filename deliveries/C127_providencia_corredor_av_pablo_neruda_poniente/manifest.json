@@ -1,0 +1,54 @@
+{
+  "id": "C127",
+  "title": "Providencia Corredor Av Pablo Neruda Poniente",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "C127_providencia_corredor_av_pablo_neruda_poniente.glb",
+  "builderScript": "build_C127.mjs",
+  "lat": 20.7014,
+  "lon": -103.3942,
+  "catedralOffsetM": [
+    -4855.2,
+    0,
+    -2732.4
+  ],
+  "yawDeg": 88,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C127_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage"
+  ],
+  "stats": {
+    "bytes": 2493800,
+    "kb": 2435.35,
+    "vertices": 56532,
+    "triangles": 73130,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.26,
+      46
+    ]
+  }
+}

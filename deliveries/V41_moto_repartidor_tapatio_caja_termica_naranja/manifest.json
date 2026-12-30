@@ -1,0 +1,54 @@
+{
+  "id": "V41",
+  "title": "Moto Repartidor Tapatio Caja Termica Naranja",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V41_moto_repartidor_tapatio_caja_termica_naranja.glb",
+  "builderScript": "build_V41.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 0.88,
+    "heightY": 1.38,
+    "depthZ": 2.15
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V41_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 738332,
+    "kb": 721.03,
+    "vertices": 15941,
+    "triangles": 24410,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -0.4318,
+      -0.0078,
+      -1.01
+    ],
+    "bboxMax": [
+      0.4318,
+      1.39,
+      0.99
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V48",
+  "title": "Camioneta Reparto Paqueteria Urbana",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "V48_camioneta_reparto_paqueteria_urbana.glb",
+  "builderScript": "build_V48.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.25,
+    "heightY": 2.88,
+    "depthZ": 6.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V48_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 874440,
+    "kb": 853.95,
+    "vertices": 19226,
+    "triangles": 27302,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 6,
+    "bboxMin": [
+      -1.2835,
+      0,
+      -3.38
+    ],
+    "bboxMax": [
+      1.2835,
+      2.96,
+      3.35
+    ]
+  }
+}

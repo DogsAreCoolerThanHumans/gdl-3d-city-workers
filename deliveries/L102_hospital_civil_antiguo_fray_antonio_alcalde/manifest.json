@@ -1,0 +1,67 @@
+{
+  "id": "L102",
+  "title": "Hospital Civil Antiguo Fray Antonio Alcalde",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L102_hospital_civil_antiguo_fray_antonio_alcalde.glb",
+  "builderScript": "build_L102.mjs",
+  "lat": 20.6889,
+  "lon": -103.3462,
+  "catedralOffsetM": [
+    135.2,
+    0,
+    -1348.5
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 20,
+    "depthZ": 58
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L102_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Hospital",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 20,
+      "widthM": 4.8,
+      "heightM": 5.4,
+      "hollowDepthM": 7.2
+    }
+  ],
+  "stats": {
+    "bytes": 3524408,
+    "kb": 3441.8,
+    "vertices": 88027,
+    "triangles": 54056,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -34.8233,
+      0,
+      -29.04
+    ],
+    "bboxMax": [
+      34.2329,
+      20,
+      29.04
+    ]
+  }
+}

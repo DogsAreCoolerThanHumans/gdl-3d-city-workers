@@ -1,0 +1,53 @@
+{
+  "id": "I23",
+  "title": "La Gran Plaza Rotonda Central y Tragaluces",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "I23_la_gran_plaza_rotonda_central_y_tragaluces.glb",
+  "builderScript": "build_I23.mjs",
+  "lat": 20.6744,
+  "lon": -103.4042,
+  "catedralOffsetM": [
+    -5894.8,
+    0,
+    256.9
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "I23_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves"
+  ],
+  "stats": {
+    "bytes": 1550524,
+    "kb": 1514.18,
+    "vertices": 34836,
+    "triangles": 46992,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.7807,
+      19
+    ]
+  }
+}

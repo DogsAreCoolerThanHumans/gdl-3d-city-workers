@@ -1,0 +1,68 @@
+{
+  "id": "C90",
+  "title": "Camino Real Bloque Av Patria y Calle Naciones Unidas",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C90_camino_real_bloque_av_patria_y_calle_naciones.glb",
+  "builderScript": "build_C90.mjs",
+  "lat": 20.6824,
+  "lon": -103.4162,
+  "catedralOffsetM": [
+    -7142.4,
+    0,
+    -628.9
+  ],
+  "yawDeg": 4,
+  "streetFrontAzimuthDeg": 4,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18.71,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C90_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 32,
+      "widthM": 4.4,
+      "heightM": 4.2,
+      "hollowDepthM": 6.4
+    }
+  ],
+  "stats": {
+    "bytes": 4391336,
+    "kb": 4288.41,
+    "vertices": 109059,
+    "triangles": 73020,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.71,
+      46
+    ]
+  }
+}

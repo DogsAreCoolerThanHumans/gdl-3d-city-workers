@@ -1,0 +1,53 @@
+{
+  "id": "L120",
+  "title": "Torre Cube Puerta de Hierro Voladizos",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L120_torre_cube_puerta_de_hierro_voladizos.glb",
+  "builderScript": "build_L120.mjs",
+  "lat": 20.7116,
+  "lon": -103.4144,
+  "catedralOffsetM": [
+    -6955.3,
+    0,
+    -3861.7
+  ],
+  "yawDeg": 18,
+  "dimensionsM": {
+    "widthX": 42,
+    "heightY": 64,
+    "depthZ": 42
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L120_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2029420,
+    "kb": 1981.86,
+    "vertices": 46000,
+    "triangles": 60666,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -22.9625,
+      0,
+      -23.4855
+    ],
+    "bboxMax": [
+      22.5957,
+      64,
+      23.4295
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "P44",
+  "title": "Kit Obras Viales Socavon Barreras Conos y Senalamientos",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P44_kit_obras_viales_socavon_barreras_conos_y_sena.glb",
+  "builderScript": "build_P44.mjs",
+  "lat": 20.6745,
+  "lon": -103.425,
+  "catedralOffsetM": [
+    -8057.3,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 24,
+    "heightY": 2.82,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "P44_Root",
+    "Module_A_Primary_Asset",
+    "Module_B_Corner_Or_Variant",
+    "Module_C_Secondary_Fixture",
+    "Module_D_Canopy_Or_Cover",
+    "Module_E_Signage_Or_Details",
+    "Module_F_Curb_Or_Base_Plinth",
+    "Module_G_Accent_Hardware"
+  ],
+  "stats": {
+    "bytes": 2016520,
+    "kb": 1969.26,
+    "vertices": 48111,
+    "triangles": 41244,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 9,
+    "bboxMin": [
+      -12,
+      0,
+      -9
+    ],
+    "bboxMax": [
+      12,
+      2.82,
+      9
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "A19",
+  "title": "Grua Telescopica Pesada Obra Vial",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "A19_grua_telescopica_pesada_obra_vial.glb",
+  "builderScript": "build_A19.mjs",
+  "lat": 20.6767,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    2.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.95,
+    "heightY": 4.1,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "A19_Root",
+    "Lead_Module_Chassis",
+    "Articulated_Bellows_Or_Fuselage",
+    "Trailing_Module_Or_Tail",
+    "Bogies_Wheels_Or_Skids",
+    "Cabin_Glazing_And_Doors",
+    "Roof_Pantograph_Rotors_Or_HVAC",
+    "LED_Destination_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 1204152,
+    "kb": 1175.93,
+    "vertices": 26897,
+    "triangles": 37174,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.62,
+      0,
+      -6.88
+    ],
+    "bboxMax": [
+      1.62,
+      4.14,
+      6.96
+    ]
+  }
+}

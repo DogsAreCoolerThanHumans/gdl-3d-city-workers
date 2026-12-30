@@ -1,0 +1,53 @@
+{
+  "id": "P38",
+  "title": "Kit Azoteas Tapatias Tinacos Calentadores Solares y HVAC",
+  "category": "props",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "P38_kit_azoteas_tapatias_tinacos_calentadores_sola.glb",
+  "builderScript": "build_P38.mjs",
+  "lat": 20.6745,
+  "lon": -103.425,
+  "catedralOffsetM": [
+    -8057.3,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 22,
+    "heightY": 4.2,
+    "depthZ": 22
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "P38_Root",
+    "Module_A_Primary_Asset",
+    "Module_B_Corner_Or_Variant",
+    "Module_C_Secondary_Fixture",
+    "Module_D_Canopy_Or_Cover",
+    "Module_E_Signage_Or_Details",
+    "Module_F_Curb_Or_Base_Plinth",
+    "Module_G_Accent_Hardware"
+  ],
+  "stats": {
+    "bytes": 1818140,
+    "kb": 1775.53,
+    "vertices": 42971,
+    "triangles": 39258,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 12,
+    "bboxMin": [
+      -11,
+      0,
+      -11
+    ],
+    "bboxMax": [
+      11,
+      3.8948,
+      11
+    ]
+  }
+}

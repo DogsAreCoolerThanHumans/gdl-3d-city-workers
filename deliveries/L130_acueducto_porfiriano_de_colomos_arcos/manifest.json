@@ -1,0 +1,53 @@
+{
+  "id": "L130",
+  "title": "Acueducto Porfiriano de Colomos Arcos",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L130_acueducto_porfiriano_de_colomos_arcos.glb",
+  "builderScript": "build_L130.mjs",
+  "lat": 20.7048,
+  "lon": -103.3946,
+  "catedralOffsetM": [
+    -4896.8,
+    0,
+    -3108.9
+  ],
+  "yawDeg": 78,
+  "dimensionsM": {
+    "widthX": 66,
+    "heightY": 12,
+    "depthZ": 16
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L130_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2481472,
+    "kb": 2423.31,
+    "vertices": 56428,
+    "triangles": 73150,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -33.12,
+      0,
+      -11.2576
+    ],
+    "bboxMax": [
+      33.12,
+      12.65,
+      11.0145
+    ]
+  }
+}

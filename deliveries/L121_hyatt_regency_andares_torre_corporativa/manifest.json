@@ -1,0 +1,53 @@
+{
+  "id": "L121",
+  "title": "Hyatt Regency Andares Torre Corporativa",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L121_hyatt_regency_andares_torre_corporativa.glb",
+  "builderScript": "build_L121.mjs",
+  "lat": 20.7098,
+  "lon": -103.4122,
+  "catedralOffsetM": [
+    -6726.5,
+    0,
+    -3662.5
+  ],
+  "yawDeg": 20,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 72,
+    "depthZ": 40
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "L121_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 1860628,
+    "kb": 1817.02,
+    "vertices": 41535,
+    "triangles": 59180,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -23.7504,
+      0,
+      -21.9898
+    ],
+    "bboxMax": [
+      23.9551,
+      72.1,
+      21.3151
+    ]
+  }
+}

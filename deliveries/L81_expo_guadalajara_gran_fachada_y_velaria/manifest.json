@@ -1,0 +1,53 @@
+{
+  "id": "L81",
+  "title": "Expo Guadalajara Gran Fachada y Velaria",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "gemidacth",
+  "glbFile": "L81_expo_guadalajara_gran_fachada_y_velaria.glb",
+  "builderScript": "build_L81.mjs",
+  "lat": 20.6536,
+  "lon": -103.3916,
+  "catedralOffsetM": [
+    -4584.9,
+    0,
+    2559.7
+  ],
+  "yawDeg": 22,
+  "dimensionsM": {
+    "widthX": 84,
+    "heightY": 22,
+    "depthZ": 56
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L81_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "stats": {
+    "bytes": 2224616,
+    "kb": 2172.48,
+    "vertices": 49381,
+    "triangles": 72500,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -44.3318,
+      0,
+      -31.5722
+    ],
+    "bboxMax": [
+      44.1501,
+      21.6269,
+      30.0395
+    ]
+  }
+}

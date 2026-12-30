@@ -1,0 +1,36 @@
+{
+  "id": "B4736",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #4736",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4736_real_vallart.glb",
+  "builderScript": "build_B4736.mjs",
+  "lat": 20.66737,
+  "lon": -103.428451,
+  "catedralOffsetM": [
+    -8416.1,
+    0,
+    1035.2
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 7.3,
+    "heightY": 7.6,
+    "depthZ": 7.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9276,
+  "vertices": 14762,
+  "kb": 594
+}

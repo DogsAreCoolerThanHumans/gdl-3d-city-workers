@@ -1,0 +1,36 @@
+{
+  "id": "B5181",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Aviadores #5181",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5181_real_vallart.glb",
+  "builderScript": "build_B5181.mjs",
+  "lat": 20.666511,
+  "lon": -103.428036,
+  "catedralOffsetM": [
+    -8372.9,
+    0,
+    1130.3
+  ],
+  "yawDeg": 169.5,
+  "streetFrontAzimuthDeg": 169.5,
+  "dimensionsM": {
+    "widthX": 20.2,
+    "heightY": 7.6,
+    "depthZ": 13.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9044,
+  "vertices": 16096,
+  "kb": 641.18
+}

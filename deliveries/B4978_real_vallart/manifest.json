@@ -1,0 +1,36 @@
+{
+  "id": "B4978",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Comerciantes #4978",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4978_real_vallart.glb",
+  "builderScript": "build_B4978.mjs",
+  "lat": 20.666406,
+  "lon": -103.42623,
+  "catedralOffsetM": [
+    -8185.2,
+    0,
+    1141.9
+  ],
+  "yawDeg": 80.3,
+  "streetFrontAzimuthDeg": 80.3,
+  "dimensionsM": {
+    "widthX": 13.5,
+    "heightY": 11.2,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9950,
+  "vertices": 16800,
+  "kb": 667.81
+}

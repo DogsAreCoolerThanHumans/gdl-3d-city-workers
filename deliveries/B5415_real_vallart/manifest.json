@@ -1,0 +1,36 @@
+{
+  "id": "B5415",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle al Campo #5415",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5415_real_vallart.glb",
+  "builderScript": "build_B5415.mjs",
+  "lat": 20.674979,
+  "lon": -103.417083,
+  "catedralOffsetM": [
+    -7234.2,
+    0,
+    192.8
+  ],
+  "yawDeg": 21.3,
+  "streetFrontAzimuthDeg": 21.3,
+  "dimensionsM": {
+    "widthX": 14.3,
+    "heightY": 11.2,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10246,
+  "vertices": 19828,
+  "kb": 779.24
+}

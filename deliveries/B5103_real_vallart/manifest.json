@@ -1,0 +1,36 @@
+{
+  "id": "B5103",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #5103",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5103_real_vallart.glb",
+  "builderScript": "build_B5103.mjs",
+  "lat": 20.669494,
+  "lon": -103.431934,
+  "catedralOffsetM": [
+    -8778.2,
+    0,
+    800
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 13.7,
+    "heightY": 7.6,
+    "depthZ": 11.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8866,
+  "vertices": 17068,
+  "kb": 674.97
+}

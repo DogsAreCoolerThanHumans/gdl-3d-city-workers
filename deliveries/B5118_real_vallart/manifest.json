@@ -1,0 +1,36 @@
+{
+  "id": "B5118",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #5118",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5118_real_vallart.glb",
+  "builderScript": "build_B5118.mjs",
+  "lat": 20.666393,
+  "lon": -103.427305,
+  "catedralOffsetM": [
+    -8296.9,
+    0,
+    1143.4
+  ],
+  "yawDeg": 171.7,
+  "streetFrontAzimuthDeg": 171.7,
+  "dimensionsM": {
+    "widthX": 18.9,
+    "heightY": 11.2,
+    "depthZ": 14.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10272,
+  "vertices": 20174,
+  "kb": 790.75
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4910",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Albert #4910",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4910_av_vallarta.glb",
+  "builderScript": "build_B4910.mjs",
+  "lat": 20.680613,
+  "lon": -103.423757,
+  "catedralOffsetM": [
+    -7928.1,
+    0,
+    -431
+  ],
+  "yawDeg": 30.8,
+  "streetFrontAzimuthDeg": 30.8,
+  "dimensionsM": {
+    "widthX": 20,
+    "heightY": 7.9,
+    "depthZ": 19.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11000,
+  "vertices": 18271,
+  "kb": 729.9
+}

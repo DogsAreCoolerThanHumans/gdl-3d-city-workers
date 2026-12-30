@@ -1,0 +1,36 @@
+{
+  "id": "B5405",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Johannes Brahms #5405",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5405_real_vallart.glb",
+  "builderScript": "build_B5405.mjs",
+  "lat": 20.670415,
+  "lon": -103.432999,
+  "catedralOffsetM": [
+    -8888.9,
+    0,
+    698.1
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 17.6,
+    "heightY": 8.7,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9196,
+  "vertices": 16830,
+  "kb": 671.85
+}

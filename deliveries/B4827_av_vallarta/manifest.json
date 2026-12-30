@@ -1,0 +1,36 @@
+{
+  "id": "B4827",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a la Meseta #4827",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4827_av_vallarta.glb",
+  "builderScript": "build_B4827.mjs",
+  "lat": 20.676442,
+  "lon": -103.418512,
+  "catedralOffsetM": [
+    -7382.8,
+    0,
+    30.8
+  ],
+  "yawDeg": 34.2,
+  "streetFrontAzimuthDeg": 34.2,
+  "dimensionsM": {
+    "widthX": 19,
+    "heightY": 7.6,
+    "depthZ": 9.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8986,
+  "vertices": 17308,
+  "kb": 683.3
+}

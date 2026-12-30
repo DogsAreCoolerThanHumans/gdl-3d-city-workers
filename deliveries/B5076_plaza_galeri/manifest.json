@@ -1,0 +1,36 @@
+{
+  "id": "B5076",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Georges Bizet #5076",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5076_plaza_galeri.glb",
+  "builderScript": "build_B5076.mjs",
+  "lat": 20.674099,
+  "lon": -103.433206,
+  "catedralOffsetM": [
+    -8910.4,
+    0,
+    290.2
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 18.4,
+    "heightY": 7.6,
+    "depthZ": 13.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9610,
+  "vertices": 14848,
+  "kb": 595.52
+}

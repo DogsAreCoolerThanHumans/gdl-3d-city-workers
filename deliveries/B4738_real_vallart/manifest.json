@@ -1,0 +1,36 @@
+{
+  "id": "B4738",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Contadores #4738",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4738_real_vallart.glb",
+  "builderScript": "build_B4738.mjs",
+  "lat": 20.668032,
+  "lon": -103.421049,
+  "catedralOffsetM": [
+    -7646.5,
+    0,
+    961.9
+  ],
+  "yawDeg": 164.8,
+  "streetFrontAzimuthDeg": 164.8,
+  "dimensionsM": {
+    "widthX": 35.9,
+    "heightY": 7.6,
+    "depthZ": 24.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10070,
+  "vertices": 18854,
+  "kb": 740.82
+}

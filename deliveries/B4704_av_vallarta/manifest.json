@@ -1,0 +1,36 @@
+{
+  "id": "B4704",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Gabriele D'Annunzio #4704",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4704_av_vallarta.glb",
+  "builderScript": "build_B4704.mjs",
+  "lat": 20.680323,
+  "lon": -103.423843,
+  "catedralOffsetM": [
+    -7937,
+    0,
+    -398.9
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 17.1,
+    "heightY": 8.6,
+    "depthZ": 16.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10624,
+  "vertices": 17036,
+  "kb": 677.57
+}

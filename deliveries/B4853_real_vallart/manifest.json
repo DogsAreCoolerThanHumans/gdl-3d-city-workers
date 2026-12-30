@@ -1,0 +1,36 @@
+{
+  "id": "B4853",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #4853",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4853_real_vallart.glb",
+  "builderScript": "build_B4853.mjs",
+  "lat": 20.668136,
+  "lon": -103.420585,
+  "catedralOffsetM": [
+    -7598.3,
+    0,
+    950.4
+  ],
+  "yawDeg": 91.1,
+  "streetFrontAzimuthDeg": 91.1,
+  "dimensionsM": {
+    "widthX": 11.1,
+    "heightY": 7.6,
+    "depthZ": 7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8722,
+  "vertices": 15147,
+  "kb": 609.11
+}

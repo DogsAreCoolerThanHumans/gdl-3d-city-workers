@@ -1,0 +1,36 @@
+{
+  "id": "B4893",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #4893",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4893_real_vallart.glb",
+  "builderScript": "build_B4893.mjs",
+  "lat": 20.66735,
+  "lon": -103.421719,
+  "catedralOffsetM": [
+    -7716.2,
+    0,
+    1037.4
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 17.5,
+    "heightY": 11.2,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11136,
+  "vertices": 20280,
+  "kb": 800.52
+}

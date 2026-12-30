@@ -1,0 +1,36 @@
+{
+  "id": "B5093",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Santo Tomás de Aquino #5093",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5093_real_vallart.glb",
+  "builderScript": "build_B5093.mjs",
+  "lat": 20.666821,
+  "lon": -103.422187,
+  "catedralOffsetM": [
+    -7764.8,
+    0,
+    1096
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 18.5,
+    "heightY": 7.6,
+    "depthZ": 14.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9248,
+  "vertices": 16604,
+  "kb": 664.22
+}

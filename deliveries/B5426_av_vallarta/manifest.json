@@ -1,0 +1,36 @@
+{
+  "id": "B5426",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Maurice Baring #5426",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5426_av_vallarta.glb",
+  "builderScript": "build_B5426.mjs",
+  "lat": 20.679953,
+  "lon": -103.420291,
+  "catedralOffsetM": [
+    -7567.7,
+    0,
+    -357.9
+  ],
+  "yawDeg": 13.6,
+  "streetFrontAzimuthDeg": 13.6,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 7.6,
+    "depthZ": 9.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9759,
+  "vertices": 16828,
+  "kb": 671.97
+}

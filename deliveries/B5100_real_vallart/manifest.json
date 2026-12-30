@@ -1,0 +1,36 @@
+{
+  "id": "B5100",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #5100",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5100_real_vallart.glb",
+  "builderScript": "build_B5100.mjs",
+  "lat": 20.668285,
+  "lon": -103.430857,
+  "catedralOffsetM": [
+    -8666.2,
+    0,
+    933.9
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9276,
+  "vertices": 12884,
+  "kb": 524.55
+}

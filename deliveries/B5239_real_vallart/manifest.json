@@ -1,0 +1,36 @@
+{
+  "id": "B5239",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Empresarios #5239",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5239_real_vallart.glb",
+  "builderScript": "build_B5239.mjs",
+  "lat": 20.666318,
+  "lon": -103.423043,
+  "catedralOffsetM": [
+    -7853.8,
+    0,
+    1151.7
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 21.6,
+    "heightY": 11.2,
+    "depthZ": 17.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10404,
+  "vertices": 16302,
+  "kb": 659.21
+}

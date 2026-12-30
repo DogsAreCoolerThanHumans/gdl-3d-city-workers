@@ -1,0 +1,36 @@
+{
+  "id": "B5345",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #5345",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5345_real_vallart.glb",
+  "builderScript": "build_B5345.mjs",
+  "lat": 20.670078,
+  "lon": -103.417983,
+  "catedralOffsetM": [
+    -7327.8,
+    0,
+    735.4
+  ],
+  "yawDeg": 90.6,
+  "streetFrontAzimuthDeg": 90.6,
+  "dimensionsM": {
+    "widthX": 11.7,
+    "heightY": 11.2,
+    "depthZ": 11.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10098,
+  "vertices": 18795,
+  "kb": 746.26
+}

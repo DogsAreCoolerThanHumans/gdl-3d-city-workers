@@ -1,0 +1,36 @@
+{
+  "id": "B5050",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Johann Sebastián Bach #5050",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5050_plaza_galeri.glb",
+  "builderScript": "build_B5050.mjs",
+  "lat": 20.674521,
+  "lon": -103.433117,
+  "catedralOffsetM": [
+    -8901.2,
+    0,
+    243.5
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 16.4,
+    "heightY": 7.6,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9248,
+  "vertices": 15978,
+  "kb": 634.79
+}

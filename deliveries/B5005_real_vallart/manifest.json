@@ -1,0 +1,36 @@
+{
+  "id": "B5005",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Domenico Scarlatti #5005",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5005_real_vallart.glb",
+  "builderScript": "build_B5005.mjs",
+  "lat": 20.672607,
+  "lon": -103.417654,
+  "catedralOffsetM": [
+    -7293.6,
+    0,
+    455.4
+  ],
+  "yawDeg": 141.3,
+  "streetFrontAzimuthDeg": 141.3,
+  "dimensionsM": {
+    "widthX": 18.7,
+    "heightY": 8.7,
+    "depthZ": 11.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9518,
+  "vertices": 16726,
+  "kb": 671.15
+}

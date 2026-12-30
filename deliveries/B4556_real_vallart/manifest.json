@@ -1,0 +1,36 @@
+{
+  "id": "B4556",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #4556",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4556_real_vallart.glb",
+  "builderScript": "build_B4556.mjs",
+  "lat": 20.670835,
+  "lon": -103.431842,
+  "catedralOffsetM": [
+    -8768.6,
+    0,
+    651.6
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 16.8,
+    "heightY": 7.6,
+    "depthZ": 10.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9744,
+  "vertices": 15340,
+  "kb": 616.99
+}

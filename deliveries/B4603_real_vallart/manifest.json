@@ -1,0 +1,36 @@
+{
+  "id": "B4603",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Félix Mendelssohn #4603",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4603_real_vallart.glb",
+  "builderScript": "build_B4603.mjs",
+  "lat": 20.66835,
+  "lon": -103.429843,
+  "catedralOffsetM": [
+    -8560.8,
+    0,
+    926.7
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 11.2,
+    "heightY": 7.6,
+    "depthZ": 9.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8596,
+  "vertices": 12799,
+  "kb": 527.93
+}

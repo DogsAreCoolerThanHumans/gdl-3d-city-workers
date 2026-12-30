@@ -1,0 +1,36 @@
+{
+  "id": "B5090",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Rocas #5090",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5090_real_vallart.glb",
+  "builderScript": "build_B5090.mjs",
+  "lat": 20.674747,
+  "lon": -103.417554,
+  "catedralOffsetM": [
+    -7283.2,
+    0,
+    218.4
+  ],
+  "yawDeg": 141,
+  "streetFrontAzimuthDeg": 141,
+  "dimensionsM": {
+    "widthX": 21.9,
+    "heightY": 11.2,
+    "depthZ": 19.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11892,
+  "vertices": 20941,
+  "kb": 829.77
+}

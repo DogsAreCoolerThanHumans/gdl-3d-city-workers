@@ -1,0 +1,36 @@
+{
+  "id": "B4569",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle al Cantil #4569",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4569_av_vallarta.glb",
+  "builderScript": "build_B4569.mjs",
+  "lat": 20.67636,
+  "lon": -103.418822,
+  "catedralOffsetM": [
+    -7415,
+    0,
+    39.9
+  ],
+  "yawDeg": 45.1,
+  "streetFrontAzimuthDeg": 45.1,
+  "dimensionsM": {
+    "widthX": 24.2,
+    "heightY": 7.6,
+    "depthZ": 14.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9212,
+  "vertices": 16136,
+  "kb": 642.75
+}

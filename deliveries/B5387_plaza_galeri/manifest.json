@@ -1,0 +1,36 @@
+{
+  "id": "B5387",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Claude Debussy #5387",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5387_plaza_galeri.glb",
+  "builderScript": "build_B5387.mjs",
+  "lat": 20.675558,
+  "lon": -103.433437,
+  "catedralOffsetM": [
+    -8934.4,
+    0,
+    128.7
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 13.6,
+    "heightY": 11.2,
+    "depthZ": 13.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9512,
+  "vertices": 15687,
+  "kb": 627.95
+}

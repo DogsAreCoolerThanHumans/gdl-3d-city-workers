@@ -1,0 +1,36 @@
+{
+  "id": "B5224",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #5224",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5224_av_vallarta.glb",
+  "builderScript": "build_B5224.mjs",
+  "lat": 20.680908,
+  "lon": -103.427603,
+  "catedralOffsetM": [
+    -8327.9,
+    0,
+    -463.7
+  ],
+  "yawDeg": 102.3,
+  "streetFrontAzimuthDeg": 102.3,
+  "dimensionsM": {
+    "widthX": 17.1,
+    "heightY": 8.7,
+    "depthZ": 16.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9658,
+  "vertices": 14888,
+  "kb": 600.68
+}

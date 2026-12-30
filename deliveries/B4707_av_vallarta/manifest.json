@@ -1,0 +1,36 @@
+{
+  "id": "B4707",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida de la Patria #4707",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4707_av_vallarta.glb",
+  "builderScript": "build_B4707.mjs",
+  "lat": 20.679289,
+  "lon": -103.421249,
+  "catedralOffsetM": [
+    -7667.3,
+    0,
+    -284.4
+  ],
+  "yawDeg": 11.4,
+  "streetFrontAzimuthDeg": 11.4,
+  "dimensionsM": {
+    "widthX": 23.4,
+    "heightY": 7.6,
+    "depthZ": 9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9802,
+  "vertices": 18940,
+  "kb": 745.49
+}

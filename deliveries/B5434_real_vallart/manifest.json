@@ -1,0 +1,36 @@
+{
+  "id": "B5434",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #5434",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5434_real_vallart.glb",
+  "builderScript": "build_B5434.mjs",
+  "lat": 20.665736,
+  "lon": -103.424368,
+  "catedralOffsetM": [
+    -7991.6,
+    0,
+    1216.1
+  ],
+  "yawDeg": 173.7,
+  "streetFrontAzimuthDeg": 173.7,
+  "dimensionsM": {
+    "widthX": 14.4,
+    "heightY": 8.5,
+    "depthZ": 13.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9496,
+  "vertices": 16658,
+  "kb": 660.12
+}

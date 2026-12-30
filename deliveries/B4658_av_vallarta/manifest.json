@@ -1,0 +1,36 @@
+{
+  "id": "B4658",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #4658",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4658_av_vallarta.glb",
+  "builderScript": "build_B4658.mjs",
+  "lat": 20.680386,
+  "lon": -103.426111,
+  "catedralOffsetM": [
+    -8172.8,
+    0,
+    -405.9
+  ],
+  "yawDeg": 14.6,
+  "streetFrontAzimuthDeg": 14.6,
+  "dimensionsM": {
+    "widthX": 51,
+    "heightY": 11.2,
+    "depthZ": 56.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 14052,
+  "vertices": 24707,
+  "kb": 974.19
+}

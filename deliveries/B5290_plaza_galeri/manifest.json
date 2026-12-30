@@ -1,0 +1,36 @@
+{
+  "id": "B5290",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #5290",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5290_plaza_galeri.glb",
+  "builderScript": "build_B5290.mjs",
+  "lat": 20.678764,
+  "lon": -103.431432,
+  "catedralOffsetM": [
+    -8726,
+    0,
+    -226.3
+  ],
+  "yawDeg": 66.8,
+  "streetFrontAzimuthDeg": 66.8,
+  "dimensionsM": {
+    "widthX": 21.9,
+    "heightY": 7.8,
+    "depthZ": 12.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9500,
+  "vertices": 16838,
+  "kb": 666.54
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5123",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Rocas #5123",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5123_real_vallart.glb",
+  "builderScript": "build_B5123.mjs",
+  "lat": 20.675477,
+  "lon": -103.417656,
+  "catedralOffsetM": [
+    -7293.8,
+    0,
+    137.6
+  ],
+  "yawDeg": 141,
+  "streetFrontAzimuthDeg": 141,
+  "dimensionsM": {
+    "widthX": 16.3,
+    "heightY": 7.6,
+    "depthZ": 15.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8474,
+  "vertices": 13389,
+  "kb": 541.06
+}

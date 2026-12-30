@@ -1,0 +1,36 @@
+{
+  "id": "B5164",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Manuel Buendía #5164",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5164_real_vallart.glb",
+  "builderScript": "build_B5164.mjs",
+  "lat": 20.668501,
+  "lon": -103.419482,
+  "catedralOffsetM": [
+    -7483.6,
+    0,
+    910
+  ],
+  "yawDeg": 20.3,
+  "streetFrontAzimuthDeg": 20.3,
+  "dimensionsM": {
+    "widthX": 6.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8824,
+  "vertices": 10773,
+  "kb": 451.99
+}

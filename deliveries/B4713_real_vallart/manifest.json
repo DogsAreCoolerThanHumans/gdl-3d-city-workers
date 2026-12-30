@@ -1,0 +1,36 @@
+{
+  "id": "B4713",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #4713",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4713_real_vallart.glb",
+  "builderScript": "build_B4713.mjs",
+  "lat": 20.669204,
+  "lon": -103.430954,
+  "catedralOffsetM": [
+    -8676.3,
+    0,
+    832.1
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 7.1,
+    "heightY": 7.6,
+    "depthZ": 5.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8312,
+  "vertices": 15414,
+  "kb": 615.39
+}

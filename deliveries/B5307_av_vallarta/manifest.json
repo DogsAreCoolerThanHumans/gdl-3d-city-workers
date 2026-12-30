@@ -1,0 +1,36 @@
+{
+  "id": "B5307",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Maurice Baring #5307",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5307_av_vallarta.glb",
+  "builderScript": "build_B5307.mjs",
+  "lat": 20.67975,
+  "lon": -103.420369,
+  "catedralOffsetM": [
+    -7575.8,
+    0,
+    -335.5
+  ],
+  "yawDeg": 13.6,
+  "streetFrontAzimuthDeg": 13.6,
+  "dimensionsM": {
+    "widthX": 27.6,
+    "heightY": 7.6,
+    "depthZ": 7.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9610,
+  "vertices": 18556,
+  "kb": 730.87
+}

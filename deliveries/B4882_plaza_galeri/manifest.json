@@ -1,0 +1,36 @@
+{
+  "id": "B4882",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #4882",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4882_plaza_galeri.glb",
+  "builderScript": "build_B4882.mjs",
+  "lat": 20.678632,
+  "lon": -103.430728,
+  "catedralOffsetM": [
+    -8652.8,
+    0,
+    -211.7
+  ],
+  "yawDeg": 52.6,
+  "streetFrontAzimuthDeg": 52.6,
+  "dimensionsM": {
+    "widthX": 22,
+    "heightY": 7.6,
+    "depthZ": 19.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10004,
+  "vertices": 18406,
+  "kb": 724.63
+}

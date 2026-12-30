@@ -1,0 +1,36 @@
+{
+  "id": "B4851",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Praderas #4851",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4851_av_vallarta.glb",
+  "builderScript": "build_B4851.mjs",
+  "lat": 20.677456,
+  "lon": -103.419028,
+  "catedralOffsetM": [
+    -7436.4,
+    0,
+    -81.5
+  ],
+  "yawDeg": 102.4,
+  "streetFrontAzimuthDeg": 102.4,
+  "dimensionsM": {
+    "widthX": 23.3,
+    "heightY": 7.6,
+    "depthZ": 6.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9418,
+  "vertices": 18172,
+  "kb": 716.25
+}

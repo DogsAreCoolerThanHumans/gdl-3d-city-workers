@@ -1,0 +1,36 @@
+{
+  "id": "B4670",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #4670",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4670_real_vallart.glb",
+  "builderScript": "build_B4670.mjs",
+  "lat": 20.670211,
+  "lon": -103.419049,
+  "catedralOffsetM": [
+    -7438.6,
+    0,
+    720.6
+  ],
+  "yawDeg": 90.4,
+  "streetFrontAzimuthDeg": 90.4,
+  "dimensionsM": {
+    "widthX": 15,
+    "heightY": 7.6,
+    "depthZ": 19.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10918,
+  "vertices": 19201,
+  "kb": 762.9
+}

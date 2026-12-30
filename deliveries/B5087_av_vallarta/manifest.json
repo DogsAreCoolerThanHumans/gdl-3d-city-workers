@@ -1,0 +1,36 @@
+{
+  "id": "B5087",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #5087",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5087_av_vallarta.glb",
+  "builderScript": "build_B5087.mjs",
+  "lat": 20.680556,
+  "lon": -103.428106,
+  "catedralOffsetM": [
+    -8380.2,
+    0,
+    -424.7
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 19,
+    "heightY": 11.2,
+    "depthZ": 12.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11056,
+  "vertices": 18771,
+  "kb": 746.24
+}

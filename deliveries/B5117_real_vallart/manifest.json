@@ -1,0 +1,36 @@
+{
+  "id": "B5117",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Manuel Buendía #5117",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5117_real_vallart.glb",
+  "builderScript": "build_B5117.mjs",
+  "lat": 20.668513,
+  "lon": -103.419568,
+  "catedralOffsetM": [
+    -7492.5,
+    0,
+    908.6
+  ],
+  "yawDeg": 20.3,
+  "streetFrontAzimuthDeg": 20.3,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8452,
+  "vertices": 13351,
+  "kb": 541.13
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5353",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Alejandro Dumas #5353",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5353_av_vallarta.glb",
+  "builderScript": "build_B5353.mjs",
+  "lat": 20.681388,
+  "lon": -103.425681,
+  "catedralOffsetM": [
+    -8128.1,
+    0,
+    -516.8
+  ],
+  "yawDeg": 19.9,
+  "streetFrontAzimuthDeg": 19.9,
+  "dimensionsM": {
+    "widthX": 18.2,
+    "heightY": 17.8,
+    "depthZ": 17
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12938,
+  "vertices": 22812,
+  "kb": 905.24
+}

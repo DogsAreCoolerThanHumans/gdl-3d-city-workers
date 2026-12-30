@@ -1,0 +1,36 @@
+{
+  "id": "B4801",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Manuel Buendía #4801",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4801_real_vallart.glb",
+  "builderScript": "build_B4801.mjs",
+  "lat": 20.668755,
+  "lon": -103.420007,
+  "catedralOffsetM": [
+    -7538.2,
+    0,
+    881.8
+  ],
+  "yawDeg": 20.4,
+  "streetFrontAzimuthDeg": 20.4,
+  "dimensionsM": {
+    "widthX": 25.2,
+    "heightY": 7.6,
+    "depthZ": 14.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10628,
+  "vertices": 18946,
+  "kb": 754.91
+}

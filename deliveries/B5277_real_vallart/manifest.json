@@ -1,0 +1,36 @@
+{
+  "id": "B5277",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #5277",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5277_real_vallart.glb",
+  "builderScript": "build_B5277.mjs",
+  "lat": 20.673005,
+  "lon": -103.433491,
+  "catedralOffsetM": [
+    -8940.1,
+    0,
+    411.3
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 18.7,
+    "heightY": 11.2,
+    "depthZ": 16
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11496,
+  "vertices": 21000,
+  "kb": 827.93
+}

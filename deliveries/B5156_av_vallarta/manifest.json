@@ -1,0 +1,36 @@
+{
+  "id": "B5156",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Benedetto Croce #5156",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5156_av_vallarta.glb",
+  "builderScript": "build_B5156.mjs",
+  "lat": 20.681069,
+  "lon": -103.426284,
+  "catedralOffsetM": [
+    -8190.8,
+    0,
+    -481.5
+  ],
+  "yawDeg": 13.1,
+  "streetFrontAzimuthDeg": 13.1,
+  "dimensionsM": {
+    "widthX": 15.1,
+    "heightY": 11.2,
+    "depthZ": 14.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11128,
+  "vertices": 18390,
+  "kb": 732.32
+}

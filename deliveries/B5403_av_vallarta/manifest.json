@@ -1,0 +1,36 @@
+{
+  "id": "B5403",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida de la Patria #5403",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5403_av_vallarta.glb",
+  "builderScript": "build_B5403.mjs",
+  "lat": 20.680359,
+  "lon": -103.421053,
+  "catedralOffsetM": [
+    -7646.9,
+    0,
+    -402.9
+  ],
+  "yawDeg": 10.2,
+  "streetFrontAzimuthDeg": 10.2,
+  "dimensionsM": {
+    "widthX": 16.2,
+    "heightY": 11.2,
+    "depthZ": 15.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11242,
+  "vertices": 21820,
+  "kb": 855.11
+}

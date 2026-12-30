@@ -1,0 +1,36 @@
+{
+  "id": "B5297",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Alejandro Dumas #5297",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5297_av_vallarta.glb",
+  "builderScript": "build_B5297.mjs",
+  "lat": 20.681317,
+  "lon": -103.425407,
+  "catedralOffsetM": [
+    -8099.6,
+    0,
+    -509
+  ],
+  "yawDeg": 19.9,
+  "streetFrontAzimuthDeg": 19.9,
+  "dimensionsM": {
+    "widthX": 20.2,
+    "heightY": 11.2,
+    "depthZ": 15.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11096,
+  "vertices": 19474,
+  "kb": 775.98
+}

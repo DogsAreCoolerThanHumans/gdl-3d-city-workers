@@ -1,0 +1,36 @@
+{
+  "id": "B5399",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Contadores #5399",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5399_real_vallart.glb",
+  "builderScript": "build_B5399.mjs",
+  "lat": 20.667341,
+  "lon": -103.420318,
+  "catedralOffsetM": [
+    -7570.5,
+    0,
+    1038.4
+  ],
+  "yawDeg": 153.5,
+  "streetFrontAzimuthDeg": 153.5,
+  "dimensionsM": {
+    "widthX": 5.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7772,
+  "vertices": 10077,
+  "kb": 423.8
+}

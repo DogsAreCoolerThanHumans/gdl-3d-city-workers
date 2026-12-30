@@ -1,0 +1,36 @@
+{
+  "id": "B4864",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Maurice Baring #4864",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4864_av_vallarta.glb",
+  "builderScript": "build_B4864.mjs",
+  "lat": 20.678896,
+  "lon": -103.420305,
+  "catedralOffsetM": [
+    -7569.2,
+    0,
+    -240.9
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 17.7,
+    "heightY": 17.8,
+    "depthZ": 12.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 13178,
+  "vertices": 22072,
+  "kb": 873.87
+}

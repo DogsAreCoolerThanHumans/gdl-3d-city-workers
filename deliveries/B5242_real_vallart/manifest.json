@@ -1,0 +1,36 @@
+{
+  "id": "B5242",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #5242",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5242_real_vallart.glb",
+  "builderScript": "build_B5242.mjs",
+  "lat": 20.666037,
+  "lon": -103.424547,
+  "catedralOffsetM": [
+    -8010.2,
+    0,
+    1182.8
+  ],
+  "yawDeg": 173.7,
+  "streetFrontAzimuthDeg": 173.7,
+  "dimensionsM": {
+    "widthX": 21.2,
+    "heightY": 7.6,
+    "depthZ": 18.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9866,
+  "vertices": 17532,
+  "kb": 693.09
+}

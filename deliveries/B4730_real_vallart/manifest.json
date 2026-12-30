@@ -1,0 +1,36 @@
+{
+  "id": "B4730",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #4730",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4730_real_vallart.glb",
+  "builderScript": "build_B4730.mjs",
+  "lat": 20.668748,
+  "lon": -103.420169,
+  "catedralOffsetM": [
+    -7555,
+    0,
+    882.6
+  ],
+  "yawDeg": 89.1,
+  "streetFrontAzimuthDeg": 89.1,
+  "dimensionsM": {
+    "widthX": 22.4,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9916,
+  "vertices": 17443,
+  "kb": 695.24
+}

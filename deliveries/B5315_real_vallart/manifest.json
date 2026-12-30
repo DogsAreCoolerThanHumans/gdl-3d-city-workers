@@ -1,0 +1,36 @@
+{
+  "id": "B5315",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Contadores #5315",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5315_real_vallart.glb",
+  "builderScript": "build_B5315.mjs",
+  "lat": 20.667327,
+  "lon": -103.420568,
+  "catedralOffsetM": [
+    -7596.5,
+    0,
+    1039.9
+  ],
+  "yawDeg": 146.6,
+  "streetFrontAzimuthDeg": 146.6,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7680,
+  "vertices": 9743,
+  "kb": 409.02
+}

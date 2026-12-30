@@ -1,0 +1,36 @@
+{
+  "id": "B4826",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #4826",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4826_real_vallart.glb",
+  "builderScript": "build_B4826.mjs",
+  "lat": 20.670308,
+  "lon": -103.418766,
+  "catedralOffsetM": [
+    -7409.2,
+    0,
+    709.9
+  ],
+  "yawDeg": 90.4,
+  "streetFrontAzimuthDeg": 90.4,
+  "dimensionsM": {
+    "widthX": 20.6,
+    "heightY": 7.6,
+    "depthZ": 19.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10632,
+  "vertices": 19381,
+  "kb": 767.55
+}

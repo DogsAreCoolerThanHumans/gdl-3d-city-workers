@@ -1,0 +1,36 @@
+{
+  "id": "B4907",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Contadores #4907",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4907_real_vallart.glb",
+  "builderScript": "build_B4907.mjs",
+  "lat": 20.668047,
+  "lon": -103.42057,
+  "catedralOffsetM": [
+    -7596.7,
+    0,
+    960.2
+  ],
+  "yawDeg": 164.8,
+  "streetFrontAzimuthDeg": 164.8,
+  "dimensionsM": {
+    "widthX": 7.2,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7846,
+  "vertices": 10419,
+  "kb": 436.27
+}

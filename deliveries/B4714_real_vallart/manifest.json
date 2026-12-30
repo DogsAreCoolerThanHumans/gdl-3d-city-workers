@@ -1,0 +1,36 @@
+{
+  "id": "B4714",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #4714",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4714_real_vallart.glb",
+  "builderScript": "build_B4714.mjs",
+  "lat": 20.671242,
+  "lon": -103.41849,
+  "catedralOffsetM": [
+    -7380.5,
+    0,
+    606.5
+  ],
+  "yawDeg": 117.8,
+  "streetFrontAzimuthDeg": 117.8,
+  "dimensionsM": {
+    "widthX": 18.1,
+    "heightY": 8.8,
+    "depthZ": 15.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9418,
+  "vertices": 17712,
+  "kb": 697.58
+}

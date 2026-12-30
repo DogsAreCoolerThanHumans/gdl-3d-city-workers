@@ -1,0 +1,36 @@
+{
+  "id": "B5113",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #5113",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5113_plaza_galeri.glb",
+  "builderScript": "build_B5113.mjs",
+  "lat": 20.678991,
+  "lon": -103.43083,
+  "catedralOffsetM": [
+    -8663.4,
+    0,
+    -251.4
+  ],
+  "yawDeg": 39.2,
+  "streetFrontAzimuthDeg": 39.2,
+  "dimensionsM": {
+    "widthX": 9.6,
+    "heightY": 7.6,
+    "depthZ": 5.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8290,
+  "vertices": 11968,
+  "kb": 495.84
+}

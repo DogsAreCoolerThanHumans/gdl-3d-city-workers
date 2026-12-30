@@ -1,0 +1,36 @@
+{
+  "id": "B5023",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida de los Novelistas #5023",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5023_av_vallarta.glb",
+  "builderScript": "build_B5023.mjs",
+  "lat": 20.680118,
+  "lon": -103.42179,
+  "catedralOffsetM": [
+    -7723.6,
+    0,
+    -376.2
+  ],
+  "yawDeg": 121.4,
+  "streetFrontAzimuthDeg": 121.4,
+  "dimensionsM": {
+    "widthX": 16.4,
+    "heightY": 11.2,
+    "depthZ": 15.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10154,
+  "vertices": 15893,
+  "kb": 643.36
+}

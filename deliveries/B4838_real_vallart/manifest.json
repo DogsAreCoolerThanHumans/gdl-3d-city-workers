@@ -1,0 +1,36 @@
+{
+  "id": "B4838",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #4838",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4838_real_vallart.glb",
+  "builderScript": "build_B4838.mjs",
+  "lat": 20.670783,
+  "lon": -103.418483,
+  "catedralOffsetM": [
+    -7379.7,
+    0,
+    657.3
+  ],
+  "yawDeg": 115.6,
+  "streetFrontAzimuthDeg": 115.6,
+  "dimensionsM": {
+    "widthX": 31.9,
+    "heightY": 7.6,
+    "depthZ": 20.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10800,
+  "vertices": 19507,
+  "kb": 772.95
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5091",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida de la Patria #5091",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5091_av_vallarta.glb",
+  "builderScript": "build_B5091.mjs",
+  "lat": 20.679872,
+  "lon": -103.421119,
+  "catedralOffsetM": [
+    -7653.8,
+    0,
+    -349
+  ],
+  "yawDeg": 10.2,
+  "streetFrontAzimuthDeg": 10.2,
+  "dimensionsM": {
+    "widthX": 21.1,
+    "heightY": 7.6,
+    "depthZ": 6.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8998,
+  "vertices": 17332,
+  "kb": 684.27
+}

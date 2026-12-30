@@ -1,0 +1,36 @@
+{
+  "id": "B5193",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle al Arroyo #5193",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5193_av_vallarta.glb",
+  "builderScript": "build_B5193.mjs",
+  "lat": 20.675758,
+  "lon": -103.417641,
+  "catedralOffsetM": [
+    -7292.2,
+    0,
+    106.5
+  ],
+  "yawDeg": 121.6,
+  "streetFrontAzimuthDeg": 121.6,
+  "dimensionsM": {
+    "widthX": 17.1,
+    "heightY": 7.6,
+    "depthZ": 16.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9016,
+  "vertices": 16040,
+  "kb": 639.02
+}

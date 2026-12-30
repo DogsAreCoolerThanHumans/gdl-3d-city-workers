@@ -1,0 +1,36 @@
+{
+  "id": "B5213",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #5213",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5213_real_vallart.glb",
+  "builderScript": "build_B5213.mjs",
+  "lat": 20.667325,
+  "lon": -103.42984,
+  "catedralOffsetM": [
+    -8560.5,
+    0,
+    1040.2
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 6.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8460,
+  "vertices": 13357,
+  "kb": 540.58
+}

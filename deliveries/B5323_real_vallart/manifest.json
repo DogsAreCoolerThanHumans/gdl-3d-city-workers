@@ -1,0 +1,36 @@
+{
+  "id": "B5323",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #5323",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5323_real_vallart.glb",
+  "builderScript": "build_B5323.mjs",
+  "lat": 20.665936,
+  "lon": -103.424391,
+  "catedralOffsetM": [
+    -7994,
+    0,
+    1194
+  ],
+  "yawDeg": 173.7,
+  "streetFrontAzimuthDeg": 173.7,
+  "dimensionsM": {
+    "widthX": 13.6,
+    "heightY": 15.1,
+    "depthZ": 13
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11182,
+  "vertices": 17359,
+  "kb": 700.82
+}

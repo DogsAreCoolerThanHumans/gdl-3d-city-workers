@@ -1,0 +1,36 @@
+{
+  "id": "B4600",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Johannes Brahms #4600",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4600_rafael_sanzi.glb",
+  "builderScript": "build_B4600.mjs",
+  "lat": 20.674393,
+  "lon": -103.432484,
+  "catedralOffsetM": [
+    -8835.4,
+    0,
+    257.6
+  ],
+  "yawDeg": 13.5,
+  "streetFrontAzimuthDeg": 13.5,
+  "dimensionsM": {
+    "widthX": 16.4,
+    "heightY": 8.5,
+    "depthZ": 14.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9572,
+  "vertices": 14826,
+  "kb": 598
+}

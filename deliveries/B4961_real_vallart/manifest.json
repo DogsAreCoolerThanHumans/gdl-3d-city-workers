@@ -1,0 +1,36 @@
+{
+  "id": "B4961",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Santo Tomás de Aquino #4961",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4961_real_vallart.glb",
+  "builderScript": "build_B4961.mjs",
+  "lat": 20.666924,
+  "lon": -103.428242,
+  "catedralOffsetM": [
+    -8394.3,
+    0,
+    1084.6
+  ],
+  "yawDeg": 89.7,
+  "streetFrontAzimuthDeg": 89.7,
+  "dimensionsM": {
+    "widthX": 18.9,
+    "heightY": 18.7,
+    "depthZ": 14.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12858,
+  "vertices": 23082,
+  "kb": 913.21
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5440",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #5440",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5440_real_vallart.glb",
+  "builderScript": "build_B5440.mjs",
+  "lat": 20.667687,
+  "lon": -103.430987,
+  "catedralOffsetM": [
+    -8679.7,
+    0,
+    1000.1
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 12.1,
+    "heightY": 7.6,
+    "depthZ": 7.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9182,
+  "vertices": 13132,
+  "kb": 535.32
+}

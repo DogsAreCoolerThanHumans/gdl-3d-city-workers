@@ -1,0 +1,36 @@
+{
+  "id": "B5424",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Empresarios #5424",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5424_real_vallart.glb",
+  "builderScript": "build_B5424.mjs",
+  "lat": 20.666213,
+  "lon": -103.422381,
+  "catedralOffsetM": [
+    -7785,
+    0,
+    1163.3
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 21.3,
+    "heightY": 11.2,
+    "depthZ": 13.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11856,
+  "vertices": 20990,
+  "kb": 823.81
+}

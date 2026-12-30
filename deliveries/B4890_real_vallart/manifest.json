@@ -1,0 +1,36 @@
+{
+  "id": "B4890",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #4890",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4890_real_vallart.glb",
+  "builderScript": "build_B4890.mjs",
+  "lat": 20.666534,
+  "lon": -103.424462,
+  "catedralOffsetM": [
+    -8001.4,
+    0,
+    1127.7
+  ],
+  "yawDeg": 173.7,
+  "streetFrontAzimuthDeg": 173.7,
+  "dimensionsM": {
+    "widthX": 15,
+    "heightY": 11.2,
+    "depthZ": 13.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10092,
+  "vertices": 19814,
+  "kb": 776.17
+}

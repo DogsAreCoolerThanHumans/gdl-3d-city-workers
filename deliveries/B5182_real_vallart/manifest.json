@@ -1,0 +1,36 @@
+{
+  "id": "B5182",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #5182",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5182_real_vallart.glb",
+  "builderScript": "build_B5182.mjs",
+  "lat": 20.668369,
+  "lon": -103.43112,
+  "catedralOffsetM": [
+    -8693.6,
+    0,
+    924.6
+  ],
+  "yawDeg": 89.7,
+  "streetFrontAzimuthDeg": 89.7,
+  "dimensionsM": {
+    "widthX": 8.9,
+    "heightY": 7.6,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9100,
+  "vertices": 16204,
+  "kb": 641.9
+}

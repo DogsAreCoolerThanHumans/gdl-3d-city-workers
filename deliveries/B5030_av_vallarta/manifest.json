@@ -1,0 +1,36 @@
+{
+  "id": "B5030",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Maurice Baring #5030",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5030_av_vallarta.glb",
+  "builderScript": "build_B5030.mjs",
+  "lat": 20.679038,
+  "lon": -103.420111,
+  "catedralOffsetM": [
+    -7549,
+    0,
+    -256.6
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 6.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9971,
+  "vertices": 17244,
+  "kb": 687.84
+}

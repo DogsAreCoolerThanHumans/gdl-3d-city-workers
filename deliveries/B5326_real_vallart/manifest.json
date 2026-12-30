@@ -1,0 +1,36 @@
+{
+  "id": "B5326",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Manuel J. Clouthier #5326",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5326_real_vallart.glb",
+  "builderScript": "build_B5326.mjs",
+  "lat": 20.670528,
+  "lon": -103.417798,
+  "catedralOffsetM": [
+    -7308.5,
+    0,
+    685.5
+  ],
+  "yawDeg": 21.1,
+  "streetFrontAzimuthDeg": 21.1,
+  "dimensionsM": {
+    "widthX": 16.2,
+    "heightY": 11.2,
+    "depthZ": 11.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10068,
+  "vertices": 19014,
+  "kb": 747.18
+}

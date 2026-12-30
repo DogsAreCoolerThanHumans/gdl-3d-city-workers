@@ -1,0 +1,36 @@
+{
+  "id": "B4943",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #4943",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4943_real_vallart.glb",
+  "builderScript": "build_B4943.mjs",
+  "lat": 20.671012,
+  "lon": -103.432491,
+  "catedralOffsetM": [
+    -8836.1,
+    0,
+    632
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 17,
+    "heightY": 7.6,
+    "depthZ": 16.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8562,
+  "vertices": 13195,
+  "kb": 534.75
+}

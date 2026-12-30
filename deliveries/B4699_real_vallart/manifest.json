@@ -1,0 +1,36 @@
+{
+  "id": "B4699",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Manuel Buendía #4699",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4699_real_vallart.glb",
+  "builderScript": "build_B4699.mjs",
+  "lat": 20.669262,
+  "lon": -103.419716,
+  "catedralOffsetM": [
+    -7507.9,
+    0,
+    825.7
+  ],
+  "yawDeg": 22.5,
+  "streetFrontAzimuthDeg": 22.5,
+  "dimensionsM": {
+    "widthX": 5.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8246,
+  "vertices": 10791,
+  "kb": 452.81
+}

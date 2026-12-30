@@ -1,0 +1,36 @@
+{
+  "id": "B4831",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Félix Mendelssohn #4831",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4831_real_vallart.glb",
+  "builderScript": "build_B4831.mjs",
+  "lat": 20.668487,
+  "lon": -103.430473,
+  "catedralOffsetM": [
+    -8626.3,
+    0,
+    911.5
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 11.1,
+    "heightY": 7.6,
+    "depthZ": 6.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8536,
+  "vertices": 12187,
+  "kb": 506.11
+}

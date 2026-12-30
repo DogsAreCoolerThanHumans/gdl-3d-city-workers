@@ -1,0 +1,36 @@
+{
+  "id": "B5268",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Manuel J. Clouthier #5268",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5268_real_vallart.glb",
+  "builderScript": "build_B5268.mjs",
+  "lat": 20.66829,
+  "lon": -103.419496,
+  "catedralOffsetM": [
+    -7485.1,
+    0,
+    933.3
+  ],
+  "yawDeg": 21.3,
+  "streetFrontAzimuthDeg": 21.3,
+  "dimensionsM": {
+    "widthX": 15.7,
+    "heightY": 7.6,
+    "depthZ": 5.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9682,
+  "vertices": 14456,
+  "kb": 582.21
+}

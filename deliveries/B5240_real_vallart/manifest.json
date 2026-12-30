@@ -1,0 +1,36 @@
+{
+  "id": "B5240",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Félix Mendelssohn #5240",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5240_real_vallart.glb",
+  "builderScript": "build_B5240.mjs",
+  "lat": 20.669201,
+  "lon": -103.431957,
+  "catedralOffsetM": [
+    -8780.6,
+    0,
+    832.5
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 18.7,
+    "heightY": 7.6,
+    "depthZ": 14.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10120,
+  "vertices": 15934,
+  "kb": 640.04
+}

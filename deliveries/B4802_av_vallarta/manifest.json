@@ -1,0 +1,36 @@
+{
+  "id": "B4802",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #4802",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4802_av_vallarta.glb",
+  "builderScript": "build_B4802.mjs",
+  "lat": 20.680371,
+  "lon": -103.427242,
+  "catedralOffsetM": [
+    -8290.4,
+    0,
+    -404.2
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 14.7,
+    "heightY": 7.6,
+    "depthZ": 10.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10604,
+  "vertices": 17719,
+  "kb": 708.25
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5222",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida de la Patria #5222",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5222_av_vallarta.glb",
+  "builderScript": "build_B5222.mjs",
+  "lat": 20.68034,
+  "lon": -103.421597,
+  "catedralOffsetM": [
+    -7703.5,
+    0,
+    -400.8
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 17.3,
+    "heightY": 11.2,
+    "depthZ": 13.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11982,
+  "vertices": 19801,
+  "kb": 789.43
+}

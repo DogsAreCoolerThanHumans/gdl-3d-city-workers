@@ -1,0 +1,36 @@
+{
+  "id": "B4745",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #4745",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4745_av_vallarta.glb",
+  "builderScript": "build_B4745.mjs",
+  "lat": 20.680399,
+  "lon": -103.42668,
+  "catedralOffsetM": [
+    -8231.9,
+    0,
+    -407.3
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 44.1,
+    "heightY": 11.2,
+    "depthZ": 32
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11946,
+  "vertices": 21292,
+  "kb": 845.02
+}

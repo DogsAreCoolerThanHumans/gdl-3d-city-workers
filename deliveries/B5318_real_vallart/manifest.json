@@ -1,0 +1,36 @@
+{
+  "id": "B5318",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ecónomos #5318",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5318_real_vallart.glb",
+  "builderScript": "build_B5318.mjs",
+  "lat": 20.665886,
+  "lon": -103.42535,
+  "catedralOffsetM": [
+    -8093.7,
+    0,
+    1199.5
+  ],
+  "yawDeg": 80.7,
+  "streetFrontAzimuthDeg": 80.7,
+  "dimensionsM": {
+    "widthX": 18.2,
+    "heightY": 7.7,
+    "depthZ": 13.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10322,
+  "vertices": 17775,
+  "kb": 709.27
+}

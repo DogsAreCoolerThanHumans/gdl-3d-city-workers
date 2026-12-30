@@ -1,0 +1,36 @@
+{
+  "id": "B4973",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #4973",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4973_real_vallart.glb",
+  "builderScript": "build_B4973.mjs",
+  "lat": 20.673113,
+  "lon": -103.417647,
+  "catedralOffsetM": [
+    -7292.8,
+    0,
+    399.3
+  ],
+  "yawDeg": 141.8,
+  "streetFrontAzimuthDeg": 141.8,
+  "dimensionsM": {
+    "widthX": 19.6,
+    "heightY": 7.8,
+    "depthZ": 14.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9270,
+  "vertices": 16724,
+  "kb": 668.56
+}

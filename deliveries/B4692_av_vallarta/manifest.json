@@ -1,0 +1,36 @@
+{
+  "id": "B4692",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Gabriele D'Annunzio #4692",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4692_av_vallarta.glb",
+  "builderScript": "build_B4692.mjs",
+  "lat": 20.680374,
+  "lon": -103.424172,
+  "catedralOffsetM": [
+    -7971.2,
+    0,
+    -404.6
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 18.5,
+    "heightY": 11.2,
+    "depthZ": 15.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11794,
+  "vertices": 20352,
+  "kb": 801.01
+}

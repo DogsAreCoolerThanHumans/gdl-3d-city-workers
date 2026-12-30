@@ -1,0 +1,36 @@
+{
+  "id": "B4688",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cimas #4688",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4688_real_vallart.glb",
+  "builderScript": "build_B4688.mjs",
+  "lat": 20.674922,
+  "lon": -103.418195,
+  "catedralOffsetM": [
+    -7349.8,
+    0,
+    199.1
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 14.8,
+    "heightY": 18.2,
+    "depthZ": 13.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 13948,
+  "vertices": 22854,
+  "kb": 905.83
+}

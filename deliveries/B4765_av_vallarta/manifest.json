@@ -1,0 +1,36 @@
+{
+  "id": "B4765",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle al Cantil #4765",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4765_av_vallarta.glb",
+  "builderScript": "build_B4765.mjs",
+  "lat": 20.676727,
+  "lon": -103.418762,
+  "catedralOffsetM": [
+    -7408.8,
+    0,
+    -0.8
+  ],
+  "yawDeg": 29.8,
+  "streetFrontAzimuthDeg": 29.8,
+  "dimensionsM": {
+    "widthX": 18.9,
+    "heightY": 7.6,
+    "depthZ": 14.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9470,
+  "vertices": 16630,
+  "kb": 667.48
+}

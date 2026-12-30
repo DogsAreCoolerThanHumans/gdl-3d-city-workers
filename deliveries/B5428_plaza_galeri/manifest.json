@@ -1,0 +1,36 @@
+{
+  "id": "B5428",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #5428",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5428_plaza_galeri.glb",
+  "builderScript": "build_B5428.mjs",
+  "lat": 20.677988,
+  "lon": -103.432386,
+  "catedralOffsetM": [
+    -8825.2,
+    0,
+    -140.4
+  ],
+  "yawDeg": 66.3,
+  "streetFrontAzimuthDeg": 66.3,
+  "dimensionsM": {
+    "widthX": 17.7,
+    "heightY": 11.2,
+    "depthZ": 12.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10746,
+  "vertices": 16764,
+  "kb": 672.98
+}

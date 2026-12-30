@@ -1,0 +1,36 @@
+{
+  "id": "B5129",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Arquitectos #5129",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5129_real_vallart.glb",
+  "builderScript": "build_B5129.mjs",
+  "lat": 20.666153,
+  "lon": -103.424941,
+  "catedralOffsetM": [
+    -8051.2,
+    0,
+    1169.9
+  ],
+  "yawDeg": 174.3,
+  "streetFrontAzimuthDeg": 174.3,
+  "dimensionsM": {
+    "widthX": 16.6,
+    "heightY": 8.3,
+    "depthZ": 14.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9170,
+  "vertices": 16254,
+  "kb": 651.46
+}

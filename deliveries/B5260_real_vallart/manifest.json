@@ -1,0 +1,36 @@
+{
+  "id": "B5260",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Contadores #5260",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5260_real_vallart.glb",
+  "builderScript": "build_B5260.mjs",
+  "lat": 20.667406,
+  "lon": -103.420609,
+  "catedralOffsetM": [
+    -7600.8,
+    0,
+    1031.2
+  ],
+  "yawDeg": 146.6,
+  "streetFrontAzimuthDeg": 146.6,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8814,
+  "vertices": 10562,
+  "kb": 444.45
+}

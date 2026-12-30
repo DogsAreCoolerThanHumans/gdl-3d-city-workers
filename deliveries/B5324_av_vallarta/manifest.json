@@ -1,0 +1,36 @@
+{
+  "id": "B5324",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Edmundo de Amicis #5324",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5324_av_vallarta.glb",
+  "builderScript": "build_B5324.mjs",
+  "lat": 20.678885,
+  "lon": -103.419323,
+  "catedralOffsetM": [
+    -7467.1,
+    0,
+    -239.7
+  ],
+  "yawDeg": 14.8,
+  "streetFrontAzimuthDeg": 14.8,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7776,
+  "vertices": 11614,
+  "kb": 473.63
+}

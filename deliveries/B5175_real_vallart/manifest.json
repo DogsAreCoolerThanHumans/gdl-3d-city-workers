@@ -1,0 +1,36 @@
+{
+  "id": "B5175",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Comerciantes #5175",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5175_real_vallart.glb",
+  "builderScript": "build_B5175.mjs",
+  "lat": 20.666189,
+  "lon": -103.42668,
+  "catedralOffsetM": [
+    -8231.9,
+    0,
+    1165.9
+  ],
+  "yawDeg": 80.3,
+  "streetFrontAzimuthDeg": 80.3,
+  "dimensionsM": {
+    "widthX": 19.4,
+    "heightY": 8.7,
+    "depthZ": 14.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10150,
+  "vertices": 19636,
+  "kb": 771.94
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4795",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Johann Sebastián Bach #4795",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4795_plaza_galeri.glb",
+  "builderScript": "build_B4795.mjs",
+  "lat": 20.674319,
+  "lon": -103.432745,
+  "catedralOffsetM": [
+    -8862.5,
+    0,
+    265.8
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 44.5,
+    "heightY": 7.6,
+    "depthZ": 28.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10418,
+  "vertices": 16177,
+  "kb": 655.01
+}

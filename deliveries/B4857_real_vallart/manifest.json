@@ -1,0 +1,36 @@
+{
+  "id": "B4857",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Arquitectos #4857",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4857_real_vallart.glb",
+  "builderScript": "build_B4857.mjs",
+  "lat": 20.666538,
+  "lon": -103.425153,
+  "catedralOffsetM": [
+    -8073.2,
+    0,
+    1127.3
+  ],
+  "yawDeg": 174.3,
+  "streetFrontAzimuthDeg": 174.3,
+  "dimensionsM": {
+    "widthX": 15.3,
+    "heightY": 11.2,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10064,
+  "vertices": 18242,
+  "kb": 723.43
+}

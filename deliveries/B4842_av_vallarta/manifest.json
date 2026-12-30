@@ -1,0 +1,36 @@
+{
+  "id": "B4842",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Colinas #4842",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4842_av_vallarta.glb",
+  "builderScript": "build_B4842.mjs",
+  "lat": 20.675917,
+  "lon": -103.41825,
+  "catedralOffsetM": [
+    -7355.5,
+    0,
+    88.9
+  ],
+  "yawDeg": 39.8,
+  "streetFrontAzimuthDeg": 39.8,
+  "dimensionsM": {
+    "widthX": 19.3,
+    "heightY": 8.5,
+    "depthZ": 18.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9216,
+  "vertices": 18062,
+  "kb": 709.51
+}

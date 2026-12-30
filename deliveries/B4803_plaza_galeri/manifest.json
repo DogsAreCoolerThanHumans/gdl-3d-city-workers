@@ -1,0 +1,36 @@
+{
+  "id": "B4803",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Georges Bizet #4803",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4803_plaza_galeri.glb",
+  "builderScript": "build_B4803.mjs",
+  "lat": 20.673759,
+  "lon": -103.432789,
+  "catedralOffsetM": [
+    -8867.1,
+    0,
+    327.8
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 17.1,
+    "heightY": 7.6,
+    "depthZ": 12
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9886,
+  "vertices": 19108,
+  "kb": 751.82
+}

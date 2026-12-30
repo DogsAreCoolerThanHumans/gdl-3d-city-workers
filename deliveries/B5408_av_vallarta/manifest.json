@@ -1,0 +1,36 @@
+{
+  "id": "B5408",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Colinas #5408",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5408_av_vallarta.glb",
+  "builderScript": "build_B5408.mjs",
+  "lat": 20.676817,
+  "lon": -103.417699,
+  "catedralOffsetM": [
+    -7298.2,
+    0,
+    -10.7
+  ],
+  "yawDeg": 31.2,
+  "streetFrontAzimuthDeg": 31.2,
+  "dimensionsM": {
+    "widthX": 20,
+    "heightY": 7.9,
+    "depthZ": 13.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10404,
+  "vertices": 16260,
+  "kb": 653.16
+}

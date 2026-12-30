@@ -1,0 +1,36 @@
+{
+  "id": "B4856",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #4856",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4856_plaza_galeri.glb",
+  "builderScript": "build_B4856.mjs",
+  "lat": 20.679481,
+  "lon": -103.429572,
+  "catedralOffsetM": [
+    -8532.6,
+    0,
+    -305.7
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 20.3,
+    "heightY": 7.8,
+    "depthZ": 18.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10564,
+  "vertices": 17354,
+  "kb": 691.77
+}

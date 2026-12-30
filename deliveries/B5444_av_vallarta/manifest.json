@@ -1,0 +1,36 @@
+{
+  "id": "B5444",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Maurice Baring #5444",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5444_av_vallarta.glb",
+  "builderScript": "build_B5444.mjs",
+  "lat": 20.679911,
+  "lon": -103.420172,
+  "catedralOffsetM": [
+    -7555.3,
+    0,
+    -353.3
+  ],
+  "yawDeg": 13.6,
+  "streetFrontAzimuthDeg": 13.6,
+  "dimensionsM": {
+    "widthX": 12.2,
+    "heightY": 7.6,
+    "depthZ": 9.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9472,
+  "vertices": 15750,
+  "kb": 629.82
+}

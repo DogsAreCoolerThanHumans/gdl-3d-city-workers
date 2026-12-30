@@ -1,0 +1,36 @@
+{
+  "id": "B5397",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Oscar Wilde #5397",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5397_av_vallarta.glb",
+  "builderScript": "build_B5397.mjs",
+  "lat": 20.681347,
+  "lon": -103.426815,
+  "catedralOffsetM": [
+    -8246,
+    0,
+    -512.3
+  ],
+  "yawDeg": 102.4,
+  "streetFrontAzimuthDeg": 102.4,
+  "dimensionsM": {
+    "widthX": 18.9,
+    "heightY": 7.6,
+    "depthZ": 12.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8956,
+  "vertices": 15920,
+  "kb": 635.28
+}

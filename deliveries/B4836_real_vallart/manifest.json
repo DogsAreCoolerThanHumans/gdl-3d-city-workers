@@ -1,0 +1,36 @@
+{
+  "id": "B4836",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #4836",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4836_real_vallart.glb",
+  "builderScript": "build_B4836.mjs",
+  "lat": 20.669144,
+  "lon": -103.431143,
+  "catedralOffsetM": [
+    -8695.9,
+    0,
+    838.8
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 17.3,
+    "heightY": 7.6,
+    "depthZ": 9.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10162,
+  "vertices": 15864,
+  "kb": 633.66
+}

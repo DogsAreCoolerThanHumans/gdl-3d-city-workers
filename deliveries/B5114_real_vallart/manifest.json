@@ -1,0 +1,36 @@
+{
+  "id": "B5114",
+  "wave": 18,
+  "title": "Bloque Real Vallarta — BP #5114",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5114_real_vallart.glb",
+  "builderScript": "build_B5114.mjs",
+  "lat": 20.669124,
+  "lon": -103.41903,
+  "catedralOffsetM": [
+    -7436.6,
+    0,
+    841
+  ],
+  "yawDeg": 2,
+  "streetFrontAzimuthDeg": 2,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 7.6,
+    "depthZ": 7.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9844,
+  "vertices": 16239,
+  "kb": 652.57
+}

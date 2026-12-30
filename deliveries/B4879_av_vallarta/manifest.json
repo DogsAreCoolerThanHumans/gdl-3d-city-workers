@@ -1,0 +1,36 @@
+{
+  "id": "B4879",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta — Carnes Finas De Sonora #4879",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4879_av_vallarta.glb",
+  "builderScript": "build_B4879.mjs",
+  "lat": 20.678182,
+  "lon": -103.41954,
+  "catedralOffsetM": [
+    -7489.6,
+    0,
+    -161.9
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 44.6,
+    "heightY": 7.6,
+    "depthZ": 25.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10314,
+  "vertices": 15542,
+  "kb": 631.23
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4889",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Contadores #4889",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4889_real_vallart.glb",
+  "builderScript": "build_B4889.mjs",
+  "lat": 20.667821,
+  "lon": -103.42093,
+  "catedralOffsetM": [
+    -7634.1,
+    0,
+    985.3
+  ],
+  "yawDeg": 152.7,
+  "streetFrontAzimuthDeg": 152.7,
+  "dimensionsM": {
+    "widthX": 13.6,
+    "heightY": 7.6,
+    "depthZ": 8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8840,
+  "vertices": 15631,
+  "kb": 627.61
+}

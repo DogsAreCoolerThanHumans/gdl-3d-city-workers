@@ -1,0 +1,36 @@
+{
+  "id": "B4939",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida de los Novelistas #4939",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4939_av_vallarta.glb",
+  "builderScript": "build_B4939.mjs",
+  "lat": 20.68026,
+  "lon": -103.422434,
+  "catedralOffsetM": [
+    -7790.5,
+    0,
+    -391.9
+  ],
+  "yawDeg": 160.5,
+  "streetFrontAzimuthDeg": 160.5,
+  "dimensionsM": {
+    "widthX": 19.4,
+    "heightY": 11.2,
+    "depthZ": 18.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10388,
+  "vertices": 16250,
+  "kb": 657.29
+}

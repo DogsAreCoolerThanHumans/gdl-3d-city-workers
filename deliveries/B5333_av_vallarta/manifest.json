@@ -1,0 +1,36 @@
+{
+  "id": "B5333",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Juan Palomar y Arias #5333",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5333_av_vallarta.glb",
+  "builderScript": "build_B5333.mjs",
+  "lat": 20.680837,
+  "lon": -103.428332,
+  "catedralOffsetM": [
+    -8403.7,
+    0,
+    -455.8
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 14.7,
+    "heightY": 22.6,
+    "depthZ": 12.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 13840,
+  "vertices": 24457,
+  "kb": 967.29
+}

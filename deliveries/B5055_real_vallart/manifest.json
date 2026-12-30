@@ -1,0 +1,36 @@
+{
+  "id": "B5055",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Comerciantes #5055",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5055_real_vallart.glb",
+  "builderScript": "build_B5055.mjs",
+  "lat": 20.666262,
+  "lon": -103.425552,
+  "catedralOffsetM": [
+    -8114.7,
+    0,
+    1157.9
+  ],
+  "yawDeg": 80.3,
+  "streetFrontAzimuthDeg": 80.3,
+  "dimensionsM": {
+    "widthX": 20.5,
+    "heightY": 7.6,
+    "depthZ": 15.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10894,
+  "vertices": 21124,
+  "kb": 828.64
+}

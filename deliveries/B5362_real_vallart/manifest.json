@@ -1,0 +1,36 @@
+{
+  "id": "B5362",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #5362",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5362_real_vallart.glb",
+  "builderScript": "build_B5362.mjs",
+  "lat": 20.668307,
+  "lon": -103.431433,
+  "catedralOffsetM": [
+    -8726.1,
+    0,
+    931.4
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 7.6,
+    "depthZ": 9.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9084,
+  "vertices": 15556,
+  "kb": 619
+}

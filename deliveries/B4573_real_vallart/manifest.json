@@ -1,0 +1,36 @@
+{
+  "id": "B4573",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #4573",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4573_real_vallart.glb",
+  "builderScript": "build_B4573.mjs",
+  "lat": 20.669318,
+  "lon": -103.419846,
+  "catedralOffsetM": [
+    -7521.5,
+    0,
+    819.5
+  ],
+  "yawDeg": 91.4,
+  "streetFrontAzimuthDeg": 91.4,
+  "dimensionsM": {
+    "widthX": 13.5,
+    "heightY": 7.6,
+    "depthZ": 8.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8532,
+  "vertices": 13522,
+  "kb": 551.97
+}

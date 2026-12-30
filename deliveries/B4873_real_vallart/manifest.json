@@ -1,0 +1,36 @@
+{
+  "id": "B4873",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #4873",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4873_real_vallart.glb",
+  "builderScript": "build_B4873.mjs",
+  "lat": 20.66956,
+  "lon": -103.431568,
+  "catedralOffsetM": [
+    -8740.1,
+    0,
+    792.7
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 16.6,
+    "heightY": 8.4,
+    "depthZ": 13.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9356,
+  "vertices": 15554,
+  "kb": 628.16
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5158",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Gilbert Keith Chesterton #5158",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5158_av_vallarta.glb",
+  "builderScript": "build_B5158.mjs",
+  "lat": 20.681023,
+  "lon": -103.424065,
+  "catedralOffsetM": [
+    -7960.1,
+    0,
+    -476.4
+  ],
+  "yawDeg": 30.9,
+  "streetFrontAzimuthDeg": 30.9,
+  "dimensionsM": {
+    "widthX": 19.5,
+    "heightY": 11.2,
+    "depthZ": 16.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10204,
+  "vertices": 18932,
+  "kb": 745.1
+}

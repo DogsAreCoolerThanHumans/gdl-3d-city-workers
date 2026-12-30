@@ -1,0 +1,36 @@
+{
+  "id": "B4626",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #4626",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4626_av_vallarta.glb",
+  "builderScript": "build_B4626.mjs",
+  "lat": 20.679041,
+  "lon": -103.421046,
+  "catedralOffsetM": [
+    -7646.2,
+    0,
+    -257
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 8.3,
+    "heightY": 7.6,
+    "depthZ": 6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8404,
+  "vertices": 16654,
+  "kb": 654.39
+}

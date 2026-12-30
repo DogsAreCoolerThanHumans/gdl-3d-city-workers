@@ -1,0 +1,36 @@
+{
+  "id": "B4672",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Colinas #4672",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4672_real_vallart.glb",
+  "builderScript": "build_B4672.mjs",
+  "lat": 20.675588,
+  "lon": -103.41839,
+  "catedralOffsetM": [
+    -7370.1,
+    0,
+    125.3
+  ],
+  "yawDeg": 46.7,
+  "streetFrontAzimuthDeg": 46.7,
+  "dimensionsM": {
+    "widthX": 21.5,
+    "heightY": 7.6,
+    "depthZ": 14.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9746,
+  "vertices": 14592,
+  "kb": 590.75
+}

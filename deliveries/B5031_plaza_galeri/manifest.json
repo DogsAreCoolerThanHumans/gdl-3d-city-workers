@@ -1,0 +1,36 @@
+{
+  "id": "B5031",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Georges Bizet #5031",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5031_plaza_galeri.glb",
+  "builderScript": "build_B5031.mjs",
+  "lat": 20.673749,
+  "lon": -103.433149,
+  "catedralOffsetM": [
+    -8904.5,
+    0,
+    328.9
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 13.3,
+    "heightY": 7.6,
+    "depthZ": 12
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8842,
+  "vertices": 17020,
+  "kb": 673.12
+}

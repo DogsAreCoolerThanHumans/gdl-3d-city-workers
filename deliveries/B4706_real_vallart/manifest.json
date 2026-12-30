@@ -1,0 +1,36 @@
+{
+  "id": "B4706",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Manuel Buendía #4706",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4706_real_vallart.glb",
+  "builderScript": "build_B4706.mjs",
+  "lat": 20.669166,
+  "lon": -103.419793,
+  "catedralOffsetM": [
+    -7515.9,
+    0,
+    836.3
+  ],
+  "yawDeg": 22.5,
+  "streetFrontAzimuthDeg": 22.5,
+  "dimensionsM": {
+    "widthX": 19.7,
+    "heightY": 7.6,
+    "depthZ": 9.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10220,
+  "vertices": 17551,
+  "kb": 700.09
+}

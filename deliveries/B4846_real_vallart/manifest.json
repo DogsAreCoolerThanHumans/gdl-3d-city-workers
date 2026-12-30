@@ -1,0 +1,36 @@
+{
+  "id": "B4846",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Contadores #4846",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4846_real_vallart.glb",
+  "builderScript": "build_B4846.mjs",
+  "lat": 20.668101,
+  "lon": -103.420658,
+  "catedralOffsetM": [
+    -7605.9,
+    0,
+    954.3
+  ],
+  "yawDeg": 174.1,
+  "streetFrontAzimuthDeg": 174.1,
+  "dimensionsM": {
+    "widthX": 15.4,
+    "heightY": 7.6,
+    "depthZ": 7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9242,
+  "vertices": 16130,
+  "kb": 640.11
+}

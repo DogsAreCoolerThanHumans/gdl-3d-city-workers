@@ -1,0 +1,36 @@
+{
+  "id": "B4644",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Llanuras #4644",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4644_av_vallarta.glb",
+  "builderScript": "build_B4644.mjs",
+  "lat": 20.677222,
+  "lon": -103.419225,
+  "catedralOffsetM": [
+    -7456.9,
+    0,
+    -55.6
+  ],
+  "yawDeg": 103.5,
+  "streetFrontAzimuthDeg": 103.5,
+  "dimensionsM": {
+    "widthX": 19.8,
+    "heightY": 7.6,
+    "depthZ": 15.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10614,
+  "vertices": 17120,
+  "kb": 680.47
+}

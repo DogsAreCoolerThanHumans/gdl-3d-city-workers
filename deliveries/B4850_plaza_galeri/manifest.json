@@ -1,0 +1,36 @@
+{
+  "id": "B4850",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #4850",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4850_plaza_galeri.glb",
+  "builderScript": "build_B4850.mjs",
+  "lat": 20.679169,
+  "lon": -103.430005,
+  "catedralOffsetM": [
+    -8577.6,
+    0,
+    -271.1
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10001,
+  "vertices": 17270,
+  "kb": 688.93
+}

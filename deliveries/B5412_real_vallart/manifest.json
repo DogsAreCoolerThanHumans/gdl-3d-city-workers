@@ -1,0 +1,36 @@
+{
+  "id": "B5412",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #5412",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5412_real_vallart.glb",
+  "builderScript": "build_B5412.mjs",
+  "lat": 20.671556,
+  "lon": -103.433443,
+  "catedralOffsetM": [
+    -8935.1,
+    0,
+    571.7
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 20.4,
+    "heightY": 8.3,
+    "depthZ": 17.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10914,
+  "vertices": 17024,
+  "kb": 679.69
+}

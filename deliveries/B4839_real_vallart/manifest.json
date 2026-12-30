@@ -1,0 +1,36 @@
+{
+  "id": "B4839",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #4839",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4839_real_vallart.glb",
+  "builderScript": "build_B4839.mjs",
+  "lat": 20.673488,
+  "lon": -103.417848,
+  "catedralOffsetM": [
+    -7313.7,
+    0,
+    357.8
+  ],
+  "yawDeg": 141.8,
+  "streetFrontAzimuthDeg": 141.8,
+  "dimensionsM": {
+    "widthX": 19.5,
+    "heightY": 11.2,
+    "depthZ": 17.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12346,
+  "vertices": 24028,
+  "kb": 939.22
+}

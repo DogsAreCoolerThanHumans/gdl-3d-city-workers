@@ -1,0 +1,36 @@
+{
+  "id": "B5280",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida de la Patria #5280",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5280_av_vallarta.glb",
+  "builderScript": "build_B5280.mjs",
+  "lat": 20.680164,
+  "lon": -103.421093,
+  "catedralOffsetM": [
+    -7651.1,
+    0,
+    -381.3
+  ],
+  "yawDeg": 10.2,
+  "streetFrontAzimuthDeg": 10.2,
+  "dimensionsM": {
+    "widthX": 18.1,
+    "heightY": 11.2,
+    "depthZ": 15.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11830,
+  "vertices": 19072,
+  "kb": 757.05
+}

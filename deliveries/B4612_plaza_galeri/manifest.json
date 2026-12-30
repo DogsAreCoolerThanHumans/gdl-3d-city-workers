@@ -1,0 +1,36 @@
+{
+  "id": "B4612",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Johannes Brahms #4612",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4612_plaza_galeri.glb",
+  "builderScript": "build_B4612.mjs",
+  "lat": 20.673369,
+  "lon": -103.432537,
+  "catedralOffsetM": [
+    -8840.9,
+    0,
+    371
+  ],
+  "yawDeg": 13.8,
+  "streetFrontAzimuthDeg": 13.8,
+  "dimensionsM": {
+    "widthX": 15.3,
+    "heightY": 23,
+    "depthZ": 14.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 14310,
+  "vertices": 25416,
+  "kb": 998.06
+}

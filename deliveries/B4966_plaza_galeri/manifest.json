@@ -1,0 +1,36 @@
+{
+  "id": "B4966",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #4966",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4966_plaza_galeri.glb",
+  "builderScript": "build_B4966.mjs",
+  "lat": 20.679175,
+  "lon": -103.430291,
+  "catedralOffsetM": [
+    -8607.4,
+    0,
+    -271.8
+  ],
+  "yawDeg": 102.1,
+  "streetFrontAzimuthDeg": 102.1,
+  "dimensionsM": {
+    "widthX": 16.4,
+    "heightY": 8.1,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8758,
+  "vertices": 15090,
+  "kb": 600.7
+}

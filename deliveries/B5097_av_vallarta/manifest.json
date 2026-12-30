@@ -1,0 +1,36 @@
+{
+  "id": "B5097",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Praderas #5097",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5097_av_vallarta.glb",
+  "builderScript": "build_B5097.mjs",
+  "lat": 20.677786,
+  "lon": -103.418815,
+  "catedralOffsetM": [
+    -7414.3,
+    0,
+    -118
+  ],
+  "yawDeg": 108.2,
+  "streetFrontAzimuthDeg": 108.2,
+  "dimensionsM": {
+    "widthX": 18.6,
+    "heightY": 7.6,
+    "depthZ": 15.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9056,
+  "vertices": 16120,
+  "kb": 642.07
+}

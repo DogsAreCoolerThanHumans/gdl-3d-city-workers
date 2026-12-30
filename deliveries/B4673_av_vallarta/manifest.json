@@ -1,0 +1,36 @@
+{
+  "id": "B4673",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Gabriele D'Annunzio #4673",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4673_av_vallarta.glb",
+  "builderScript": "build_B4673.mjs",
+  "lat": 20.680025,
+  "lon": -103.422835,
+  "catedralOffsetM": [
+    -7832.2,
+    0,
+    -365.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 19.4,
+    "heightY": 11.2,
+    "depthZ": 14.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10466,
+  "vertices": 18734,
+  "kb": 746.26
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5107",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cimas #5107",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5107_real_vallart.glb",
+  "builderScript": "build_B5107.mjs",
+  "lat": 20.673702,
+  "lon": -103.417432,
+  "catedralOffsetM": [
+    -7270.5,
+    0,
+    334.1
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 20.3,
+    "heightY": 11.2,
+    "depthZ": 19.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10468,
+  "vertices": 15876,
+  "kb": 643.79
+}

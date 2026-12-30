@@ -1,0 +1,36 @@
+{
+  "id": "B4681",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Claude Debussy #4681",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4681_plaza_galeri.glb",
+  "builderScript": "build_B4681.mjs",
+  "lat": 20.675303,
+  "lon": -103.432411,
+  "catedralOffsetM": [
+    -8827.8,
+    0,
+    156.9
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 16.3,
+    "heightY": 7.6,
+    "depthZ": 15.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8834,
+  "vertices": 15704,
+  "kb": 630.37
+}

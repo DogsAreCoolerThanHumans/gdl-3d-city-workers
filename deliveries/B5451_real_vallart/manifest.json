@@ -1,0 +1,36 @@
+{
+  "id": "B5451",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #5451",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5451_real_vallart.glb",
+  "builderScript": "build_B5451.mjs",
+  "lat": 20.665761,
+  "lon": -103.423913,
+  "catedralOffsetM": [
+    -7944.3,
+    0,
+    1213.3
+  ],
+  "yawDeg": 173.9,
+  "streetFrontAzimuthDeg": 173.9,
+  "dimensionsM": {
+    "widthX": 14.7,
+    "heightY": 21.3,
+    "depthZ": 12.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 15026,
+  "vertices": 29388,
+  "kb": 1141.73
+}

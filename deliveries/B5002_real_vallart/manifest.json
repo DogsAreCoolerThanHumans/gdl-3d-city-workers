@@ -1,0 +1,36 @@
+{
+  "id": "B5002",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #5002",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5002_real_vallart.glb",
+  "builderScript": "build_B5002.mjs",
+  "lat": 20.671381,
+  "lon": -103.432748,
+  "catedralOffsetM": [
+    -8862.8,
+    0,
+    591.1
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 15.3,
+    "heightY": 8.4,
+    "depthZ": 14.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9506,
+  "vertices": 16586,
+  "kb": 657.69
+}

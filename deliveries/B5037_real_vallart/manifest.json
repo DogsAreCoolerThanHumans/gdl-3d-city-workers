@@ -1,0 +1,36 @@
+{
+  "id": "B5037",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #5037",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5037_real_vallart.glb",
+  "builderScript": "build_B5037.mjs",
+  "lat": 20.666334,
+  "lon": -103.424443,
+  "catedralOffsetM": [
+    -7999.4,
+    0,
+    1149.9
+  ],
+  "yawDeg": 173.7,
+  "streetFrontAzimuthDeg": 173.7,
+  "dimensionsM": {
+    "widthX": 18.2,
+    "heightY": 22.2,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 15260,
+  "vertices": 28528,
+  "kb": 1114.74
+}

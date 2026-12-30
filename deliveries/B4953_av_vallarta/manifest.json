@@ -1,0 +1,36 @@
+{
+  "id": "B4953",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Praderas #4953",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4953_av_vallarta.glb",
+  "builderScript": "build_B4953.mjs",
+  "lat": 20.677292,
+  "lon": -103.418748,
+  "catedralOffsetM": [
+    -7407.3,
+    0,
+    -63.3
+  ],
+  "yawDeg": 108.2,
+  "streetFrontAzimuthDeg": 108.2,
+  "dimensionsM": {
+    "widthX": 4.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8168,
+  "vertices": 15532,
+  "kb": 616.23
+}

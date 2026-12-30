@@ -1,0 +1,36 @@
+{
+  "id": "B4919",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Rocas #4919",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4919_real_vallart.glb",
+  "builderScript": "build_B4919.mjs",
+  "lat": 20.675508,
+  "lon": -103.417996,
+  "catedralOffsetM": [
+    -7329.1,
+    0,
+    134.2
+  ],
+  "yawDeg": 141,
+  "streetFrontAzimuthDeg": 141,
+  "dimensionsM": {
+    "widthX": 20.6,
+    "heightY": 7.6,
+    "depthZ": 12.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8526,
+  "vertices": 13167,
+  "kb": 533.6
+}

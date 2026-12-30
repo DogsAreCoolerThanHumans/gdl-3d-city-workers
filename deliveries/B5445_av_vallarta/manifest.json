@@ -1,0 +1,36 @@
+{
+  "id": "B5445",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Llanuras #5445",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5445_av_vallarta.glb",
+  "builderScript": "build_B5445.mjs",
+  "lat": 20.67642,
+  "lon": -103.417423,
+  "catedralOffsetM": [
+    -7269.5,
+    0,
+    33.2
+  ],
+  "yawDeg": 121.6,
+  "streetFrontAzimuthDeg": 121.6,
+  "dimensionsM": {
+    "widthX": 15.3,
+    "heightY": 11.2,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10076,
+  "vertices": 18266,
+  "kb": 722.68
+}

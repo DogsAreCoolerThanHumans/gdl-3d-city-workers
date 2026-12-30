@@ -1,0 +1,36 @@
+{
+  "id": "B5401",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Félix Mendelssohn #5401",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5401_real_vallart.glb",
+  "builderScript": "build_B5401.mjs",
+  "lat": 20.66922,
+  "lon": -103.432286,
+  "catedralOffsetM": [
+    -8814.8,
+    0,
+    830.4
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 18.5,
+    "heightY": 11.2,
+    "depthZ": 18.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10858,
+  "vertices": 18444,
+  "kb": 738.64
+}

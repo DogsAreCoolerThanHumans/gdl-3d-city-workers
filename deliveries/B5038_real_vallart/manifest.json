@@ -1,0 +1,36 @@
+{
+  "id": "B5038",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #5038",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5038_real_vallart.glb",
+  "builderScript": "build_B5038.mjs",
+  "lat": 20.667543,
+  "lon": -103.420976,
+  "catedralOffsetM": [
+    -7638.9,
+    0,
+    1016
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 19.6,
+    "heightY": 11.2,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11002,
+  "vertices": 20908,
+  "kb": 819.25
+}

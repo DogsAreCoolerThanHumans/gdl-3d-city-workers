@@ -1,0 +1,36 @@
+{
+  "id": "B5007",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Colinas #5007",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5007_av_vallarta.glb",
+  "builderScript": "build_B5007.mjs",
+  "lat": 20.675878,
+  "lon": -103.41796,
+  "catedralOffsetM": [
+    -7325.4,
+    0,
+    93.2
+  ],
+  "yawDeg": 39.7,
+  "streetFrontAzimuthDeg": 39.7,
+  "dimensionsM": {
+    "widthX": 13.9,
+    "heightY": 11.2,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11026,
+  "vertices": 21388,
+  "kb": 838.66
+}

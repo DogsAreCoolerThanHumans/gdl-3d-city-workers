@@ -1,0 +1,36 @@
+{
+  "id": "B5249",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Georges Bizet #5249",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5249_plaza_galeri.glb",
+  "builderScript": "build_B5249.mjs",
+  "lat": 20.673822,
+  "lon": -103.433467,
+  "catedralOffsetM": [
+    -8937.6,
+    0,
+    320.9
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 50.5,
+    "heightY": 7.6,
+    "depthZ": 23
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10656,
+  "vertices": 19632,
+  "kb": 779.05
+}

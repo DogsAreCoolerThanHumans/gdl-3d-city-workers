@@ -1,0 +1,36 @@
+{
+  "id": "B4916",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #4916",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4916_real_vallart.glb",
+  "builderScript": "build_B4916.mjs",
+  "lat": 20.666715,
+  "lon": -103.423308,
+  "catedralOffsetM": [
+    -7881.4,
+    0,
+    1107.7
+  ],
+  "yawDeg": 173.6,
+  "streetFrontAzimuthDeg": 173.6,
+  "dimensionsM": {
+    "widthX": 20.4,
+    "heightY": 11.2,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11564,
+  "vertices": 20718,
+  "kb": 816.75
+}

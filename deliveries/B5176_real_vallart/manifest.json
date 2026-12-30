@@ -1,0 +1,36 @@
+{
+  "id": "B5176",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #5176",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5176_real_vallart.glb",
+  "builderScript": "build_B5176.mjs",
+  "lat": 20.666135,
+  "lon": -103.424417,
+  "catedralOffsetM": [
+    -7996.7,
+    0,
+    1171.9
+  ],
+  "yawDeg": 173.7,
+  "streetFrontAzimuthDeg": 173.7,
+  "dimensionsM": {
+    "widthX": 13.6,
+    "heightY": 7.6,
+    "depthZ": 12.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9398,
+  "vertices": 13624,
+  "kb": 554.68
+}

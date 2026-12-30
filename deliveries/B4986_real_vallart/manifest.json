@@ -1,0 +1,36 @@
+{
+  "id": "B4986",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Comerciantes #4986",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4986_real_vallart.glb",
+  "builderScript": "build_B4986.mjs",
+  "lat": 20.666362,
+  "lon": -103.425922,
+  "catedralOffsetM": [
+    -8153.1,
+    0,
+    1146.8
+  ],
+  "yawDeg": 80.3,
+  "streetFrontAzimuthDeg": 80.3,
+  "dimensionsM": {
+    "widthX": 17.1,
+    "heightY": 19.4,
+    "depthZ": 14.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12600,
+  "vertices": 24830,
+  "kb": 968.07
+}

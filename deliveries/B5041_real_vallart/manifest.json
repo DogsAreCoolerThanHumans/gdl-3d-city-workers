@@ -1,0 +1,36 @@
+{
+  "id": "B5041",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Manuel J. Clouthier #5041",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5041_real_vallart.glb",
+  "builderScript": "build_B5041.mjs",
+  "lat": 20.670169,
+  "lon": -103.418453,
+  "catedralOffsetM": [
+    -7376.6,
+    0,
+    725.3
+  ],
+  "yawDeg": 21.2,
+  "streetFrontAzimuthDeg": 21.2,
+  "dimensionsM": {
+    "widthX": 16.3,
+    "heightY": 7.6,
+    "depthZ": 15.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9228,
+  "vertices": 15894,
+  "kb": 639.38
+}

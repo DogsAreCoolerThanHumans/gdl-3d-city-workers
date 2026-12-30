@@ -1,0 +1,36 @@
+{
+  "id": "B5218",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Comerciantes #5218",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5218_real_vallart.glb",
+  "builderScript": "build_B5218.mjs",
+  "lat": 20.666061,
+  "lon": -103.426013,
+  "catedralOffsetM": [
+    -8162.6,
+    0,
+    1180.1
+  ],
+  "yawDeg": 80.3,
+  "streetFrontAzimuthDeg": 80.3,
+  "dimensionsM": {
+    "widthX": 19.7,
+    "heightY": 11.2,
+    "depthZ": 17.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10914,
+  "vertices": 20004,
+  "kb": 786.14
+}

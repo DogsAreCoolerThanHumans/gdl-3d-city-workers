@@ -1,0 +1,36 @@
+{
+  "id": "B5075",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Manuel Buendía #5075",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5075_real_vallart.glb",
+  "builderScript": "build_B5075.mjs",
+  "lat": 20.66858,
+  "lon": -103.41959,
+  "catedralOffsetM": [
+    -7494.8,
+    0,
+    901.2
+  ],
+  "yawDeg": 20.3,
+  "streetFrontAzimuthDeg": 20.3,
+  "dimensionsM": {
+    "widthX": 65.8,
+    "heightY": 7.6,
+    "depthZ": 34.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10892,
+  "vertices": 17585,
+  "kb": 704.59
+}

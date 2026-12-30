@@ -1,0 +1,36 @@
+{
+  "id": "B5369",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Arquitectos #5369",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5369_real_vallart.glb",
+  "builderScript": "build_B5369.mjs",
+  "lat": 20.66581,
+  "lon": -103.425021,
+  "catedralOffsetM": [
+    -8059.5,
+    0,
+    1207.9
+  ],
+  "yawDeg": 174.2,
+  "streetFrontAzimuthDeg": 174.2,
+  "dimensionsM": {
+    "widthX": 16.6,
+    "heightY": 11.2,
+    "depthZ": 12
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10284,
+  "vertices": 19091,
+  "kb": 757.72
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4825",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cimas #4825",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4825_real_vallart.glb",
+  "builderScript": "build_B4825.mjs",
+  "lat": 20.674509,
+  "lon": -103.417946,
+  "catedralOffsetM": [
+    -7323.9,
+    0,
+    244.8
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 20.6,
+    "heightY": 11.2,
+    "depthZ": 13.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10758,
+  "vertices": 17124,
+  "kb": 690.82
+}

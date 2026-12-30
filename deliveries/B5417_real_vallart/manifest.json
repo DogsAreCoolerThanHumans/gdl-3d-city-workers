@@ -1,0 +1,36 @@
+{
+  "id": "B5417",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #5417",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5417_real_vallart.glb",
+  "builderScript": "build_B5417.mjs",
+  "lat": 20.669361,
+  "lon": -103.418275,
+  "catedralOffsetM": [
+    -7358.1,
+    0,
+    814.8
+  ],
+  "yawDeg": 98.5,
+  "streetFrontAzimuthDeg": 98.5,
+  "dimensionsM": {
+    "widthX": 15.2,
+    "heightY": 11.2,
+    "depthZ": 12.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10246,
+  "vertices": 19189,
+  "kb": 760.97
+}

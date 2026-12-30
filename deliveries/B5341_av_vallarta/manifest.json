@@ -1,0 +1,36 @@
+{
+  "id": "B5341",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Gabriele D'Annunzio #5341",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5341_av_vallarta.glb",
+  "builderScript": "build_B5341.mjs",
+  "lat": 20.679139,
+  "lon": -103.419542,
+  "catedralOffsetM": [
+    -7489.8,
+    0,
+    -267.8
+  ],
+  "yawDeg": 102.4,
+  "streetFrontAzimuthDeg": 102.4,
+  "dimensionsM": {
+    "widthX": 34,
+    "heightY": 7.6,
+    "depthZ": 29.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10422,
+  "vertices": 18092,
+  "kb": 724.61
+}

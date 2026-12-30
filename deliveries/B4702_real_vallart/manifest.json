@@ -1,0 +1,36 @@
+{
+  "id": "B4702",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #4702",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4702_real_vallart.glb",
+  "builderScript": "build_B4702.mjs",
+  "lat": 20.667051,
+  "lon": -103.423251,
+  "catedralOffsetM": [
+    -7875.5,
+    0,
+    1070.5
+  ],
+  "yawDeg": 174.1,
+  "streetFrontAzimuthDeg": 174.1,
+  "dimensionsM": {
+    "widthX": 21.1,
+    "heightY": 11.2,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10718,
+  "vertices": 19848,
+  "kb": 780.34
+}

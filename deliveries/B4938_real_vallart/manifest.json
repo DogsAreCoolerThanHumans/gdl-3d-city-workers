@@ -1,0 +1,36 @@
+{
+  "id": "B4938",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Santo Tomás de Aquino #4938",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4938_real_vallart.glb",
+  "builderScript": "build_B4938.mjs",
+  "lat": 20.666738,
+  "lon": -103.427579,
+  "catedralOffsetM": [
+    -8325.4,
+    0,
+    1105.2
+  ],
+  "yawDeg": 89.8,
+  "streetFrontAzimuthDeg": 89.8,
+  "dimensionsM": {
+    "widthX": 20.5,
+    "heightY": 11.2,
+    "depthZ": 14.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10320,
+  "vertices": 20270,
+  "kb": 794.42
+}

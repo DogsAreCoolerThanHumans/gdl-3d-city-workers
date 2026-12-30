@@ -1,0 +1,36 @@
+{
+  "id": "B5019",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias — Carl's Jr. #5019",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5019_plaza_galeri.glb",
+  "builderScript": "build_B5019.mjs",
+  "lat": 20.678646,
+  "lon": -103.431,
+  "catedralOffsetM": [
+    -8681.1,
+    0,
+    -213.2
+  ],
+  "yawDeg": 102.5,
+  "streetFrontAzimuthDeg": 102.5,
+  "dimensionsM": {
+    "widthX": 29.9,
+    "heightY": 7.6,
+    "depthZ": 13.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11206,
+  "vertices": 21748,
+  "kb": 852.41
+}

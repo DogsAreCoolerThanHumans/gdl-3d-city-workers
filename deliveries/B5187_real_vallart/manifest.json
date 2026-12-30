@@ -1,0 +1,36 @@
+{
+  "id": "B5187",
+  "wave": 18,
+  "title": "Bloque Real Vallarta — Junta de colonos La Estancia #5187",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5187_real_vallart.glb",
+  "builderScript": "build_B5187.mjs",
+  "lat": 20.67168,
+  "lon": -103.433119,
+  "catedralOffsetM": [
+    -8901.4,
+    0,
+    558
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 26.2,
+    "heightY": 7.6,
+    "depthZ": 6.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9218,
+  "vertices": 17772,
+  "kb": 700.17
+}

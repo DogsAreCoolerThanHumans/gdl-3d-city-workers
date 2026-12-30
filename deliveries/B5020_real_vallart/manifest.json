@@ -1,0 +1,36 @@
+{
+  "id": "B5020",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #5020",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5020_real_vallart.glb",
+  "builderScript": "build_B5020.mjs",
+  "lat": 20.673404,
+  "lon": -103.417568,
+  "catedralOffsetM": [
+    -7284.6,
+    0,
+    367.1
+  ],
+  "yawDeg": 141.8,
+  "streetFrontAzimuthDeg": 141.8,
+  "dimensionsM": {
+    "widthX": 18.1,
+    "heightY": 7.7,
+    "depthZ": 12.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9560,
+  "vertices": 14538,
+  "kb": 587.81
+}

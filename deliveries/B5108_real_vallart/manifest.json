@@ -1,0 +1,36 @@
+{
+  "id": "B5108",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #5108",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5108_real_vallart.glb",
+  "builderScript": "build_B5108.mjs",
+  "lat": 20.669078,
+  "lon": -103.431628,
+  "catedralOffsetM": [
+    -8746.4,
+    0,
+    846.1
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 9.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8864,
+  "vertices": 14482,
+  "kb": 580.86
+}

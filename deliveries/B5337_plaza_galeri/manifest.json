@@ -1,0 +1,36 @@
+{
+  "id": "B5337",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Johann Sebastián Bach #5337",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5337_plaza_galeri.glb",
+  "builderScript": "build_B5337.mjs",
+  "lat": 20.674629,
+  "lon": -103.433534,
+  "catedralOffsetM": [
+    -8944.5,
+    0,
+    231.5
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 14.4,
+    "heightY": 7.6,
+    "depthZ": 12.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8788,
+  "vertices": 15690,
+  "kb": 626.22
+}

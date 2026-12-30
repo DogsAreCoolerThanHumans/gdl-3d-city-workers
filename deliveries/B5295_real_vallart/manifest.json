@@ -1,0 +1,36 @@
+{
+  "id": "B5295",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Manuel J. Clouthier #5295",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5295_real_vallart.glb",
+  "builderScript": "build_B5295.mjs",
+  "lat": 20.668415,
+  "lon": -103.419302,
+  "catedralOffsetM": [
+    -7464.9,
+    0,
+    919.5
+  ],
+  "yawDeg": 21.3,
+  "streetFrontAzimuthDeg": 21.3,
+  "dimensionsM": {
+    "widthX": 34.8,
+    "heightY": 7.6,
+    "depthZ": 8.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9806,
+  "vertices": 18948,
+  "kb": 744.99
+}

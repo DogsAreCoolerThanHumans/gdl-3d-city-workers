@@ -1,0 +1,36 @@
+{
+  "id": "B4776",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Gabriele D'Annunzio #4776",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4776_av_vallarta.glb",
+  "builderScript": "build_B4776.mjs",
+  "lat": 20.679893,
+  "lon": -103.422179,
+  "catedralOffsetM": [
+    -7764,
+    0,
+    -351.3
+  ],
+  "yawDeg": 102.4,
+  "streetFrontAzimuthDeg": 102.4,
+  "dimensionsM": {
+    "widthX": 20,
+    "heightY": 11.2,
+    "depthZ": 12.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10938,
+  "vertices": 18914,
+  "kb": 744.61
+}

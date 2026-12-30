@@ -1,0 +1,36 @@
+{
+  "id": "B4962",
+  "wave": 18,
+  "title": "Bloque Real Vallarta — Silver #4962",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4962_real_vallart.glb",
+  "builderScript": "build_B4962.mjs",
+  "lat": 20.6694,
+  "lon": -103.431598,
+  "catedralOffsetM": [
+    -8743.2,
+    0,
+    810.4
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 28.1,
+    "heightY": 7.6,
+    "depthZ": 6.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9112,
+  "vertices": 17854,
+  "kb": 700.76
+}

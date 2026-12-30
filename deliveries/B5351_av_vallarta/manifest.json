@@ -1,0 +1,36 @@
+{
+  "id": "B5351",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Llanuras #5351",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5351_av_vallarta.glb",
+  "builderScript": "build_B5351.mjs",
+  "lat": 20.676091,
+  "lon": -103.417499,
+  "catedralOffsetM": [
+    -7277.4,
+    0,
+    69.6
+  ],
+  "yawDeg": 121.6,
+  "streetFrontAzimuthDeg": 121.6,
+  "dimensionsM": {
+    "widthX": 15,
+    "heightY": 7.6,
+    "depthZ": 12.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8932,
+  "vertices": 12862,
+  "kb": 526.86
+}

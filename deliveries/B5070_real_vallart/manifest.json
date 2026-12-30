@@ -1,0 +1,36 @@
+{
+  "id": "B5070",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Arquitectos #5070",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5070_real_vallart.glb",
+  "builderScript": "build_B5070.mjs",
+  "lat": 20.666233,
+  "lon": -103.425249,
+  "catedralOffsetM": [
+    -8083.2,
+    0,
+    1161.1
+  ],
+  "yawDeg": 174.3,
+  "streetFrontAzimuthDeg": 174.3,
+  "dimensionsM": {
+    "widthX": 19,
+    "heightY": 11.2,
+    "depthZ": 12
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10188,
+  "vertices": 20006,
+  "kb": 783.5
+}

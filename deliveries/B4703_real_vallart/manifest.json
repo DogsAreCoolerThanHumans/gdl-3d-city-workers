@@ -1,0 +1,36 @@
+{
+  "id": "B4703",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Privada Garbichi #4703",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4703_real_vallart.glb",
+  "builderScript": "build_B4703.mjs",
+  "lat": 20.671918,
+  "lon": -103.418278,
+  "catedralOffsetM": [
+    -7358.4,
+    0,
+    531.7
+  ],
+  "yawDeg": 17.3,
+  "streetFrontAzimuthDeg": 17.3,
+  "dimensionsM": {
+    "widthX": 17.3,
+    "heightY": 11.2,
+    "depthZ": 16.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10150,
+  "vertices": 17487,
+  "kb": 694.12
+}

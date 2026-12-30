@@ -1,0 +1,36 @@
+{
+  "id": "B5009",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #5009",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5009_real_vallart.glb",
+  "builderScript": "build_B5009.mjs",
+  "lat": 20.670931,
+  "lon": -103.41812,
+  "catedralOffsetM": [
+    -7342,
+    0,
+    640.9
+  ],
+  "yawDeg": 115.6,
+  "streetFrontAzimuthDeg": 115.6,
+  "dimensionsM": {
+    "widthX": 13.8,
+    "heightY": 11.2,
+    "depthZ": 12.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10210,
+  "vertices": 17917,
+  "kb": 716.03
+}

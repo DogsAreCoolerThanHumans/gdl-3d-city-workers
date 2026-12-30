@@ -1,0 +1,36 @@
+{
+  "id": "B4662",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #4662",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4662_av_vallarta.glb",
+  "builderScript": "build_B4662.mjs",
+  "lat": 20.678425,
+  "lon": -103.420209,
+  "catedralOffsetM": [
+    -7559.2,
+    0,
+    -188.8
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 7.9,
+    "heightY": 7.6,
+    "depthZ": 5.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8368,
+  "vertices": 16582,
+  "kb": 652.5
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5327",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #5327",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5327_av_vallarta.glb",
+  "builderScript": "build_B5327.mjs",
+  "lat": 20.680953,
+  "lon": -103.427959,
+  "catedralOffsetM": [
+    -8364.9,
+    0,
+    -468.7
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 21,
+    "heightY": 7.6,
+    "depthZ": 19.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8782,
+  "vertices": 14095,
+  "kb": 567.72
+}

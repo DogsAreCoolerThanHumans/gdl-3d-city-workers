@@ -1,0 +1,36 @@
+{
+  "id": "B4861",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #4861",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4861_real_vallart.glb",
+  "builderScript": "build_B4861.mjs",
+  "lat": 20.670374,
+  "lon": -103.418642,
+  "catedralOffsetM": [
+    -7396.3,
+    0,
+    702.6
+  ],
+  "yawDeg": 90.4,
+  "streetFrontAzimuthDeg": 90.4,
+  "dimensionsM": {
+    "widthX": 11.7,
+    "heightY": 7.6,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8862,
+  "vertices": 13732,
+  "kb": 562.04
+}

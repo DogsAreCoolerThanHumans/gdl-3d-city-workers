@@ -1,0 +1,36 @@
+{
+  "id": "B5068",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Alejandro Dumas #5068",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5068_av_vallarta.glb",
+  "builderScript": "build_B5068.mjs",
+  "lat": 20.680979,
+  "lon": -103.425843,
+  "catedralOffsetM": [
+    -8144.9,
+    0,
+    -471.5
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 18.6,
+    "heightY": 7.6,
+    "depthZ": 12.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9560,
+  "vertices": 14538,
+  "kb": 587.77
+}

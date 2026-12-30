@@ -1,0 +1,36 @@
+{
+  "id": "B4941",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Arquitectos #4941",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4941_real_vallart.glb",
+  "builderScript": "build_B4941.mjs",
+  "lat": 20.666441,
+  "lon": -103.424828,
+  "catedralOffsetM": [
+    -8039.4,
+    0,
+    1138
+  ],
+  "yawDeg": 174.3,
+  "streetFrontAzimuthDeg": 174.3,
+  "dimensionsM": {
+    "widthX": 15.8,
+    "heightY": 15.1,
+    "depthZ": 14.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11316,
+  "vertices": 20640,
+  "kb": 815.04
+}

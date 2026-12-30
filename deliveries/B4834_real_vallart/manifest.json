@@ -1,0 +1,36 @@
+{
+  "id": "B4834",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Manuel Buendía #4834",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4834_real_vallart.glb",
+  "builderScript": "build_B4834.mjs",
+  "lat": 20.668845,
+  "lon": -103.419841,
+  "catedralOffsetM": [
+    -7520.9,
+    0,
+    871.9
+  ],
+  "yawDeg": 20.4,
+  "streetFrontAzimuthDeg": 20.4,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7754,
+  "vertices": 14025,
+  "kb": 557.41
+}

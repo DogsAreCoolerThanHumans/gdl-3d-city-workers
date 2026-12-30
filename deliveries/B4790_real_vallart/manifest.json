@@ -1,0 +1,36 @@
+{
+  "id": "B4790",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cimas #4790",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4790_real_vallart.glb",
+  "builderScript": "build_B4790.mjs",
+  "lat": 20.675245,
+  "lon": -103.418136,
+  "catedralOffsetM": [
+    -7343.7,
+    0,
+    163.3
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 15.9,
+    "heightY": 18.2,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 14432,
+  "vertices": 25771,
+  "kb": 1013.64
+}

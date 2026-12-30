@@ -1,0 +1,36 @@
+{
+  "id": "B5035",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #5035",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5035_av_vallarta.glb",
+  "builderScript": "build_B5035.mjs",
+  "lat": 20.680625,
+  "lon": -103.427622,
+  "catedralOffsetM": [
+    -8329.9,
+    0,
+    -432.3
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 18.5,
+    "heightY": 11.2,
+    "depthZ": 15.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10236,
+  "vertices": 16056,
+  "kb": 649.57
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4950",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #4950",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4950_av_vallarta.glb",
+  "builderScript": "build_B4950.mjs",
+  "lat": 20.677893,
+  "lon": -103.419177,
+  "catedralOffsetM": [
+    -7451.9,
+    0,
+    -129.9
+  ],
+  "yawDeg": 100.2,
+  "streetFrontAzimuthDeg": 100.2,
+  "dimensionsM": {
+    "widthX": 23.7,
+    "heightY": 7.6,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9220,
+  "vertices": 18070,
+  "kb": 709.81
+}

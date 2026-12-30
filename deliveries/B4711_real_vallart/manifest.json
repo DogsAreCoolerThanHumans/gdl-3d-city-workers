@@ -1,0 +1,36 @@
+{
+  "id": "B4711",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Santo Tomás de Aquino #4711",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4711_real_vallart.glb",
+  "builderScript": "build_B4711.mjs",
+  "lat": 20.666902,
+  "lon": -103.426869,
+  "catedralOffsetM": [
+    -8251.6,
+    0,
+    1087
+  ],
+  "yawDeg": 89.3,
+  "streetFrontAzimuthDeg": 89.3,
+  "dimensionsM": {
+    "widthX": 16.2,
+    "heightY": 11.2,
+    "depthZ": 16
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10178,
+  "vertices": 15911,
+  "kb": 644.13
+}

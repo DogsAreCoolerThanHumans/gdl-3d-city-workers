@@ -1,0 +1,36 @@
+{
+  "id": "B5251",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ecónomos #5251",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5251_real_vallart.glb",
+  "builderScript": "build_B5251.mjs",
+  "lat": 20.665995,
+  "lon": -103.425638,
+  "catedralOffsetM": [
+    -8123.6,
+    0,
+    1187.4
+  ],
+  "yawDeg": 80.7,
+  "streetFrontAzimuthDeg": 80.7,
+  "dimensionsM": {
+    "widthX": 21.5,
+    "heightY": 21.8,
+    "depthZ": 15.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 13936,
+  "vertices": 21619,
+  "kb": 866.01
+}

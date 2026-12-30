@@ -1,0 +1,36 @@
+{
+  "id": "B5347",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #5347",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5347_real_vallart.glb",
+  "builderScript": "build_B5347.mjs",
+  "lat": 20.668483,
+  "lon": -103.431566,
+  "catedralOffsetM": [
+    -8739.9,
+    0,
+    912
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 5.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8246,
+  "vertices": 10791,
+  "kb": 452.82
+}

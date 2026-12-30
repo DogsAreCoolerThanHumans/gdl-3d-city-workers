@@ -1,0 +1,36 @@
+{
+  "id": "B4959",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Wolfgang Amadeus Mozart #4959",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4959_real_vallart.glb",
+  "builderScript": "build_B4959.mjs",
+  "lat": 20.673126,
+  "lon": -103.433016,
+  "catedralOffsetM": [
+    -8890.7,
+    0,
+    397.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 16.2,
+    "heightY": 8,
+    "depthZ": 13.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9646,
+  "vertices": 18628,
+  "kb": 732.68
+}

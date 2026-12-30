@@ -1,0 +1,36 @@
+{
+  "id": "B5293",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #5293",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5293_real_vallart.glb",
+  "builderScript": "build_B5293.mjs",
+  "lat": 20.66978,
+  "lon": -103.432451,
+  "catedralOffsetM": [
+    -8831.9,
+    0,
+    768.4
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 12.5,
+    "heightY": 7.6,
+    "depthZ": 12.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9108,
+  "vertices": 14354,
+  "kb": 583.68
+}

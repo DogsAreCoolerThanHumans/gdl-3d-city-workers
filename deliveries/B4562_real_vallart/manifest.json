@@ -1,0 +1,36 @@
+{
+  "id": "B4562",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #4562",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4562_real_vallart.glb",
+  "builderScript": "build_B4562.mjs",
+  "lat": 20.671919,
+  "lon": -103.432261,
+  "catedralOffsetM": [
+    -8812.2,
+    0,
+    531.5
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 15.6,
+    "heightY": 11.2,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11484,
+  "vertices": 20725,
+  "kb": 819.78
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4811",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Llanuras #4811",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4811_av_vallarta.glb",
+  "builderScript": "build_B4811.mjs",
+  "lat": 20.677199,
+  "lon": -103.418952,
+  "catedralOffsetM": [
+    -7428.5,
+    0,
+    -53
+  ],
+  "yawDeg": 105.9,
+  "streetFrontAzimuthDeg": 105.9,
+  "dimensionsM": {
+    "widthX": 26.7,
+    "heightY": 7.6,
+    "depthZ": 32.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9432,
+  "vertices": 14913,
+  "kb": 600.41
+}

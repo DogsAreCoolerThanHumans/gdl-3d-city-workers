@@ -1,0 +1,36 @@
+{
+  "id": "B5439",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Benedetto Croce #5439",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5439_av_vallarta.glb",
+  "builderScript": "build_B5439.mjs",
+  "lat": 20.681532,
+  "lon": -103.426055,
+  "catedralOffsetM": [
+    -8167,
+    0,
+    -532.8
+  ],
+  "yawDeg": 12.9,
+  "streetFrontAzimuthDeg": 12.9,
+  "dimensionsM": {
+    "widthX": 13.6,
+    "heightY": 7.6,
+    "depthZ": 13.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9410,
+  "vertices": 18156,
+  "kb": 714.74
+}

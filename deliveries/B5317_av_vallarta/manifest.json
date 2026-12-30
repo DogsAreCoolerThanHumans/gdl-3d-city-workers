@@ -1,0 +1,36 @@
+{
+  "id": "B5317",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Benedetto Croce #5317",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5317_av_vallarta.glb",
+  "builderScript": "build_B5317.mjs",
+  "lat": 20.681267,
+  "lon": -103.426495,
+  "catedralOffsetM": [
+    -8212.7,
+    0,
+    -503.4
+  ],
+  "yawDeg": 13.1,
+  "streetFrontAzimuthDeg": 13.1,
+  "dimensionsM": {
+    "widthX": 18.1,
+    "heightY": 8.2,
+    "depthZ": 15.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9564,
+  "vertices": 16740,
+  "kb": 671.89
+}

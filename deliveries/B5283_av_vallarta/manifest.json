@@ -1,0 +1,36 @@
+{
+  "id": "B5283",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Maurice Baring #5283",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5283_av_vallarta.glb",
+  "builderScript": "build_B5283.mjs",
+  "lat": 20.679878,
+  "lon": -103.420623,
+  "catedralOffsetM": [
+    -7602.2,
+    0,
+    -349.6
+  ],
+  "yawDeg": 13.7,
+  "streetFrontAzimuthDeg": 13.7,
+  "dimensionsM": {
+    "widthX": 21.8,
+    "heightY": 7.6,
+    "depthZ": 13.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10654,
+  "vertices": 20644,
+  "kb": 810.37
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4720",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Praderas #4720",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4720_av_vallarta.glb",
+  "builderScript": "build_B4720.mjs",
+  "lat": 20.677972,
+  "lon": -103.41969,
+  "catedralOffsetM": [
+    -7505.2,
+    0,
+    -138.6
+  ],
+  "yawDeg": 102.3,
+  "streetFrontAzimuthDeg": 102.3,
+  "dimensionsM": {
+    "widthX": 17.3,
+    "heightY": 7.6,
+    "depthZ": 13.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9586,
+  "vertices": 14804,
+  "kb": 597.26
+}

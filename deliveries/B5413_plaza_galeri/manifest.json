@@ -1,0 +1,36 @@
+{
+  "id": "B5413",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Claude Debussy #5413",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5413_plaza_galeri.glb",
+  "builderScript": "build_B5413.mjs",
+  "lat": 20.675417,
+  "lon": -103.433516,
+  "catedralOffsetM": [
+    -8942.7,
+    0,
+    144.3
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 15.7,
+    "heightY": 7.6,
+    "depthZ": 7.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9126,
+  "vertices": 14088,
+  "kb": 575.34
+}

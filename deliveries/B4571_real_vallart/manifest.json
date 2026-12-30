@@ -1,0 +1,36 @@
+{
+  "id": "B4571",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #4571",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4571_real_vallart.glb",
+  "builderScript": "build_B4571.mjs",
+  "lat": 20.668833,
+  "lon": -103.420322,
+  "catedralOffsetM": [
+    -7570.9,
+    0,
+    873.2
+  ],
+  "yawDeg": 80.1,
+  "streetFrontAzimuthDeg": 80.1,
+  "dimensionsM": {
+    "widthX": 9.4,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8472,
+  "vertices": 12048,
+  "kb": 497.2
+}

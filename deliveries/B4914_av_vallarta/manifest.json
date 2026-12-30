@@ -1,0 +1,36 @@
+{
+  "id": "B4914",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Rafael Sanzio #4914",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4914_av_vallarta.glb",
+  "builderScript": "build_B4914.mjs",
+  "lat": 20.67988,
+  "lon": -103.429043,
+  "catedralOffsetM": [
+    -8477.6,
+    0,
+    -349.9
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 14.1,
+    "heightY": 7.6,
+    "depthZ": 12.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8832,
+  "vertices": 17294,
+  "kb": 681.06
+}

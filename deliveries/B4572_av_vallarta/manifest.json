@@ -1,0 +1,36 @@
+{
+  "id": "B4572",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #4572",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4572_av_vallarta.glb",
+  "builderScript": "build_B4572.mjs",
+  "lat": 20.678286,
+  "lon": -103.420205,
+  "catedralOffsetM": [
+    -7558.8,
+    0,
+    -173.4
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 18.8,
+    "heightY": 7.6,
+    "depthZ": 5.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10266,
+  "vertices": 14814,
+  "kb": 599.07
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4735",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #4735",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4735_real_vallart.glb",
+  "builderScript": "build_B4735.mjs",
+  "lat": 20.67096,
+  "lon": -103.418581,
+  "catedralOffsetM": [
+    -7389.9,
+    0,
+    637.7
+  ],
+  "yawDeg": 115.6,
+  "streetFrontAzimuthDeg": 115.6,
+  "dimensionsM": {
+    "widthX": 6.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8242,
+  "vertices": 10556,
+  "kb": 445.36
+}

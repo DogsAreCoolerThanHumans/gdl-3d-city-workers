@@ -1,0 +1,36 @@
+{
+  "id": "B5322",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Gabriele D'Annunzio #5322",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5322_av_vallarta.glb",
+  "builderScript": "build_B5322.mjs",
+  "lat": 20.679341,
+  "lon": -103.419818,
+  "catedralOffsetM": [
+    -7518.5,
+    0,
+    -290.2
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 21.2,
+    "heightY": 11.2,
+    "depthZ": 14.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10344,
+  "vertices": 20318,
+  "kb": 796.26
+}

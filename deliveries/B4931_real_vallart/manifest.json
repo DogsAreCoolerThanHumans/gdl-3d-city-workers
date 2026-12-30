@@ -1,0 +1,36 @@
+{
+  "id": "B4931",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #4931",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4931_real_vallart.glb",
+  "builderScript": "build_B4931.mjs",
+  "lat": 20.669795,
+  "lon": -103.418876,
+  "catedralOffsetM": [
+    -7420.6,
+    0,
+    766.7
+  ],
+  "yawDeg": 0.5,
+  "streetFrontAzimuthDeg": 0.5,
+  "dimensionsM": {
+    "widthX": 32.8,
+    "heightY": 7.6,
+    "depthZ": 36.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9780,
+  "vertices": 15455,
+  "kb": 621.49
+}

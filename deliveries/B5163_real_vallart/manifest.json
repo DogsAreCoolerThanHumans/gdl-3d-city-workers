@@ -1,0 +1,36 @@
+{
+  "id": "B5163",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cimas #5163",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5163_real_vallart.glb",
+  "builderScript": "build_B5163.mjs",
+  "lat": 20.674052,
+  "lon": -103.41736,
+  "catedralOffsetM": [
+    -7263,
+    0,
+    295.4
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 17.4,
+    "heightY": 11.2,
+    "depthZ": 17.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10886,
+  "vertices": 21108,
+  "kb": 826.35
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4695",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a la Meseta #4695",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4695_av_vallarta.glb",
+  "builderScript": "build_B4695.mjs",
+  "lat": 20.675963,
+  "lon": -103.418499,
+  "catedralOffsetM": [
+    -7381.4,
+    0,
+    83.8
+  ],
+  "yawDeg": 43.4,
+  "streetFrontAzimuthDeg": 43.4,
+  "dimensionsM": {
+    "widthX": 18.3,
+    "heightY": 7.6,
+    "depthZ": 17.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10618,
+  "vertices": 20572,
+  "kb": 807.59
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B4990",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Félix Mendelssohn #4990",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4990_real_vallart.glb",
+  "builderScript": "build_B4990.mjs",
+  "lat": 20.668564,
+  "lon": -103.430931,
+  "catedralOffsetM": [
+    -8673.9,
+    0,
+    903
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 10.4,
+    "heightY": 7.6,
+    "depthZ": 7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8554,
+  "vertices": 16882,
+  "kb": 663.35
+}

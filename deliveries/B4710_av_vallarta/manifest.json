@@ -1,0 +1,36 @@
+{
+  "id": "B4710",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #4710",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4710_av_vallarta.glb",
+  "builderScript": "build_B4710.mjs",
+  "lat": 20.679214,
+  "lon": -103.421127,
+  "catedralOffsetM": [
+    -7654.6,
+    0,
+    -276.1
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 4.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8224,
+  "vertices": 16294,
+  "kb": 641.5
+}

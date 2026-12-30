@@ -1,0 +1,36 @@
+{
+  "id": "B5255",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Gabriele D'Annunzio #5255",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5255_av_vallarta.glb",
+  "builderScript": "build_B5255.mjs",
+  "lat": 20.679014,
+  "lon": -103.419611,
+  "catedralOffsetM": [
+    -7497,
+    0,
+    -254
+  ],
+  "yawDeg": 102.4,
+  "streetFrontAzimuthDeg": 102.4,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7680,
+  "vertices": 9743,
+  "kb": 408.2
+}

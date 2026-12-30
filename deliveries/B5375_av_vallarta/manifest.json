@@ -1,0 +1,36 @@
+{
+  "id": "B5375",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Praderas #5375",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5375_av_vallarta.glb",
+  "builderScript": "build_B5375.mjs",
+  "lat": 20.677201,
+  "lon": -103.417947,
+  "catedralOffsetM": [
+    -7324,
+    0,
+    -53.3
+  ],
+  "yawDeg": 121.4,
+  "streetFrontAzimuthDeg": 121.4,
+  "dimensionsM": {
+    "widthX": 20,
+    "heightY": 18.3,
+    "depthZ": 16.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12234,
+  "vertices": 22129,
+  "kb": 870.41
+}

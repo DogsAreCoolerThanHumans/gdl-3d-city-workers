@@ -1,0 +1,36 @@
+{
+  "id": "B4747",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Johannes Brahms #4747",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4747_real_vallart.glb",
+  "builderScript": "build_B4747.mjs",
+  "lat": 20.673056,
+  "lon": -103.432676,
+  "catedralOffsetM": [
+    -8855.3,
+    0,
+    405.7
+  ],
+  "yawDeg": 13.8,
+  "streetFrontAzimuthDeg": 13.8,
+  "dimensionsM": {
+    "widthX": 21,
+    "heightY": 14.3,
+    "depthZ": 14.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11496,
+  "vertices": 17926,
+  "kb": 722.66
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5210",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Praderas #5210",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5210_av_vallarta.glb",
+  "builderScript": "build_B5210.mjs",
+  "lat": 20.677283,
+  "lon": -103.418299,
+  "catedralOffsetM": [
+    -7360.6,
+    0,
+    -62.3
+  ],
+  "yawDeg": 118,
+  "streetFrontAzimuthDeg": 118,
+  "dimensionsM": {
+    "widthX": 16.5,
+    "heightY": 8.5,
+    "depthZ": 15.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10508,
+  "vertices": 18127,
+  "kb": 721.89
+}

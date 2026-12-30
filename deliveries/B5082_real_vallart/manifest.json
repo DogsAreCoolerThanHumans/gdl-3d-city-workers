@@ -1,0 +1,36 @@
+{
+  "id": "B5082",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #5082",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5082_real_vallart.glb",
+  "builderScript": "build_B5082.mjs",
+  "lat": 20.672574,
+  "lon": -103.433157,
+  "catedralOffsetM": [
+    -8905.3,
+    0,
+    459
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 21.8,
+    "heightY": 21.8,
+    "depthZ": 17.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 14088,
+  "vertices": 27806,
+  "kb": 1081.5
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5411",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #5411",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5411_real_vallart.glb",
+  "builderScript": "build_B5411.mjs",
+  "lat": 20.66601,
+  "lon": -103.423182,
+  "catedralOffsetM": [
+    -7868.3,
+    0,
+    1185.8
+  ],
+  "yawDeg": 173.1,
+  "streetFrontAzimuthDeg": 173.1,
+  "dimensionsM": {
+    "widthX": 18.8,
+    "heightY": 22.2,
+    "depthZ": 18.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 17076,
+  "vertices": 30499,
+  "kb": 1192.27
+}

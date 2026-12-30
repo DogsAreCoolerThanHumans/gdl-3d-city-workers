@@ -1,0 +1,36 @@
+{
+  "id": "B4564",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Toreros #4564",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B4564_real_vallart.glb",
+  "builderScript": "build_B4564.mjs",
+  "lat": 20.668316,
+  "lon": -103.429739,
+  "catedralOffsetM": [
+    -8550,
+    0,
+    930.4
+  ],
+  "yawDeg": 172.3,
+  "streetFrontAzimuthDeg": 172.3,
+  "dimensionsM": {
+    "widthX": 11.4,
+    "heightY": 7.6,
+    "depthZ": 8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9130,
+  "vertices": 12884,
+  "kb": 527.09
+}

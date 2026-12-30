@@ -1,0 +1,36 @@
+{
+  "id": "B5294",
+  "wave": 18,
+  "title": "Bloque Real Vallarta — El Portón #5294",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5294_real_vallart.glb",
+  "builderScript": "build_B5294.mjs",
+  "lat": 20.680242,
+  "lon": -103.429512,
+  "catedralOffsetM": [
+    -8526.4,
+    0,
+    -389.9
+  ],
+  "yawDeg": 114.7,
+  "streetFrontAzimuthDeg": 114.7,
+  "dimensionsM": {
+    "widthX": 27.7,
+    "heightY": 7.6,
+    "depthZ": 23.8
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11132,
+  "vertices": 20171,
+  "kb": 798.27
+}

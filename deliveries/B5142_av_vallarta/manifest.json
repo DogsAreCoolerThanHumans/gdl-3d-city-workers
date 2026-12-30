@@ -1,0 +1,36 @@
+{
+  "id": "B5142",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Gabriele D'Annunzio #5142",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5142_av_vallarta.glb",
+  "builderScript": "build_B5142.mjs",
+  "lat": 20.679212,
+  "lon": -103.420051,
+  "catedralOffsetM": [
+    -7542.8,
+    0,
+    -275.9
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 24,
+    "heightY": 7.6,
+    "depthZ": 8.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9040,
+  "vertices": 17710,
+  "kb": 696.12
+}

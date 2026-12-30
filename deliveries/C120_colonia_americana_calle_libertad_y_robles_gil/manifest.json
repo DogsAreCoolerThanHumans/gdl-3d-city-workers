@@ -1,0 +1,68 @@
+{
+  "id": "C120",
+  "title": "Colonia Americana Calle Libertad y Robles Gil",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C120_colonia_americana_calle_libertad_y_robles_gil.glb",
+  "builderScript": "build_C120.mjs",
+  "lat": 20.6716,
+  "lon": -103.3665,
+  "catedralOffsetM": [
+    -1975.3,
+    0,
+    566.9
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C120_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Libertad",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": -10.5,
+      "widthM": 3.4,
+      "heightM": 3.8,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3497852,
+    "kb": 3415.87,
+    "vertices": 86384,
+    "triangles": 59566,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      35.6685,
+      18.42,
+      46
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V235",
+  "title": "Nissan Tsuru Tuneado Callejero — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V235_nissan_tsuru_tuneado_callejero_variante.glb",
+  "builderScript": "build_V235.mjs",
+  "lat": 20.676383,
+  "lon": -103.423841,
+  "catedralOffsetM": [
+    -7936.8,
+    0,
+    37.3
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 1.72,
+    "heightY": 1.38,
+    "depthZ": 4.35
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V235_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 477796,
+    "kb": 466.6,
+    "vertices": 10814,
+    "triangles": 11944,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9528,
+      0,
+      -2.2165
+    ],
+    "bboxMax": [
+      0.9528,
+      1.44,
+      2.2345
+    ]
+  }
+}

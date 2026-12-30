@@ -1,0 +1,54 @@
+{
+  "id": "V392",
+  "title": "Camioneta Van Taller Movil Guitarras — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V392_camioneta_van_taller_movil_guitarras_ver.glb",
+  "builderScript": "build_V392.mjs",
+  "lat": 20.666164,
+  "lon": -103.40408,
+  "catedralOffsetM": [
+    -5882.3,
+    0,
+    1168.7
+  ],
+  "yawDeg": 78.8,
+  "streetFrontAzimuthDeg": 78.8,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.38,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V392_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 570408,
+    "kb": 557.04,
+    "vertices": 13065,
+    "triangles": 13844,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.025,
+      0,
+      -2.72
+    ],
+    "bboxMax": [
+      1.045,
+      2.388,
+      2.73
+    ]
+  }
+}

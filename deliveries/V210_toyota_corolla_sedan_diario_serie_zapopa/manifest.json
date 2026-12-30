@@ -1,0 +1,54 @@
+{
+  "id": "V210",
+  "title": "Toyota Corolla Sedan Diario — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V210_toyota_corolla_sedan_diario_serie_zapopa.glb",
+  "builderScript": "build_V210.mjs",
+  "lat": 20.677724,
+  "lon": -103.422941,
+  "catedralOffsetM": [
+    -7843.2,
+    0,
+    -111.2
+  ],
+  "yawDeg": 6.9,
+  "streetFrontAzimuthDeg": 6.9,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V210_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 571440,
+    "kb": 558.05,
+    "vertices": 12961,
+    "triangles": 14488,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9155,
+      0,
+      -2.38
+    ],
+    "bboxMax": [
+      0.9155,
+      1.4425,
+      2.38
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V415",
+  "title": "Policia de Guadalajara Patrulla Interceptor — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V415_policia_de_guadalajara_patrulla_intercep.glb",
+  "builderScript": "build_V415.mjs",
+  "lat": 20.667736,
+  "lon": -103.431647,
+  "catedralOffsetM": [
+    -8748.3,
+    0,
+    994.7
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 1.92,
+    "heightY": 1.62,
+    "depthZ": 5.05
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V415_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 529508,
+    "kb": 517.1,
+    "vertices": 11985,
+    "triangles": 13884,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.005,
+      0,
+      -2.5503
+    ],
+    "bboxMax": [
+      1.005,
+      1.6777,
+      2.6772
+    ]
+  }
+}

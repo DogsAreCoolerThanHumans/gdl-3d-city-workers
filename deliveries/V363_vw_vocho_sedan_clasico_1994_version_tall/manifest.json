@@ -1,0 +1,54 @@
+{
+  "id": "V363",
+  "title": "VW Vocho Sedan Clasico 1994 — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V363_vw_vocho_sedan_clasico_1994_version_tall.glb",
+  "builderScript": "build_V363.mjs",
+  "lat": 20.674994,
+  "lon": -103.353496,
+  "catedralOffsetM": [
+    -623.4,
+    0,
+    191.1
+  ],
+  "yawDeg": 87.7,
+  "streetFrontAzimuthDeg": 87.7,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V363_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 649672,
+    "kb": 634.45,
+    "vertices": 14852,
+    "triangles": 16180,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.815,
+      0,
+      -2.075
+    ],
+    "bboxMax": [
+      0.815,
+      1.53,
+      2.075
+    ]
+  }
+}

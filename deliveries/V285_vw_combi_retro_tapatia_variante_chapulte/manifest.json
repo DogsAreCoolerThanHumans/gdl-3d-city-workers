@@ -1,0 +1,54 @@
+{
+  "id": "V285",
+  "title": "VW Combi Retro Tapatia — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V285_vw_combi_retro_tapatia_variante_chapulte.glb",
+  "builderScript": "build_V285.mjs",
+  "lat": 20.661891,
+  "lon": -103.395589,
+  "catedralOffsetM": [
+    -4999.6,
+    0,
+    1641.8
+  ],
+  "yawDeg": 31.8,
+  "streetFrontAzimuthDeg": 31.8,
+  "dimensionsM": {
+    "widthX": 1.75,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V285_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 574688,
+    "kb": 561.22,
+    "vertices": 13125,
+    "triangles": 14064,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.895,
+      0,
+      -2.34
+    ],
+    "bboxMax": [
+      0.895,
+      1.945,
+      2.36
+    ]
+  }
+}

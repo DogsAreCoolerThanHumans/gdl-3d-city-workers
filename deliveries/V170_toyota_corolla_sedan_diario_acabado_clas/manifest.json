@@ -1,0 +1,54 @@
+{
+  "id": "V170",
+  "title": "Toyota Corolla Sedan Diario — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V170_toyota_corolla_sedan_diario_acabado_clas.glb",
+  "builderScript": "build_V170.mjs",
+  "lat": 20.670931,
+  "lon": -103.384716,
+  "catedralOffsetM": [
+    -3869.2,
+    0,
+    640.9
+  ],
+  "yawDeg": 178.6,
+  "streetFrontAzimuthDeg": 178.6,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V170_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 562344,
+    "kb": 549.16,
+    "vertices": 12737,
+    "triangles": 14316,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9155,
+      0,
+      -2.38
+    ],
+    "bboxMax": [
+      0.9155,
+      1.4299,
+      2.38
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V324",
+  "title": "VW Vocho Restomod Baja Chapu — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V324_vw_vocho_restomod_baja_chapu_paquete_urb.glb",
+  "builderScript": "build_V324.mjs",
+  "lat": 20.696549,
+  "lon": -103.415838,
+  "catedralOffsetM": [
+    -7104.8,
+    0,
+    -2195.4
+  ],
+  "yawDeg": 168.2,
+  "streetFrontAzimuthDeg": 168.2,
+  "dimensionsM": {
+    "widthX": 1.62,
+    "heightY": 1.54,
+    "depthZ": 4.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V324_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 590536,
+    "kb": 576.7,
+    "vertices": 13300,
+    "triangles": 16156,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.8194,
+      0,
+      -2.0552
+    ],
+    "bboxMax": [
+      0.8194,
+      1.5304,
+      2.0645
+    ]
+  }
+}

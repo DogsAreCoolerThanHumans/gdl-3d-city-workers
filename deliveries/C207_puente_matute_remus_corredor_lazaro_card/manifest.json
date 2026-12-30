@@ -1,0 +1,64 @@
+{
+  "id": "C207",
+  "title": "Puente Matute Remus Corredor Lazaro Cardenas — Tramo 1",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C207_puente_matute_remus_corredor_lazaro_card.glb",
+  "builderScript": "build_C207.mjs",
+  "lat": 20.666,
+  "lon": -103.3935,
+  "catedralOffsetM": [
+    -4782.4,
+    0,
+    1186.9
+  ],
+  "yawDeg": 92,
+  "streetFrontAzimuthDeg": 92,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C207_Root",
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Puente",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11,
+      "widthM": 3.6,
+      "heightM": 4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 1994816,
+    "kb": 1948.06,
+    "vertices": 48857,
+    "triangles": 35462,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -32.01,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      32.01,
+      17.92,
+      22
+    ]
+  }
+}

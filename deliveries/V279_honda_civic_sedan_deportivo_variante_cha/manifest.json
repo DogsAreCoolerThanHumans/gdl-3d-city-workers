@@ -1,0 +1,54 @@
+{
+  "id": "V279",
+  "title": "Honda Civic Sedan Deportivo — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V279_honda_civic_sedan_deportivo_variante_cha.glb",
+  "builderScript": "build_V279.mjs",
+  "lat": 20.680237,
+  "lon": -103.427367,
+  "catedralOffsetM": [
+    -8303.4,
+    0,
+    -389.4
+  ],
+  "yawDeg": 102.5,
+  "streetFrontAzimuthDeg": 102.5,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.42,
+    "depthZ": 4.65
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V279_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 562340,
+    "kb": 549.16,
+    "vertices": 12737,
+    "triangles": 14316,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.925,
+      0,
+      -2.39
+    ],
+    "bboxMax": [
+      0.925,
+      1.4099,
+      2.39
+    ]
+  }
+}

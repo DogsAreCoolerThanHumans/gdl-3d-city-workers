@@ -1,0 +1,54 @@
+{
+  "id": "V354",
+  "title": "Nissan Tsuru Sitio Blanco Zapopan — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V354_nissan_tsuru_sitio_blanco_zapopan_versio.glb",
+  "builderScript": "build_V354.mjs",
+  "lat": 20.676761,
+  "lon": -103.383582,
+  "catedralOffsetM": [
+    -3751.3,
+    0,
+    -4.5
+  ],
+  "yawDeg": 90.3,
+  "streetFrontAzimuthDeg": 90.3,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V354_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 631348,
+    "kb": 616.55,
+    "vertices": 14460,
+    "triangles": 15468,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.84,
+      0,
+      -2.185
+    ],
+    "bboxMax": [
+      0.84,
+      1.4425,
+      2.185
+    ]
+  }
+}

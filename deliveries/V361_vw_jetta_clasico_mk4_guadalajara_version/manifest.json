@@ -1,0 +1,54 @@
+{
+  "id": "V361",
+  "title": "VW Jetta Clasico MK4 Guadalajara — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V361_vw_jetta_clasico_mk4_guadalajara_version.glb",
+  "builderScript": "build_V361.mjs",
+  "lat": 20.677453,
+  "lon": -103.342128,
+  "catedralOffsetM": [
+    558.5,
+    0,
+    -81.2
+  ],
+  "yawDeg": 88.1,
+  "streetFrontAzimuthDeg": 88.1,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.44,
+    "depthZ": 4.38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V361_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 567384,
+    "kb": 554.09,
+    "vertices": 12857,
+    "triangles": 14436,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.8965,
+      0,
+      -2.255
+    ],
+    "bboxMax": [
+      0.8965,
+      1.4899,
+      2.255
+    ]
+  }
+}

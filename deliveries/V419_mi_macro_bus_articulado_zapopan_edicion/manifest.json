@@ -1,0 +1,54 @@
+{
+  "id": "V419",
+  "title": "Mi Macro Bus Articulado Zapopan — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V419_mi_macro_bus_articulado_zapopan_edicion.glb",
+  "builderScript": "build_V419.mjs",
+  "lat": 20.671568,
+  "lon": -103.43096,
+  "catedralOffsetM": [
+    -8676.9,
+    0,
+    570.4
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V419_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 813308,
+    "kb": 794.25,
+    "vertices": 19036,
+    "triangles": 18376,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.325,
+      0,
+      -9.09
+    ],
+    "bboxMax": [
+      1.325,
+      3.3,
+      9.12
+    ]
+  }
+}

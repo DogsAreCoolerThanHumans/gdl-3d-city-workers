@@ -1,0 +1,54 @@
+{
+  "id": "V121",
+  "title": "VW Jetta Clasico MK4 Guadalajara — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V121_vw_jetta_clasico_mk4_guadalajara_version.glb",
+  "builderScript": "build_V121.mjs",
+  "lat": 20.676202,
+  "lon": -103.42205,
+  "catedralOffsetM": [
+    -7750.6,
+    0,
+    57.4
+  ],
+  "yawDeg": 19.6,
+  "streetFrontAzimuthDeg": 19.6,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.44,
+    "depthZ": 4.38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V121_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 614348,
+    "kb": 599.95,
+    "vertices": 14032,
+    "triangles": 15204,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.87,
+      0,
+      -2.225
+    ],
+    "bboxMax": [
+      0.87,
+      1.445,
+      2.225
+    ]
+  }
+}

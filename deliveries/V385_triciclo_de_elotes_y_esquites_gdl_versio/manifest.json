@@ -1,0 +1,54 @@
+{
+  "id": "V385",
+  "title": "Triciclo de Elotes y Esquites GDL — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V385_triciclo_de_elotes_y_esquites_gdl_versio.glb",
+  "builderScript": "build_V385.mjs",
+  "lat": 20.666768,
+  "lon": -103.381896,
+  "catedralOffsetM": [
+    -3576,
+    0,
+    1101.8
+  ],
+  "yawDeg": 88,
+  "streetFrontAzimuthDeg": 88,
+  "dimensionsM": {
+    "widthX": 1.18,
+    "heightY": 1.82,
+    "depthZ": 2.35
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V385_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 546292,
+    "kb": 533.49,
+    "vertices": 12542,
+    "triangles": 12840,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.59,
+      0,
+      -1.125
+    ],
+    "bboxMax": [
+      0.59,
+      1.82,
+      1.18
+    ]
+  }
+}

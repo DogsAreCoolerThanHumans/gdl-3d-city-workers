@@ -1,0 +1,54 @@
+{
+  "id": "V421",
+  "title": "Moto Repartidor UberEats Urbana — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V421_moto_repartidor_ubereats_urbana_edicion.glb",
+  "builderScript": "build_V421.mjs",
+  "lat": 20.696302,
+  "lon": -103.396483,
+  "catedralOffsetM": [
+    -5092.5,
+    0,
+    -2168
+  ],
+  "yawDeg": 143.3,
+  "streetFrontAzimuthDeg": 143.3,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.26,
+    "depthZ": 2.05
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V421_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 443168,
+    "kb": 432.78,
+    "vertices": 10041,
+    "triangles": 10656,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.3986,
+      0,
+      -0.985
+    ],
+    "bboxMax": [
+      0.3986,
+      1.25,
+      0.9881
+    ]
+  }
+}

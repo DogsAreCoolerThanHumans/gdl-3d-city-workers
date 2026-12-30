@@ -1,0 +1,54 @@
+{
+  "id": "V375",
+  "title": "Policia de Guadalajara Patrulla Interceptor — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V375_policia_de_guadalajara_patrulla_intercep.glb",
+  "builderScript": "build_V375.mjs",
+  "lat": 20.678865,
+  "lon": -103.369242,
+  "catedralOffsetM": [
+    -2260.4,
+    0,
+    -237.5
+  ],
+  "yawDeg": 93.6,
+  "streetFrontAzimuthDeg": 93.6,
+  "dimensionsM": {
+    "widthX": 1.92,
+    "heightY": 1.62,
+    "depthZ": 5.05
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V375_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 624056,
+    "kb": 609.43,
+    "vertices": 14278,
+    "triangles": 15348,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.96,
+      0,
+      -2.56
+    ],
+    "bboxMax": [
+      0.96,
+      1.6224,
+      2.595
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V282",
+  "title": "VW Jetta MK7 Ejecutivo — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V282_vw_jetta_mk7_ejecutivo_variante_chapulte.glb",
+  "builderScript": "build_V282.mjs",
+  "lat": 20.665018,
+  "lon": -103.394383,
+  "catedralOffsetM": [
+    -4874.2,
+    0,
+    1295.6
+  ],
+  "yawDeg": 119.8,
+  "streetFrontAzimuthDeg": 119.8,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.46,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V282_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 504052,
+    "kb": 492.24,
+    "vertices": 11387,
+    "triangles": 13240,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.945,
+      0,
+      -2.3735
+    ],
+    "bboxMax": [
+      0.945,
+      1.4748,
+      2.3718
+    ]
+  }
+}

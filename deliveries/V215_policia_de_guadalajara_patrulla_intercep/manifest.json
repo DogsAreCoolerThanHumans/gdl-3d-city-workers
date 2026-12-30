@@ -1,0 +1,54 @@
+{
+  "id": "V215",
+  "title": "Policia de Guadalajara Patrulla Interceptor — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V215_policia_de_guadalajara_patrulla_intercep.glb",
+  "builderScript": "build_V215.mjs",
+  "lat": 20.674716,
+  "lon": -103.420996,
+  "catedralOffsetM": [
+    -7641,
+    0,
+    221.9
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 1.92,
+    "heightY": 1.62,
+    "depthZ": 5.05
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V215_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 524508,
+    "kb": 512.21,
+    "vertices": 11873,
+    "triangles": 13724,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.005,
+      0,
+      -2.5503
+    ],
+    "bboxMax": [
+      1.005,
+      1.6777,
+      2.6772
+    ]
+  }
+}

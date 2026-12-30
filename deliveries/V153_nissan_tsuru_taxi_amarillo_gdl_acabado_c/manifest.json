@@ -1,0 +1,54 @@
+{
+  "id": "V153",
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V153_nissan_tsuru_taxi_amarillo_gdl_acabado_c.glb",
+  "builderScript": "build_V153.mjs",
+  "lat": 20.675701,
+  "lon": -103.406062,
+  "catedralOffsetM": [
+    -6088.4,
+    0,
+    112.8
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V153_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 461948,
+    "kb": 451.12,
+    "vertices": 10428,
+    "triangles": 11620,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9332,
+      0,
+      -2.192
+    ],
+    "bboxMax": [
+      0.9332,
+      1.428,
+      2.21
+    ]
+  }
+}

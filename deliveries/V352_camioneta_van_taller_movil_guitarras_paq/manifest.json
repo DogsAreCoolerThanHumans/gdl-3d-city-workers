@@ -1,0 +1,54 @@
+{
+  "id": "V352",
+  "title": "Camioneta Van Taller Movil Guitarras — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V352_camioneta_van_taller_movil_guitarras_paq.glb",
+  "builderScript": "build_V352.mjs",
+  "lat": 20.676007,
+  "lon": -103.368844,
+  "catedralOffsetM": [
+    -2219,
+    0,
+    78.9
+  ],
+  "yawDeg": 178.6,
+  "streetFrontAzimuthDeg": 178.6,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.38,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V352_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 491068,
+    "kb": 479.56,
+    "vertices": 11142,
+    "triangles": 12024,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.049,
+      0,
+      -2.79
+    ],
+    "bboxMax": [
+      1.049,
+      2.55,
+      2.79
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V336",
+  "title": "Policia Vial Jalisco Patrulla Pickup — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V336_policia_vial_jalisco_patrulla_pickup_paq.glb",
+  "builderScript": "build_V336.mjs",
+  "lat": 20.698913,
+  "lon": -103.374469,
+  "catedralOffsetM": [
+    -2803.8,
+    0,
+    -2457.1
+  ],
+  "yawDeg": 154.5,
+  "streetFrontAzimuthDeg": 154.5,
+  "dimensionsM": {
+    "widthX": 1.95,
+    "heightY": 1.86,
+    "depthZ": 5.35
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V336_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 481312,
+    "kb": 470.03,
+    "vertices": 11051,
+    "triangles": 10932,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.0163,
+      0,
+      -2.785
+    ],
+    "bboxMax": [
+      1.0163,
+      1.965,
+      2.785
+    ]
+  }
+}

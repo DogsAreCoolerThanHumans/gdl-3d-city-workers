@@ -1,0 +1,54 @@
+{
+  "id": "V084",
+  "title": "VW Vocho Restomod Baja Chapu — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V084_vw_vocho_restomod_baja_chapu_edicion_rea.glb",
+  "builderScript": "build_V084.mjs",
+  "lat": 20.675949,
+  "lon": -103.435959,
+  "catedralOffsetM": [
+    -9196.6,
+    0,
+    85.4
+  ],
+  "yawDeg": 129.7,
+  "streetFrontAzimuthDeg": 129.7,
+  "dimensionsM": {
+    "widthX": 1.62,
+    "heightY": 1.54,
+    "depthZ": 4.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V084_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 532256,
+    "kb": 519.78,
+    "vertices": 12059,
+    "triangles": 13564,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.8398,
+      0,
+      -2.2139
+    ],
+    "bboxMax": [
+      0.8398,
+      1.4975,
+      2.081
+    ]
+  }
+}

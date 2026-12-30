@@ -1,0 +1,54 @@
+{
+  "id": "V206",
+  "title": "Chevrolet Aveo Sedan Urbano — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V206_chevrolet_aveo_sedan_urbano_serie_zapopa.glb",
+  "builderScript": "build_V206.mjs",
+  "lat": 20.677901,
+  "lon": -103.426191,
+  "catedralOffsetM": [
+    -8181.1,
+    0,
+    -130.8
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 1.71,
+    "heightY": 1.5,
+    "depthZ": 4.31
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V206_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 511648,
+    "kb": 499.66,
+    "vertices": 11555,
+    "triangles": 13480,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9,
+      0,
+      -2.1765
+    ],
+    "bboxMax": [
+      0.9,
+      1.5148,
+      2.1758
+    ]
+  }
+}

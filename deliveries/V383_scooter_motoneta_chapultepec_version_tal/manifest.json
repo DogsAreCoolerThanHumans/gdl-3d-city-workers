@@ -1,0 +1,54 @@
+{
+  "id": "V383",
+  "title": "Scooter Motoneta Chapultepec — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V383_scooter_motoneta_chapultepec_version_tal.glb",
+  "builderScript": "build_V383.mjs",
+  "lat": 20.66694,
+  "lon": -103.370059,
+  "catedralOffsetM": [
+    -2345.3,
+    0,
+    1082.8
+  ],
+  "yawDeg": 89,
+  "streetFrontAzimuthDeg": 89,
+  "dimensionsM": {
+    "widthX": 0.76,
+    "heightY": 1.14,
+    "depthZ": 1.85
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V383_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 434884,
+    "kb": 424.69,
+    "vertices": 9715,
+    "triangles": 11372,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.3721,
+      0,
+      -0.885
+    ],
+    "bboxMax": [
+      0.3721,
+      1.125,
+      0.9169
+    ]
+  }
+}

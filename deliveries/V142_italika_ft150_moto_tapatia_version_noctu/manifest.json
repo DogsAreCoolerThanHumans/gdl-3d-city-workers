@@ -1,0 +1,54 @@
+{
+  "id": "V142",
+  "title": "Italika FT150 Moto Tapatia — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V142_italika_ft150_moto_tapatia_version_noctu.glb",
+  "builderScript": "build_V142.mjs",
+  "lat": 20.677673,
+  "lon": -103.415548,
+  "catedralOffsetM": [
+    -7074.6,
+    0,
+    -105.5
+  ],
+  "yawDeg": 125.5,
+  "streetFrontAzimuthDeg": 125.5,
+  "dimensionsM": {
+    "widthX": 0.8,
+    "heightY": 1.15,
+    "depthZ": 2.02
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V142_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 449004,
+    "kb": 438.48,
+    "vertices": 10109,
+    "triangles": 11358,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.391,
+      0,
+      -0.97
+    ],
+    "bboxMax": [
+      0.391,
+      1.135,
+      0.97
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V104",
+  "title": "Carrito Motorizado de Tamales y Atole — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V104_carrito_motorizado_de_tamales_y_atole_ed.glb",
+  "builderScript": "build_V104.mjs",
+  "lat": 20.679816,
+  "lon": -103.426642,
+  "catedralOffsetM": [
+    -8228,
+    0,
+    -342.8
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 1.28,
+    "heightY": 1.88,
+    "depthZ": 2.45
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V104_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 552760,
+    "kb": 539.8,
+    "vertices": 12642,
+    "triangles": 13448,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.6272,
+      0,
+      -1.21
+    ],
+    "bboxMax": [
+      0.82,
+      1.875,
+      1.21
+    ]
+  }
+}

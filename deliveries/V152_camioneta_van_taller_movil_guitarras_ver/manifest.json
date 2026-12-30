@@ -1,0 +1,54 @@
+{
+  "id": "V152",
+  "title": "Camioneta Van Taller Movil Guitarras — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V152_camioneta_van_taller_movil_guitarras_ver.glb",
+  "builderScript": "build_V152.mjs",
+  "lat": 20.673413,
+  "lon": -103.384083,
+  "catedralOffsetM": [
+    -3803.4,
+    0,
+    366.1
+  ],
+  "yawDeg": 180,
+  "streetFrontAzimuthDeg": 180,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.38,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V152_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 495688,
+    "kb": 484.07,
+    "vertices": 11194,
+    "triangles": 13004,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.0702,
+      0,
+      -2.754
+    ],
+    "bboxMax": [
+      1.0702,
+      2.4225,
+      2.737
+    ]
+  }
+}

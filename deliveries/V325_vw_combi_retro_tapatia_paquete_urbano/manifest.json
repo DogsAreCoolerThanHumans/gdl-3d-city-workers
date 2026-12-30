@@ -1,0 +1,54 @@
+{
+  "id": "V325",
+  "title": "VW Combi Retro Tapatia — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V325_vw_combi_retro_tapatia_paquete_urbano.glb",
+  "builderScript": "build_V325.mjs",
+  "lat": 20.691056,
+  "lon": -103.415387,
+  "catedralOffsetM": [
+    -7057.9,
+    0,
+    -1587.2
+  ],
+  "yawDeg": 5.4,
+  "streetFrontAzimuthDeg": 5.4,
+  "dimensionsM": {
+    "widthX": 1.75,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V325_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 574688,
+    "kb": 561.22,
+    "vertices": 13125,
+    "triangles": 14064,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.895,
+      0,
+      -2.34
+    ],
+    "bboxMax": [
+      0.895,
+      1.945,
+      2.36
+    ]
+  }
+}

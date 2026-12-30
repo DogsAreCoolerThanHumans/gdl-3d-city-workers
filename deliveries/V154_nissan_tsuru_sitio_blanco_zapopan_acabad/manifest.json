@@ -1,0 +1,54 @@
+{
+  "id": "V154",
+  "title": "Nissan Tsuru Sitio Blanco Zapopan — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V154_nissan_tsuru_sitio_blanco_zapopan_acabad.glb",
+  "builderScript": "build_V154.mjs",
+  "lat": 20.678083,
+  "lon": -103.38508,
+  "catedralOffsetM": [
+    -3907,
+    0,
+    -150.9
+  ],
+  "yawDeg": 31.7,
+  "streetFrontAzimuthDeg": 31.7,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V154_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 506964,
+    "kb": 495.08,
+    "vertices": 11459,
+    "triangles": 13276,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.885,
+      0,
+      -2.1715
+    ],
+    "bboxMax": [
+      0.885,
+      1.545,
+      2.1707
+    ]
+  }
+}

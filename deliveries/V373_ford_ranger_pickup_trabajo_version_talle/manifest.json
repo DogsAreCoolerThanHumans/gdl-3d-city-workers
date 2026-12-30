@@ -1,0 +1,54 @@
+{
+  "id": "V373",
+  "title": "Ford Ranger Pickup Trabajo — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V373_ford_ranger_pickup_trabajo_version_talle.glb",
+  "builderScript": "build_V373.mjs",
+  "lat": 20.679314,
+  "lon": -103.38108,
+  "catedralOffsetM": [
+    -3491.1,
+    0,
+    -287.2
+  ],
+  "yawDeg": 92,
+  "streetFrontAzimuthDeg": 92,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.84,
+    "depthZ": 5.36
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V373_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 631848,
+    "kb": 617.04,
+    "vertices": 14671,
+    "triangles": 14444,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.935,
+      0,
+      -2.7
+    ],
+    "bboxMax": [
+      0.935,
+      1.87,
+      2.71
+    ]
+  }
+}

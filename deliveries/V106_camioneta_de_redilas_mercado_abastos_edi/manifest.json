@@ -1,0 +1,54 @@
+{
+  "id": "V106",
+  "title": "Camioneta de Redilas Mercado Abastos — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V106_camioneta_de_redilas_mercado_abastos_edi.glb",
+  "builderScript": "build_V106.mjs",
+  "lat": 20.680953,
+  "lon": -103.42128,
+  "catedralOffsetM": [
+    -7670.5,
+    0,
+    -468.7
+  ],
+  "yawDeg": 10.1,
+  "streetFrontAzimuthDeg": 10.1,
+  "dimensionsM": {
+    "widthX": 2.15,
+    "heightY": 2.55,
+    "depthZ": 5.85
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V106_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 512788,
+    "kb": 500.77,
+    "vertices": 11913,
+    "triangles": 11192,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.1727,
+      0,
+      -2.9715
+    ],
+    "bboxMax": [
+      1.1727,
+      2.5417,
+      2.9765
+    ]
+  }
+}

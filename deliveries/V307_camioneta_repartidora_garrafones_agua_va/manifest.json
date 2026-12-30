@@ -1,0 +1,54 @@
+{
+  "id": "V307",
+  "title": "Camioneta Repartidora Garrafones Agua — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V307_camioneta_repartidora_garrafones_agua_va.glb",
+  "builderScript": "build_V307.mjs",
+  "lat": 20.690288,
+  "lon": -103.415483,
+  "catedralOffsetM": [
+    -7067.9,
+    0,
+    -1502.2
+  ],
+  "yawDeg": 48.4,
+  "streetFrontAzimuthDeg": 48.4,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 2.35,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V307_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 668280,
+    "kb": 652.62,
+    "vertices": 15497,
+    "triangles": 15548,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.03,
+      0,
+      -2.745
+    ],
+    "bboxMax": [
+      1.03,
+      2.328,
+      2.755
+    ]
+  }
+}

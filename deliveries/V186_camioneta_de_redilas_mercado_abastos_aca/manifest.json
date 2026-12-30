@@ -1,0 +1,54 @@
+{
+  "id": "V186",
+  "title": "Camioneta de Redilas Mercado Abastos — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V186_camioneta_de_redilas_mercado_abastos_aca.glb",
+  "builderScript": "build_V186.mjs",
+  "lat": 20.677743,
+  "lon": -103.428694,
+  "catedralOffsetM": [
+    -8441.3,
+    0,
+    -113.3
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 2.15,
+    "heightY": 2.55,
+    "depthZ": 5.85
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V186_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 511852,
+    "kb": 499.86,
+    "vertices": 11889,
+    "triangles": 11180,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.1727,
+      0,
+      -2.9715
+    ],
+    "bboxMax": [
+      1.1727,
+      2.5417,
+      2.9765
+    ]
+  }
+}

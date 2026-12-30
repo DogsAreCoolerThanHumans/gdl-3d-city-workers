@@ -1,0 +1,54 @@
+{
+  "id": "V334",
+  "title": "Policia de Zapopan Patrulla SUV — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V334_policia_de_zapopan_patrulla_suv_paquete.glb",
+  "builderScript": "build_V334.mjs",
+  "lat": 20.68803,
+  "lon": -103.373267,
+  "catedralOffsetM": [
+    -2678.9,
+    0,
+    -1252.2
+  ],
+  "yawDeg": 1,
+  "streetFrontAzimuthDeg": 1,
+  "dimensionsM": {
+    "widthX": 1.98,
+    "heightY": 1.88,
+    "depthZ": 5.15
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V334_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 556416,
+    "kb": 543.38,
+    "vertices": 12774,
+    "triangles": 13244,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.995,
+      0,
+      -2.595
+    ],
+    "bboxMax": [
+      0.995,
+      1.8675,
+      2.645
+    ]
+  }
+}

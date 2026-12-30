@@ -1,0 +1,64 @@
+{
+  "id": "C231",
+  "title": "Paseo Andares Boulevard Puerta de Hierro — Tramo 3",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C231_paseo_andares_boulevard_puerta_de_hierro.glb",
+  "builderScript": "build_C231.mjs",
+  "lat": 20.7116,
+  "lon": -103.4113,
+  "catedralOffsetM": [
+    -6633,
+    0,
+    -3861.7
+  ],
+  "yawDeg": 18,
+  "streetFrontAzimuthDeg": 18,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C231_Root",
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Paseo",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 3.6,
+      "heightM": 4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 2502964,
+    "kb": 2444.3,
+    "vertices": 61616,
+    "triangles": 43302,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -32,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      32,
+      18.56,
+      22
+    ]
+  }
+}

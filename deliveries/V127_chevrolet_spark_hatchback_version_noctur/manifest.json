@@ -1,0 +1,54 @@
+{
+  "id": "V127",
+  "title": "Chevrolet Spark Hatchback — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V127_chevrolet_spark_hatchback_version_noctur.glb",
+  "builderScript": "build_V127.mjs",
+  "lat": 20.670129,
+  "lon": -103.420642,
+  "catedralOffsetM": [
+    -7604.2,
+    0,
+    729.7
+  ],
+  "yawDeg": 167.6,
+  "streetFrontAzimuthDeg": 167.6,
+  "dimensionsM": {
+    "widthX": 1.6,
+    "heightY": 1.49,
+    "depthZ": 3.64
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V127_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 509548,
+    "kb": 497.61,
+    "vertices": 11523,
+    "triangles": 13332,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.845,
+      0,
+      -1.8391
+    ],
+    "bboxMax": [
+      0.845,
+      1.505,
+      1.8391
+    ]
+  }
+}

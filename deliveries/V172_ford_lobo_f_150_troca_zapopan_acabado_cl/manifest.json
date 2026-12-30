@@ -1,0 +1,54 @@
+{
+  "id": "V172",
+  "title": "Ford Lobo F-150 Troca Zapopan — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V172_ford_lobo_f_150_troca_zapopan_acabado_cl.glb",
+  "builderScript": "build_V172.mjs",
+  "lat": 20.674904,
+  "lon": -103.408841,
+  "catedralOffsetM": [
+    -6377.3,
+    0,
+    201.1
+  ],
+  "yawDeg": 3.8,
+  "streetFrontAzimuthDeg": 3.8,
+  "dimensionsM": {
+    "widthX": 2.03,
+    "heightY": 1.96,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V172_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 453472,
+    "kb": 442.84,
+    "vertices": 10373,
+    "triangles": 10888,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.0753,
+      0,
+      -2.9794
+    ],
+    "bboxMax": [
+      1.0753,
+      1.9608,
+      2.9794
+    ]
+  }
+}

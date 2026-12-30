@@ -1,0 +1,54 @@
+{
+  "id": "V133",
+  "title": "Ford Ranger Pickup Trabajo — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V133_ford_ranger_pickup_trabajo_version_noctu.glb",
+  "builderScript": "build_V133.mjs",
+  "lat": 20.671006,
+  "lon": -103.420673,
+  "catedralOffsetM": [
+    -7607.4,
+    0,
+    632.6
+  ],
+  "yawDeg": 118.9,
+  "streetFrontAzimuthDeg": 118.9,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.84,
+    "depthZ": 5.36
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V133_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 436704,
+    "kb": 426.47,
+    "vertices": 9985,
+    "triangles": 10428,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9886,
+      0,
+      -2.7168
+    ],
+    "bboxMax": [
+      0.9886,
+      1.8232,
+      2.7168
+    ]
+  }
+}

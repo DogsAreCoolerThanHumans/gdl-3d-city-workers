@@ -1,0 +1,54 @@
+{
+  "id": "V189",
+  "title": "Suzuki Swift Hatchback Juvenil — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V189_suzuki_swift_hatchback_juvenil_acabado_c.glb",
+  "builderScript": "build_V189.mjs",
+  "lat": 20.678509,
+  "lon": -103.429852,
+  "catedralOffsetM": [
+    -8561.7,
+    0,
+    -198.1
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.5,
+    "depthZ": 3.84
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V189_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 468280,
+    "kb": 457.3,
+    "vertices": 10604,
+    "triangles": 11620,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9626,
+      0,
+      -1.9666
+    ],
+    "bboxMax": [
+      0.9626,
+      1.56,
+      1.9846
+    ]
+  }
+}

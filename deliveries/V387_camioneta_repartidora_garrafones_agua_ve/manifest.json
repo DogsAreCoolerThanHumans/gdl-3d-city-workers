@@ -1,0 +1,54 @@
+{
+  "id": "V387",
+  "title": "Camioneta Repartidora Garrafones Agua — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V387_camioneta_repartidora_garrafones_agua_ve.glb",
+  "builderScript": "build_V387.mjs",
+  "lat": 20.660326,
+  "lon": -103.431234,
+  "catedralOffsetM": [
+    -8705.4,
+    0,
+    1815.1
+  ],
+  "yawDeg": 35.4,
+  "streetFrontAzimuthDeg": 35.4,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 2.35,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V387_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 669212,
+    "kb": 653.53,
+    "vertices": 15521,
+    "triangles": 15560,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.03,
+      0,
+      -2.745
+    ],
+    "bboxMax": [
+      1.03,
+      2.36,
+      2.755
+    ]
+  }
+}

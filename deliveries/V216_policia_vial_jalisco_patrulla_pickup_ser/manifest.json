@@ -1,0 +1,54 @@
+{
+  "id": "V216",
+  "title": "Policia Vial Jalisco Patrulla Pickup — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V216_policia_vial_jalisco_patrulla_pickup_ser.glb",
+  "builderScript": "build_V216.mjs",
+  "lat": 20.678362,
+  "lon": -103.426872,
+  "catedralOffsetM": [
+    -8251.9,
+    0,
+    -181.8
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 1.95,
+    "heightY": 1.86,
+    "depthZ": 5.35
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V216_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 454036,
+    "kb": 443.39,
+    "vertices": 10401,
+    "triangles": 10820,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.0345,
+      0,
+      -2.7118
+    ],
+    "bboxMax": [
+      1.0345,
+      1.9248,
+      2.8635
+    ]
+  }
+}

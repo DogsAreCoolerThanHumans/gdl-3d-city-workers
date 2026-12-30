@@ -1,0 +1,54 @@
+{
+  "id": "V355",
+  "title": "Nissan Tsuru Tuneado Callejero — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V355_nissan_tsuru_tuneado_callejero_version_t.glb",
+  "builderScript": "build_V355.mjs",
+  "lat": 20.676748,
+  "lon": -103.377657,
+  "catedralOffsetM": [
+    -3135.3,
+    0,
+    -3.1
+  ],
+  "yawDeg": 89.9,
+  "streetFrontAzimuthDeg": 89.9,
+  "dimensionsM": {
+    "widthX": 1.72,
+    "heightY": 1.38,
+    "depthZ": 4.35
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V355_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 473188,
+    "kb": 462.1,
+    "vertices": 10702,
+    "triangles": 11848,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9528,
+      0,
+      -2.2165
+    ],
+    "bboxMax": [
+      0.9528,
+      1.44,
+      2.2345
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V105",
+  "title": "Triciclo de Elotes y Esquites GDL — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V105_triciclo_de_elotes_y_esquites_gdl_edicio.glb",
+  "builderScript": "build_V105.mjs",
+  "lat": 20.661919,
+  "lon": -103.4309,
+  "catedralOffsetM": [
+    -8670.7,
+    0,
+    1638.7
+  ],
+  "yawDeg": 169.9,
+  "streetFrontAzimuthDeg": 169.9,
+  "dimensionsM": {
+    "widthX": 1.18,
+    "heightY": 1.82,
+    "depthZ": 2.35
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V105_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 519804,
+    "kb": 507.62,
+    "vertices": 11826,
+    "triangles": 12876,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.5782,
+      0,
+      -1.035
+    ],
+    "bboxMax": [
+      0.5782,
+      1.82,
+      1.16
+    ]
+  }
+}

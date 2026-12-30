@@ -1,0 +1,54 @@
+{
+  "id": "V264",
+  "title": "Carrito Motorizado de Tamales y Atole — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V264_carrito_motorizado_de_tamales_y_atole_va.glb",
+  "builderScript": "build_V264.mjs",
+  "lat": 20.672682,
+  "lon": -103.425544,
+  "catedralOffsetM": [
+    -8113.8,
+    0,
+    447.1
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 1.28,
+    "heightY": 1.88,
+    "depthZ": 2.45
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V264_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 545156,
+    "kb": 532.38,
+    "vertices": 12403,
+    "triangles": 13640,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.7104,
+      0,
+      -1.22
+    ],
+    "bboxMax": [
+      0.6272,
+      1.88,
+      1.085
+    ]
+  }
+}

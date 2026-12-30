@@ -1,0 +1,54 @@
+{
+  "id": "V315",
+  "title": "Nissan Tsuru Tuneado Callejero — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V315_nissan_tsuru_tuneado_callejero_paquete_u.glb",
+  "builderScript": "build_V315.mjs",
+  "lat": 20.712764,
+  "lon": -103.375928,
+  "catedralOffsetM": [
+    -2955.5,
+    0,
+    -3990.6
+  ],
+  "yawDeg": 85.9,
+  "streetFrontAzimuthDeg": 85.9,
+  "dimensionsM": {
+    "widthX": 1.72,
+    "heightY": 1.38,
+    "depthZ": 4.35
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V315_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 514944,
+    "kb": 502.88,
+    "vertices": 11643,
+    "triangles": 13500,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.905,
+      0,
+      -2.1967
+    ],
+    "bboxMax": [
+      0.905,
+      1.3948,
+      2.2341
+    ]
+  }
+}

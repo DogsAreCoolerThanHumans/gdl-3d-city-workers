@@ -1,0 +1,64 @@
+{
+  "id": "B1155",
+  "title": "Bloque Real Vallarta Calle Durero #1155",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B1155_real_vallart.glb",
+  "builderScript": "build_B1155.mjs",
+  "lat": 20.67452,
+  "lon": -103.427382,
+  "catedralOffsetM": [
+    -8304.9,
+    0,
+    243.6
+  ],
+  "yawDeg": 105.1,
+  "streetFrontAzimuthDeg": 105.1,
+  "dimensionsM": {
+    "widthX": 8.8,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B1155_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.35,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 2.444
+    }
+  ],
+  "stats": {
+    "bytes": 1075116,
+    "kb": 1049.92,
+    "vertices": 26654,
+    "triangles": 15156,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.282,
+      0,
+      -2.79
+    ],
+    "bboxMax": [
+      5.282,
+      9.145,
+      4.135
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V371",
+  "title": "Toyota Hilux Doble Cabina — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V371_toyota_hilux_doble_cabina_version_taller.glb",
+  "builderScript": "build_V371.mjs",
+  "lat": 20.679219,
+  "lon": -103.392891,
+  "catedralOffsetM": [
+    -4719.1,
+    0,
+    -276.7
+  ],
+  "yawDeg": 74.7,
+  "streetFrontAzimuthDeg": 74.7,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.82,
+    "depthZ": 5.32
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V371_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 474756,
+    "kb": 463.63,
+    "vertices": 10883,
+    "triangles": 10848,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9735,
+      0,
+      -2.77
+    ],
+    "bboxMax": [
+      0.9735,
+      1.8304,
+      2.77
+    ]
+  }
+}

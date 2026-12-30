@@ -1,0 +1,54 @@
+{
+  "id": "V136",
+  "title": "Policia Vial Jalisco Patrulla Pickup — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V136_policia_vial_jalisco_patrulla_pickup_ver.glb",
+  "builderScript": "build_V136.mjs",
+  "lat": 20.668958,
+  "lon": -103.426104,
+  "catedralOffsetM": [
+    -8172.1,
+    0,
+    859.4
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 1.95,
+    "heightY": 1.86,
+    "depthZ": 5.35
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V136_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 653036,
+    "kb": 637.73,
+    "vertices": 15201,
+    "triangles": 14780,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.98,
+      0,
+      -2.695
+    ],
+    "bboxMax": [
+      0.98,
+      1.8475,
+      2.745
+    ]
+  }
+}

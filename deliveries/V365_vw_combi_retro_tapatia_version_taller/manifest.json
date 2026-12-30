@@ -1,0 +1,54 @@
+{
+  "id": "V365",
+  "title": "VW Combi Retro Tapatia — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V365_vw_combi_retro_tapatia_version_taller.glb",
+  "builderScript": "build_V365.mjs",
+  "lat": 20.701394,
+  "lon": -103.347406,
+  "catedralOffsetM": [
+    9.8,
+    0,
+    -2731.8
+  ],
+  "yawDeg": 7.3,
+  "streetFrontAzimuthDeg": 7.3,
+  "dimensionsM": {
+    "widthX": 1.75,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V365_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 444996,
+    "kb": 434.57,
+    "vertices": 10033,
+    "triangles": 11184,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9787,
+      0,
+      -2.31
+    ],
+    "bboxMax": [
+      0.9787,
+      1.898,
+      2.355
+    ]
+  }
+}

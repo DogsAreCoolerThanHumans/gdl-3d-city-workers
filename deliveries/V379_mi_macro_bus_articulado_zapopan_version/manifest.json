@@ -1,0 +1,54 @@
+{
+  "id": "V379",
+  "title": "Mi Macro Bus Articulado Zapopan — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V379_mi_macro_bus_articulado_zapopan_version.glb",
+  "builderScript": "build_V379.mjs",
+  "lat": 20.679673,
+  "lon": -103.391038,
+  "catedralOffsetM": [
+    -4526.4,
+    0,
+    -326.9
+  ],
+  "yawDeg": 85.9,
+  "streetFrontAzimuthDeg": 85.9,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V379_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 979336,
+    "kb": 956.38,
+    "vertices": 23188,
+    "triangles": 20428,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.275,
+      0,
+      -9.015
+    ],
+    "bboxMax": [
+      1.27,
+      3.245,
+      9.05
+    ]
+  }
+}

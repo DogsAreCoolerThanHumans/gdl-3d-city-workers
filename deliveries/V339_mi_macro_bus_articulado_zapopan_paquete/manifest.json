@@ -1,0 +1,54 @@
+{
+  "id": "V339",
+  "title": "Mi Macro Bus Articulado Zapopan — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V339_mi_macro_bus_articulado_zapopan_paquete.glb",
+  "builderScript": "build_V339.mjs",
+  "lat": 20.713189,
+  "lon": -103.382534,
+  "catedralOffsetM": [
+    -3642.3,
+    0,
+    -4037.7
+  ],
+  "yawDeg": 101.1,
+  "streetFrontAzimuthDeg": 101.1,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V339_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 813308,
+    "kb": 794.25,
+    "vertices": 19036,
+    "triangles": 18376,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.325,
+      0,
+      -9.09
+    ],
+    "bboxMax": [
+      1.325,
+      3.3,
+      9.12
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V270",
+  "title": "Kia Rio Sedan Metropolitano — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V270_kia_rio_sedan_metropolitano_variante_ave.glb",
+  "builderScript": "build_V270.mjs",
+  "lat": 20.676193,
+  "lon": -103.409254,
+  "catedralOffsetM": [
+    -6420.3,
+    0,
+    58.3
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 1.73,
+    "heightY": 1.45,
+    "depthZ": 4.38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V270_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 509112,
+    "kb": 497.18,
+    "vertices": 11499,
+    "triangles": 13400,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.91,
+      0,
+      -2.2119
+    ],
+    "bboxMax": [
+      0.91,
+      1.4648,
+      2.2109
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V358",
+  "title": "Nissan NP300 Frontier Pickup — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V358_nissan_np300_frontier_pickup_version_tal.glb",
+  "builderScript": "build_V358.mjs",
+  "lat": 20.677059,
+  "lon": -103.359894,
+  "catedralOffsetM": [
+    -1288.5,
+    0,
+    -37.5
+  ],
+  "yawDeg": 89,
+  "streetFrontAzimuthDeg": 89,
+  "dimensionsM": {
+    "widthX": 1.85,
+    "heightY": 1.82,
+    "depthZ": 5.26
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V358_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 514032,
+    "kb": 501.98,
+    "vertices": 11902,
+    "triangles": 11460,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.0273,
+      0,
+      -2.6824
+    ],
+    "bboxMax": [
+      1.0273,
+      1.845,
+      2.6824
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V284",
+  "title": "VW Vocho Restomod Baja Chapu — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V284_vw_vocho_restomod_baja_chapu_variante_ch.glb",
+  "builderScript": "build_V284.mjs",
+  "lat": 20.657164,
+  "lon": -103.398714,
+  "catedralOffsetM": [
+    -5324.5,
+    0,
+    2165.1
+  ],
+  "yawDeg": 31.9,
+  "streetFrontAzimuthDeg": 31.9,
+  "dimensionsM": {
+    "widthX": 1.62,
+    "heightY": 1.54,
+    "depthZ": 4.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V284_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 590536,
+    "kb": 576.7,
+    "vertices": 13300,
+    "triangles": 16156,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.8194,
+      0,
+      -2.0552
+    ],
+    "bboxMax": [
+      0.8194,
+      1.5304,
+      2.0645
+    ]
+  }
+}

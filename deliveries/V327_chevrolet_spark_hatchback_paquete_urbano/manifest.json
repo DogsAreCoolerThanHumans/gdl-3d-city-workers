@@ -1,0 +1,54 @@
+{
+  "id": "V327",
+  "title": "Chevrolet Spark Hatchback — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V327_chevrolet_spark_hatchback_paquete_urbano.glb",
+  "builderScript": "build_V327.mjs",
+  "lat": 20.682743,
+  "lon": -103.420965,
+  "catedralOffsetM": [
+    -7637.8,
+    0,
+    -666.8
+  ],
+  "yawDeg": 8.9,
+  "streetFrontAzimuthDeg": 8.9,
+  "dimensionsM": {
+    "widthX": 1.6,
+    "heightY": 1.49,
+    "depthZ": 3.64
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V327_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 615352,
+    "kb": 600.93,
+    "vertices": 14056,
+    "triangles": 15240,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.8,
+      0,
+      -1.855
+    ],
+    "bboxMax": [
+      0.8,
+      1.495,
+      1.855
+    ]
+  }
+}

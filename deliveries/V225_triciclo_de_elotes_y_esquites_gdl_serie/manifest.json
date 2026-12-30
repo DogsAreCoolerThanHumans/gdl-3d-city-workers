@@ -1,0 +1,54 @@
+{
+  "id": "V225",
+  "title": "Triciclo de Elotes y Esquites GDL — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V225_triciclo_de_elotes_y_esquites_gdl_serie.glb",
+  "builderScript": "build_V225.mjs",
+  "lat": 20.679389,
+  "lon": -103.430521,
+  "catedralOffsetM": [
+    -8631.3,
+    0,
+    -295.5
+  ],
+  "yawDeg": 10.2,
+  "streetFrontAzimuthDeg": 10.2,
+  "dimensionsM": {
+    "widthX": 1.18,
+    "heightY": 1.82,
+    "depthZ": 2.35
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V225_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 525296,
+    "kb": 512.98,
+    "vertices": 12032,
+    "triangles": 12532,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.5782,
+      0,
+      -1.16
+    ],
+    "bboxMax": [
+      0.77,
+      1.815,
+      1.16
+    ]
+  }
+}

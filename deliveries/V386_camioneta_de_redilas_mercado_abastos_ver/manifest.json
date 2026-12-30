@@ -1,0 +1,54 @@
+{
+  "id": "V386",
+  "title": "Camioneta de Redilas Mercado Abastos — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V386_camioneta_de_redilas_mercado_abastos_ver.glb",
+  "builderScript": "build_V386.mjs",
+  "lat": 20.658403,
+  "lon": -103.436363,
+  "catedralOffsetM": [
+    -9238.6,
+    0,
+    2028
+  ],
+  "yawDeg": 94.5,
+  "streetFrontAzimuthDeg": 94.5,
+  "dimensionsM": {
+    "widthX": 2.15,
+    "heightY": 2.55,
+    "depthZ": 5.85
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V386_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 584056,
+    "kb": 570.37,
+    "vertices": 13565,
+    "triangles": 13492,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.1365,
+      0,
+      -2.9643
+    ],
+    "bboxMax": [
+      1.1365,
+      2.5401,
+      2.9643
+    ]
+  }
+}

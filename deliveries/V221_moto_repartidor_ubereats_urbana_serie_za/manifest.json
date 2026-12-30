@@ -1,0 +1,54 @@
+{
+  "id": "V221",
+  "title": "Moto Repartidor UberEats Urbana — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V221_moto_repartidor_ubereats_urbana_serie_za.glb",
+  "builderScript": "build_V221.mjs",
+  "lat": 20.667129,
+  "lon": -103.427336,
+  "catedralOffsetM": [
+    -8300.1,
+    0,
+    1061.9
+  ],
+  "yawDeg": 171.5,
+  "streetFrontAzimuthDeg": 171.5,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.26,
+    "depthZ": 2.05
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V221_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 454808,
+    "kb": 444.15,
+    "vertices": 10299,
+    "triangles": 11216,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.4083,
+      0,
+      -1.006
+    ],
+    "bboxMax": [
+      0.4083,
+      1.26,
+      1
+    ]
+  }
+}

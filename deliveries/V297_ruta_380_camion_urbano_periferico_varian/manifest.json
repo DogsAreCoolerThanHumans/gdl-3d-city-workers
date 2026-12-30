@@ -1,0 +1,54 @@
+{
+  "id": "V297",
+  "title": "Ruta 380 Camion Urbano Periferico — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V297_ruta_380_camion_urbano_periferico_varian.glb",
+  "builderScript": "build_V297.mjs",
+  "lat": 20.673907,
+  "lon": -103.387831,
+  "catedralOffsetM": [
+    -4193,
+    0,
+    311.4
+  ],
+  "yawDeg": 32.5,
+  "streetFrontAzimuthDeg": 32.5,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.15,
+    "depthZ": 10.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V297_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 643156,
+    "kb": 628.08,
+    "vertices": 15178,
+    "triangles": 13436,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.275,
+      0,
+      -5.415
+    ],
+    "bboxMax": [
+      1.27,
+      3.145,
+      5.45
+    ]
+  }
+}

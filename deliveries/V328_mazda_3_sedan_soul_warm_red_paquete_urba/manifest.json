@@ -1,0 +1,54 @@
+{
+  "id": "V328",
+  "title": "Mazda 3 Sedan Soul Warm Red — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V328_mazda_3_sedan_soul_warm_red_paquete_urba.glb",
+  "builderScript": "build_V328.mjs",
+  "lat": 20.677276,
+  "lon": -103.422049,
+  "catedralOffsetM": [
+    -7750.5,
+    0,
+    -61.6
+  ],
+  "yawDeg": 11.6,
+  "streetFrontAzimuthDeg": 11.6,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V328_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 509028,
+    "kb": 497.1,
+    "vertices": 11499,
+    "triangles": 13400,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.945,
+      0,
+      -2.3533
+    ],
+    "bboxMax": [
+      0.945,
+      1.4548,
+      2.3516
+    ]
+  }
+}

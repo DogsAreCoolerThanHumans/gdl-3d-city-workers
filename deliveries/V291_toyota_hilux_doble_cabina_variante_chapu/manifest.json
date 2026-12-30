@@ -1,0 +1,54 @@
+{
+  "id": "V291",
+  "title": "Toyota Hilux Doble Cabina — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V291_toyota_hilux_doble_cabina_variante_chapu.glb",
+  "builderScript": "build_V291.mjs",
+  "lat": 20.690258,
+  "lon": -103.37685,
+  "catedralOffsetM": [
+    -3051.4,
+    0,
+    -1498.9
+  ],
+  "yawDeg": 31.6,
+  "streetFrontAzimuthDeg": 31.6,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.82,
+    "depthZ": 5.32
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V291_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 473820,
+    "kb": 462.71,
+    "vertices": 10859,
+    "triangles": 10836,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9735,
+      0,
+      -2.77
+    ],
+    "bboxMax": [
+      0.9735,
+      1.8304,
+      2.77
+    ]
+  }
+}

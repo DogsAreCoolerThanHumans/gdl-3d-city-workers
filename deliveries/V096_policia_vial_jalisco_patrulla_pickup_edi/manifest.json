@@ -1,0 +1,54 @@
+{
+  "id": "V096",
+  "title": "Policia Vial Jalisco Patrulla Pickup — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V096_policia_vial_jalisco_patrulla_pickup_edi.glb",
+  "builderScript": "build_V096.mjs",
+  "lat": 20.678415,
+  "lon": -103.428646,
+  "catedralOffsetM": [
+    -8436.3,
+    0,
+    -187.7
+  ],
+  "yawDeg": 104,
+  "streetFrontAzimuthDeg": 104,
+  "dimensionsM": {
+    "widthX": 1.95,
+    "heightY": 1.86,
+    "depthZ": 5.35
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V096_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 646992,
+    "kb": 631.83,
+    "vertices": 15049,
+    "triangles": 14684,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.98,
+      0,
+      -2.695
+    ],
+    "bboxMax": [
+      0.98,
+      1.8475,
+      2.745
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V267",
+  "title": "Camioneta Repartidora Garrafones Agua — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V267_camioneta_repartidora_garrafones_agua_va.glb",
+  "builderScript": "build_V267.mjs",
+  "lat": 20.679899,
+  "lon": -103.426575,
+  "catedralOffsetM": [
+    -8221,
+    0,
+    -352
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 2.35,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V267_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 524376,
+    "kb": 512.09,
+    "vertices": 12181,
+    "triangles": 11516,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.1243,
+      0,
+      -2.7755
+    ],
+    "bboxMax": [
+      1.1243,
+      2.34,
+      2.7805
+    ]
+  }
+}

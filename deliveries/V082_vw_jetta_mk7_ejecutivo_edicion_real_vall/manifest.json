@@ -1,0 +1,54 @@
+{
+  "id": "V082",
+  "title": "VW Jetta MK7 Ejecutivo — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V082_vw_jetta_mk7_ejecutivo_edicion_real_vall.glb",
+  "builderScript": "build_V082.mjs",
+  "lat": 20.672083,
+  "lon": -103.432324,
+  "catedralOffsetM": [
+    -8818.7,
+    0,
+    513.4
+  ],
+  "yawDeg": 13.7,
+  "streetFrontAzimuthDeg": 13.7,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.46,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V082_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 506548,
+    "kb": 494.68,
+    "vertices": 11443,
+    "triangles": 13320,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.945,
+      0,
+      -2.3735
+    ],
+    "bboxMax": [
+      0.945,
+      1.4748,
+      2.3718
+    ]
+  }
+}

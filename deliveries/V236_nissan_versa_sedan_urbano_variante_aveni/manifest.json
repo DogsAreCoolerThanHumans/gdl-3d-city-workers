@@ -1,0 +1,54 @@
+{
+  "id": "V236",
+  "title": "Nissan Versa Sedan Urbano — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V236_nissan_versa_sedan_urbano_variante_aveni.glb",
+  "builderScript": "build_V236.mjs",
+  "lat": 20.675538,
+  "lon": -103.425305,
+  "catedralOffsetM": [
+    -8089,
+    0,
+    130.9
+  ],
+  "yawDeg": 175.9,
+  "streetFrontAzimuthDeg": 175.9,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V236_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 468828,
+    "kb": 457.84,
+    "vertices": 10604,
+    "triangles": 11712,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9626,
+      0,
+      -2.2851
+    ],
+    "bboxMax": [
+      0.9626,
+      1.53,
+      2.3031
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V193",
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V193_nissan_tsuru_taxi_amarillo_gdl_serie_zap.glb",
+  "builderScript": "build_V193.mjs",
+  "lat": 20.678938,
+  "lon": -103.431267,
+  "catedralOffsetM": [
+    -8708.8,
+    0,
+    -245.6
+  ],
+  "yawDeg": 86.6,
+  "streetFrontAzimuthDeg": 86.6,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V193_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 573296,
+    "kb": 559.86,
+    "vertices": 13009,
+    "triangles": 14512,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.868,
+      0,
+      -2.215
+    ],
+    "bboxMax": [
+      0.868,
+      1.53,
+      2.215
+    ]
+  }
+}

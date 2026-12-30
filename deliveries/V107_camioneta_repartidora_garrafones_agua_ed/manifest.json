@@ -1,0 +1,54 @@
+{
+  "id": "V107",
+  "title": "Camioneta Repartidora Garrafones Agua — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V107_camioneta_repartidora_garrafones_agua_ed.glb",
+  "builderScript": "build_V107.mjs",
+  "lat": 20.684738,
+  "lon": -103.419479,
+  "catedralOffsetM": [
+    -7483.3,
+    0,
+    -887.7
+  ],
+  "yawDeg": 4.8,
+  "streetFrontAzimuthDeg": 4.8,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 2.35,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V107_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 653600,
+    "kb": 638.28,
+    "vertices": 15456,
+    "triangles": 13228,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.0538,
+      0,
+      -2.745
+    ],
+    "bboxMax": [
+      1.0538,
+      2.355,
+      2.775
+    ]
+  }
+}

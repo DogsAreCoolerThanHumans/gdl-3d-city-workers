@@ -1,0 +1,54 @@
+{
+  "id": "V134",
+  "title": "Policia de Zapopan Patrulla SUV — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V134_policia_de_zapopan_patrulla_suv_version.glb",
+  "builderScript": "build_V134.mjs",
+  "lat": 20.680077,
+  "lon": -103.425894,
+  "catedralOffsetM": [
+    -8150.2,
+    0,
+    -371.7
+  ],
+  "yawDeg": 11.9,
+  "streetFrontAzimuthDeg": 11.9,
+  "dimensionsM": {
+    "widthX": 1.98,
+    "heightY": 1.88,
+    "depthZ": 5.15
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V134_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 522864,
+    "kb": 510.61,
+    "vertices": 11849,
+    "triangles": 13600,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.0399,
+      0,
+      -2.6265
+    ],
+    "bboxMax": [
+      1.0399,
+      1.9432,
+      2.7575
+    ]
+  }
+}

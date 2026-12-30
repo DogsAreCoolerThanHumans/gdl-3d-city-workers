@@ -1,0 +1,54 @@
+{
+  "id": "V090",
+  "title": "Toyota Corolla Sedan Diario — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V090_toyota_corolla_sedan_diario_edicion_real.glb",
+  "builderScript": "build_V090.mjs",
+  "lat": 20.67809,
+  "lon": -103.431188,
+  "catedralOffsetM": [
+    -8700.6,
+    0,
+    -151.7
+  ],
+  "yawDeg": 13.5,
+  "streetFrontAzimuthDeg": 13.5,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V090_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 620348,
+    "kb": 605.81,
+    "vertices": 14184,
+    "triangles": 15300,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.89,
+      0,
+      -2.35
+    ],
+    "bboxMax": [
+      0.89,
+      1.445,
+      2.35
+    ]
+  }
+}

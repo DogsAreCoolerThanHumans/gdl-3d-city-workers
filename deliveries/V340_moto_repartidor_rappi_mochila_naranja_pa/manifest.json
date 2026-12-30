@@ -1,0 +1,54 @@
+{
+  "id": "V340",
+  "title": "Moto Repartidor Rappi Mochila Naranja — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V340_moto_repartidor_rappi_mochila_naranja_pa.glb",
+  "builderScript": "build_V340.mjs",
+  "lat": 20.71527,
+  "lon": -103.387882,
+  "catedralOffsetM": [
+    -4198.3,
+    0,
+    -4268.1
+  ],
+  "yawDeg": 144.1,
+  "streetFrontAzimuthDeg": 144.1,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.28,
+    "depthZ": 2.08
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V340_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 443152,
+    "kb": 432.77,
+    "vertices": 10041,
+    "triangles": 10656,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.3986,
+      0,
+      -1
+    ],
+    "bboxMax": [
+      0.3986,
+      1.27,
+      1.003
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V380",
+  "title": "Moto Repartidor Rappi Mochila Naranja — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V380_moto_repartidor_rappi_mochila_naranja_ve.glb",
+  "builderScript": "build_V380.mjs",
+  "lat": 20.666776,
+  "lon": -103.364384,
+  "catedralOffsetM": [
+    -1755.3,
+    0,
+    1100.9
+  ],
+  "yawDeg": 90.3,
+  "streetFrontAzimuthDeg": 90.3,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.28,
+    "depthZ": 2.08
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V380_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 366560,
+    "kb": 357.97,
+    "vertices": 8154,
+    "triangles": 9740,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.3945,
+      0,
+      -1.0106
+    ],
+    "bboxMax": [
+      0.3945,
+      1.2875,
+      1.0147
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V200",
+  "title": "Honda CR-V SUV Familiar — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V200_honda_cr_v_suv_familiar_serie_zapopan.glb",
+  "builderScript": "build_V200.mjs",
+  "lat": 20.67095,
+  "lon": -103.423978,
+  "catedralOffsetM": [
+    -7951,
+    0,
+    638.8
+  ],
+  "yawDeg": 98.2,
+  "streetFrontAzimuthDeg": 98.2,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V200_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 519208,
+    "kb": 507.04,
+    "vertices": 11737,
+    "triangles": 13656,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9793,
+      0,
+      -2.3613
+    ],
+    "bboxMax": [
+      0.9793,
+      1.6714,
+      2.3482
+    ]
+  }
+}

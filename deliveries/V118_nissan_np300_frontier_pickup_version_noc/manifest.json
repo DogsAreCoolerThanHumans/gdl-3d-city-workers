@@ -1,0 +1,54 @@
+{
+  "id": "V118",
+  "title": "Nissan NP300 Frontier Pickup — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V118_nissan_np300_frontier_pickup_version_noc.glb",
+  "builderScript": "build_V118.mjs",
+  "lat": 20.677805,
+  "lon": -103.417747,
+  "catedralOffsetM": [
+    -7303.2,
+    0,
+    -120.1
+  ],
+  "yawDeg": 124.2,
+  "streetFrontAzimuthDeg": 124.2,
+  "dimensionsM": {
+    "widthX": 1.85,
+    "heightY": 1.82,
+    "depthZ": 5.26
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V118_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 439232,
+    "kb": 428.94,
+    "vertices": 10041,
+    "triangles": 10508,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9835,
+      0,
+      -2.6663
+    ],
+    "bboxMax": [
+      0.9835,
+      1.8036,
+      2.6663
+    ]
+  }
+}

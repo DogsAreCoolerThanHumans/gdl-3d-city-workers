@@ -1,0 +1,54 @@
+{
+  "id": "V114",
+  "title": "Nissan Tsuru Sitio Blanco Zapopan — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V114_nissan_tsuru_sitio_blanco_zapopan_versio.glb",
+  "builderScript": "build_V114.mjs",
+  "lat": 20.670344,
+  "lon": -103.425942,
+  "catedralOffsetM": [
+    -8155.2,
+    0,
+    705.9
+  ],
+  "yawDeg": 9.9,
+  "streetFrontAzimuthDeg": 9.9,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V114_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 573296,
+    "kb": 559.86,
+    "vertices": 13009,
+    "triangles": 14512,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.868,
+      0,
+      -2.215
+    ],
+    "bboxMax": [
+      0.868,
+      1.53,
+      2.215
+    ]
+  }
+}

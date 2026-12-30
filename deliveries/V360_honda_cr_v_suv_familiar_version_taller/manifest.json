@@ -1,0 +1,54 @@
+{
+  "id": "V360",
+  "title": "Honda CR-V SUV Familiar — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V360_honda_cr_v_suv_familiar_version_taller.glb",
+  "builderScript": "build_V360.mjs",
+  "lat": 20.677352,
+  "lon": -103.348047,
+  "catedralOffsetM": [
+    -56.9,
+    0,
+    -70
+  ],
+  "yawDeg": 87.2,
+  "streetFrontAzimuthDeg": 87.2,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V360_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 591460,
+    "kb": 577.6,
+    "vertices": 13473,
+    "triangles": 14752,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9535,
+      0,
+      -2.38
+    ],
+    "bboxMax": [
+      0.9535,
+      1.73,
+      2.38
+    ]
+  }
+}

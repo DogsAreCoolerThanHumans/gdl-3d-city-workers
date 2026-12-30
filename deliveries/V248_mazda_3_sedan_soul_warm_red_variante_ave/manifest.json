@@ -1,0 +1,54 @@
+{
+  "id": "V248",
+  "title": "Mazda 3 Sedan Soul Warm Red — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V248_mazda_3_sedan_soul_warm_red_variante_ave.glb",
+  "builderScript": "build_V248.mjs",
+  "lat": 20.671935,
+  "lon": -103.421917,
+  "catedralOffsetM": [
+    -7736.8,
+    0,
+    529.8
+  ],
+  "yawDeg": 89.3,
+  "streetFrontAzimuthDeg": 89.3,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V248_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 511524,
+    "kb": 499.54,
+    "vertices": 11555,
+    "triangles": 13480,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.945,
+      0,
+      -2.3533
+    ],
+    "bboxMax": [
+      0.945,
+      1.4548,
+      2.3516
+    ]
+  }
+}

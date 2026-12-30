@@ -1,0 +1,54 @@
+{
+  "id": "V280",
+  "title": "Honda CR-V SUV Familiar — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V280_honda_cr_v_suv_familiar_variante_chapult.glb",
+  "builderScript": "build_V280.mjs",
+  "lat": 20.681464,
+  "lon": -103.433146,
+  "catedralOffsetM": [
+    -8904.2,
+    0,
+    -525.2
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V280_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 548884,
+    "kb": 536.02,
+    "vertices": 12582,
+    "triangles": 13148,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.935,
+      0,
+      -2.335
+    ],
+    "bboxMax": [
+      0.935,
+      1.698,
+      2.345
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V229",
+  "title": "Suzuki Swift Hatchback Juvenil — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V229_suzuki_swift_hatchback_juvenil_serie_zap.glb",
+  "builderScript": "build_V229.mjs",
+  "lat": 20.668936,
+  "lon": -103.424302,
+  "catedralOffsetM": [
+    -7984.7,
+    0,
+    861.8
+  ],
+  "yawDeg": 5.5,
+  "streetFrontAzimuthDeg": 5.5,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.5,
+    "depthZ": 3.84
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V229_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 468280,
+    "kb": 457.3,
+    "vertices": 10604,
+    "triangles": 11620,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9626,
+      0,
+      -1.9666
+    ],
+    "bboxMax": [
+      0.9626,
+      1.56,
+      1.9846
+    ]
+  }
+}

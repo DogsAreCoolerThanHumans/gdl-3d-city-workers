@@ -1,0 +1,54 @@
+{
+  "id": "V241",
+  "title": "VW Jetta Clasico MK4 Guadalajara — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V241_vw_jetta_clasico_mk4_guadalajara_variant.glb",
+  "builderScript": "build_V241.mjs",
+  "lat": 20.680216,
+  "lon": -103.426768,
+  "catedralOffsetM": [
+    -8241.1,
+    0,
+    -387.1
+  ],
+  "yawDeg": 101.4,
+  "streetFrontAzimuthDeg": 101.4,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.44,
+    "depthZ": 4.38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V241_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 504044,
+    "kb": 492.23,
+    "vertices": 11387,
+    "triangles": 13240,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.915,
+      0,
+      -2.2119
+    ],
+    "bboxMax": [
+      0.915,
+      1.4548,
+      2.2109
+    ]
+  }
+}

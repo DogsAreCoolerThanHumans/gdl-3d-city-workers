@@ -1,0 +1,54 @@
+{
+  "id": "V109",
+  "title": "Suzuki Swift Hatchback Juvenil — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V109_suzuki_swift_hatchback_juvenil_edicion_r.glb",
+  "builderScript": "build_V109.mjs",
+  "lat": 20.668703,
+  "lon": -103.423649,
+  "catedralOffsetM": [
+    -7916.8,
+    0,
+    887.6
+  ],
+  "yawDeg": 5,
+  "streetFrontAzimuthDeg": 5,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.5,
+    "depthZ": 3.84
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V109_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 506996,
+    "kb": 495.11,
+    "vertices": 11467,
+    "triangles": 13252,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.915,
+      0,
+      -1.9396
+    ],
+    "bboxMax": [
+      0.915,
+      1.515,
+      1.9396
+    ]
+  }
+}

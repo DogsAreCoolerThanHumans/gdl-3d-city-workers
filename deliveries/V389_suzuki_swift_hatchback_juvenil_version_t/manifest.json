@@ -1,0 +1,54 @@
+{
+  "id": "V389",
+  "title": "Suzuki Swift Hatchback Juvenil — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V389_suzuki_swift_hatchback_juvenil_version_t.glb",
+  "builderScript": "build_V389.mjs",
+  "lat": 20.662755,
+  "lon": -103.419911,
+  "catedralOffsetM": [
+    -7528.2,
+    0,
+    1546.1
+  ],
+  "yawDeg": 80.6,
+  "streetFrontAzimuthDeg": 80.6,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.5,
+    "depthZ": 3.84
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V389_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 578644,
+    "kb": 565.08,
+    "vertices": 13161,
+    "triangles": 14496,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.8965,
+      0,
+      -1.985
+    ],
+    "bboxMax": [
+      0.8965,
+      1.55,
+      1.985
+    ]
+  }
+}

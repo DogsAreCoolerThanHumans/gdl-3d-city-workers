@@ -1,0 +1,54 @@
+{
+  "id": "V289",
+  "title": "Mazda CX-5 Crossover Andares — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V289_mazda_cx_5_crossover_andares_variante_ch.glb",
+  "builderScript": "build_V289.mjs",
+  "lat": 20.680806,
+  "lon": -103.383104,
+  "catedralOffsetM": [
+    -3701.6,
+    0,
+    -452.4
+  ],
+  "yawDeg": 32.2,
+  "streetFrontAzimuthDeg": 32.2,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 1.68,
+    "depthZ": 4.55
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V289_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 519248,
+    "kb": 507.08,
+    "vertices": 11737,
+    "triangles": 13656,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9692,
+      0,
+      -2.3205
+    ],
+    "bboxMax": [
+      0.9692,
+      1.6714,
+      2.3077
+    ]
+  }
+}

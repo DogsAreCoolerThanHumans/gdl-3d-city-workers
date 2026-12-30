@@ -1,0 +1,54 @@
+{
+  "id": "V217",
+  "title": "Ruta 380 Camion Urbano Periferico — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V217_ruta_380_camion_urbano_periferico_serie.glb",
+  "builderScript": "build_V217.mjs",
+  "lat": 20.671856,
+  "lon": -103.426569,
+  "catedralOffsetM": [
+    -8220.4,
+    0,
+    538.5
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.15,
+    "depthZ": 10.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V217_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 579240,
+    "kb": 565.66,
+    "vertices": 13539,
+    "triangles": 12852,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.315,
+      0,
+      -5.44
+    ],
+    "bboxMax": [
+      1.315,
+      3.18,
+      5.64
+    ]
+  }
+}

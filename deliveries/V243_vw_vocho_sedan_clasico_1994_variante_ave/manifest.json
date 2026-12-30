@@ -1,0 +1,54 @@
+{
+  "id": "V243",
+  "title": "VW Vocho Sedan Clasico 1994 — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V243_vw_vocho_sedan_clasico_1994_variante_ave.glb",
+  "builderScript": "build_V243.mjs",
+  "lat": 20.6697,
+  "lon": -103.423238,
+  "catedralOffsetM": [
+    -7874.1,
+    0,
+    777.2
+  ],
+  "yawDeg": 22.3,
+  "streetFrontAzimuthDeg": 22.3,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V243_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 463020,
+    "kb": 452.17,
+    "vertices": 10352,
+    "triangles": 12264,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.8055,
+      0,
+      -2.0988
+    ],
+    "bboxMax": [
+      0.8055,
+      1.53,
+      2.0988
+    ]
+  }
+}

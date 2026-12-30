@@ -1,0 +1,54 @@
+{
+  "id": "V211",
+  "title": "Toyota Hilux Doble Cabina — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V211_toyota_hilux_doble_cabina_serie_zapopan.glb",
+  "builderScript": "build_V211.mjs",
+  "lat": 20.672622,
+  "lon": -103.425327,
+  "catedralOffsetM": [
+    -8091.3,
+    0,
+    453.7
+  ],
+  "yawDeg": 10.2,
+  "streetFrontAzimuthDeg": 10.2,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.82,
+    "depthZ": 5.32
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V211_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 483604,
+    "kb": 472.27,
+    "vertices": 11099,
+    "triangles": 11028,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9735,
+      0,
+      -2.77
+    ],
+    "bboxMax": [
+      0.9735,
+      1.8304,
+      2.77
+    ]
+  }
+}

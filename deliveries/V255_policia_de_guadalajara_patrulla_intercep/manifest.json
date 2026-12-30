@@ -1,0 +1,54 @@
+{
+  "id": "V255",
+  "title": "Policia de Guadalajara Patrulla Interceptor — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V255_policia_de_guadalajara_patrulla_intercep.glb",
+  "builderScript": "build_V255.mjs",
+  "lat": 20.677885,
+  "lon": -103.428844,
+  "catedralOffsetM": [
+    -8456.9,
+    0,
+    -129
+  ],
+  "yawDeg": 101.3,
+  "streetFrontAzimuthDeg": 101.3,
+  "dimensionsM": {
+    "widthX": 1.92,
+    "heightY": 1.62,
+    "depthZ": 5.05
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V255_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 624056,
+    "kb": 609.43,
+    "vertices": 14278,
+    "triangles": 15348,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.96,
+      0,
+      -2.56
+    ],
+    "bboxMax": [
+      0.96,
+      1.6224,
+      2.595
+    ]
+  }
+}

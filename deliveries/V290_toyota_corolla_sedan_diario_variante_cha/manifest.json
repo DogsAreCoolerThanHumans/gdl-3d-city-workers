@@ -1,0 +1,54 @@
+{
+  "id": "V290",
+  "title": "Toyota Corolla Sedan Diario — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V290_toyota_corolla_sedan_diario_variante_cha.glb",
+  "builderScript": "build_V290.mjs",
+  "lat": 20.685531,
+  "lon": -103.379975,
+  "catedralOffsetM": [
+    -3376.3,
+    0,
+    -975.5
+  ],
+  "yawDeg": 32.3,
+  "streetFrontAzimuthDeg": 32.3,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V290_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 608244,
+    "kb": 593.99,
+    "vertices": 13880,
+    "triangles": 15108,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.89,
+      0,
+      -2.35
+    ],
+    "bboxMax": [
+      0.89,
+      1.445,
+      2.35
+    ]
+  }
+}

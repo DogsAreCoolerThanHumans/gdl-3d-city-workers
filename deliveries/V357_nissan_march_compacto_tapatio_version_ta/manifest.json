@@ -1,0 +1,54 @@
+{
+  "id": "V357",
+  "title": "Nissan March Compacto Tapatio — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V357_nissan_march_compacto_tapatio_version_ta.glb",
+  "builderScript": "build_V357.mjs",
+  "lat": 20.676883,
+  "lon": -103.365815,
+  "catedralOffsetM": [
+    -1904.1,
+    0,
+    -18
+  ],
+  "yawDeg": 88.8,
+  "streetFrontAzimuthDeg": 88.8,
+  "dimensionsM": {
+    "widthX": 1.67,
+    "heightY": 1.53,
+    "depthZ": 3.83
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V357_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 624500,
+    "kb": 609.86,
+    "vertices": 14284,
+    "triangles": 15384,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.835,
+      0,
+      -1.95
+    ],
+    "bboxMax": [
+      0.835,
+      1.54,
+      1.95
+    ]
+  }
+}

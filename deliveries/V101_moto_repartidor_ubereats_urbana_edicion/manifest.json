@@ -1,0 +1,54 @@
+{
+  "id": "V101",
+  "title": "Moto Repartidor UberEats Urbana — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V101_moto_repartidor_ubereats_urbana_edicion.glb",
+  "builderScript": "build_V101.mjs",
+  "lat": 20.674925,
+  "lon": -103.434538,
+  "catedralOffsetM": [
+    -9048.9,
+    0,
+    198.7
+  ],
+  "yawDeg": 86.2,
+  "streetFrontAzimuthDeg": 86.2,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.26,
+    "depthZ": 2.05
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V101_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 443168,
+    "kb": 432.78,
+    "vertices": 10041,
+    "triangles": 10656,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.3986,
+      0,
+      -0.985
+    ],
+    "bboxMax": [
+      0.3986,
+      1.25,
+      0.9881
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V171",
+  "title": "Toyota Hilux Doble Cabina — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V171_toyota_hilux_doble_cabina_acabado_clasic.glb",
+  "builderScript": "build_V171.mjs",
+  "lat": 20.67435,
+  "lon": -103.389128,
+  "catedralOffsetM": [
+    -4327.9,
+    0,
+    262.4
+  ],
+  "yawDeg": 91,
+  "streetFrontAzimuthDeg": 91,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.82,
+    "depthZ": 5.32
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V171_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 513084,
+    "kb": 501.06,
+    "vertices": 11878,
+    "triangles": 11448,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.0321,
+      0,
+      -2.7118
+    ],
+    "bboxMax": [
+      1.0321,
+      1.845,
+      2.7118
+    ]
+  }
+}

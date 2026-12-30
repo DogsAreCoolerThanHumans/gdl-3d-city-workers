@@ -1,0 +1,54 @@
+{
+  "id": "V112",
+  "title": "Camioneta Van Taller Movil Guitarras — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V112_camioneta_van_taller_movil_guitarras_edi.glb",
+  "builderScript": "build_V112.mjs",
+  "lat": 20.677073,
+  "lon": -103.422967,
+  "catedralOffsetM": [
+    -7845.9,
+    0,
+    -39.1
+  ],
+  "yawDeg": 7.4,
+  "streetFrontAzimuthDeg": 7.4,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.38,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V112_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 462460,
+    "kb": 451.62,
+    "vertices": 10482,
+    "triangles": 11396,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.1194,
+      0,
+      -2.751
+    ],
+    "bboxMax": [
+      1.1194,
+      2.41,
+      2.751
+    ]
+  }
+}

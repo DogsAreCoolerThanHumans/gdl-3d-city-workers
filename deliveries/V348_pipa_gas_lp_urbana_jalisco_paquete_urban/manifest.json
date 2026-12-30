@@ -1,0 +1,54 @@
+{
+  "id": "V348",
+  "title": "Pipa Gas LP Urbana Jalisco — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V348_pipa_gas_lp_urbana_jalisco_paquete_urban.glb",
+  "builderScript": "build_V348.mjs",
+  "lat": 20.682115,
+  "lon": -103.373667,
+  "catedralOffsetM": [
+    -2720.5,
+    0,
+    -597.3
+  ],
+  "yawDeg": 0.9,
+  "streetFrontAzimuthDeg": 0.9,
+  "dimensionsM": {
+    "widthX": 2.35,
+    "heightY": 2.85,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V348_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 556200,
+    "kb": 543.16,
+    "vertices": 12826,
+    "triangles": 12912,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.208,
+      0,
+      -3.45
+    ],
+    "bboxMax": [
+      1.208,
+      2.84,
+      3.46
+    ]
+  }
+}

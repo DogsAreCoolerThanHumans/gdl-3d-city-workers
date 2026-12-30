@@ -1,0 +1,54 @@
+{
+  "id": "V179",
+  "title": "Mi Macro Bus Articulado Zapopan — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V179_mi_macro_bus_articulado_zapopan_acabado.glb",
+  "builderScript": "build_V179.mjs",
+  "lat": 20.676575,
+  "lon": -103.402646,
+  "catedralOffsetM": [
+    -5733.3,
+    0,
+    16.1
+  ],
+  "yawDeg": 94.1,
+  "streetFrontAzimuthDeg": 94.1,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V179_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 977576,
+    "kb": 954.66,
+    "vertices": 23164,
+    "triangles": 20416,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.275,
+      0,
+      -9.015
+    ],
+    "bboxMax": [
+      1.27,
+      3.245,
+      9.05
+    ]
+  }
+}

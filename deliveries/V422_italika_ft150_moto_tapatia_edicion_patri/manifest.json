@@ -1,0 +1,54 @@
+{
+  "id": "V422",
+  "title": "Italika FT150 Moto Tapatia — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V422_italika_ft150_moto_tapatia_edicion_patri.glb",
+  "builderScript": "build_V422.mjs",
+  "lat": 20.700797,
+  "lon": -103.399974,
+  "catedralOffsetM": [
+    -5455.5,
+    0,
+    -2665.7
+  ],
+  "yawDeg": 141.5,
+  "streetFrontAzimuthDeg": 141.5,
+  "dimensionsM": {
+    "widthX": 0.8,
+    "heightY": 1.15,
+    "depthZ": 2.02
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V422_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 448660,
+    "kb": 438.14,
+    "vertices": 10143,
+    "triangles": 11124,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.3995,
+      0,
+      -0.991
+    ],
+    "bboxMax": [
+      0.3995,
+      1.14,
+      0.985
+    ]
+  }
+}

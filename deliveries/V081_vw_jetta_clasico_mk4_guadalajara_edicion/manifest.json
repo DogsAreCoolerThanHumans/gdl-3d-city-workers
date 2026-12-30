@@ -1,0 +1,54 @@
+{
+  "id": "V081",
+  "title": "VW Jetta Clasico MK4 Guadalajara — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V081_vw_jetta_clasico_mk4_guadalajara_edicion.glb",
+  "builderScript": "build_V081.mjs",
+  "lat": 20.67983,
+  "lon": -103.429969,
+  "catedralOffsetM": [
+    -8573.9,
+    0,
+    -344.3
+  ],
+  "yawDeg": 10.7,
+  "streetFrontAzimuthDeg": 10.7,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.44,
+    "depthZ": 4.38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V081_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 469180,
+    "kb": 458.18,
+    "vertices": 10604,
+    "triangles": 11768,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9626,
+      0,
+      -2.2312
+    ],
+    "bboxMax": [
+      0.9626,
+      1.5,
+      2.2492
+    ]
+  }
+}

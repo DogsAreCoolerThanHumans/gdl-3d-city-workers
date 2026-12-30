@@ -1,0 +1,54 @@
+{
+  "id": "V258",
+  "title": "Mi Transporte Bus Verde Ambar — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V258_mi_transporte_bus_verde_ambar_variante_a.glb",
+  "builderScript": "build_V258.mjs",
+  "lat": 20.678179,
+  "lon": -103.420708,
+  "catedralOffsetM": [
+    -7611.1,
+    0,
+    -161.5
+  ],
+  "yawDeg": 101.9,
+  "streetFrontAzimuthDeg": 101.9,
+  "dimensionsM": {
+    "widthX": 2.52,
+    "heightY": 3.1,
+    "depthZ": 10.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V258_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 639368,
+    "kb": 624.38,
+    "vertices": 15082,
+    "triangles": 13388,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.26,
+      0,
+      -5.215
+    ],
+    "bboxMax": [
+      1.255,
+      3.095,
+      5.25
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V256",
+  "title": "Policia Vial Jalisco Patrulla Pickup — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V256_policia_vial_jalisco_patrulla_pickup_var.glb",
+  "builderScript": "build_V256.mjs",
+  "lat": 20.669953,
+  "lon": -103.4191,
+  "catedralOffsetM": [
+    -7443.9,
+    0,
+    749.2
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 1.95,
+    "heightY": 1.86,
+    "depthZ": 5.35
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V256_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 659096,
+    "kb": 643.65,
+    "vertices": 15353,
+    "triangles": 14876,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.98,
+      0,
+      -2.695
+    ],
+    "bboxMax": [
+      0.98,
+      1.8475,
+      2.745
+    ]
+  }
+}

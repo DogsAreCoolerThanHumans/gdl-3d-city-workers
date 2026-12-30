@@ -1,0 +1,54 @@
+{
+  "id": "V146",
+  "title": "Camioneta de Redilas Mercado Abastos — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V146_camioneta_de_redilas_mercado_abastos_ver.glb",
+  "builderScript": "build_V146.mjs",
+  "lat": 20.675812,
+  "lon": -103.384786,
+  "catedralOffsetM": [
+    -3876.4,
+    0,
+    100.5
+  ],
+  "yawDeg": 0.8,
+  "streetFrontAzimuthDeg": 0.8,
+  "dimensionsM": {
+    "widthX": 2.15,
+    "heightY": 2.55,
+    "depthZ": 5.85
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V146_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 512792,
+    "kb": 500.77,
+    "vertices": 11913,
+    "triangles": 11192,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.1727,
+      0,
+      -2.9715
+    ],
+    "bboxMax": [
+      1.1727,
+      2.5417,
+      2.9765
+    ]
+  }
+}

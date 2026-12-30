@@ -1,0 +1,64 @@
+{
+  "id": "B2205",
+  "title": "Bloque Real Vallarta Av. Miguel Angel #2205",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2205_real_vallart.glb",
+  "builderScript": "build_B2205.mjs",
+  "lat": 20.67041,
+  "lon": -103.422015,
+  "catedralOffsetM": [
+    -7747,
+    0,
+    698.6
+  ],
+  "yawDeg": 33.3,
+  "streetFrontAzimuthDeg": 33.3,
+  "dimensionsM": {
+    "widthX": 5.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B2205_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Miguel Angel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 2.25,
+      "widthM": 2.478,
+      "heightM": 3.35,
+      "hollowDepthM": 2.34
+    }
+  ],
+  "stats": {
+    "bytes": 1021912,
+    "kb": 997.96,
+    "vertices": 25326,
+    "triangles": 14398,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -3.571,
+      0,
+      -2.655
+    ],
+    "bboxMax": [
+      3.571,
+      9.145,
+      4.035
+    ]
+  }
+}

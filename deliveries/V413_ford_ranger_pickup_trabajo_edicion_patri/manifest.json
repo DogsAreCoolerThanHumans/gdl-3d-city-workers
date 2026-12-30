@@ -1,0 +1,54 @@
+{
+  "id": "V413",
+  "title": "Ford Ranger Pickup Trabajo — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V413_ford_ranger_pickup_trabajo_edicion_patri.glb",
+  "builderScript": "build_V413.mjs",
+  "lat": 20.675064,
+  "lon": -103.412224,
+  "catedralOffsetM": [
+    -6729,
+    0,
+    183.3
+  ],
+  "yawDeg": 122,
+  "streetFrontAzimuthDeg": 122,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.84,
+    "depthZ": 5.36
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V413_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 436704,
+    "kb": 426.47,
+    "vertices": 9985,
+    "triangles": 10428,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9886,
+      0,
+      -2.7168
+    ],
+    "bboxMax": [
+      0.9886,
+      1.8232,
+      2.7168
+    ]
+  }
+}

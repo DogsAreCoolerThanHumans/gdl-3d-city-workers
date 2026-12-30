@@ -1,0 +1,54 @@
+{
+  "id": "V157",
+  "title": "Nissan March Compacto Tapatio — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V157_nissan_march_compacto_tapatio_acabado_cl.glb",
+  "builderScript": "build_V157.mjs",
+  "lat": 20.670948,
+  "lon": -103.3895,
+  "catedralOffsetM": [
+    -4366.5,
+    0,
+    639
+  ],
+  "yawDeg": 32.4,
+  "streetFrontAzimuthDeg": 32.4,
+  "dimensionsM": {
+    "widthX": 1.67,
+    "heightY": 1.53,
+    "depthZ": 3.83
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V157_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 463660,
+    "kb": 452.79,
+    "vertices": 10492,
+    "triangles": 11520,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9283,
+      0,
+      -1.9617
+    ],
+    "bboxMax": [
+      0.9283,
+      1.59,
+      1.9797
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V400",
+  "title": "Honda CR-V SUV Familiar — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V400_honda_cr_v_suv_familiar_edicion_patria.glb",
+  "builderScript": "build_V400.mjs",
+  "lat": 20.676327,
+  "lon": -103.414979,
+  "catedralOffsetM": [
+    -7015.5,
+    0,
+    43.5
+  ],
+  "yawDeg": 122.6,
+  "streetFrontAzimuthDeg": 122.6,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V400_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 435616,
+    "kb": 425.41,
+    "vertices": 9801,
+    "triangles": 11000,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.0321,
+      0,
+      -2.3737
+    ],
+    "bboxMax": [
+      1.0321,
+      1.737,
+      2.3737
+    ]
+  }
+}

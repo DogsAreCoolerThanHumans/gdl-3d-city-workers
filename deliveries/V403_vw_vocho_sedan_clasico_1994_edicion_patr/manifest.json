@@ -1,0 +1,54 @@
+{
+  "id": "V403",
+  "title": "VW Vocho Sedan Clasico 1994 — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V403_vw_vocho_sedan_clasico_1994_edicion_patr.glb",
+  "builderScript": "build_V403.mjs",
+  "lat": 20.667846,
+  "lon": -103.399776,
+  "catedralOffsetM": [
+    -5434.9,
+    0,
+    982.5
+  ],
+  "yawDeg": 108.9,
+  "streetFrontAzimuthDeg": 108.9,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V403_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 577560,
+    "kb": 564.02,
+    "vertices": 12993,
+    "triangles": 15856,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.7715,
+      0,
+      -2.0442
+    ],
+    "bboxMax": [
+      0.7715,
+      1.4773,
+      2.0442
+    ]
+  }
+}

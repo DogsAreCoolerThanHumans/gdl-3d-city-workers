@@ -1,0 +1,54 @@
+{
+  "id": "V259",
+  "title": "Mi Macro Bus Articulado Zapopan — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V259_mi_macro_bus_articulado_zapopan_variante.glb",
+  "builderScript": "build_V259.mjs",
+  "lat": 20.669022,
+  "lon": -103.419965,
+  "catedralOffsetM": [
+    -7533.8,
+    0,
+    852.3
+  ],
+  "yawDeg": 89.1,
+  "streetFrontAzimuthDeg": 89.1,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V259_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 644680,
+    "kb": 629.57,
+    "vertices": 15173,
+    "triangles": 13612,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.335,
+      0,
+      -9.038
+    ],
+    "bboxMax": [
+      1.335,
+      3.292,
+      9.1
+    ]
+  }
+}

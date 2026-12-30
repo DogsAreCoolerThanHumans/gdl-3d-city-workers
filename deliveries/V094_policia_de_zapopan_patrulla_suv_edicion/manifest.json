@@ -1,0 +1,54 @@
+{
+  "id": "V094",
+  "title": "Policia de Zapopan Patrulla SUV — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V094_policia_de_zapopan_patrulla_suv_edicion.glb",
+  "builderScript": "build_V094.mjs",
+  "lat": 20.675874,
+  "lon": -103.432666,
+  "catedralOffsetM": [
+    -8854.3,
+    0,
+    93.7
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 1.98,
+    "heightY": 1.88,
+    "depthZ": 5.15
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V094_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 504552,
+    "kb": 492.73,
+    "vertices": 11565,
+    "triangles": 11904,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.0903,
+      0,
+      -2.6285
+    ],
+    "bboxMax": [
+      1.0903,
+      2.0046,
+      2.7334
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V316",
+  "title": "Nissan Versa Sedan Urbano — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V316_nissan_versa_sedan_urbano_paquete_urbano.glb",
+  "builderScript": "build_V316.mjs",
+  "lat": 20.711846,
+  "lon": -103.381174,
+  "catedralOffsetM": [
+    -3500.9,
+    0,
+    -3889
+  ],
+  "yawDeg": 47.9,
+  "streetFrontAzimuthDeg": 47.9,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V316_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 573856,
+    "kb": 560.41,
+    "vertices": 13017,
+    "triangles": 14556,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.8965,
+      0,
+      -2.31
+    ],
+    "bboxMax": [
+      0.8965,
+      1.4599,
+      2.31
+    ]
+  }
+}

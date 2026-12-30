@@ -1,0 +1,54 @@
+{
+  "id": "V110",
+  "title": "Kia Rio Sedan Metropolitano — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V110_kia_rio_sedan_metropolitano_edicion_real.glb",
+  "builderScript": "build_V110.mjs",
+  "lat": 20.661814,
+  "lon": -103.428238,
+  "catedralOffsetM": [
+    -8393.9,
+    0,
+    1650.3
+  ],
+  "yawDeg": 168.5,
+  "streetFrontAzimuthDeg": 168.5,
+  "dimensionsM": {
+    "widthX": 1.73,
+    "heightY": 1.45,
+    "depthZ": 4.38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V110_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 614356,
+    "kb": 599.96,
+    "vertices": 14032,
+    "triangles": 15204,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.865,
+      0,
+      -2.225
+    ],
+    "bboxMax": [
+      0.865,
+      1.455,
+      2.225
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V190",
+  "title": "Kia Rio Sedan Metropolitano — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V190_kia_rio_sedan_metropolitano_acabado_clas.glb",
+  "builderScript": "build_V190.mjs",
+  "lat": 20.679898,
+  "lon": -103.430427,
+  "catedralOffsetM": [
+    -8621.5,
+    0,
+    -351.9
+  ],
+  "yawDeg": 103.9,
+  "streetFrontAzimuthDeg": 103.9,
+  "dimensionsM": {
+    "widthX": 1.73,
+    "heightY": 1.45,
+    "depthZ": 4.38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V190_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 573868,
+    "kb": 560.42,
+    "vertices": 13017,
+    "triangles": 14556,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.8917,
+      0,
+      -2.255
+    ],
+    "bboxMax": [
+      0.8917,
+      1.4399,
+      2.255
+    ]
+  }
+}

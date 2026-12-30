@@ -1,0 +1,54 @@
+{
+  "id": "V246",
+  "title": "Chevrolet Aveo Sedan Urbano — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V246_chevrolet_aveo_sedan_urbano_variante_ave.glb",
+  "builderScript": "build_V246.mjs",
+  "lat": 20.673041,
+  "lon": -103.430407,
+  "catedralOffsetM": [
+    -8619.4,
+    0,
+    407.3
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 1.71,
+    "heightY": 1.5,
+    "depthZ": 4.31
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V246_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 578900,
+    "kb": 565.33,
+    "vertices": 13137,
+    "triangles": 14676,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.8823,
+      0,
+      -2.22
+    ],
+    "bboxMax": [
+      0.8823,
+      1.5499,
+      2.22
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V309",
+  "title": "Suzuki Swift Hatchback Juvenil — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V309_suzuki_swift_hatchback_juvenil_variante.glb",
+  "builderScript": "build_V309.mjs",
+  "lat": 20.7012,
+  "lon": -103.41535,
+  "catedralOffsetM": [
+    -7054,
+    0,
+    -2710.3
+  ],
+  "yawDeg": 15.3,
+  "streetFrontAzimuthDeg": 15.3,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.5,
+    "depthZ": 3.84
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V309_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 504500,
+    "kb": 492.68,
+    "vertices": 11411,
+    "triangles": 13172,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.915,
+      0,
+      -1.9396
+    ],
+    "bboxMax": [
+      0.915,
+      1.515,
+      1.9396
+    ]
+  }
+}

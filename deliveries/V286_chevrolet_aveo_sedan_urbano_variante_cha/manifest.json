@@ -1,0 +1,54 @@
+{
+  "id": "V286",
+  "title": "Chevrolet Aveo Sedan Urbano — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V286_chevrolet_aveo_sedan_urbano_variante_cha.glb",
+  "builderScript": "build_V286.mjs",
+  "lat": 20.666629,
+  "lon": -103.392486,
+  "catedralOffsetM": [
+    -4677,
+    0,
+    1117.2
+  ],
+  "yawDeg": 32.3,
+  "streetFrontAzimuthDeg": 32.3,
+  "dimensionsM": {
+    "widthX": 1.71,
+    "heightY": 1.5,
+    "depthZ": 4.31
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V286_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 573852,
+    "kb": 560.4,
+    "vertices": 13017,
+    "triangles": 14556,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.8823,
+      0,
+      -2.22
+    ],
+    "bboxMax": [
+      0.8823,
+      1.4899,
+      2.22
+    ]
+  }
+}

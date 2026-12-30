@@ -1,0 +1,54 @@
+{
+  "id": "V192",
+  "title": "Camioneta Van Taller Movil Guitarras — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V192_camioneta_van_taller_movil_guitarras_aca.glb",
+  "builderScript": "build_V192.mjs",
+  "lat": 20.679783,
+  "lon": -103.430488,
+  "catedralOffsetM": [
+    -8627.8,
+    0,
+    -339.1
+  ],
+  "yawDeg": 11.2,
+  "streetFrontAzimuthDeg": 11.2,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.38,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V192_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 582512,
+    "kb": 568.86,
+    "vertices": 13369,
+    "triangles": 14036,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.025,
+      0,
+      -2.72
+    ],
+    "bboxMax": [
+      1.045,
+      2.388,
+      2.73
+    ]
+  }
+}

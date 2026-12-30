@@ -1,0 +1,54 @@
+{
+  "id": "V113",
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V113_nissan_tsuru_taxi_amarillo_gdl_version_n.glb",
+  "builderScript": "build_V113.mjs",
+  "lat": 20.676708,
+  "lon": -103.424435,
+  "catedralOffsetM": [
+    -7998.5,
+    0,
+    1.3
+  ],
+  "yawDeg": 173.6,
+  "streetFrontAzimuthDeg": 173.6,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V113_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 610168,
+    "kb": 595.87,
+    "vertices": 13928,
+    "triangles": 15132,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.84,
+      0,
+      -2.185
+    ],
+    "bboxMax": [
+      0.84,
+      1.4425,
+      2.185
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V251",
+  "title": "Toyota Hilux Doble Cabina — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V251_toyota_hilux_doble_cabina_variante_aveni.glb",
+  "builderScript": "build_V251.mjs",
+  "lat": 20.66916,
+  "lon": -103.418827,
+  "catedralOffsetM": [
+    -7415.5,
+    0,
+    837
+  ],
+  "yawDeg": 22.2,
+  "streetFrontAzimuthDeg": 22.2,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.82,
+    "depthZ": 5.32
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V251_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 449216,
+    "kb": 438.69,
+    "vertices": 10265,
+    "triangles": 10828,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9886,
+      0,
+      -2.6966
+    ],
+    "bboxMax": [
+      0.9886,
+      1.8036,
+      2.6966
+    ]
+  }
+}

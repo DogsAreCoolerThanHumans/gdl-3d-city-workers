@@ -1,0 +1,54 @@
+{
+  "id": "V202",
+  "title": "VW Jetta MK7 Ejecutivo — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V202_vw_jetta_mk7_ejecutivo_serie_zapopan.glb",
+  "builderScript": "build_V202.mjs",
+  "lat": 20.671022,
+  "lon": -103.431043,
+  "catedralOffsetM": [
+    -8685.5,
+    0,
+    630.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.46,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V202_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 571420,
+    "kb": 558.03,
+    "vertices": 12961,
+    "triangles": 14488,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.925,
+      0,
+      -2.415
+    ],
+    "bboxMax": [
+      0.925,
+      1.4625,
+      2.415
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V237",
+  "title": "Nissan March Compacto Tapatio — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V237_nissan_march_compacto_tapatio_variante_a.glb",
+  "builderScript": "build_V237.mjs",
+  "lat": 20.673427,
+  "lon": -103.433768,
+  "catedralOffsetM": [
+    -8968.9,
+    0,
+    364.6
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 1.67,
+    "heightY": 1.53,
+    "depthZ": 3.83
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V237_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 627528,
+    "kb": 612.82,
+    "vertices": 14360,
+    "triangles": 15432,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.835,
+      0,
+      -1.95
+    ],
+    "bboxMax": [
+      0.835,
+      1.535,
+      1.95
+    ]
+  }
+}

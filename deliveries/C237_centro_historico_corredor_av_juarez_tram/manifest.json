@@ -1,0 +1,64 @@
+{
+  "id": "C237",
+  "title": "Centro Historico Corredor Av. Juarez — Tramo 3",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C237_centro_historico_corredor_av_juarez_tram.glb",
+  "builderScript": "build_C237.mjs",
+  "lat": 20.6764,
+  "lon": -103.3481,
+  "catedralOffsetM": [
+    -62.4,
+    0,
+    35.4
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C237_Root",
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Centro",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 3.6,
+      "heightM": 4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 2064168,
+    "kb": 2015.79,
+    "vertices": 50512,
+    "triangles": 36802,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -32,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      32,
+      13.056,
+      22
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V119",
+  "title": "Honda Civic Sedan Deportivo — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V119_honda_civic_sedan_deportivo_version_noct.glb",
+  "builderScript": "build_V119.mjs",
+  "lat": 20.679849,
+  "lon": -103.417412,
+  "catedralOffsetM": [
+    -7268.4,
+    0,
+    -346.4
+  ],
+  "yawDeg": 14.3,
+  "streetFrontAzimuthDeg": 14.3,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.42,
+    "depthZ": 4.65
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V119_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 621420,
+    "kb": 606.86,
+    "vertices": 14210,
+    "triangles": 15324,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9,
+      0,
+      -2.36
+    ],
+    "bboxMax": [
+      0.9,
+      1.425,
+      2.36
+    ]
+  }
+}

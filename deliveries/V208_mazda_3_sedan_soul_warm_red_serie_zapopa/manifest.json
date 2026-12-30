@@ -1,0 +1,54 @@
+{
+  "id": "V208",
+  "title": "Mazda 3 Sedan Soul Warm Red — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V208_mazda_3_sedan_soul_warm_red_serie_zapopa.glb",
+  "builderScript": "build_V208.mjs",
+  "lat": 20.673505,
+  "lon": -103.424429,
+  "catedralOffsetM": [
+    -7997.9,
+    0,
+    355.9
+  ],
+  "yawDeg": 106.9,
+  "streetFrontAzimuthDeg": 106.9,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V208_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 516524,
+    "kb": 504.42,
+    "vertices": 11667,
+    "triangles": 13640,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.945,
+      0,
+      -2.3533
+    ],
+    "bboxMax": [
+      0.945,
+      1.4548,
+      2.3516
+    ]
+  }
+}

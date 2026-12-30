@@ -1,0 +1,54 @@
+{
+  "id": "V335",
+  "title": "Policia de Guadalajara Patrulla Interceptor — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V335_policia_de_guadalajara_patrulla_intercep.glb",
+  "builderScript": "build_V335.mjs",
+  "lat": 20.693592,
+  "lon": -103.373183,
+  "catedralOffsetM": [
+    -2670.1,
+    0,
+    -1868
+  ],
+  "yawDeg": 0.5,
+  "streetFrontAzimuthDeg": 0.5,
+  "dimensionsM": {
+    "widthX": 1.92,
+    "heightY": 1.62,
+    "depthZ": 5.05
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V335_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 624056,
+    "kb": 609.43,
+    "vertices": 14278,
+    "triangles": 15348,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.96,
+      0,
+      -2.56
+    ],
+    "bboxMax": [
+      0.96,
+      1.6224,
+      2.595
+    ]
+  }
+}

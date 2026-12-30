@@ -1,0 +1,54 @@
+{
+  "id": "V148",
+  "title": "Pipa Gas LP Urbana Jalisco — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V148_pipa_gas_lp_urbana_jalisco_version_noctu.glb",
+  "builderScript": "build_V148.mjs",
+  "lat": 20.67509,
+  "lon": -103.397993,
+  "catedralOffsetM": [
+    -5249.5,
+    0,
+    180.5
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 2.35,
+    "heightY": 2.85,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V148_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 556200,
+    "kb": 543.16,
+    "vertices": 12826,
+    "triangles": 12912,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.208,
+      0,
+      -3.45
+    ],
+    "bboxMax": [
+      1.208,
+      2.84,
+      3.46
+    ]
+  }
+}

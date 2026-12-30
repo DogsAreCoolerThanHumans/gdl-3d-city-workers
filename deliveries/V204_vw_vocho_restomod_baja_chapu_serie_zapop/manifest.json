@@ -1,0 +1,54 @@
+{
+  "id": "V204",
+  "title": "VW Vocho Restomod Baja Chapu — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V204_vw_vocho_restomod_baja_chapu_serie_zapop.glb",
+  "builderScript": "build_V204.mjs",
+  "lat": 20.665182,
+  "lon": -103.423143,
+  "catedralOffsetM": [
+    -7864.2,
+    0,
+    1277.4
+  ],
+  "yawDeg": 174,
+  "streetFrontAzimuthDeg": 174,
+  "dimensionsM": {
+    "widthX": 1.62,
+    "heightY": 1.54,
+    "depthZ": 4.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V204_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 532256,
+    "kb": 519.78,
+    "vertices": 12059,
+    "triangles": 13564,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.8398,
+      0,
+      -2.2139
+    ],
+    "bboxMax": [
+      0.8398,
+      1.4975,
+      2.081
+    ]
+  }
+}

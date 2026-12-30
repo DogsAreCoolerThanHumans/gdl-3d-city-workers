@@ -1,0 +1,54 @@
+{
+  "id": "V350",
+  "title": "Kia Rio Sedan Metropolitano — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V350_kia_rio_sedan_metropolitano_paquete_urba.glb",
+  "builderScript": "build_V350.mjs",
+  "lat": 20.670686,
+  "lon": -103.368419,
+  "catedralOffsetM": [
+    -2174.8,
+    0,
+    668.1
+  ],
+  "yawDeg": 178,
+  "streetFrontAzimuthDeg": 178,
+  "dimensionsM": {
+    "widthX": 1.73,
+    "heightY": 1.45,
+    "depthZ": 4.38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V350_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 509112,
+    "kb": 497.18,
+    "vertices": 11499,
+    "triangles": 13400,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.91,
+      0,
+      -2.2119
+    ],
+    "bboxMax": [
+      0.91,
+      1.4648,
+      2.2109
+    ]
+  }
+}

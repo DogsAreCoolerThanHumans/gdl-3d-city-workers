@@ -1,0 +1,54 @@
+{
+  "id": "V368",
+  "title": "Mazda 3 Sedan Soul Warm Red — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V368_mazda_3_sedan_soul_warm_red_version_tall.glb",
+  "builderScript": "build_V368.mjs",
+  "lat": 20.712263,
+  "lon": -103.346295,
+  "catedralOffsetM": [
+    125.3,
+    0,
+    -3935.1
+  ],
+  "yawDeg": 6.7,
+  "streetFrontAzimuthDeg": 6.7,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V368_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 612336,
+    "kb": 597.98,
+    "vertices": 13982,
+    "triangles": 15180,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9,
+      0,
+      -2.365
+    ],
+    "bboxMax": [
+      0.9,
+      1.45,
+      2.365
+    ]
+  }
+}

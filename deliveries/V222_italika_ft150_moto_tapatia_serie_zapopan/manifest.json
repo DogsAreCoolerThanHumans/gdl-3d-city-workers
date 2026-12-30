@@ -1,0 +1,54 @@
+{
+  "id": "V222",
+  "title": "Italika FT150 Moto Tapatia — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V222_italika_ft150_moto_tapatia_serie_zapopan.glb",
+  "builderScript": "build_V222.mjs",
+  "lat": 20.679015,
+  "lon": -103.417885,
+  "catedralOffsetM": [
+    -7317.6,
+    0,
+    -254.1
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 0.8,
+    "heightY": 1.15,
+    "depthZ": 2.02
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V222_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 362868,
+    "kb": 354.36,
+    "vertices": 8058,
+    "triangles": 9692,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.3945,
+      0,
+      -0.9806
+    ],
+    "bboxMax": [
+      0.3945,
+      1.1475,
+      0.9847
+    ]
+  }
+}

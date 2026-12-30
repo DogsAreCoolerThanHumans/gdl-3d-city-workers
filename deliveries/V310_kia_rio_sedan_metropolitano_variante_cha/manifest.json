@@ -1,0 +1,54 @@
+{
+  "id": "V310",
+  "title": "Kia Rio Sedan Metropolitano — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V310_kia_rio_sedan_metropolitano_variante_cha.glb",
+  "builderScript": "build_V310.mjs",
+  "lat": 20.706226,
+  "lon": -103.412846,
+  "catedralOffsetM": [
+    -6793.7,
+    0,
+    -3266.8
+  ],
+  "yawDeg": 28.9,
+  "streetFrontAzimuthDeg": 28.9,
+  "dimensionsM": {
+    "widthX": 1.73,
+    "heightY": 1.45,
+    "depthZ": 4.38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V310_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 626460,
+    "kb": 611.78,
+    "vertices": 14336,
+    "triangles": 15396,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.865,
+      0,
+      -2.225
+    ],
+    "bboxMax": [
+      0.865,
+      1.455,
+      2.225
+    ]
+  }
+}

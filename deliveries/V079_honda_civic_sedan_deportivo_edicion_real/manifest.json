@@ -1,0 +1,54 @@
+{
+  "id": "V079",
+  "title": "Honda Civic Sedan Deportivo — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V079_honda_civic_sedan_deportivo_edicion_real.glb",
+  "builderScript": "build_V079.mjs",
+  "lat": 20.678343,
+  "lon": -103.432457,
+  "catedralOffsetM": [
+    -8832.6,
+    0,
+    -179.7
+  ],
+  "yawDeg": 11.6,
+  "streetFrontAzimuthDeg": 11.6,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.42,
+    "depthZ": 4.65
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V079_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 627472,
+    "kb": 612.77,
+    "vertices": 14362,
+    "triangles": 15420,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9,
+      0,
+      -2.36
+    ],
+    "bboxMax": [
+      0.9,
+      1.425,
+      2.36
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V144",
+  "title": "Carrito Motorizado de Tamales y Atole — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V144_carrito_motorizado_de_tamales_y_atole_ve.glb",
+  "builderScript": "build_V144.mjs",
+  "lat": 20.675548,
+  "lon": -103.412691,
+  "catedralOffsetM": [
+    -6777.6,
+    0,
+    129.8
+  ],
+  "yawDeg": 120.1,
+  "streetFrontAzimuthDeg": 120.1,
+  "dimensionsM": {
+    "widthX": 1.28,
+    "heightY": 1.88,
+    "depthZ": 2.45
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V144_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 431364,
+    "kb": 421.25,
+    "vertices": 9847,
+    "triangles": 10368,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.64,
+      0,
+      -1.185
+    ],
+    "bboxMax": [
+      0.64,
+      1.88,
+      1.2495
+    ]
+  }
+}

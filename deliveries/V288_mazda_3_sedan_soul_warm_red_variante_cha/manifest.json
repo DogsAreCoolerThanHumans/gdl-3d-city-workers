@@ -1,0 +1,54 @@
+{
+  "id": "V288",
+  "title": "Mazda 3 Sedan Soul Warm Red — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V288_mazda_3_sedan_soul_warm_red_variante_cha.glb",
+  "builderScript": "build_V288.mjs",
+  "lat": 20.676072,
+  "lon": -103.386215,
+  "catedralOffsetM": [
+    -4025,
+    0,
+    71.7
+  ],
+  "yawDeg": 31.7,
+  "streetFrontAzimuthDeg": 31.7,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V288_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 469400,
+    "kb": 458.4,
+    "vertices": 10604,
+    "triangles": 11804,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.992,
+      0,
+      -2.3684
+    ],
+    "bboxMax": [
+      0.992,
+      1.5,
+      2.3864
+    ]
+  }
+}

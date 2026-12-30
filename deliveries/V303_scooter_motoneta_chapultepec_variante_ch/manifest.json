@@ -1,0 +1,54 @@
+{
+  "id": "V303",
+  "title": "Scooter Motoneta Chapultepec — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V303_scooter_motoneta_chapultepec_variante_ch.glb",
+  "builderScript": "build_V303.mjs",
+  "lat": 20.671061,
+  "lon": -103.423303,
+  "catedralOffsetM": [
+    -7880.9,
+    0,
+    626.5
+  ],
+  "yawDeg": 30.8,
+  "streetFrontAzimuthDeg": 30.8,
+  "dimensionsM": {
+    "widthX": 0.76,
+    "heightY": 1.14,
+    "depthZ": 1.85
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V303_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 354180,
+    "kb": 345.88,
+    "vertices": 7788,
+    "triangles": 9870,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.3792,
+      0,
+      -0.98
+    ],
+    "bboxMax": [
+      0.3792,
+      1.1375,
+      0.9039
+    ]
+  }
+}

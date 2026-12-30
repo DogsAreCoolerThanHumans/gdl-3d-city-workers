@@ -1,0 +1,54 @@
+{
+  "id": "V115",
+  "title": "Nissan Tsuru Tuneado Callejero — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V115_nissan_tsuru_tuneado_callejero_version_n.glb",
+  "builderScript": "build_V115.mjs",
+  "lat": 20.681247,
+  "lon": -103.425713,
+  "catedralOffsetM": [
+    -8131.4,
+    0,
+    -501.2
+  ],
+  "yawDeg": 15,
+  "streetFrontAzimuthDeg": 15,
+  "dimensionsM": {
+    "widthX": 1.72,
+    "heightY": 1.38,
+    "depthZ": 4.35
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V115_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 473188,
+    "kb": 462.1,
+    "vertices": 10702,
+    "triangles": 11848,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9528,
+      0,
+      -2.2165
+    ],
+    "bboxMax": [
+      0.9528,
+      1.44,
+      2.2345
+    ]
+  }
+}

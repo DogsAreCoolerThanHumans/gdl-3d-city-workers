@@ -1,0 +1,54 @@
+{
+  "id": "V287",
+  "title": "Chevrolet Spark Hatchback — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V287_chevrolet_spark_hatchback_variante_chapu.glb",
+  "builderScript": "build_V287.mjs",
+  "lat": 20.671353,
+  "lon": -103.389355,
+  "catedralOffsetM": [
+    -4351.5,
+    0,
+    594.2
+  ],
+  "yawDeg": 32.2,
+  "streetFrontAzimuthDeg": 32.2,
+  "dimensionsM": {
+    "widthX": 1.6,
+    "heightY": 1.49,
+    "depthZ": 3.64
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V287_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 562100,
+    "kb": 548.93,
+    "vertices": 12761,
+    "triangles": 14136,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.83,
+      0,
+      -1.885
+    ],
+    "bboxMax": [
+      0.83,
+      1.4925,
+      1.885
+    ]
+  }
+}

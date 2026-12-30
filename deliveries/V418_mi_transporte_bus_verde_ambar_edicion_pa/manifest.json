@@ -1,0 +1,54 @@
+{
+  "id": "V418",
+  "title": "Mi Transporte Bus Verde Ambar — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V418_mi_transporte_bus_verde_ambar_edicion_pa.glb",
+  "builderScript": "build_V418.mjs",
+  "lat": 20.676992,
+  "lon": -103.429639,
+  "catedralOffsetM": [
+    -8539.6,
+    0,
+    -30.1
+  ],
+  "yawDeg": 13.1,
+  "streetFrontAzimuthDeg": 13.1,
+  "dimensionsM": {
+    "widthX": 2.52,
+    "heightY": 3.1,
+    "depthZ": 10.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V418_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 640304,
+    "kb": 625.3,
+    "vertices": 15106,
+    "triangles": 13400,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.26,
+      0,
+      -5.215
+    ],
+    "bboxMax": [
+      1.255,
+      3.095,
+      5.25
+    ]
+  }
+}

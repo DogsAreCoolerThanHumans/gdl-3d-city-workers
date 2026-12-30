@@ -1,0 +1,54 @@
+{
+  "id": "V240",
+  "title": "Honda CR-V SUV Familiar — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V240_honda_cr_v_suv_familiar_variante_avenida.glb",
+  "builderScript": "build_V240.mjs",
+  "lat": 20.679705,
+  "lon": -103.424394,
+  "catedralOffsetM": [
+    -7994.3,
+    0,
+    -330.5
+  ],
+  "yawDeg": 103.5,
+  "streetFrontAzimuthDeg": 103.5,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V240_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 435616,
+    "kb": 425.41,
+    "vertices": 9801,
+    "triangles": 11000,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.0321,
+      0,
+      -2.3737
+    ],
+    "bboxMax": [
+      1.0321,
+      1.737,
+      2.3737
+    ]
+  }
+}

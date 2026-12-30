@@ -1,0 +1,54 @@
+{
+  "id": "V129",
+  "title": "Mazda CX-5 Crossover Andares — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V129_mazda_cx_5_crossover_andares_version_noc.glb",
+  "builderScript": "build_V129.mjs",
+  "lat": 20.66747,
+  "lon": -103.424203,
+  "catedralOffsetM": [
+    -7974.4,
+    0,
+    1024.1
+  ],
+  "yawDeg": 173.5,
+  "streetFrontAzimuthDeg": 173.5,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 1.68,
+    "depthZ": 4.55
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V129_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 514248,
+    "kb": 502.2,
+    "vertices": 11625,
+    "triangles": 13496,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9692,
+      0,
+      -2.3205
+    ],
+    "bboxMax": [
+      0.9692,
+      1.6714,
+      2.3077
+    ]
+  }
+}

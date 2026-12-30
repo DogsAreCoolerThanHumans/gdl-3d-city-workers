@@ -1,0 +1,54 @@
+{
+  "id": "V359",
+  "title": "Honda Civic Sedan Deportivo — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V359_honda_civic_sedan_deportivo_version_tall.glb",
+  "builderScript": "build_V359.mjs",
+  "lat": 20.677162,
+  "lon": -103.35397,
+  "catedralOffsetM": [
+    -672.7,
+    0,
+    -48.9
+  ],
+  "yawDeg": 89,
+  "streetFrontAzimuthDeg": 89,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.42,
+    "depthZ": 4.65
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V359_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 512392,
+    "kb": 500.38,
+    "vertices": 11587,
+    "triangles": 13420,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.945,
+      0,
+      -2.3482
+    ],
+    "bboxMax": [
+      0.945,
+      1.4348,
+      2.3834
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V185",
+  "title": "Triciclo de Elotes y Esquites GDL — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V185_triciclo_de_elotes_y_esquites_gdl_acabad.glb",
+  "builderScript": "build_V185.mjs",
+  "lat": 20.668426,
+  "lon": -103.431463,
+  "catedralOffsetM": [
+    -8729.2,
+    0,
+    918.3
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 1.18,
+    "heightY": 1.82,
+    "depthZ": 2.35
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V185_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 519804,
+    "kb": 507.62,
+    "vertices": 11826,
+    "triangles": 12876,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.5782,
+      0,
+      -1.035
+    ],
+    "bboxMax": [
+      0.5782,
+      1.82,
+      1.16
+    ]
+  }
+}

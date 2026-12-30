@@ -1,0 +1,54 @@
+{
+  "id": "V331",
+  "title": "Toyota Hilux Doble Cabina — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V331_toyota_hilux_doble_cabina_paquete_urbano.glb",
+  "builderScript": "build_V331.mjs",
+  "lat": 20.661043,
+  "lon": -103.423732,
+  "catedralOffsetM": [
+    -7925.5,
+    0,
+    1735.7
+  ],
+  "yawDeg": 174.1,
+  "streetFrontAzimuthDeg": 174.1,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.82,
+    "depthZ": 5.32
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V331_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 487636,
+    "kb": 476.21,
+    "vertices": 11195,
+    "triangles": 11124,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9735,
+      0,
+      -2.77
+    ],
+    "bboxMax": [
+      0.9735,
+      1.8304,
+      2.77
+    ]
+  }
+}

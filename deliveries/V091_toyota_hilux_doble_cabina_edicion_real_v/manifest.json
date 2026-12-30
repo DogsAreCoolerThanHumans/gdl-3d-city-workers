@@ -1,0 +1,54 @@
+{
+  "id": "V091",
+  "title": "Toyota Hilux Doble Cabina — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V091_toyota_hilux_doble_cabina_edicion_real_v.glb",
+  "builderScript": "build_V091.mjs",
+  "lat": 20.68224,
+  "lon": -103.428391,
+  "catedralOffsetM": [
+    -8409.8,
+    0,
+    -611.1
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.82,
+    "depthZ": 5.32
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V091_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 513084,
+    "kb": 501.06,
+    "vertices": 11878,
+    "triangles": 11448,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.0321,
+      0,
+      -2.7118
+    ],
+    "bboxMax": [
+      1.0321,
+      1.845,
+      2.7118
+    ]
+  }
+}

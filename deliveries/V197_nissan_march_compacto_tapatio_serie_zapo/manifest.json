@@ -1,0 +1,54 @@
+{
+  "id": "V197",
+  "title": "Nissan March Compacto Tapatio — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V197_nissan_march_compacto_tapatio_serie_zapo.glb",
+  "builderScript": "build_V197.mjs",
+  "lat": 20.679685,
+  "lon": -103.421398,
+  "catedralOffsetM": [
+    -7682.8,
+    0,
+    -328.3
+  ],
+  "yawDeg": 11.5,
+  "streetFrontAzimuthDeg": 11.5,
+  "dimensionsM": {
+    "widthX": 1.67,
+    "heightY": 1.53,
+    "depthZ": 3.83
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V197_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 463660,
+    "kb": 452.79,
+    "vertices": 10492,
+    "triangles": 11520,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9283,
+      0,
+      -1.9617
+    ],
+    "bboxMax": [
+      0.9283,
+      1.59,
+      1.9797
+    ]
+  }
+}

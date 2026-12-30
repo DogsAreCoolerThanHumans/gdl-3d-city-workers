@@ -1,0 +1,54 @@
+{
+  "id": "V111",
+  "title": "Bicicleta MiBici Estacion Urbana — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V111_bicicleta_mibici_estacion_urbana_edicion.glb",
+  "builderScript": "build_V111.mjs",
+  "lat": 20.675702,
+  "lon": -103.421169,
+  "catedralOffsetM": [
+    -7659,
+    0,
+    112.7
+  ],
+  "yawDeg": 140.3,
+  "streetFrontAzimuthDeg": 140.3,
+  "dimensionsM": {
+    "widthX": 0.64,
+    "heightY": 1.08,
+    "depthZ": 1.76
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V111_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 437480,
+    "kb": 427.23,
+    "vertices": 10021,
+    "triangles": 9960,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.3151,
+      0,
+      -0.8601
+    ],
+    "bboxMax": [
+      0.3151,
+      1.068,
+      0.8862
+    ]
+  }
+}

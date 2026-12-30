@@ -1,0 +1,54 @@
+{
+  "id": "V332",
+  "title": "Ford Lobo F-150 Troca Zapopan — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V332_ford_lobo_f_150_troca_zapopan_paquete_ur.glb",
+  "builderScript": "build_V332.mjs",
+  "lat": 20.676908,
+  "lon": -103.373579,
+  "catedralOffsetM": [
+    -2711.3,
+    0,
+    -20.8
+  ],
+  "yawDeg": 1.5,
+  "streetFrontAzimuthDeg": 1.5,
+  "dimensionsM": {
+    "widthX": 2.03,
+    "heightY": 1.96,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V332_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 486272,
+    "kb": 474.88,
+    "vertices": 11171,
+    "triangles": 11040,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.0543,
+      0,
+      -3.05
+    ],
+    "bboxMax": [
+      1.0543,
+      1.9704,
+      3.05
+    ]
+  }
+}

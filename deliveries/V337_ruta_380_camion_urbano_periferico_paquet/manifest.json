@@ -1,0 +1,54 @@
+{
+  "id": "V337",
+  "title": "Ruta 380 Camion Urbano Periferico — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V337_ruta_380_camion_urbano_periferico_paquet.glb",
+  "builderScript": "build_V337.mjs",
+  "lat": 20.70416,
+  "lon": -103.37639,
+  "catedralOffsetM": [
+    -3003.5,
+    0,
+    -3038
+  ],
+  "yawDeg": 161.7,
+  "streetFrontAzimuthDeg": 161.7,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.15,
+    "depthZ": 10.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V337_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 596160,
+    "kb": 582.19,
+    "vertices": 13951,
+    "triangles": 12856,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.335,
+      0,
+      -5.474
+    ],
+    "bboxMax": [
+      1.335,
+      3.192,
+      5.536
+    ]
+  }
+}

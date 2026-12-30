@@ -1,0 +1,54 @@
+{
+  "id": "V311",
+  "title": "Bicicleta MiBici Estacion Urbana — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V311_bicicleta_mibici_estacion_urbana_variant.glb",
+  "builderScript": "build_V311.mjs",
+  "lat": 20.70932,
+  "lon": -103.408063,
+  "catedralOffsetM": [
+    -6296.4,
+    0,
+    -3609.3
+  ],
+  "yawDeg": 71.8,
+  "streetFrontAzimuthDeg": 71.8,
+  "dimensionsM": {
+    "widthX": 0.64,
+    "heightY": 1.08,
+    "depthZ": 1.76
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V311_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 438636,
+    "kb": 428.36,
+    "vertices": 9946,
+    "triangles": 10620,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.3156,
+      0,
+      -0.84
+    ],
+    "bboxMax": [
+      0.3156,
+      1.067,
+      0.84
+    ]
+  }
+}

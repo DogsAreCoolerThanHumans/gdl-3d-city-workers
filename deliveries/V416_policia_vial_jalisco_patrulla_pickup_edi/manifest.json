@@ -1,0 +1,54 @@
+{
+  "id": "V416",
+  "title": "Policia Vial Jalisco Patrulla Pickup — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V416_policia_vial_jalisco_patrulla_pickup_edi.glb",
+  "builderScript": "build_V416.mjs",
+  "lat": 20.673159,
+  "lon": -103.43032,
+  "catedralOffsetM": [
+    -8610.4,
+    0,
+    394.3
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 1.95,
+    "heightY": 1.86,
+    "depthZ": 5.35
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V416_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 464028,
+    "kb": 453.15,
+    "vertices": 10625,
+    "triangles": 11140,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.0345,
+      0,
+      -2.7118
+    ],
+    "bboxMax": [
+      1.0345,
+      1.9248,
+      2.8635
+    ]
+  }
+}

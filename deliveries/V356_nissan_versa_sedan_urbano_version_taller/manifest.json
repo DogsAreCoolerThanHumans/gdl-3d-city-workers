@@ -1,0 +1,54 @@
+{
+  "id": "V356",
+  "title": "Nissan Versa Sedan Urbano — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V356_nissan_versa_sedan_urbano_version_taller.glb",
+  "builderScript": "build_V356.mjs",
+  "lat": 20.676757,
+  "lon": -103.371738,
+  "catedralOffsetM": [
+    -2519.9,
+    0,
+    -4.1
+  ],
+  "yawDeg": 88.4,
+  "streetFrontAzimuthDeg": 88.4,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V356_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 509124,
+    "kb": 497.19,
+    "vertices": 11499,
+    "triangles": 13400,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.915,
+      0,
+      -2.2675
+    ],
+    "bboxMax": [
+      0.915,
+      1.4848,
+      2.2662
+    ]
+  }
+}

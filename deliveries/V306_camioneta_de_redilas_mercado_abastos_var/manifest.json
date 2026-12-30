@@ -1,0 +1,54 @@
+{
+  "id": "V306",
+  "title": "Camioneta de Redilas Mercado Abastos — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V306_camioneta_de_redilas_mercado_abastos_var.glb",
+  "builderScript": "build_V306.mjs",
+  "lat": 20.687405,
+  "lon": -103.41987,
+  "catedralOffsetM": [
+    -7523.9,
+    0,
+    -1183
+  ],
+  "yawDeg": 10,
+  "streetFrontAzimuthDeg": 10,
+  "dimensionsM": {
+    "widthX": 2.15,
+    "heightY": 2.55,
+    "depthZ": 5.85
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V306_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 689484,
+    "kb": 673.32,
+    "vertices": 15973,
+    "triangles": 16220,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.065,
+      0,
+      -2.945
+    ],
+    "bboxMax": [
+      1.065,
+      2.548,
+      2.955
+    ]
+  }
+}

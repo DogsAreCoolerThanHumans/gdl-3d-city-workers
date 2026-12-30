@@ -1,0 +1,54 @@
+{
+  "id": "V132",
+  "title": "Ford Lobo F-150 Troca Zapopan — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V132_ford_lobo_f_150_troca_zapopan_version_no.glb",
+  "builderScript": "build_V132.mjs",
+  "lat": 20.669957,
+  "lon": -103.417013,
+  "catedralOffsetM": [
+    -7226.9,
+    0,
+    748.8
+  ],
+  "yawDeg": 90.6,
+  "streetFrontAzimuthDeg": 90.6,
+  "dimensionsM": {
+    "widthX": 2.03,
+    "heightY": 1.96,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V132_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 636940,
+    "kb": 622.01,
+    "vertices": 14799,
+    "triangles": 14516,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.02,
+      0,
+      -2.96
+    ],
+    "bboxMax": [
+      1.02,
+      1.958,
+      2.97
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V174",
+  "title": "Policia de Zapopan Patrulla SUV — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V174_policia_de_zapopan_patrulla_suv_acabado.glb",
+  "builderScript": "build_V174.mjs",
+  "lat": 20.676377,
+  "lon": -103.407111,
+  "catedralOffsetM": [
+    -6197.5,
+    0,
+    38
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 1.98,
+    "heightY": 1.88,
+    "depthZ": 5.15
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V174_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 525360,
+    "kb": 513.05,
+    "vertices": 11905,
+    "triangles": 13680,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.0399,
+      0,
+      -2.6265
+    ],
+    "bboxMax": [
+      1.0399,
+      1.9432,
+      2.7575
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V233",
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V233_nissan_tsuru_taxi_amarillo_gdl_variante.glb",
+  "builderScript": "build_V233.mjs",
+  "lat": 20.680234,
+  "lon": -103.424038,
+  "catedralOffsetM": [
+    -7957.3,
+    0,
+    -389.1
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V233_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 466556,
+    "kb": 455.62,
+    "vertices": 10540,
+    "triangles": 11716,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9332,
+      0,
+      -2.192
+    ],
+    "bboxMax": [
+      0.9332,
+      1.428,
+      2.21
+    ]
+  }
+}

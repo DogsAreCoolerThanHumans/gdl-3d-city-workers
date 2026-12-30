@@ -1,0 +1,54 @@
+{
+  "id": "V083",
+  "title": "VW Vocho Sedan Clasico 1994 — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V083_vw_vocho_sedan_clasico_1994_edicion_real.glb",
+  "builderScript": "build_V083.mjs",
+  "lat": 20.674205,
+  "lon": -103.42853,
+  "catedralOffsetM": [
+    -8424.3,
+    0,
+    278.4
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V083_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 646652,
+    "kb": 631.5,
+    "vertices": 14776,
+    "triangles": 16132,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.815,
+      0,
+      -2.075
+    ],
+    "bboxMax": [
+      0.815,
+      1.53,
+      2.075
+    ]
+  }
+}

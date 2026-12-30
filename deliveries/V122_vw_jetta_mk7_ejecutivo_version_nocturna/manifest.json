@@ -1,0 +1,54 @@
+{
+  "id": "V122",
+  "title": "VW Jetta MK7 Ejecutivo — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V122_vw_jetta_mk7_ejecutivo_version_nocturna.glb",
+  "builderScript": "build_V122.mjs",
+  "lat": 20.681664,
+  "lon": -103.421155,
+  "catedralOffsetM": [
+    -7657.5,
+    0,
+    -547.4
+  ],
+  "yawDeg": 18.6,
+  "streetFrontAzimuthDeg": 18.6,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.46,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V122_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 608220,
+    "kb": 593.96,
+    "vertices": 13880,
+    "triangles": 15108,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9,
+      0,
+      -2.385
+    ],
+    "bboxMax": [
+      0.9,
+      1.465,
+      2.385
+    ]
+  }
+}

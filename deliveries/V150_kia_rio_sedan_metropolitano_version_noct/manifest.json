@@ -1,0 +1,54 @@
+{
+  "id": "V150",
+  "title": "Kia Rio Sedan Metropolitano — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V150_kia_rio_sedan_metropolitano_version_noct.glb",
+  "builderScript": "build_V150.mjs",
+  "lat": 20.676136,
+  "lon": -103.403415,
+  "catedralOffsetM": [
+    -5813.2,
+    0,
+    64.7
+  ],
+  "yawDeg": 113.3,
+  "streetFrontAzimuthDeg": 113.3,
+  "dimensionsM": {
+    "widthX": 1.73,
+    "heightY": 1.45,
+    "depthZ": 4.38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V150_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 573868,
+    "kb": 560.42,
+    "vertices": 13017,
+    "triangles": 14556,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.8917,
+      0,
+      -2.255
+    ],
+    "bboxMax": [
+      0.8917,
+      1.4399,
+      2.255
+    ]
+  }
+}

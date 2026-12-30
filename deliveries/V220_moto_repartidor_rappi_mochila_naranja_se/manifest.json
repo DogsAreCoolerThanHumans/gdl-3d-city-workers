@@ -1,0 +1,54 @@
+{
+  "id": "V220",
+  "title": "Moto Repartidor Rappi Mochila Naranja — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V220_moto_repartidor_rappi_mochila_naranja_se.glb",
+  "builderScript": "build_V220.mjs",
+  "lat": 20.674494,
+  "lon": -103.419259,
+  "catedralOffsetM": [
+    -7460.4,
+    0,
+    246.5
+  ],
+  "yawDeg": 141.4,
+  "streetFrontAzimuthDeg": 141.4,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.28,
+    "depthZ": 2.08
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V220_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 450104,
+    "kb": 439.55,
+    "vertices": 10145,
+    "triangles": 11340,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.3969,
+      0,
+      -1
+    ],
+    "bboxMax": [
+      0.3969,
+      1.27,
+      1
+    ]
+  }
+}

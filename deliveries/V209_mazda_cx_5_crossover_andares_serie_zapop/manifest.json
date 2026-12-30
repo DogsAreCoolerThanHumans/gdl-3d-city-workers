@@ -1,0 +1,54 @@
+{
+  "id": "V209",
+  "title": "Mazda CX-5 Crossover Andares — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V209_mazda_cx_5_crossover_andares_serie_zapop.glb",
+  "builderScript": "build_V209.mjs",
+  "lat": 20.674886,
+  "lon": -103.428366,
+  "catedralOffsetM": [
+    -8407.2,
+    0,
+    203.1
+  ],
+  "yawDeg": 13.1,
+  "streetFrontAzimuthDeg": 13.1,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 1.68,
+    "depthZ": 4.55
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V209_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 602868,
+    "kb": 588.74,
+    "vertices": 13753,
+    "triangles": 14976,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.944,
+      0,
+      -2.34
+    ],
+    "bboxMax": [
+      0.944,
+      1.73,
+      2.34
+    ]
+  }
+}

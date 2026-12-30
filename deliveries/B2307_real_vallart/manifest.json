@@ -1,0 +1,64 @@
+{
+  "id": "B2307",
+  "title": "Bloque Real Vallarta Calle Joseph Haydn #2307",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2307_real_vallart.glb",
+  "builderScript": "build_B2307.mjs",
+  "lat": 20.673271,
+  "lon": -103.420451,
+  "catedralOffsetM": [
+    -7584.4,
+    0,
+    381.9
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 7.6,
+    "depthZ": 13.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B2307_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Joseph Haydn",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 801124,
+    "kb": 782.35,
+    "vertices": 19634,
+    "triangles": 11756,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.69,
+      0,
+      -7.54
+    ],
+    "bboxMax": [
+      9.69,
+      9.29,
+      10.5531
+    ]
+  }
+}

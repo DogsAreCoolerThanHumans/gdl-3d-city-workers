@@ -1,0 +1,54 @@
+{
+  "id": "V126",
+  "title": "Chevrolet Aveo Sedan Urbano — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V126_chevrolet_aveo_sedan_urbano_version_noct.glb",
+  "builderScript": "build_V126.mjs",
+  "lat": 20.683184,
+  "lon": -103.426725,
+  "catedralOffsetM": [
+    -8236.6,
+    0,
+    -715.7
+  ],
+  "yawDeg": 121,
+  "streetFrontAzimuthDeg": 121,
+  "dimensionsM": {
+    "widthX": 1.71,
+    "heightY": 1.5,
+    "depthZ": 4.31
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V126_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 608336,
+    "kb": 594.08,
+    "vertices": 13880,
+    "triangles": 15108,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.855,
+      0,
+      -2.19
+    ],
+    "bboxMax": [
+      0.855,
+      1.505,
+      2.19
+    ]
+  }
+}

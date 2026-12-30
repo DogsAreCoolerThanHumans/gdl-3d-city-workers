@@ -1,0 +1,54 @@
+{
+  "id": "V219",
+  "title": "Mi Macro Bus Articulado Zapopan — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V219_mi_macro_bus_articulado_zapopan_serie_za.glb",
+  "builderScript": "build_V219.mjs",
+  "lat": 20.676278,
+  "lon": -103.419148,
+  "catedralOffsetM": [
+    -7448.9,
+    0,
+    48.9
+  ],
+  "yawDeg": 49.9,
+  "streetFrontAzimuthDeg": 49.9,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V219_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 644680,
+    "kb": 629.57,
+    "vertices": 15173,
+    "triangles": 13612,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.335,
+      0,
+      -9.038
+    ],
+    "bboxMax": [
+      1.335,
+      3.292,
+      9.1
+    ]
+  }
+}

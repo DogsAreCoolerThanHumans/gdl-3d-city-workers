@@ -1,0 +1,54 @@
+{
+  "id": "V322",
+  "title": "VW Jetta MK7 Ejecutivo — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V322_vw_jetta_mk7_ejecutivo_paquete_urbano.glb",
+  "builderScript": "build_V322.mjs",
+  "lat": 20.706959,
+  "lon": -103.412619,
+  "catedralOffsetM": [
+    -6770.1,
+    0,
+    -3347.9
+  ],
+  "yawDeg": 40.9,
+  "streetFrontAzimuthDeg": 40.9,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.46,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V322_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 509044,
+    "kb": 497.11,
+    "vertices": 11499,
+    "triangles": 13400,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.945,
+      0,
+      -2.3735
+    ],
+    "bboxMax": [
+      0.945,
+      1.4748,
+      2.3718
+    ]
+  }
+}

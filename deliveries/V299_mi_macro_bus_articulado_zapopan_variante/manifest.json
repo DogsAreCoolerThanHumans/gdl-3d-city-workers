@@ -1,0 +1,54 @@
+{
+  "id": "V299",
+  "title": "Mi Macro Bus Articulado Zapopan — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V299_mi_macro_bus_articulado_zapopan_variante.glb",
+  "builderScript": "build_V299.mjs",
+  "lat": 20.664468,
+  "lon": -103.394109,
+  "catedralOffsetM": [
+    -4845.7,
+    0,
+    1356.5
+  ],
+  "yawDeg": 31.1,
+  "streetFrontAzimuthDeg": 31.1,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V299_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 747984,
+    "kb": 730.45,
+    "vertices": 17584,
+    "triangles": 16712,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.315,
+      0,
+      -9.04
+    ],
+    "bboxMax": [
+      1.315,
+      3.28,
+      9.24
+    ]
+  }
+}

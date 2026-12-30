@@ -1,0 +1,54 @@
+{
+  "id": "V412",
+  "title": "Ford Lobo F-150 Troca Zapopan — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V412_ford_lobo_f_150_troca_zapopan_edicion_pa.glb",
+  "builderScript": "build_V412.mjs",
+  "lat": 20.672232,
+  "lon": -103.407126,
+  "catedralOffsetM": [
+    -6199,
+    0,
+    496.9
+  ],
+  "yawDeg": 120.2,
+  "streetFrontAzimuthDeg": 120.2,
+  "dimensionsM": {
+    "widthX": 2.03,
+    "heightY": 1.96,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V412_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 630892,
+    "kb": 616.11,
+    "vertices": 14647,
+    "triangles": 14420,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.02,
+      0,
+      -2.96
+    ],
+    "bboxMax": [
+      1.02,
+      1.958,
+      2.97
+    ]
+  }
+}

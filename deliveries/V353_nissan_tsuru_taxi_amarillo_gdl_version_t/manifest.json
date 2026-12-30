@@ -1,0 +1,54 @@
+{
+  "id": "V353",
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V353_nissan_tsuru_taxi_amarillo_gdl_version_t.glb",
+  "builderScript": "build_V353.mjs",
+  "lat": 20.670446,
+  "lon": -103.368726,
+  "catedralOffsetM": [
+    -2206.8,
+    0,
+    694.6
+  ],
+  "yawDeg": 179.3,
+  "streetFrontAzimuthDeg": 179.3,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V353_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 509460,
+    "kb": 497.52,
+    "vertices": 11515,
+    "triangles": 13356,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.885,
+      0,
+      -2.1715
+    ],
+    "bboxMax": [
+      0.885,
+      1.545,
+      2.1707
+    ]
+  }
+}

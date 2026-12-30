@@ -1,0 +1,54 @@
+{
+  "id": "V269",
+  "title": "Suzuki Swift Hatchback Juvenil — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V269_suzuki_swift_hatchback_juvenil_variante.glb",
+  "builderScript": "build_V269.mjs",
+  "lat": 20.677423,
+  "lon": -103.41503,
+  "catedralOffsetM": [
+    -7020.8,
+    0,
+    -77.8
+  ],
+  "yawDeg": 100.4,
+  "streetFrontAzimuthDeg": 100.4,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.5,
+    "depthZ": 3.84
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V269_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 472888,
+    "kb": 461.8,
+    "vertices": 10716,
+    "triangles": 11716,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9626,
+      0,
+      -1.9666
+    ],
+    "bboxMax": [
+      0.9626,
+      1.56,
+      1.9846
+    ]
+  }
+}

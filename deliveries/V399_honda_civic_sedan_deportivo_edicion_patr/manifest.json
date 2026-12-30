@@ -1,0 +1,54 @@
+{
+  "id": "V399",
+  "title": "Honda Civic Sedan Deportivo — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V399_honda_civic_sedan_deportivo_edicion_patr.glb",
+  "builderScript": "build_V399.mjs",
+  "lat": 20.659189,
+  "lon": -103.443904,
+  "catedralOffsetM": [
+    -10022.6,
+    0,
+    1940.9
+  ],
+  "yawDeg": 94.5,
+  "streetFrontAzimuthDeg": 94.5,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.42,
+    "depthZ": 4.65
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V399_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 509896,
+    "kb": 497.95,
+    "vertices": 11531,
+    "triangles": 13340,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.945,
+      0,
+      -2.3482
+    ],
+    "bboxMax": [
+      0.945,
+      1.4348,
+      2.3834
+    ]
+  }
+}

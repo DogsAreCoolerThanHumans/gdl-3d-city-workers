@@ -1,0 +1,54 @@
+{
+  "id": "V338",
+  "title": "Mi Transporte Bus Verde Ambar — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V338_mi_transporte_bus_verde_ambar_paquete_ur.glb",
+  "builderScript": "build_V338.mjs",
+  "lat": 20.709321,
+  "lon": -103.378468,
+  "catedralOffsetM": [
+    -3219.6,
+    0,
+    -3609.4
+  ],
+  "yawDeg": 138.6,
+  "streetFrontAzimuthDeg": 138.6,
+  "dimensionsM": {
+    "widthX": 2.52,
+    "heightY": 3.1,
+    "depthZ": 10.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V338_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 594288,
+    "kb": 580.36,
+    "vertices": 13903,
+    "triangles": 12832,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.32,
+      0,
+      -5.276
+    ],
+    "bboxMax": [
+      1.32,
+      3.142,
+      5.338
+    ]
+  }
+}

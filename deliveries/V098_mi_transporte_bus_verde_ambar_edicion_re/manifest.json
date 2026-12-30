@@ -1,0 +1,54 @@
+{
+  "id": "V098",
+  "title": "Mi Transporte Bus Verde Ambar — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V098_mi_transporte_bus_verde_ambar_edicion_re.glb",
+  "builderScript": "build_V098.mjs",
+  "lat": 20.679391,
+  "lon": -103.422979,
+  "catedralOffsetM": [
+    -7847.2,
+    0,
+    -295.7
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 2.52,
+    "heightY": 3.1,
+    "depthZ": 10.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V098_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 520724,
+    "kb": 508.52,
+    "vertices": 12045,
+    "triangles": 11564,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.31,
+      0,
+      -5.29
+    ],
+    "bboxMax": [
+      1.31,
+      3.15,
+      5.32
+    ]
+  }
+}

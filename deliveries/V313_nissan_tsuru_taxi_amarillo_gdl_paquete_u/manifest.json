@@ -1,0 +1,54 @@
+{
+  "id": "V313",
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V313_nissan_tsuru_taxi_amarillo_gdl_paquete_u.glb",
+  "builderScript": "build_V313.mjs",
+  "lat": 20.713142,
+  "lon": -103.364524,
+  "catedralOffsetM": [
+    -1769.9,
+    0,
+    -4032.5
+  ],
+  "yawDeg": 94.2,
+  "streetFrontAzimuthDeg": 94.2,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V313_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 622276,
+    "kb": 607.69,
+    "vertices": 14232,
+    "triangles": 15324,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.84,
+      0,
+      -2.185
+    ],
+    "bboxMax": [
+      0.84,
+      1.4425,
+      2.185
+    ]
+  }
+}

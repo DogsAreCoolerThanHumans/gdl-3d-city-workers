@@ -1,0 +1,54 @@
+{
+  "id": "V402",
+  "title": "VW Jetta MK7 Ejecutivo — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V402_vw_jetta_mk7_ejecutivo_edicion_patria.glb",
+  "builderScript": "build_V402.mjs",
+  "lat": 20.670767,
+  "lon": -103.404775,
+  "catedralOffsetM": [
+    -5954.6,
+    0,
+    659.1
+  ],
+  "yawDeg": 120,
+  "streetFrontAzimuthDeg": 120,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.46,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V402_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 469148,
+    "kb": 458.15,
+    "vertices": 10604,
+    "triangles": 11764,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.992,
+      0,
+      -2.388
+    ],
+    "bboxMax": [
+      0.992,
+      1.52,
+      2.406
+    ]
+  }
+}

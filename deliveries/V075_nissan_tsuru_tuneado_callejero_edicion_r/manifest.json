@@ -1,0 +1,54 @@
+{
+  "id": "V075",
+  "title": "Nissan Tsuru Tuneado Callejero — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V075_nissan_tsuru_tuneado_callejero_edicion_r.glb",
+  "builderScript": "build_V075.mjs",
+  "lat": 20.678493,
+  "lon": -103.429784,
+  "catedralOffsetM": [
+    -8554.7,
+    0,
+    -196.3
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 1.72,
+    "heightY": 1.38,
+    "depthZ": 4.35
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V075_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 473188,
+    "kb": 462.1,
+    "vertices": 10702,
+    "triangles": 11848,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9528,
+      0,
+      -2.2165
+    ],
+    "bboxMax": [
+      0.9528,
+      1.44,
+      2.2345
+    ]
+  }
+}

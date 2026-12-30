@@ -1,0 +1,54 @@
+{
+  "id": "V078",
+  "title": "Nissan NP300 Frontier Pickup — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V078_nissan_np300_frontier_pickup_edicion_rea.glb",
+  "builderScript": "build_V078.mjs",
+  "lat": 20.680177,
+  "lon": -103.429832,
+  "catedralOffsetM": [
+    -8559.6,
+    0,
+    -382.7
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 1.85,
+    "heightY": 1.82,
+    "depthZ": 5.26
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V078_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 439232,
+    "kb": 428.94,
+    "vertices": 10041,
+    "triangles": 10508,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9835,
+      0,
+      -2.6663
+    ],
+    "bboxMax": [
+      0.9835,
+      1.8036,
+      2.6663
+    ]
+  }
+}

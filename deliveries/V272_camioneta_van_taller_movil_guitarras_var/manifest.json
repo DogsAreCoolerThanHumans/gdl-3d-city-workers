@@ -1,0 +1,54 @@
+{
+  "id": "V272",
+  "title": "Camioneta Van Taller Movil Guitarras — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V272_camioneta_van_taller_movil_guitarras_var.glb",
+  "builderScript": "build_V272.mjs",
+  "lat": 20.674339,
+  "lon": -103.39761,
+  "catedralOffsetM": [
+    -5209.7,
+    0,
+    263.6
+  ],
+  "yawDeg": 90.3,
+  "streetFrontAzimuthDeg": 90.3,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.38,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V272_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 462460,
+    "kb": 451.62,
+    "vertices": 10482,
+    "triangles": 11396,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.1194,
+      0,
+      -2.751
+    ],
+    "bboxMax": [
+      1.1194,
+      2.41,
+      2.751
+    ]
+  }
+}

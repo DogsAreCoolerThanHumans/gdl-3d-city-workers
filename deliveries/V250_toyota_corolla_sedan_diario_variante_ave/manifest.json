@@ -1,0 +1,54 @@
+{
+  "id": "V250",
+  "title": "Toyota Corolla Sedan Diario — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V250_toyota_corolla_sedan_diario_variante_ave.glb",
+  "builderScript": "build_V250.mjs",
+  "lat": 20.67816,
+  "lon": -103.420808,
+  "catedralOffsetM": [
+    -7621.5,
+    0,
+    -159.4
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V250_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 509048,
+    "kb": 497.12,
+    "vertices": 11499,
+    "triangles": 13400,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.935,
+      0,
+      -2.3382
+    ],
+    "bboxMax": [
+      0.935,
+      1.4548,
+      2.3366
+    ]
+  }
+}

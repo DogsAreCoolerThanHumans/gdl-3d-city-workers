@@ -1,0 +1,54 @@
+{
+  "id": "V183",
+  "title": "Scooter Motoneta Chapultepec — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V183_scooter_motoneta_chapultepec_acabado_cla.glb",
+  "builderScript": "build_V183.mjs",
+  "lat": 20.67874,
+  "lon": -103.393704,
+  "catedralOffsetM": [
+    -4803.6,
+    0,
+    -223.6
+  ],
+  "yawDeg": 170.3,
+  "streetFrontAzimuthDeg": 170.3,
+  "dimensionsM": {
+    "widthX": 0.76,
+    "heightY": 1.14,
+    "depthZ": 1.85
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V183_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 448148,
+    "kb": 437.64,
+    "vertices": 10028,
+    "triangles": 11696,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.3648,
+      0,
+      -0.915
+    ],
+    "bboxMax": [
+      0.3648,
+      1.1507,
+      0.9038
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V351",
+  "title": "Bicicleta MiBici Estacion Urbana — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V351_bicicleta_mibici_estacion_urbana_paquete.glb",
+  "builderScript": "build_V351.mjs",
+  "lat": 20.676248,
+  "lon": -103.368527,
+  "catedralOffsetM": [
+    -2186.1,
+    0,
+    52.3
+  ],
+  "yawDeg": 178.8,
+  "streetFrontAzimuthDeg": 178.8,
+  "dimensionsM": {
+    "widthX": 0.64,
+    "heightY": 1.08,
+    "depthZ": 1.76
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V351_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 476724,
+    "kb": 465.55,
+    "vertices": 10942,
+    "triangles": 11008,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.2953,
+      0,
+      -0.855
+    ],
+    "bboxMax": [
+      0.2953,
+      1.076,
+      0.855
+    ]
+  }
+}

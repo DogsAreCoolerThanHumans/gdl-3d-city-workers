@@ -1,0 +1,54 @@
+{
+  "id": "V257",
+  "title": "Ruta 380 Camion Urbano Periferico — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V257_ruta_380_camion_urbano_periferico_varian.glb",
+  "builderScript": "build_V257.mjs",
+  "lat": 20.675593,
+  "lon": -103.430475,
+  "catedralOffsetM": [
+    -8626.5,
+    0,
+    124.8
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.15,
+    "depthZ": 10.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V257_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 643156,
+    "kb": 628.08,
+    "vertices": 15178,
+    "triangles": 13436,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.275,
+      0,
+      -5.415
+    ],
+    "bboxMax": [
+      1.27,
+      3.145,
+      5.45
+    ]
+  }
+}

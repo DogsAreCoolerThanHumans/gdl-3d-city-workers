@@ -1,0 +1,54 @@
+{
+  "id": "V228",
+  "title": "Pipa Gas LP Urbana Jalisco — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V228_pipa_gas_lp_urbana_jalisco_serie_zapopan.glb",
+  "builderScript": "build_V228.mjs",
+  "lat": 20.675222,
+  "lon": -103.428569,
+  "catedralOffsetM": [
+    -8428.3,
+    0,
+    165.9
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 2.35,
+    "heightY": 2.85,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V228_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 648800,
+    "kb": 633.59,
+    "vertices": 14966,
+    "triangles": 15500,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.17,
+      0,
+      -3.415
+    ],
+    "bboxMax": [
+      1.17,
+      2.97,
+      3.43
+    ]
+  }
+}

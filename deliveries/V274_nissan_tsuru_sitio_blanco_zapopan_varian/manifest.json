@@ -1,0 +1,54 @@
+{
+  "id": "V274",
+  "title": "Nissan Tsuru Sitio Blanco Zapopan — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V274_nissan_tsuru_sitio_blanco_zapopan_varian.glb",
+  "builderScript": "build_V274.mjs",
+  "lat": 20.674551,
+  "lon": -103.398431,
+  "catedralOffsetM": [
+    -5295,
+    0,
+    240.1
+  ],
+  "yawDeg": 90.3,
+  "streetFrontAzimuthDeg": 90.3,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V274_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 573296,
+    "kb": 559.86,
+    "vertices": 13009,
+    "triangles": 14512,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.868,
+      0,
+      -2.215
+    ],
+    "bboxMax": [
+      0.868,
+      1.53,
+      2.215
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V362",
+  "title": "VW Jetta MK7 Ejecutivo — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V362_vw_jetta_mk7_ejecutivo_version_taller.glb",
+  "builderScript": "build_V362.mjs",
+  "lat": 20.675188,
+  "lon": -103.347574,
+  "catedralOffsetM": [
+    -7.7,
+    0,
+    169.6
+  ],
+  "yawDeg": 88.2,
+  "streetFrontAzimuthDeg": 88.2,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.46,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V362_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 504052,
+    "kb": 492.24,
+    "vertices": 11387,
+    "triangles": 13240,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.945,
+      0,
+      -2.3735
+    ],
+    "bboxMax": [
+      0.945,
+      1.4748,
+      2.3718
+    ]
+  }
+}

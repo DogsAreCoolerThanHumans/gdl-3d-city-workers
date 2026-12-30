@@ -1,0 +1,54 @@
+{
+  "id": "V159",
+  "title": "Honda Civic Sedan Deportivo — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V159_honda_civic_sedan_deportivo_acabado_clas.glb",
+  "builderScript": "build_V159.mjs",
+  "lat": 20.673147,
+  "lon": -103.392858,
+  "catedralOffsetM": [
+    -4715.6,
+    0,
+    395.6
+  ],
+  "yawDeg": 123.7,
+  "streetFrontAzimuthDeg": 123.7,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.42,
+    "depthZ": 4.65
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V159_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 509896,
+    "kb": 497.95,
+    "vertices": 11531,
+    "triangles": 13340,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.945,
+      0,
+      -2.3482
+    ],
+    "bboxMax": [
+      0.945,
+      1.4348,
+      2.3834
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V242",
+  "title": "VW Jetta MK7 Ejecutivo — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V242_vw_jetta_mk7_ejecutivo_variante_avenida.glb",
+  "builderScript": "build_V242.mjs",
+  "lat": 20.671024,
+  "lon": -103.423723,
+  "catedralOffsetM": [
+    -7924.5,
+    0,
+    630.6
+  ],
+  "yawDeg": 30.7,
+  "streetFrontAzimuthDeg": 30.7,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.46,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V242_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 626376,
+    "kb": 611.7,
+    "vertices": 14336,
+    "triangles": 15396,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9,
+      0,
+      -2.385
+    ],
+    "bboxMax": [
+      0.9,
+      1.465,
+      2.385
+    ]
+  }
+}

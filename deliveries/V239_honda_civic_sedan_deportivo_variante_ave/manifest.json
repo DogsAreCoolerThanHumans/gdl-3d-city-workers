@@ -1,0 +1,54 @@
+{
+  "id": "V239",
+  "title": "Honda Civic Sedan Deportivo — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V239_honda_civic_sedan_deportivo_variante_ave.glb",
+  "builderScript": "build_V239.mjs",
+  "lat": 20.67774,
+  "lon": -103.422033,
+  "catedralOffsetM": [
+    -7748.8,
+    0,
+    -112.9
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.42,
+    "depthZ": 4.65
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V239_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 474864,
+    "kb": 463.73,
+    "vertices": 10742,
+    "triangles": 11888,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.992,
+      0,
+      -2.3635
+    ],
+    "bboxMax": [
+      0.992,
+      1.48,
+      2.3815
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V372",
+  "title": "Ford Lobo F-150 Troca Zapopan — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V372_ford_lobo_f_150_troca_zapopan_version_ta.glb",
+  "builderScript": "build_V372.mjs",
+  "lat": 20.679503,
+  "lon": -103.387002,
+  "catedralOffsetM": [
+    -4106.8,
+    0,
+    -308.1
+  ],
+  "yawDeg": 92.2,
+  "streetFrontAzimuthDeg": 92.2,
+  "dimensionsM": {
+    "widthX": 2.03,
+    "heightY": 1.96,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V372_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 458472,
+    "kb": 447.73,
+    "vertices": 10485,
+    "triangles": 11048,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.0753,
+      0,
+      -2.9794
+    ],
+    "bboxMax": [
+      1.0753,
+      1.9608,
+      2.9794
+    ]
+  }
+}

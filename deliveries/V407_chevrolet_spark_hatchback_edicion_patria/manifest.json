@@ -1,0 +1,54 @@
+{
+  "id": "V407",
+  "title": "Chevrolet Spark Hatchback — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V407_chevrolet_spark_hatchback_edicion_patria.glb",
+  "builderScript": "build_V407.mjs",
+  "lat": 20.658322,
+  "lon": -103.381513,
+  "catedralOffsetM": [
+    -3536.2,
+    0,
+    2036.9
+  ],
+  "yawDeg": 117.6,
+  "streetFrontAzimuthDeg": 117.6,
+  "dimensionsM": {
+    "widthX": 1.6,
+    "heightY": 1.49,
+    "depthZ": 3.64
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V407_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 507052,
+    "kb": 495.17,
+    "vertices": 11467,
+    "triangles": 13252,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.845,
+      0,
+      -1.8391
+    ],
+    "bboxMax": [
+      0.845,
+      1.505,
+      1.8391
+    ]
+  }
+}

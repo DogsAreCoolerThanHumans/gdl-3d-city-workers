@@ -1,0 +1,54 @@
+{
+  "id": "V345",
+  "title": "Triciclo de Elotes y Esquites GDL — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V345_triciclo_de_elotes_y_esquites_gdl_paquet.glb",
+  "builderScript": "build_V345.mjs",
+  "lat": 20.698522,
+  "lon": -103.374523,
+  "catedralOffsetM": [
+    -2809.4,
+    0,
+    -2413.8
+  ],
+  "yawDeg": 153.3,
+  "streetFrontAzimuthDeg": 153.3,
+  "dimensionsM": {
+    "widthX": 1.18,
+    "heightY": 1.82,
+    "depthZ": 2.35
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V345_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 519804,
+    "kb": 507.62,
+    "vertices": 11826,
+    "triangles": 12876,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.5782,
+      0,
+      -1.035
+    ],
+    "bboxMax": [
+      0.5782,
+      1.82,
+      1.16
+    ]
+  }
+}

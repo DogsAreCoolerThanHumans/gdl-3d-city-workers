@@ -1,0 +1,54 @@
+{
+  "id": "V161",
+  "title": "VW Jetta Clasico MK4 Guadalajara — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V161_vw_jetta_clasico_mk4_guadalajara_acabado.glb",
+  "builderScript": "build_V161.mjs",
+  "lat": 20.674799,
+  "lon": -103.404274,
+  "catedralOffsetM": [
+    -5902.5,
+    0,
+    212.7
+  ],
+  "yawDeg": 129.6,
+  "streetFrontAzimuthDeg": 129.6,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.44,
+    "depthZ": 4.38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V161_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 516532,
+    "kb": 504.43,
+    "vertices": 11667,
+    "triangles": 13640,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.915,
+      0,
+      -2.2119
+    ],
+    "bboxMax": [
+      0.915,
+      1.4548,
+      2.2109
+    ]
+  }
+}

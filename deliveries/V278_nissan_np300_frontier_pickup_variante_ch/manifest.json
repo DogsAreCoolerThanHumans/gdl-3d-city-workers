@@ -1,0 +1,54 @@
+{
+  "id": "V278",
+  "title": "Nissan NP300 Frontier Pickup — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V278_nissan_np300_frontier_pickup_variante_ch.glb",
+  "builderScript": "build_V278.mjs",
+  "lat": 20.679024,
+  "lon": -103.421584,
+  "catedralOffsetM": [
+    -7702.1,
+    0,
+    -255.1
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 1.85,
+    "heightY": 1.82,
+    "depthZ": 5.26
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V278_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 643040,
+    "kb": 627.97,
+    "vertices": 14951,
+    "triangles": 14624,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.93,
+      0,
+      -2.65
+    ],
+    "bboxMax": [
+      0.93,
+      1.818,
+      2.66
+    ]
+  }
+}

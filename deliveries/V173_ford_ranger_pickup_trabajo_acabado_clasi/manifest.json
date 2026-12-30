@@ -1,0 +1,54 @@
+{
+  "id": "V173",
+  "title": "Ford Ranger Pickup Trabajo — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V173_ford_ranger_pickup_trabajo_acabado_clasi.glb",
+  "builderScript": "build_V173.mjs",
+  "lat": 20.675223,
+  "lon": -103.409343,
+  "catedralOffsetM": [
+    -6429.5,
+    0,
+    165.7
+  ],
+  "yawDeg": 109.8,
+  "streetFrontAzimuthDeg": 109.8,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.84,
+    "depthZ": 5.36
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V173_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 513088,
+    "kb": 501.06,
+    "vertices": 11878,
+    "triangles": 11448,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.0321,
+      0,
+      -2.7314
+    ],
+    "bboxMax": [
+      1.0321,
+      1.865,
+      2.7314
+    ]
+  }
+}

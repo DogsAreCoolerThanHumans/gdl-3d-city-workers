@@ -1,0 +1,54 @@
+{
+  "id": "V398",
+  "title": "Nissan NP300 Frontier Pickup — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V398_nissan_np300_frontier_pickup_edicion_pat.glb",
+  "builderScript": "build_V398.mjs",
+  "lat": 20.658754,
+  "lon": -103.437997,
+  "catedralOffsetM": [
+    -9408.5,
+    0,
+    1989.1
+  ],
+  "yawDeg": 94.9,
+  "streetFrontAzimuthDeg": 94.9,
+  "dimensionsM": {
+    "widthX": 1.85,
+    "heightY": 1.82,
+    "depthZ": 5.26
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V398_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 513096,
+    "kb": 501.07,
+    "vertices": 11878,
+    "triangles": 11448,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.0273,
+      0,
+      -2.6824
+    ],
+    "bboxMax": [
+      1.0273,
+      1.845,
+      2.6824
+    ]
+  }
+}

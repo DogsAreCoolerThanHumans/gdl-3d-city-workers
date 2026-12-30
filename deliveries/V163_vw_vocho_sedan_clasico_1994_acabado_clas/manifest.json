@@ -1,0 +1,54 @@
+{
+  "id": "V163",
+  "title": "VW Vocho Sedan Clasico 1994 — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V163_vw_vocho_sedan_clasico_1994_acabado_clas.glb",
+  "builderScript": "build_V163.mjs",
+  "lat": 20.675678,
+  "lon": -103.390369,
+  "catedralOffsetM": [
+    -4456.9,
+    0,
+    115.4
+  ],
+  "yawDeg": 179.5,
+  "streetFrontAzimuthDeg": 179.5,
+  "dimensionsM": {
+    "widthX": 1.55,
+    "heightY": 1.5,
+    "depthZ": 4.08
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V163_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 646652,
+    "kb": 631.5,
+    "vertices": 14776,
+    "triangles": 16132,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.815,
+      0,
+      -2.075
+    ],
+    "bboxMax": [
+      0.815,
+      1.53,
+      2.075
+    ]
+  }
+}

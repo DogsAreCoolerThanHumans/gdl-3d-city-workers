@@ -1,0 +1,54 @@
+{
+  "id": "V382",
+  "title": "Italika FT150 Moto Tapatia — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V382_italika_ft150_moto_tapatia_version_talle.glb",
+  "builderScript": "build_V382.mjs",
+  "lat": 20.664805,
+  "lon": -103.352859,
+  "catedralOffsetM": [
+    -557.1,
+    0,
+    1319.2
+  ],
+  "yawDeg": 107.3,
+  "streetFrontAzimuthDeg": 107.3,
+  "dimensionsM": {
+    "widthX": 0.8,
+    "heightY": 1.15,
+    "depthZ": 2.02
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V382_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 449936,
+    "kb": 439.39,
+    "vertices": 10133,
+    "triangles": 11370,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.391,
+      0,
+      -0.97
+    ],
+    "bboxMax": [
+      0.391,
+      1.135,
+      0.97
+    ]
+  }
+}

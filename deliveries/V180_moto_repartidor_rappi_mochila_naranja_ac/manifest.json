@@ -1,0 +1,54 @@
+{
+  "id": "V180",
+  "title": "Moto Repartidor Rappi Mochila Naranja — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V180_moto_repartidor_rappi_mochila_naranja_ac.glb",
+  "builderScript": "build_V180.mjs",
+  "lat": 20.674509,
+  "lon": -103.381806,
+  "catedralOffsetM": [
+    -3566.6,
+    0,
+    244.8
+  ],
+  "yawDeg": 90.5,
+  "streetFrontAzimuthDeg": 90.5,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.28,
+    "depthZ": 2.08
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V180_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 443152,
+    "kb": 432.77,
+    "vertices": 10041,
+    "triangles": 10656,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.3986,
+      0,
+      -1
+    ],
+    "bboxMax": [
+      0.3986,
+      1.27,
+      1.003
+    ]
+  }
+}

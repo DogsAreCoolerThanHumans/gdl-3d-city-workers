@@ -1,0 +1,64 @@
+{
+  "id": "B2346",
+  "title": "Bloque Real Vallarta Calle a las Montañas #2346",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B2346_real_vallart.glb",
+  "builderScript": "build_B2346.mjs",
+  "lat": 20.675878,
+  "lon": -103.421015,
+  "catedralOffsetM": [
+    -7643,
+    0,
+    93.2
+  ],
+  "yawDeg": 51,
+  "streetFrontAzimuthDeg": 51,
+  "dimensionsM": {
+    "widthX": 23.9,
+    "heightY": 7.6,
+    "depthZ": 25.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B2346_Root",
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle a las Montañas",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 12.7,
+      "widthM": 3.6,
+      "heightM": 3.35,
+      "hollowDepthM": 5.2
+    }
+  ],
+  "stats": {
+    "bytes": 1052760,
+    "kb": 1028.09,
+    "vertices": 26012,
+    "triangles": 15270,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -13.19,
+      0,
+      -13.54
+    ],
+    "bboxMax": [
+      13.19,
+      9.29,
+      16.574
+    ]
+  }
+}

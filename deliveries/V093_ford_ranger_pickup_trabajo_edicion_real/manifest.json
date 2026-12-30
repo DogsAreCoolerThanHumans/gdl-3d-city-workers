@@ -1,0 +1,54 @@
+{
+  "id": "V093",
+  "title": "Ford Ranger Pickup Trabajo — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V093_ford_ranger_pickup_trabajo_edicion_real.glb",
+  "builderScript": "build_V093.mjs",
+  "lat": 20.675608,
+  "lon": -103.43132,
+  "catedralOffsetM": [
+    -8714.3,
+    0,
+    123.1
+  ],
+  "yawDeg": 102.2,
+  "streetFrontAzimuthDeg": 102.2,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.84,
+    "depthZ": 5.36
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V093_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 513088,
+    "kb": 501.06,
+    "vertices": 11878,
+    "triangles": 11448,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.0321,
+      0,
+      -2.7314
+    ],
+    "bboxMax": [
+      1.0321,
+      1.865,
+      2.7314
+    ]
+  }
+}

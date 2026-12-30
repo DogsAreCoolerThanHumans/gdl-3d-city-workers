@@ -1,0 +1,54 @@
+{
+  "id": "V329",
+  "title": "Mazda CX-5 Crossover Andares — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V329_mazda_cx_5_crossover_andares_paquete_urb.glb",
+  "builderScript": "build_V329.mjs",
+  "lat": 20.671848,
+  "lon": -103.423201,
+  "catedralOffsetM": [
+    -7870.3,
+    0,
+    539.4
+  ],
+  "yawDeg": 28.1,
+  "streetFrontAzimuthDeg": 28.1,
+  "dimensionsM": {
+    "widthX": 1.84,
+    "heightY": 1.68,
+    "depthZ": 4.55
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V329_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 435596,
+    "kb": 425.39,
+    "vertices": 9801,
+    "triangles": 11000,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.0224,
+      0,
+      -2.3345
+    ],
+    "bboxMax": [
+      1.0224,
+      1.737,
+      2.3345
+    ]
+  }
+}

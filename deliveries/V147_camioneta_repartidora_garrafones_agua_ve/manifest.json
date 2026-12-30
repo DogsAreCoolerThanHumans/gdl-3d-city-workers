@@ -1,0 +1,54 @@
+{
+  "id": "V147",
+  "title": "Camioneta Repartidora Garrafones Agua — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V147_camioneta_repartidora_garrafones_agua_ve.glb",
+  "builderScript": "build_V147.mjs",
+  "lat": 20.676916,
+  "lon": -103.393639,
+  "catedralOffsetM": [
+    -4796.8,
+    0,
+    -21.7
+  ],
+  "yawDeg": 179.8,
+  "streetFrontAzimuthDeg": 179.8,
+  "dimensionsM": {
+    "widthX": 2.05,
+    "heightY": 2.35,
+    "depthZ": 5.45
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V147_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 524640,
+    "kb": 512.34,
+    "vertices": 12155,
+    "triangles": 12056,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.0855,
+      0,
+      -2.7622
+    ],
+    "bboxMax": [
+      1.0855,
+      2.3195,
+      2.7622
+    ]
+  }
+}

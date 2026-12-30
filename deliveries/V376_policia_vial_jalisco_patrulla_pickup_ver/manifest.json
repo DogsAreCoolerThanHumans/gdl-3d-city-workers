@@ -1,0 +1,54 @@
+{
+  "id": "V376",
+  "title": "Policia Vial Jalisco Patrulla Pickup — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V376_policia_vial_jalisco_patrulla_pickup_ver.glb",
+  "builderScript": "build_V376.mjs",
+  "lat": 20.679293,
+  "lon": -103.373275,
+  "catedralOffsetM": [
+    -2679.7,
+    0,
+    -284.9
+  ],
+  "yawDeg": 90.3,
+  "streetFrontAzimuthDeg": 90.3,
+  "dimensionsM": {
+    "widthX": 1.95,
+    "heightY": 1.86,
+    "depthZ": 5.35
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V376_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 665144,
+    "kb": 649.55,
+    "vertices": 15505,
+    "triangles": 14972,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.98,
+      0,
+      -2.695
+    ],
+    "bboxMax": [
+      0.98,
+      1.8475,
+      2.745
+    ]
+  }
+}

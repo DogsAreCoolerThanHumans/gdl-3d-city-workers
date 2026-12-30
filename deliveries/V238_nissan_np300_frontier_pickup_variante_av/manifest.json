@@ -1,0 +1,54 @@
+{
+  "id": "V238",
+  "title": "Nissan NP300 Frontier Pickup — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V238_nissan_np300_frontier_pickup_variante_av.glb",
+  "builderScript": "build_V238.mjs",
+  "lat": 20.661342,
+  "lon": -103.431136,
+  "catedralOffsetM": [
+    -8695.2,
+    0,
+    1702.6
+  ],
+  "yawDeg": 169.8,
+  "streetFrontAzimuthDeg": 169.8,
+  "dimensionsM": {
+    "widthX": 1.85,
+    "heightY": 1.82,
+    "depthZ": 5.26
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V238_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 487636,
+    "kb": 476.21,
+    "vertices": 11195,
+    "triangles": 11124,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9688,
+      0,
+      -2.74
+    ],
+    "bboxMax": [
+      0.9688,
+      1.8304,
+      2.74
+    ]
+  }
+}

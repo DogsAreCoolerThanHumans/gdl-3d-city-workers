@@ -1,0 +1,54 @@
+{
+  "id": "V302",
+  "title": "Italika FT150 Moto Tapatia — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V302_italika_ft150_moto_tapatia_variante_chap.glb",
+  "builderScript": "build_V302.mjs",
+  "lat": 20.665771,
+  "lon": -103.424021,
+  "catedralOffsetM": [
+    -7955.5,
+    0,
+    1212.2
+  ],
+  "yawDeg": 173.9,
+  "streetFrontAzimuthDeg": 173.9,
+  "dimensionsM": {
+    "widthX": 0.8,
+    "heightY": 1.15,
+    "depthZ": 2.02
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V302_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 449004,
+    "kb": 438.48,
+    "vertices": 10109,
+    "triangles": 11358,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.391,
+      0,
+      -0.97
+    ],
+    "bboxMax": [
+      0.391,
+      1.135,
+      0.97
+    ]
+  }
+}

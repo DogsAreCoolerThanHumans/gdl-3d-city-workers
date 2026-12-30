@@ -1,0 +1,54 @@
+{
+  "id": "V167",
+  "title": "Chevrolet Spark Hatchback — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V167_chevrolet_spark_hatchback_acabado_clasic.glb",
+  "builderScript": "build_V167.mjs",
+  "lat": 20.677885,
+  "lon": -103.409655,
+  "catedralOffsetM": [
+    -6461.9,
+    0,
+    -129
+  ],
+  "yawDeg": 94.4,
+  "streetFrontAzimuthDeg": 94.4,
+  "dimensionsM": {
+    "widthX": 1.6,
+    "heightY": 1.49,
+    "depthZ": 3.64
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V167_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 463608,
+    "kb": 452.74,
+    "vertices": 10492,
+    "triangles": 11516,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.894,
+      0,
+      -1.8686
+    ],
+    "bboxMax": [
+      0.894,
+      1.55,
+      1.8866
+    ]
+  }
+}

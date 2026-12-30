@@ -1,0 +1,54 @@
+{
+  "id": "V080",
+  "title": "Honda CR-V SUV Familiar — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V080_honda_cr_v_suv_familiar_edicion_real_val.glb",
+  "builderScript": "build_V080.mjs",
+  "lat": 20.675284,
+  "lon": -103.437582,
+  "catedralOffsetM": [
+    -9365.4,
+    0,
+    159
+  ],
+  "yawDeg": 68.2,
+  "streetFrontAzimuthDeg": 68.2,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V080_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 560988,
+    "kb": 547.84,
+    "vertices": 12886,
+    "triangles": 13340,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.935,
+      0,
+      -2.335
+    ],
+    "bboxMax": [
+      0.935,
+      1.698,
+      2.345
+    ]
+  }
+}

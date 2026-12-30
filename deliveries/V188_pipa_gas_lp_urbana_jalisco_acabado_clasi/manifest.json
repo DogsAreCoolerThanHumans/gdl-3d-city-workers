@@ -1,0 +1,54 @@
+{
+  "id": "V188",
+  "title": "Pipa Gas LP Urbana Jalisco — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V188_pipa_gas_lp_urbana_jalisco_acabado_clasi.glb",
+  "builderScript": "build_V188.mjs",
+  "lat": 20.67694,
+  "lon": -103.428958,
+  "catedralOffsetM": [
+    -8468.8,
+    0,
+    -24.4
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 2.35,
+    "heightY": 2.85,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V188_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 531908,
+    "kb": 519.44,
+    "vertices": 12447,
+    "triangles": 11528,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.205,
+      0,
+      -3.4295
+    ],
+    "bboxMax": [
+      1.205,
+      3.104,
+      3.452
+    ]
+  }
+}

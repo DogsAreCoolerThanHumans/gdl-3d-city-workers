@@ -1,0 +1,54 @@
+{
+  "id": "V344",
+  "title": "Carrito Motorizado de Tamales y Atole — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V344_carrito_motorizado_de_tamales_y_atole_pa.glb",
+  "builderScript": "build_V344.mjs",
+  "lat": 20.703746,
+  "lon": -103.376549,
+  "catedralOffsetM": [
+    -3020.1,
+    0,
+    -2992.2
+  ],
+  "yawDeg": 162,
+  "streetFrontAzimuthDeg": 162,
+  "dimensionsM": {
+    "widthX": 1.28,
+    "heightY": 1.88,
+    "depthZ": 2.45
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V344_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 552760,
+    "kb": 539.8,
+    "vertices": 12642,
+    "triangles": 13448,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.6272,
+      0,
+      -1.21
+    ],
+    "bboxMax": [
+      0.82,
+      1.875,
+      1.21
+    ]
+  }
+}

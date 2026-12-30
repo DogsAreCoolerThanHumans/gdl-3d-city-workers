@@ -1,0 +1,64 @@
+{
+  "id": "C241",
+  "title": "Estadio Akron Circuito JVC Acceso — Tramo 3",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C241_estadio_akron_circuito_jvc_acceso_tramo.glb",
+  "builderScript": "build_C241.mjs",
+  "lat": 20.6823,
+  "lon": -103.4619,
+  "catedralOffsetM": [
+    -11893.6,
+    0,
+    -617.8
+  ],
+  "yawDeg": 32,
+  "streetFrontAzimuthDeg": 32,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C241_Root",
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Estadio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 3.6,
+      "heightM": 4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 2555080,
+    "kb": 2495.2,
+    "vertices": 62936,
+    "triangles": 44214,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -32,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      32,
+      18.56,
+      22
+    ]
+  }
+}

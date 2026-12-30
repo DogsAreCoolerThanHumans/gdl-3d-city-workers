@@ -1,0 +1,54 @@
+{
+  "id": "V131",
+  "title": "Toyota Hilux Doble Cabina — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V131_toyota_hilux_doble_cabina_version_noctur.glb",
+  "builderScript": "build_V131.mjs",
+  "lat": 20.672385,
+  "lon": -103.420943,
+  "catedralOffsetM": [
+    -7635.5,
+    0,
+    479.9
+  ],
+  "yawDeg": 90.1,
+  "streetFrontAzimuthDeg": 90.1,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.82,
+    "depthZ": 5.32
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V131_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 630920,
+    "kb": 616.13,
+    "vertices": 14647,
+    "triangles": 14432,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.935,
+      0,
+      -2.68
+    ],
+    "bboxMax": [
+      0.935,
+      1.818,
+      2.69
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V088",
+  "title": "Mazda 3 Sedan Soul Warm Red — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V088_mazda_3_sedan_soul_warm_red_edicion_real.glb",
+  "builderScript": "build_V088.mjs",
+  "lat": 20.674642,
+  "lon": -103.434925,
+  "catedralOffsetM": [
+    -9089.1,
+    0,
+    230.1
+  ],
+  "yawDeg": 10.8,
+  "streetFrontAzimuthDeg": 10.8,
+  "dimensionsM": {
+    "widthX": 1.8,
+    "heightY": 1.44,
+    "depthZ": 4.66
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V088_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 627464,
+    "kb": 612.76,
+    "vertices": 14362,
+    "triangles": 15420,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9,
+      0,
+      -2.365
+    ],
+    "bboxMax": [
+      0.9,
+      1.445,
+      2.365
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V230",
+  "title": "Kia Rio Sedan Metropolitano — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V230_kia_rio_sedan_metropolitano_serie_zapopa.glb",
+  "builderScript": "build_V230.mjs",
+  "lat": 20.675718,
+  "lon": -103.431821,
+  "catedralOffsetM": [
+    -8766.4,
+    0,
+    110.9
+  ],
+  "yawDeg": 102.3,
+  "streetFrontAzimuthDeg": 102.3,
+  "dimensionsM": {
+    "widthX": 1.73,
+    "heightY": 1.45,
+    "depthZ": 4.38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V230_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 511608,
+    "kb": 499.62,
+    "vertices": 11555,
+    "triangles": 13480,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.91,
+      0,
+      -2.2119
+    ],
+    "bboxMax": [
+      0.91,
+      1.4648,
+      2.2109
+    ]
+  }
+}

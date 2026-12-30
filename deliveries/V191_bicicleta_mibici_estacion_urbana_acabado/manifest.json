@@ -1,0 +1,54 @@
+{
+  "id": "V191",
+  "title": "Bicicleta MiBici Estacion Urbana — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V191_bicicleta_mibici_estacion_urbana_acabado.glb",
+  "builderScript": "build_V191.mjs",
+  "lat": 20.678045,
+  "lon": -103.430721,
+  "catedralOffsetM": [
+    -8652.1,
+    0,
+    -146.7
+  ],
+  "yawDeg": 13.5,
+  "streetFrontAzimuthDeg": 13.5,
+  "dimensionsM": {
+    "widthX": 0.64,
+    "heightY": 1.08,
+    "depthZ": 1.76
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V191_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 343788,
+    "kb": 335.73,
+    "vertices": 7657,
+    "triangles": 8932,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.3143,
+      0,
+      -0.85
+    ],
+    "bboxMax": [
+      0.3143,
+      1.0775,
+      0.8529
+    ]
+  }
+}

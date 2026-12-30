@@ -1,0 +1,54 @@
+{
+  "id": "V158",
+  "title": "Nissan NP300 Frontier Pickup — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V158_nissan_np300_frontier_pickup_acabado_cla.glb",
+  "builderScript": "build_V158.mjs",
+  "lat": 20.674822,
+  "lon": -103.385954,
+  "catedralOffsetM": [
+    -3997.9,
+    0,
+    210.1
+  ],
+  "yawDeg": 20.7,
+  "streetFrontAzimuthDeg": 20.7,
+  "dimensionsM": {
+    "widthX": 1.85,
+    "heightY": 1.82,
+    "depthZ": 5.26
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V158_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 636984,
+    "kb": 622.05,
+    "vertices": 14799,
+    "triangles": 14528,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.93,
+      0,
+      -2.65
+    ],
+    "bboxMax": [
+      0.93,
+      1.818,
+      2.66
+    ]
+  }
+}

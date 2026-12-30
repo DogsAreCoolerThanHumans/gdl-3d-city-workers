@@ -1,0 +1,54 @@
+{
+  "id": "V305",
+  "title": "Triciclo de Elotes y Esquites GDL — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V305_triciclo_de_elotes_y_esquites_gdl_varian.glb",
+  "builderScript": "build_V305.mjs",
+  "lat": 20.681932,
+  "lon": -103.420937,
+  "catedralOffsetM": [
+    -7634.9,
+    0,
+    -577
+  ],
+  "yawDeg": 10.1,
+  "streetFrontAzimuthDeg": 10.1,
+  "dimensionsM": {
+    "widthX": 1.18,
+    "heightY": 1.82,
+    "depthZ": 2.35
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V305_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 405176,
+    "kb": 395.68,
+    "vertices": 9171,
+    "triangles": 10060,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.59,
+      0,
+      -1.135
+    ],
+    "bboxMax": [
+      0.59,
+      1.82,
+      1.1985
+    ]
+  }
+}

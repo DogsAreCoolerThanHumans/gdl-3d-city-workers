@@ -1,0 +1,54 @@
+{
+  "id": "V231",
+  "title": "Bicicleta MiBici Estacion Urbana — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V231_bicicleta_mibici_estacion_urbana_serie_z.glb",
+  "builderScript": "build_V231.mjs",
+  "lat": 20.675804,
+  "lon": -103.430775,
+  "catedralOffsetM": [
+    -8657.7,
+    0,
+    101.4
+  ],
+  "yawDeg": 102.2,
+  "streetFrontAzimuthDeg": 102.2,
+  "dimensionsM": {
+    "widthX": 0.64,
+    "heightY": 1.08,
+    "depthZ": 1.76
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V231_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 476724,
+    "kb": 465.55,
+    "vertices": 10942,
+    "triangles": 11008,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.2953,
+      0,
+      -0.855
+    ],
+    "bboxMax": [
+      0.2953,
+      1.076,
+      0.855
+    ]
+  }
+}

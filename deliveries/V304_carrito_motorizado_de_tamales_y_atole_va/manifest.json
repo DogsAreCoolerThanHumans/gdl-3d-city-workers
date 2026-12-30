@@ -1,0 +1,54 @@
+{
+  "id": "V304",
+  "title": "Carrito Motorizado de Tamales y Atole — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V304_carrito_motorizado_de_tamales_y_atole_va.glb",
+  "builderScript": "build_V304.mjs",
+  "lat": 20.676466,
+  "lon": -103.422027,
+  "catedralOffsetM": [
+    -7748.2,
+    0,
+    28.1
+  ],
+  "yawDeg": 8.6,
+  "streetFrontAzimuthDeg": 8.6,
+  "dimensionsM": {
+    "widthX": 1.28,
+    "heightY": 1.88,
+    "depthZ": 2.45
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V304_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 545156,
+    "kb": 532.38,
+    "vertices": 12403,
+    "triangles": 13640,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.7104,
+      0,
+      -1.22
+    ],
+    "bboxMax": [
+      0.6272,
+      1.88,
+      1.085
+    ]
+  }
+}

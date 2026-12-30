@@ -1,0 +1,54 @@
+{
+  "id": "V195",
+  "title": "Nissan Tsuru Tuneado Callejero — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V195_nissan_tsuru_tuneado_callejero_serie_zap.glb",
+  "builderScript": "build_V195.mjs",
+  "lat": 20.677263,
+  "lon": -103.430653,
+  "catedralOffsetM": [
+    -8645,
+    0,
+    -60.1
+  ],
+  "yawDeg": 138,
+  "streetFrontAzimuthDeg": 138,
+  "dimensionsM": {
+    "widthX": 1.72,
+    "heightY": 1.38,
+    "depthZ": 4.35
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V195_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 577052,
+    "kb": 563.53,
+    "vertices": 13105,
+    "triangles": 14560,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.887,
+      0,
+      -2.24
+    ],
+    "bboxMax": [
+      0.887,
+      1.3699,
+      2.275
+    ]
+  }
+}

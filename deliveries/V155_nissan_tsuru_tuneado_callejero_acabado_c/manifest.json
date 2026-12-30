@@ -1,0 +1,54 @@
+{
+  "id": "V155",
+  "title": "Nissan Tsuru Tuneado Callejero — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V155_nissan_tsuru_tuneado_callejero_acabado_c.glb",
+  "builderScript": "build_V155.mjs",
+  "lat": 20.675669,
+  "lon": -103.380405,
+  "catedralOffsetM": [
+    -3421,
+    0,
+    116.4
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 1.72,
+    "heightY": 1.38,
+    "depthZ": 4.35
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V155_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 643412,
+    "kb": 628.33,
+    "vertices": 14762,
+    "triangles": 15660,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.86,
+      0,
+      -2.21
+    ],
+    "bboxMax": [
+      0.86,
+      1.385,
+      2.225
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "C204",
+  "title": "Providencia Corredor Av. Pablo Neruda — Tramo 1",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C204_providencia_corredor_av_pablo_neruda_tra.glb",
+  "builderScript": "build_C204.mjs",
+  "lat": 20.6995,
+  "lon": -103.3885,
+  "catedralOffsetM": [
+    -4262.6,
+    0,
+    -2522.1
+  ],
+  "yawDeg": 88,
+  "streetFrontAzimuthDeg": 88,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "C204_Root",
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Providencia",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 3.6,
+      "heightM": 4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 2635152,
+    "kb": 2573.39,
+    "vertices": 64956,
+    "triangles": 45294,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -32,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      32,
+      18.56,
+      22
+    ]
+  }
+}

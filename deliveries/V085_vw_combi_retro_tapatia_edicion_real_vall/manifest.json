@@ -1,0 +1,54 @@
+{
+  "id": "V085",
+  "title": "VW Combi Retro Tapatia — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V085_vw_combi_retro_tapatia_edicion_real_vall.glb",
+  "builderScript": "build_V085.mjs",
+  "lat": 20.682864,
+  "lon": -103.43301,
+  "catedralOffsetM": [
+    -8890,
+    0,
+    -680.2
+  ],
+  "yawDeg": 35.9,
+  "streetFrontAzimuthDeg": 35.9,
+  "dimensionsM": {
+    "widthX": 1.75,
+    "heightY": 1.96,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V085_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 533252,
+    "kb": 520.75,
+    "vertices": 12090,
+    "triangles": 13892,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9237,
+      0,
+      -2.295
+    ],
+    "bboxMax": [
+      0.9237,
+      1.9458,
+      2.35
+    ]
+  }
+}

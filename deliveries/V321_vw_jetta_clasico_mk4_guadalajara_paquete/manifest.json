@@ -1,0 +1,54 @@
+{
+  "id": "V321",
+  "title": "VW Jetta Clasico MK4 Guadalajara — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V321_vw_jetta_clasico_mk4_guadalajara_paquete.glb",
+  "builderScript": "build_V321.mjs",
+  "lat": 20.70974,
+  "lon": -103.407523,
+  "catedralOffsetM": [
+    -6240.3,
+    0,
+    -3655.8
+  ],
+  "yawDeg": 66.1,
+  "streetFrontAzimuthDeg": 66.1,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.44,
+    "depthZ": 4.38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V321_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 562340,
+    "kb": 549.16,
+    "vertices": 12737,
+    "triangles": 14316,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.8965,
+      0,
+      -2.255
+    ],
+    "bboxMax": [
+      0.8965,
+      1.4299,
+      2.255
+    ]
+  }
+}

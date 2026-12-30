@@ -1,0 +1,54 @@
+{
+  "id": "V410",
+  "title": "Toyota Corolla Sedan Diario — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V410_toyota_corolla_sedan_diario_edicion_patr.glb",
+  "builderScript": "build_V410.mjs",
+  "lat": 20.666677,
+  "lon": -103.396898,
+  "catedralOffsetM": [
+    -5135.7,
+    0,
+    1111.9
+  ],
+  "yawDeg": 120.1,
+  "streetFrontAzimuthDeg": 120.1,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V410_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 469180,
+    "kb": 458.18,
+    "vertices": 10604,
+    "triangles": 11768,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9822,
+      0,
+      -2.3537
+    ],
+    "bboxMax": [
+      0.9822,
+      1.5,
+      2.3717
+    ]
+  }
+}

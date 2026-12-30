@@ -1,0 +1,54 @@
+{
+  "id": "V135",
+  "title": "Policia de Guadalajara Patrulla Interceptor — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V135_policia_de_guadalajara_patrulla_intercep.glb",
+  "builderScript": "build_V135.mjs",
+  "lat": 20.675979,
+  "lon": -103.422389,
+  "catedralOffsetM": [
+    -7785.8,
+    0,
+    82
+  ],
+  "yawDeg": 42.8,
+  "streetFrontAzimuthDeg": 42.8,
+  "dimensionsM": {
+    "widthX": 1.92,
+    "heightY": 1.62,
+    "depthZ": 5.05
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V135_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 579616,
+    "kb": 566.03,
+    "vertices": 13177,
+    "triangles": 14560,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.982,
+      0,
+      -2.59
+    ],
+    "bboxMax": [
+      0.982,
+      1.725,
+      2.635
+    ]
+  }
+}

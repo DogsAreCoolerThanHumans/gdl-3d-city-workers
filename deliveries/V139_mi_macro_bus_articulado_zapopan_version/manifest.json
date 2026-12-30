@@ -1,0 +1,54 @@
+{
+  "id": "V139",
+  "title": "Mi Macro Bus Articulado Zapopan — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V139_mi_macro_bus_articulado_zapopan_version.glb",
+  "builderScript": "build_V139.mjs",
+  "lat": 20.672789,
+  "lon": -103.398383,
+  "catedralOffsetM": [
+    -5290.1,
+    0,
+    435.2
+  ],
+  "yawDeg": 97.7,
+  "streetFrontAzimuthDeg": 97.7,
+  "dimensionsM": {
+    "widthX": 2.55,
+    "heightY": 3.25,
+    "depthZ": 18
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V139_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 977572,
+    "kb": 954.66,
+    "vertices": 23164,
+    "triangles": 20416,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.275,
+      0,
+      -9.015
+    ],
+    "bboxMax": [
+      1.27,
+      3.245,
+      9.05
+    ]
+  }
+}

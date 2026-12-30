@@ -1,0 +1,54 @@
+{
+  "id": "V076",
+  "title": "Nissan Versa Sedan Urbano — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V076_nissan_versa_sedan_urbano_edicion_real_v.glb",
+  "builderScript": "build_V076.mjs",
+  "lat": 20.677677,
+  "lon": -103.430297,
+  "catedralOffsetM": [
+    -8608,
+    0,
+    -106
+  ],
+  "yawDeg": 13.1,
+  "streetFrontAzimuthDeg": 13.1,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V076_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 516620,
+    "kb": 504.51,
+    "vertices": 11667,
+    "triangles": 13640,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.915,
+      0,
+      -2.2675
+    ],
+    "bboxMax": [
+      0.915,
+      1.4848,
+      2.2662
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V314",
+  "title": "Nissan Tsuru Sitio Blanco Zapopan — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V314_nissan_tsuru_sitio_blanco_zapopan_paquet.glb",
+  "builderScript": "build_V314.mjs",
+  "lat": 20.713699,
+  "lon": -103.370371,
+  "catedralOffsetM": [
+    -2377.8,
+    0,
+    -4094.1
+  ],
+  "yawDeg": 126.8,
+  "streetFrontAzimuthDeg": 126.8,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V314_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 461948,
+    "kb": 451.12,
+    "vertices": 10428,
+    "triangles": 11620,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9332,
+      0,
+      -2.192
+    ],
+    "bboxMax": [
+      0.9332,
+      1.428,
+      2.21
+    ]
+  }
+}

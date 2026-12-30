@@ -1,0 +1,54 @@
+{
+  "id": "V262",
+  "title": "Italika FT150 Moto Tapatia — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V262_italika_ft150_moto_tapatia_variante_aven.glb",
+  "builderScript": "build_V262.mjs",
+  "lat": 20.678516,
+  "lon": -103.420612,
+  "catedralOffsetM": [
+    -7601.1,
+    0,
+    -198.8
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 0.8,
+    "heightY": 1.15,
+    "depthZ": 2.02
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V262_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 448660,
+    "kb": 438.14,
+    "vertices": 10143,
+    "triangles": 11124,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.3995,
+      0,
+      -0.991
+    ],
+    "bboxMax": [
+      0.3995,
+      1.14,
+      0.985
+    ]
+  }
+}

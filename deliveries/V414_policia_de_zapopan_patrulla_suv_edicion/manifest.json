@@ -1,0 +1,54 @@
+{
+  "id": "V414",
+  "title": "Policia de Zapopan Patrulla SUV — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V414_policia_de_zapopan_patrulla_suv_edicion.glb",
+  "builderScript": "build_V414.mjs",
+  "lat": 20.662284,
+  "lon": -103.430987,
+  "catedralOffsetM": [
+    -8679.7,
+    0,
+    1598.3
+  ],
+  "yawDeg": 169.8,
+  "streetFrontAzimuthDeg": 169.8,
+  "dimensionsM": {
+    "widthX": 1.98,
+    "heightY": 1.88,
+    "depthZ": 5.15
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V414_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 562472,
+    "kb": 549.29,
+    "vertices": 12926,
+    "triangles": 13340,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.995,
+      0,
+      -2.595
+    ],
+    "bboxMax": [
+      0.995,
+      1.8675,
+      2.645
+    ]
+  }
+}

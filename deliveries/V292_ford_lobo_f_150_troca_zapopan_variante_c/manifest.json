@@ -1,0 +1,54 @@
+{
+  "id": "V292",
+  "title": "Ford Lobo F-150 Troca Zapopan — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V292_ford_lobo_f_150_troca_zapopan_variante_c.glb",
+  "builderScript": "build_V292.mjs",
+  "lat": 20.694993,
+  "lon": -103.373743,
+  "catedralOffsetM": [
+    -2728.4,
+    0,
+    -2023.1
+  ],
+  "yawDeg": 33.9,
+  "streetFrontAzimuthDeg": 33.9,
+  "dimensionsM": {
+    "widthX": 2.03,
+    "heightY": 1.96,
+    "depthZ": 5.88
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V292_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 448480,
+    "kb": 437.97,
+    "vertices": 10261,
+    "triangles": 10728,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.0753,
+      0,
+      -2.9794
+    ],
+    "bboxMax": [
+      1.0753,
+      1.9608,
+      2.9794
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V349",
+  "title": "Suzuki Swift Hatchback Juvenil — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V349_suzuki_swift_hatchback_juvenil_paquete_u.glb",
+  "builderScript": "build_V349.mjs",
+  "lat": 20.676553,
+  "lon": -103.373772,
+  "catedralOffsetM": [
+    -2731.4,
+    0,
+    18.5
+  ],
+  "yawDeg": 1.3,
+  "streetFrontAzimuthDeg": 1.3,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.5,
+    "depthZ": 3.84
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V349_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 615400,
+    "kb": 600.98,
+    "vertices": 14056,
+    "triangles": 15240,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.87,
+      0,
+      -1.955
+    ],
+    "bboxMax": [
+      0.87,
+      1.505,
+      1.955
+    ]
+  }
+}

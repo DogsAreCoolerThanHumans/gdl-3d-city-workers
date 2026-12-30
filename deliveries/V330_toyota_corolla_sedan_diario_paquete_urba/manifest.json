@@ -1,0 +1,54 @@
+{
+  "id": "V330",
+  "title": "Toyota Corolla Sedan Diario — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V330_toyota_corolla_sedan_diario_paquete_urba.glb",
+  "builderScript": "build_V330.mjs",
+  "lat": 20.666575,
+  "lon": -103.424366,
+  "catedralOffsetM": [
+    -7991.4,
+    0,
+    1123.2
+  ],
+  "yawDeg": 173.8,
+  "streetFrontAzimuthDeg": 173.8,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V330_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 562344,
+    "kb": 549.16,
+    "vertices": 12737,
+    "triangles": 14316,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9155,
+      0,
+      -2.38
+    ],
+    "bboxMax": [
+      0.9155,
+      1.4299,
+      2.38
+    ]
+  }
+}

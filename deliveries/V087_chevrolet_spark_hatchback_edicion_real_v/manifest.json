@@ -1,0 +1,54 @@
+{
+  "id": "V087",
+  "title": "Chevrolet Spark Hatchback — Edicion Real Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V087_chevrolet_spark_hatchback_edicion_real_v.glb",
+  "builderScript": "build_V087.mjs",
+  "lat": 20.675926,
+  "lon": -103.434125,
+  "catedralOffsetM": [
+    -9006,
+    0,
+    87.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 1.6,
+    "heightY": 1.49,
+    "depthZ": 3.64
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V087_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 512044,
+    "kb": 500.04,
+    "vertices": 11579,
+    "triangles": 13412,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.845,
+      0,
+      -1.8391
+    ],
+    "bboxMax": [
+      0.845,
+      1.505,
+      1.8391
+    ]
+  }
+}

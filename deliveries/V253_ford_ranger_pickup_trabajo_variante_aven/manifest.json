@@ -1,0 +1,54 @@
+{
+  "id": "V253",
+  "title": "Ford Ranger Pickup Trabajo — Variante Avenida Vallarta",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V253_ford_ranger_pickup_trabajo_variante_aven.glb",
+  "builderScript": "build_V253.mjs",
+  "lat": 20.671445,
+  "lon": -103.417499,
+  "catedralOffsetM": [
+    -7277.4,
+    0,
+    584
+  ],
+  "yawDeg": 21.4,
+  "streetFrontAzimuthDeg": 21.4,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.84,
+    "depthZ": 5.36
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V253_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 636964,
+    "kb": 622.04,
+    "vertices": 14799,
+    "triangles": 14528,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.935,
+      0,
+      -2.7
+    ],
+    "bboxMax": [
+      0.935,
+      1.838,
+      2.71
+    ]
+  }
+}

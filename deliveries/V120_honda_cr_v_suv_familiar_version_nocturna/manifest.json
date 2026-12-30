@@ -1,0 +1,54 @@
+{
+  "id": "V120",
+  "title": "Honda CR-V SUV Familiar — Version Nocturna",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V120_honda_cr_v_suv_familiar_version_nocturna.glb",
+  "builderScript": "build_V120.mjs",
+  "lat": 20.672842,
+  "lon": -103.416207,
+  "catedralOffsetM": [
+    -7143.1,
+    0,
+    429.4
+  ],
+  "yawDeg": 111.2,
+  "streetFrontAzimuthDeg": 111.2,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.68,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V120_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 435616,
+    "kb": 425.41,
+    "vertices": 9801,
+    "triangles": 11000,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -1.0321,
+      0,
+      -2.3737
+    ],
+    "bboxMax": [
+      1.0321,
+      1.737,
+      2.3737
+    ]
+  }
+}

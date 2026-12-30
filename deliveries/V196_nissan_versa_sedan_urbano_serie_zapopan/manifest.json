@@ -1,0 +1,54 @@
+{
+  "id": "V196",
+  "title": "Nissan Versa Sedan Urbano — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V196_nissan_versa_sedan_urbano_serie_zapopan.glb",
+  "builderScript": "build_V196.mjs",
+  "lat": 20.677842,
+  "lon": -103.416531,
+  "catedralOffsetM": [
+    -7176.8,
+    0,
+    -124.2
+  ],
+  "yawDeg": 99.3,
+  "streetFrontAzimuthDeg": 99.3,
+  "dimensionsM": {
+    "widthX": 1.74,
+    "heightY": 1.47,
+    "depthZ": 4.49
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V196_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 571432,
+    "kb": 558.04,
+    "vertices": 12961,
+    "triangles": 14488,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.8965,
+      0,
+      -2.31
+    ],
+    "bboxMax": [
+      0.8965,
+      1.4725,
+      2.31
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V370",
+  "title": "Toyota Corolla Sedan Diario — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V370_toyota_corolla_sedan_diario_version_tall.glb",
+  "builderScript": "build_V370.mjs",
+  "lat": 20.701208,
+  "lon": -103.347644,
+  "catedralOffsetM": [
+    -15,
+    0,
+    -2711.2
+  ],
+  "yawDeg": 6.6,
+  "streetFrontAzimuthDeg": 6.6,
+  "dimensionsM": {
+    "widthX": 1.78,
+    "heightY": 1.44,
+    "depthZ": 4.63
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V370_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 567392,
+    "kb": 554.09,
+    "vertices": 12857,
+    "triangles": 14436,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9155,
+      0,
+      -2.38
+    ],
+    "bboxMax": [
+      0.9155,
+      1.4899,
+      2.38
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "V411",
+  "title": "Toyota Hilux Doble Cabina — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V411_toyota_hilux_doble_cabina_edicion_patria.glb",
+  "builderScript": "build_V411.mjs",
+  "lat": 20.669655,
+  "lon": -103.401889,
+  "catedralOffsetM": [
+    -5654.6,
+    0,
+    782.2
+  ],
+  "yawDeg": 118.9,
+  "streetFrontAzimuthDeg": 118.9,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.82,
+    "depthZ": 5.32
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V411_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 487636,
+    "kb": 476.21,
+    "vertices": 11195,
+    "triangles": 11124,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9735,
+      0,
+      -2.77
+    ],
+    "bboxMax": [
+      0.9735,
+      1.8304,
+      2.77
+    ]
+  }
+}

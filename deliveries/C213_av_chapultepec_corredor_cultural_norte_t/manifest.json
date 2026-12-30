@@ -1,0 +1,64 @@
+{
+  "id": "C213",
+  "title": "Av. Chapultepec Corredor Cultural Norte — Tramo 2",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C213_av_chapultepec_corredor_cultural_norte_t.glb",
+  "builderScript": "build_C213.mjs",
+  "lat": 20.67635,
+  "lon": -103.36835,
+  "catedralOffsetM": [
+    -2167.7,
+    0,
+    41
+  ],
+  "yawDeg": 2,
+  "streetFrontAzimuthDeg": 2,
+  "dimensionsM": {
+    "widthX": 64,
+    "heightY": 18,
+    "depthZ": 44
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "C213_Root",
+    "banqueta_016m_curb",
+    "corridor_building_volumes",
+    "entrance_main",
+    "azotea_rooftops",
+    "street_trees_and_lamps"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av.",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 3.6,
+      "heightM": 4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 2114708,
+    "kb": 2065.14,
+    "vertices": 51760,
+    "triangles": 37736,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -32,
+      0,
+      -22
+    ],
+    "bboxMax": [
+      32,
+      15.678,
+      22
+    ]
+  }
+}

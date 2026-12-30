@@ -1,0 +1,54 @@
+{
+  "id": "V367",
+  "title": "Chevrolet Spark Hatchback — Version Taller",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V367_chevrolet_spark_hatchback_version_taller.glb",
+  "builderScript": "build_V367.mjs",
+  "lat": 20.717789,
+  "lon": -103.345646,
+  "catedralOffsetM": [
+    192.8,
+    0,
+    -4547
+  ],
+  "yawDeg": 6.8,
+  "streetFrontAzimuthDeg": 6.8,
+  "dimensionsM": {
+    "widthX": 1.6,
+    "heightY": 1.49,
+    "depthZ": 3.64
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V367_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 463608,
+    "kb": 452.74,
+    "vertices": 10492,
+    "triangles": 11516,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.894,
+      0,
+      -1.8686
+    ],
+    "bboxMax": [
+      0.894,
+      1.55,
+      1.8866
+    ]
+  }
+}

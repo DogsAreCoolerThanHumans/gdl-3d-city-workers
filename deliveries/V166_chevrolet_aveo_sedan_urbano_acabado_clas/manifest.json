@@ -1,0 +1,54 @@
+{
+  "id": "V166",
+  "title": "Chevrolet Aveo Sedan Urbano — Acabado Clasico",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V166_chevrolet_aveo_sedan_urbano_acabado_clas.glb",
+  "builderScript": "build_V166.mjs",
+  "lat": 20.679678,
+  "lon": -103.40722,
+  "catedralOffsetM": [
+    -6208.8,
+    0,
+    -327.5
+  ],
+  "yawDeg": 179.7,
+  "streetFrontAzimuthDeg": 179.7,
+  "dimensionsM": {
+    "widthX": 1.71,
+    "heightY": 1.5,
+    "depthZ": 4.31
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V166_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 463420,
+    "kb": 452.56,
+    "vertices": 10468,
+    "triangles": 11624,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.9479,
+      0,
+      -2.1969
+    ],
+    "bboxMax": [
+      0.9479,
+      1.56,
+      2.2149
+    ]
+  }
+}

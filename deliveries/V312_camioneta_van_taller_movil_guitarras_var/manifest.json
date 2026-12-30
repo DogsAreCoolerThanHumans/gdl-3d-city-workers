@@ -1,0 +1,54 @@
+{
+  "id": "V312",
+  "title": "Camioneta Van Taller Movil Guitarras — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V312_camioneta_van_taller_movil_guitarras_var.glb",
+  "builderScript": "build_V312.mjs",
+  "lat": 20.714169,
+  "lon": -103.358824,
+  "catedralOffsetM": [
+    -1177.3,
+    0,
+    -4146.2
+  ],
+  "yawDeg": 69.9,
+  "streetFrontAzimuthDeg": 69.9,
+  "dimensionsM": {
+    "widthX": 2.04,
+    "heightY": 2.38,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V312_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 491068,
+    "kb": 479.56,
+    "vertices": 11142,
+    "triangles": 12024,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -1.049,
+      0,
+      -2.79
+    ],
+    "bboxMax": [
+      1.049,
+      2.55,
+      2.79
+    ]
+  }
+}

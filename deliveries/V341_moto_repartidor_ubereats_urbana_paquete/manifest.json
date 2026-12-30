@@ -1,0 +1,54 @@
+{
+  "id": "V341",
+  "title": "Moto Repartidor UberEats Urbana — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V341_moto_repartidor_ubereats_urbana_paquete.glb",
+  "builderScript": "build_V341.mjs",
+  "lat": 20.71491,
+  "lon": -103.387791,
+  "catedralOffsetM": [
+    -4188.9,
+    0,
+    -4228.2
+  ],
+  "yawDeg": 125.5,
+  "streetFrontAzimuthDeg": 125.5,
+  "dimensionsM": {
+    "widthX": 0.82,
+    "heightY": 1.26,
+    "depthZ": 2.05
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V341_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 443168,
+    "kb": 432.78,
+    "vertices": 10041,
+    "triangles": 10656,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.3986,
+      0,
+      -0.985
+    ],
+    "bboxMax": [
+      0.3986,
+      1.25,
+      0.9881
+    ]
+  }
+}

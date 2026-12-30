@@ -1,0 +1,54 @@
+{
+  "id": "V404",
+  "title": "VW Vocho Restomod Baja Chapu — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V404_vw_vocho_restomod_baja_chapu_edicion_pat.glb",
+  "builderScript": "build_V404.mjs",
+  "lat": 20.665165,
+  "lon": -103.394604,
+  "catedralOffsetM": [
+    -4897.2,
+    0,
+    1279.3
+  ],
+  "yawDeg": 120,
+  "streetFrontAzimuthDeg": 120,
+  "dimensionsM": {
+    "widthX": 1.62,
+    "heightY": 1.54,
+    "depthZ": 4.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V404_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 749520,
+    "kb": 731.95,
+    "vertices": 17320,
+    "triangles": 18012,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.85,
+      0,
+      -2.102
+    ],
+    "bboxMax": [
+      0.85,
+      1.6336,
+      2.102
+    ]
+  }
+}

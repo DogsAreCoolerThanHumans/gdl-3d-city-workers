@@ -1,0 +1,54 @@
+{
+  "id": "V293",
+  "title": "Ford Ranger Pickup Trabajo — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V293_ford_ranger_pickup_trabajo_variante_chap.glb",
+  "builderScript": "build_V293.mjs",
+  "lat": 20.692809,
+  "lon": -103.375321,
+  "catedralOffsetM": [
+    -2892.4,
+    0,
+    -1781.3
+  ],
+  "yawDeg": 34.3,
+  "streetFrontAzimuthDeg": 34.3,
+  "dimensionsM": {
+    "widthX": 1.86,
+    "heightY": 1.84,
+    "depthZ": 5.36
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V293_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 444192,
+    "kb": 433.78,
+    "vertices": 10153,
+    "triangles": 10668,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9886,
+      0,
+      -2.7168
+    ],
+    "bboxMax": [
+      0.9886,
+      1.8232,
+      2.7168
+    ]
+  }
+}

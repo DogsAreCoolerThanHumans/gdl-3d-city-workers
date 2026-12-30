@@ -1,0 +1,54 @@
+{
+  "id": "V394",
+  "title": "Nissan Tsuru Sitio Blanco Zapopan — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V394_nissan_tsuru_sitio_blanco_zapopan_edicio.glb",
+  "builderScript": "build_V394.mjs",
+  "lat": 20.663965,
+  "lon": -103.415696,
+  "catedralOffsetM": [
+    -7090,
+    0,
+    1412.2
+  ],
+  "yawDeg": 78.6,
+  "streetFrontAzimuthDeg": 78.6,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V394_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 628324,
+    "kb": 613.6,
+    "vertices": 14384,
+    "triangles": 15420,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.84,
+      0,
+      -2.185
+    ],
+    "bboxMax": [
+      0.84,
+      1.4425,
+      2.185
+    ]
+  }
+}

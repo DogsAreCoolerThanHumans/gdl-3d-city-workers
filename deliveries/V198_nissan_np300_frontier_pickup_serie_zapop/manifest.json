@@ -1,0 +1,54 @@
+{
+  "id": "V198",
+  "title": "Nissan NP300 Frontier Pickup — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V198_nissan_np300_frontier_pickup_serie_zapop.glb",
+  "builderScript": "build_V198.mjs",
+  "lat": 20.686021,
+  "lon": -103.419317,
+  "catedralOffsetM": [
+    -7466.5,
+    0,
+    -1029.8
+  ],
+  "yawDeg": 11.4,
+  "streetFrontAzimuthDeg": 11.4,
+  "dimensionsM": {
+    "widthX": 1.85,
+    "heightY": 1.82,
+    "depthZ": 5.26
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "V198_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 449224,
+    "kb": 438.7,
+    "vertices": 10265,
+    "triangles": 10828,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 6,
+    "bboxMin": [
+      -0.9835,
+      0,
+      -2.6663
+    ],
+    "bboxMax": [
+      0.9835,
+      1.8036,
+      2.6663
+    ]
+  }
+}

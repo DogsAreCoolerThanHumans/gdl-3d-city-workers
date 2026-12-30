@@ -1,0 +1,54 @@
+{
+  "id": "V393",
+  "title": "Nissan Tsuru Taxi Amarillo GDL — Edicion Patria",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V393_nissan_tsuru_taxi_amarillo_gdl_edicion_p.glb",
+  "builderScript": "build_V393.mjs",
+  "lat": 20.665064,
+  "lon": -103.409888,
+  "catedralOffsetM": [
+    -6486.2,
+    0,
+    1290.5
+  ],
+  "yawDeg": 78.2,
+  "streetFrontAzimuthDeg": 78.2,
+  "dimensionsM": {
+    "widthX": 1.68,
+    "heightY": 1.42,
+    "depthZ": 4.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V393_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 622276,
+    "kb": 607.69,
+    "vertices": 14232,
+    "triangles": 15324,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.84,
+      0,
+      -2.185
+    ],
+    "bboxMax": [
+      0.84,
+      1.4425,
+      2.185
+    ]
+  }
+}

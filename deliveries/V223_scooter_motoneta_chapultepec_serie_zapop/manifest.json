@@ -1,0 +1,54 @@
+{
+  "id": "V223",
+  "title": "Scooter Motoneta Chapultepec — Serie Zapopan",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V223_scooter_motoneta_chapultepec_serie_zapop.glb",
+  "builderScript": "build_V223.mjs",
+  "lat": 20.679042,
+  "lon": -103.426319,
+  "catedralOffsetM": [
+    -8194.4,
+    0,
+    -257.1
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 0.76,
+    "heightY": 1.14,
+    "depthZ": 1.85
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V223_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 429336,
+    "kb": 419.27,
+    "vertices": 9646,
+    "triangles": 10892,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.3819,
+      0,
+      -0.93
+    ],
+    "bboxMax": [
+      0.3819,
+      1.18,
+      0.9
+    ]
+  }
+}

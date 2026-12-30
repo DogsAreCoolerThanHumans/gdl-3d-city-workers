@@ -1,0 +1,54 @@
+{
+  "id": "V343",
+  "title": "Scooter Motoneta Chapultepec — Paquete Urbano",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V343_scooter_motoneta_chapultepec_paquete_urb.glb",
+  "builderScript": "build_V343.mjs",
+  "lat": 20.708928,
+  "lon": -103.378425,
+  "catedralOffsetM": [
+    -3215.1,
+    0,
+    -3565.9
+  ],
+  "yawDeg": 143.3,
+  "streetFrontAzimuthDeg": 143.3,
+  "dimensionsM": {
+    "widthX": 0.76,
+    "heightY": 1.14,
+    "depthZ": 1.85
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V343_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 429336,
+    "kb": 419.27,
+    "vertices": 9646,
+    "triangles": 10892,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.3819,
+      0,
+      -0.93
+    ],
+    "bboxMax": [
+      0.3819,
+      1.18,
+      0.9
+    ]
+  }
+}

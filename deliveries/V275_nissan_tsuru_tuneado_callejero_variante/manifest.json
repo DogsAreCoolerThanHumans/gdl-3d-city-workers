@@ -1,0 +1,54 @@
+{
+  "id": "V275",
+  "title": "Nissan Tsuru Tuneado Callejero — Variante Chapultepec",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V275_nissan_tsuru_tuneado_callejero_variante.glb",
+  "builderScript": "build_V275.mjs",
+  "lat": 20.675286,
+  "lon": -103.404264,
+  "catedralOffsetM": [
+    -5901.5,
+    0,
+    158.8
+  ],
+  "yawDeg": 103.9,
+  "streetFrontAzimuthDeg": 103.9,
+  "dimensionsM": {
+    "widthX": 1.72,
+    "heightY": 1.38,
+    "depthZ": 4.35
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "V275_Root",
+    "vehicle_chassis",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "cabin_glass",
+    "lights_and_trim"
+  ],
+  "stats": {
+    "bytes": 643412,
+    "kb": 628.33,
+    "vertices": 14762,
+    "triangles": 15660,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 5,
+    "bboxMin": [
+      -0.86,
+      0,
+      -2.21
+    ],
+    "bboxMax": [
+      0.86,
+      1.385,
+      2.225
+    ]
+  }
+}

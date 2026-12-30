@@ -1,0 +1,36 @@
+{
+  "id": "B3100",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #3100",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3100_real_vallart.glb",
+  "builderScript": "build_B3100.mjs",
+  "lat": 20.674676,
+  "lon": -103.419719,
+  "catedralOffsetM": [
+    -7508.2,
+    0,
+    226.3
+  ],
+  "yawDeg": 61.8,
+  "streetFrontAzimuthDeg": 61.8,
+  "dimensionsM": {
+    "widthX": 18.4,
+    "heightY": 7.6,
+    "depthZ": 19.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9806,
+  "vertices": 14416,
+  "kb": 584.88
+}

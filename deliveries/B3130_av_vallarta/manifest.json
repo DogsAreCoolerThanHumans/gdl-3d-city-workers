@@ -1,0 +1,36 @@
+{
+  "id": "B3130",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Velázquez #3130",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3130_av_vallarta.glb",
+  "builderScript": "build_B3130.mjs",
+  "lat": 20.678997,
+  "lon": -103.425947,
+  "catedralOffsetM": [
+    -8155.7,
+    0,
+    -252.1
+  ],
+  "yawDeg": 9.4,
+  "streetFrontAzimuthDeg": 9.4,
+  "dimensionsM": {
+    "widthX": 20.3,
+    "heightY": 8.6,
+    "depthZ": 13.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8956,
+  "vertices": 16346,
+  "kb": 646.05
+}

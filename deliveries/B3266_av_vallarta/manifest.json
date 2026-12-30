@@ -1,0 +1,36 @@
+{
+  "id": "B3266",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Goya #3266",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3266_av_vallarta.glb",
+  "builderScript": "build_B3266.mjs",
+  "lat": 20.678729,
+  "lon": -103.423131,
+  "catedralOffsetM": [
+    -7863,
+    0,
+    -222.4
+  ],
+  "yawDeg": 7.6,
+  "streetFrontAzimuthDeg": 7.6,
+  "dimensionsM": {
+    "widthX": 14.8,
+    "heightY": 7.6,
+    "depthZ": 14.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9896,
+  "vertices": 16903,
+  "kb": 675.32
+}

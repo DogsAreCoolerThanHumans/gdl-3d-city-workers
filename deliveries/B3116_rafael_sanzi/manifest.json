@@ -1,0 +1,36 @@
+{
+  "id": "B3116",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #3116",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3116_rafael_sanzi.glb",
+  "builderScript": "build_B3116.mjs",
+  "lat": 20.673829,
+  "lon": -103.431097,
+  "catedralOffsetM": [
+    -8691.2,
+    0,
+    320.1
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 11.2,
+    "heightY": 7.6,
+    "depthZ": 9.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9424,
+  "vertices": 15892,
+  "kb": 634.55
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3077",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #3077",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3077_plaza_galeri.glb",
+  "builderScript": "build_B3077.mjs",
+  "lat": 20.677667,
+  "lon": -103.429115,
+  "catedralOffsetM": [
+    -8485.1,
+    0,
+    -104.8
+  ],
+  "yawDeg": 102.3,
+  "streetFrontAzimuthDeg": 102.3,
+  "dimensionsM": {
+    "widthX": 14.7,
+    "heightY": 7.6,
+    "depthZ": 13.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9082,
+  "vertices": 17367,
+  "kb": 689.26
+}

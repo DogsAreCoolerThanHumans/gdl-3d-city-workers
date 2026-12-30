@@ -1,0 +1,36 @@
+{
+  "id": "B3251",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Miguel Ángel #3251",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3251_av_vallarta.glb",
+  "builderScript": "build_B3251.mjs",
+  "lat": 20.679078,
+  "lon": -103.424562,
+  "catedralOffsetM": [
+    -8011.8,
+    0,
+    -261.1
+  ],
+  "yawDeg": 174.5,
+  "streetFrontAzimuthDeg": 174.5,
+  "dimensionsM": {
+    "widthX": 4.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7692,
+  "vertices": 9767,
+  "kb": 409.93
+}

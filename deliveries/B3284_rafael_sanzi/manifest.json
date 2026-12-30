@@ -1,0 +1,36 @@
+{
+  "id": "B3284",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Héctor Berlioz #3284",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3284_rafael_sanzi.glb",
+  "builderScript": "build_B3284.mjs",
+  "lat": 20.67255,
+  "lon": -103.431143,
+  "catedralOffsetM": [
+    -8695.9,
+    0,
+    461.7
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 8.6,
+    "heightY": 7.6,
+    "depthZ": 6.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9304,
+  "vertices": 14886,
+  "kb": 599.32
+}

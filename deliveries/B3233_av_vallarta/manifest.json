@@ -1,0 +1,36 @@
+{
+  "id": "B3233",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cumbres #3233",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3233_av_vallarta.glb",
+  "builderScript": "build_B3233.mjs",
+  "lat": 20.677329,
+  "lon": -103.421033,
+  "catedralOffsetM": [
+    -7644.9,
+    0,
+    -67.4
+  ],
+  "yawDeg": 141.5,
+  "streetFrontAzimuthDeg": 141.5,
+  "dimensionsM": {
+    "widthX": 5.7,
+    "heightY": 7.6,
+    "depthZ": 4.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8462,
+  "vertices": 13635,
+  "kb": 552.04
+}

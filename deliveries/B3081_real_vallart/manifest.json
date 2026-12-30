@@ -1,0 +1,36 @@
+{
+  "id": "B3081",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #3081",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3081_real_vallart.glb",
+  "builderScript": "build_B3081.mjs",
+  "lat": 20.672351,
+  "lon": -103.43092,
+  "catedralOffsetM": [
+    -8672.8,
+    0,
+    483.7
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 6.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8224,
+  "vertices": 15332,
+  "kb": 610.33
+}

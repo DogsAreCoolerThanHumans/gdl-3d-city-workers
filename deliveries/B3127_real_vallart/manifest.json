@@ -1,0 +1,36 @@
+{
+  "id": "B3127",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Richard Wagner #3127",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3127_real_vallart.glb",
+  "builderScript": "build_B3127.mjs",
+  "lat": 20.671451,
+  "lon": -103.430626,
+  "catedralOffsetM": [
+    -8642.2,
+    0,
+    583.4
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 14.6,
+    "heightY": 7.6,
+    "depthZ": 12
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9072,
+  "vertices": 13580,
+  "kb": 558.07
+}

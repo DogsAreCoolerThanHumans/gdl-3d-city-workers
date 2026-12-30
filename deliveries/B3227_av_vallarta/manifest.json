@@ -1,0 +1,36 @@
+{
+  "id": "B3227",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cumbres #3227",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3227_av_vallarta.glb",
+  "builderScript": "build_B3227.mjs",
+  "lat": 20.677544,
+  "lon": -103.42126,
+  "catedralOffsetM": [
+    -7668.5,
+    0,
+    -91.2
+  ],
+  "yawDeg": 141.5,
+  "streetFrontAzimuthDeg": 141.5,
+  "dimensionsM": {
+    "widthX": 12.9,
+    "heightY": 7.6,
+    "depthZ": 7.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8090,
+  "vertices": 12043,
+  "kb": 491.5
+}

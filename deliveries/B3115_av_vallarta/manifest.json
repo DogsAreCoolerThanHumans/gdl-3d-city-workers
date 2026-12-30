@@ -1,0 +1,36 @@
+{
+  "id": "B3115",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #3115",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3115_av_vallarta.glb",
+  "builderScript": "build_B3115.mjs",
+  "lat": 20.678986,
+  "lon": -103.424762,
+  "catedralOffsetM": [
+    -8032.5,
+    0,
+    -250.9
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 6.9,
+    "heightY": 7.6,
+    "depthZ": 6.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8390,
+  "vertices": 11039,
+  "kb": 464.87
+}

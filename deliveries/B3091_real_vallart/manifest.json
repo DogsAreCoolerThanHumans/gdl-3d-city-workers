@@ -1,0 +1,36 @@
+{
+  "id": "B3091",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Domenico Scarlatti #3091",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3091_real_vallart.glb",
+  "builderScript": "build_B3091.mjs",
+  "lat": 20.675964,
+  "lon": -103.420189,
+  "catedralOffsetM": [
+    -7557.1,
+    0,
+    83.7
+  ],
+  "yawDeg": 141.5,
+  "streetFrontAzimuthDeg": 141.5,
+  "dimensionsM": {
+    "widthX": 5.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8246,
+  "vertices": 10791,
+  "kb": 452.82
+}

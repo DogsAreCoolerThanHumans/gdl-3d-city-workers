@@ -1,0 +1,36 @@
+{
+  "id": "B3149",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Velázquez #3149",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3149_av_vallarta.glb",
+  "builderScript": "build_B3149.mjs",
+  "lat": 20.679025,
+  "lon": -103.425832,
+  "catedralOffsetM": [
+    -8143.8,
+    0,
+    -255.2
+  ],
+  "yawDeg": 9.4,
+  "streetFrontAzimuthDeg": 9.4,
+  "dimensionsM": {
+    "widthX": 7.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8510,
+  "vertices": 14053,
+  "kb": 567
+}

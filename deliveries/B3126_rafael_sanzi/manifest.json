@@ -1,0 +1,36 @@
+{
+  "id": "B3126",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Johann Sebastián Bach #3126",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3126_rafael_sanzi.glb",
+  "builderScript": "build_B3126.mjs",
+  "lat": 20.67443,
+  "lon": -103.431042,
+  "catedralOffsetM": [
+    -8685.4,
+    0,
+    253.5
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 10,
+    "heightY": 7.6,
+    "depthZ": 7.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8508,
+  "vertices": 16646,
+  "kb": 656.39
+}

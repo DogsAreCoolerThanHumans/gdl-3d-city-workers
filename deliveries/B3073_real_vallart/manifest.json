@@ -1,0 +1,36 @@
+{
+  "id": "B3073",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #3073",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3073_real_vallart.glb",
+  "builderScript": "build_B3073.mjs",
+  "lat": 20.670702,
+  "lon": -103.43016,
+  "catedralOffsetM": [
+    -8593.7,
+    0,
+    666.3
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 19.7,
+    "heightY": 7.6,
+    "depthZ": 6.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9110,
+  "vertices": 14820,
+  "kb": 601.84
+}

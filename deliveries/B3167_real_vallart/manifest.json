@@ -1,0 +1,36 @@
+{
+  "id": "B3167",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #3167",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3167_real_vallart.glb",
+  "builderScript": "build_B3167.mjs",
+  "lat": 20.66854,
+  "lon": -103.427452,
+  "catedralOffsetM": [
+    -8312.2,
+    0,
+    905.6
+  ],
+  "yawDeg": 168.4,
+  "streetFrontAzimuthDeg": 168.4,
+  "dimensionsM": {
+    "widthX": 33.3,
+    "heightY": 7.6,
+    "depthZ": 11.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8978,
+  "vertices": 14923,
+  "kb": 598.82
+}

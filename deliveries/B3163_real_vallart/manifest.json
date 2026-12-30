@@ -1,0 +1,36 @@
+{
+  "id": "B3163",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #3163",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3163_real_vallart.glb",
+  "builderScript": "build_B3163.mjs",
+  "lat": 20.671119,
+  "lon": -103.430501,
+  "catedralOffsetM": [
+    -8629.2,
+    0,
+    620.1
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 15,
+    "heightY": 7.6,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8996,
+  "vertices": 12800,
+  "kb": 529.44
+}

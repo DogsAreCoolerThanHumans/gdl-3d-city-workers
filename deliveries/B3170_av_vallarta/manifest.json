@@ -1,0 +1,36 @@
+{
+  "id": "B3170",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Montañas #3170",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3170_av_vallarta.glb",
+  "builderScript": "build_B3170.mjs",
+  "lat": 20.676615,
+  "lon": -103.420506,
+  "catedralOffsetM": [
+    -7590.1,
+    0,
+    11.6
+  ],
+  "yawDeg": 51.1,
+  "streetFrontAzimuthDeg": 51.1,
+  "dimensionsM": {
+    "widthX": 11.6,
+    "heightY": 7.6,
+    "depthZ": 9.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10556,
+  "vertices": 17773,
+  "kb": 709.85
+}

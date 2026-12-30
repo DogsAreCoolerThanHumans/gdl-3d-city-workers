@@ -1,0 +1,36 @@
+{
+  "id": "B3287",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cumbres #3287",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3287_av_vallarta.glb",
+  "builderScript": "build_B3287.mjs",
+  "lat": 20.676392,
+  "lon": -103.420241,
+  "catedralOffsetM": [
+    -7562.5,
+    0,
+    36.3
+  ],
+  "yawDeg": 141.2,
+  "streetFrontAzimuthDeg": 141.2,
+  "dimensionsM": {
+    "widthX": 6.3,
+    "heightY": 7.6,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7800,
+  "vertices": 10145,
+  "kb": 424.75
+}

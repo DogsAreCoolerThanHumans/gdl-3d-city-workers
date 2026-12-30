@@ -1,0 +1,36 @@
+{
+  "id": "B3109",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #3109",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3109_av_vallarta.glb",
+  "builderScript": "build_B3109.mjs",
+  "lat": 20.67901,
+  "lon": -103.42551,
+  "catedralOffsetM": [
+    -8110.3,
+    0,
+    -253.5
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 17,
+    "heightY": 7.6,
+    "depthZ": 10.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9146,
+  "vertices": 14978,
+  "kb": 607.55
+}

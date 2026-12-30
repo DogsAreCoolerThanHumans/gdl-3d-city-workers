@@ -1,0 +1,36 @@
+{
+  "id": "B3224",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #3224",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3224_real_vallart.glb",
+  "builderScript": "build_B3224.mjs",
+  "lat": 20.668416,
+  "lon": -103.423457,
+  "catedralOffsetM": [
+    -7896.9,
+    0,
+    919.4
+  ],
+  "yawDeg": 2.5,
+  "streetFrontAzimuthDeg": 2.5,
+  "dimensionsM": {
+    "widthX": 45.3,
+    "heightY": 7.6,
+    "depthZ": 21.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11312,
+  "vertices": 19782,
+  "kb": 782.43
+}

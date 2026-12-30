@@ -1,0 +1,36 @@
+{
+  "id": "B3162",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #3162",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3162_av_vallarta.glb",
+  "builderScript": "build_B3162.mjs",
+  "lat": 20.679048,
+  "lon": -103.425044,
+  "catedralOffsetM": [
+    -8061.9,
+    0,
+    -257.7
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 4.7,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8224,
+  "vertices": 16294,
+  "kb": 639.86
+}

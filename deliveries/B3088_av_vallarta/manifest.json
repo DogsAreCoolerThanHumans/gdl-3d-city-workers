@@ -1,0 +1,36 @@
+{
+  "id": "B3088",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Cumbres #3088",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3088_av_vallarta.glb",
+  "builderScript": "build_B3088.mjs",
+  "lat": 20.676843,
+  "lon": -103.42076,
+  "catedralOffsetM": [
+    -7616.5,
+    0,
+    -13.6
+  ],
+  "yawDeg": 141.5,
+  "streetFrontAzimuthDeg": 141.5,
+  "dimensionsM": {
+    "widthX": 23.1,
+    "heightY": 7.6,
+    "depthZ": 21.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10034,
+  "vertices": 14792,
+  "kb": 599.48
+}

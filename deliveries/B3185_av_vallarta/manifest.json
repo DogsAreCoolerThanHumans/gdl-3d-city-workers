@@ -1,0 +1,36 @@
+{
+  "id": "B3185",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Goya #3185",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3185_av_vallarta.glb",
+  "builderScript": "build_B3185.mjs",
+  "lat": 20.678684,
+  "lon": -103.423176,
+  "catedralOffsetM": [
+    -7867.7,
+    0,
+    -217.4
+  ],
+  "yawDeg": 7.6,
+  "streetFrontAzimuthDeg": 7.6,
+  "dimensionsM": {
+    "widthX": 6.7,
+    "heightY": 7.6,
+    "depthZ": 6.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8542,
+  "vertices": 13787,
+  "kb": 559.45
+}

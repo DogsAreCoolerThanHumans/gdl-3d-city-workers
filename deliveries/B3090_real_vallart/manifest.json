@@ -1,0 +1,36 @@
+{
+  "id": "B3090",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #3090",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3090_real_vallart.glb",
+  "builderScript": "build_B3090.mjs",
+  "lat": 20.668261,
+  "lon": -103.425982,
+  "catedralOffsetM": [
+    -8159.4,
+    0,
+    936.5
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 15.3,
+    "heightY": 7.6,
+    "depthZ": 20
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9144,
+  "vertices": 17918,
+  "kb": 704.83
+}

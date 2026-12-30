@@ -1,0 +1,36 @@
+{
+  "id": "B3110",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #3110",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3110_real_vallart.glb",
+  "builderScript": "build_B3110.mjs",
+  "lat": 20.669475,
+  "lon": -103.421665,
+  "catedralOffsetM": [
+    -7710.6,
+    0,
+    802.1
+  ],
+  "yawDeg": 91.1,
+  "streetFrontAzimuthDeg": 91.1,
+  "dimensionsM": {
+    "widthX": 15.6,
+    "heightY": 7.6,
+    "depthZ": 9.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10652,
+  "vertices": 17815,
+  "kb": 712.73
+}

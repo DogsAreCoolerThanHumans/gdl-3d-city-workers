@@ -1,0 +1,36 @@
+{
+  "id": "B3141",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Goya #3141",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3141_av_vallarta.glb",
+  "builderScript": "build_B3141.mjs",
+  "lat": 20.678553,
+  "lon": -103.422963,
+  "catedralOffsetM": [
+    -7845.5,
+    0,
+    -202.9
+  ],
+  "yawDeg": 7.6,
+  "streetFrontAzimuthDeg": 7.6,
+  "dimensionsM": {
+    "widthX": 13,
+    "heightY": 7.6,
+    "depthZ": 8.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8596,
+  "vertices": 15306,
+  "kb": 613.27
+}

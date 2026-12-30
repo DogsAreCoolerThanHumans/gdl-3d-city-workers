@@ -1,0 +1,36 @@
+{
+  "id": "B3268",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #3268",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3268_av_vallarta.glb",
+  "builderScript": "build_B3268.mjs",
+  "lat": 20.678931,
+  "lon": -103.42695,
+  "catedralOffsetM": [
+    -8260,
+    0,
+    -244.8
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 22.1,
+    "heightY": 7.6,
+    "depthZ": 26
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10196,
+  "vertices": 15306,
+  "kb": 618.48
+}

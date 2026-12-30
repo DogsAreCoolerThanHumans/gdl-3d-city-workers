@@ -1,0 +1,36 @@
+{
+  "id": "B3241",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #3241",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3241_real_vallart.glb",
+  "builderScript": "build_B3241.mjs",
+  "lat": 20.668667,
+  "lon": -103.42793,
+  "catedralOffsetM": [
+    -8361.9,
+    0,
+    891.6
+  ],
+  "yawDeg": 171.9,
+  "streetFrontAzimuthDeg": 171.9,
+  "dimensionsM": {
+    "widthX": 10.8,
+    "heightY": 7.6,
+    "depthZ": 6.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8314,
+  "vertices": 12522,
+  "kb": 517.15
+}

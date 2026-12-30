@@ -1,0 +1,36 @@
+{
+  "id": "B3234",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #3234",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3234_real_vallart.glb",
+  "builderScript": "build_B3234.mjs",
+  "lat": 20.668218,
+  "lon": -103.426482,
+  "catedralOffsetM": [
+    -8211.4,
+    0,
+    941.3
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 18.6,
+    "heightY": 7.6,
+    "depthZ": 7.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8812,
+  "vertices": 17254,
+  "kb": 678.73
+}

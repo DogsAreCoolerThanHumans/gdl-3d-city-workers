@@ -1,0 +1,36 @@
+{
+  "id": "B3223",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #3223",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3223_real_vallart.glb",
+  "builderScript": "build_B3223.mjs",
+  "lat": 20.669434,
+  "lon": -103.421555,
+  "catedralOffsetM": [
+    -7699.1,
+    0,
+    806.7
+  ],
+  "yawDeg": 91.1,
+  "streetFrontAzimuthDeg": 91.1,
+  "dimensionsM": {
+    "widthX": 8.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8326,
+  "vertices": 11559,
+  "kb": 479.47
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3098",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #3098",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3098_real_vallart.glb",
+  "builderScript": "build_B3098.mjs",
+  "lat": 20.66859,
+  "lon": -103.423265,
+  "catedralOffsetM": [
+    -7876.9,
+    0,
+    900.1
+  ],
+  "yawDeg": 91.6,
+  "streetFrontAzimuthDeg": 91.6,
+  "dimensionsM": {
+    "widthX": 13.7,
+    "heightY": 7.6,
+    "depthZ": 13.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9836,
+  "vertices": 16783,
+  "kb": 670.75
+}

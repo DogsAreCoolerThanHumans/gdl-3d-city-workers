@@ -1,0 +1,36 @@
+{
+  "id": "B3225",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #3225",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3225_real_vallart.glb",
+  "builderScript": "build_B3225.mjs",
+  "lat": 20.673944,
+  "lon": -103.41951,
+  "catedralOffsetM": [
+    -7486.5,
+    0,
+    307.3
+  ],
+  "yawDeg": 90.4,
+  "streetFrontAzimuthDeg": 90.4,
+  "dimensionsM": {
+    "widthX": 38.3,
+    "heightY": 7.6,
+    "depthZ": 23.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10128,
+  "vertices": 17444,
+  "kb": 695.81
+}

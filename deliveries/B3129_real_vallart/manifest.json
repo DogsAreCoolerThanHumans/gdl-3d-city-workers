@@ -1,0 +1,36 @@
+{
+  "id": "B3129",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #3129",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3129_real_vallart.glb",
+  "builderScript": "build_B3129.mjs",
+  "lat": 20.668412,
+  "lon": -103.426933,
+  "catedralOffsetM": [
+    -8258.3,
+    0,
+    919.8
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 9.5,
+    "heightY": 7.6,
+    "depthZ": 8.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8472,
+  "vertices": 15370,
+  "kb": 613.14
+}

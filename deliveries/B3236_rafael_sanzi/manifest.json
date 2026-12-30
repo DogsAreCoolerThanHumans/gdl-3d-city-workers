@@ -1,0 +1,36 @@
+{
+  "id": "B3236",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Claude Debussy #3236",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3236_rafael_sanzi.glb",
+  "builderScript": "build_B3236.mjs",
+  "lat": 20.674669,
+  "lon": -103.431101,
+  "catedralOffsetM": [
+    -8691.6,
+    0,
+    227.1
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 13,
+    "heightY": 7.6,
+    "depthZ": 11
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9612,
+  "vertices": 15806,
+  "kb": 633.37
+}

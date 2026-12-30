@@ -1,0 +1,36 @@
+{
+  "id": "B3068",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Wolfgang Amadeus Mozart #3068",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3068_rafael_sanzi.glb",
+  "builderScript": "build_B3068.mjs",
+  "lat": 20.672792,
+  "lon": -103.431001,
+  "catedralOffsetM": [
+    -8681.2,
+    0,
+    434.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 19.6,
+    "heightY": 7.6,
+    "depthZ": 19.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10296,
+  "vertices": 16564,
+  "kb": 663.21
+}

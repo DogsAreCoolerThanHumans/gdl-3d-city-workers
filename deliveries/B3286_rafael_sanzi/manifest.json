@@ -1,0 +1,36 @@
+{
+  "id": "B3286",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Johann Sebastián Bach #3286",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3286_rafael_sanzi.glb",
+  "builderScript": "build_B3286.mjs",
+  "lat": 20.674486,
+  "lon": -103.431181,
+  "catedralOffsetM": [
+    -8699.9,
+    0,
+    247.3
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 13.3,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8936,
+  "vertices": 17132,
+  "kb": 674.39
+}

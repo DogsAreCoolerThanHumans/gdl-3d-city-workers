@@ -1,0 +1,36 @@
+{
+  "id": "B3153",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle George F. Handel #3153",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3153_real_vallart.glb",
+  "builderScript": "build_B3153.mjs",
+  "lat": 20.670913,
+  "lon": -103.420333,
+  "catedralOffsetM": [
+    -7572.1,
+    0,
+    642.9
+  ],
+  "yawDeg": 18.3,
+  "streetFrontAzimuthDeg": 18.3,
+  "dimensionsM": {
+    "widthX": 6.6,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8248,
+  "vertices": 15380,
+  "kb": 612.99
+}

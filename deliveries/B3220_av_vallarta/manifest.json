@@ -1,0 +1,36 @@
+{
+  "id": "B3220",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #3220",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3220_av_vallarta.glb",
+  "builderScript": "build_B3220.mjs",
+  "lat": 20.678867,
+  "lon": -103.423644,
+  "catedralOffsetM": [
+    -7916.3,
+    0,
+    -237.7
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 17.5,
+    "heightY": 7.6,
+    "depthZ": 7.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9326,
+  "vertices": 13444,
+  "kb": 547.95
+}

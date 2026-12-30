@@ -1,0 +1,36 @@
+{
+  "id": "B3194",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #3194",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3194_real_vallart.glb",
+  "builderScript": "build_B3194.mjs",
+  "lat": 20.66818,
+  "lon": -103.424695,
+  "catedralOffsetM": [
+    -8025.6,
+    0,
+    945.5
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 7.4,
+    "heightY": 7.6,
+    "depthZ": 5.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10193,
+  "vertices": 17410,
+  "kb": 695.84
+}

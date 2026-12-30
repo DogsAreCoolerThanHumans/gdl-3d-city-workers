@@ -1,0 +1,36 @@
+{
+  "id": "B3264",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #3264",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3264_av_vallarta.glb",
+  "builderScript": "build_B3264.mjs",
+  "lat": 20.679135,
+  "lon": -103.425395,
+  "catedralOffsetM": [
+    -8098.4,
+    0,
+    -267.4
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8852,
+  "vertices": 11854,
+  "kb": 486.67
+}

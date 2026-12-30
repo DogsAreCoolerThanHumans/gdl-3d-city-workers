@@ -1,0 +1,36 @@
+{
+  "id": "B3066",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #3066",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3066_av_vallarta.glb",
+  "builderScript": "build_B3066.mjs",
+  "lat": 20.678961,
+  "lon": -103.424843,
+  "catedralOffsetM": [
+    -8041,
+    0,
+    -248.1
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 7.4,
+    "heightY": 7.6,
+    "depthZ": 5.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8356,
+  "vertices": 16558,
+  "kb": 650.75
+}

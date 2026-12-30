@@ -1,0 +1,36 @@
+{
+  "id": "B3213",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Leonardo Da Vinci #3213",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3213_av_vallarta.glb",
+  "builderScript": "build_B3213.mjs",
+  "lat": 20.678955,
+  "lon": -103.426693,
+  "catedralOffsetM": [
+    -8233.3,
+    0,
+    -247.4
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 10.3,
+    "heightY": 7.6,
+    "depthZ": 7.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8468,
+  "vertices": 15362,
+  "kb": 612.82
+}

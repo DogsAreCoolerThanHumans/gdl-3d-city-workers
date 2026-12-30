@@ -1,0 +1,36 @@
+{
+  "id": "B3178",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan de Letrán #3178",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3178_real_vallart.glb",
+  "builderScript": "build_B3178.mjs",
+  "lat": 20.669714,
+  "lon": -103.421287,
+  "catedralOffsetM": [
+    -7671.3,
+    0,
+    775.7
+  ],
+  "yawDeg": 90.5,
+  "streetFrontAzimuthDeg": 90.5,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8192,
+  "vertices": 15224,
+  "kb": 602.15
+}

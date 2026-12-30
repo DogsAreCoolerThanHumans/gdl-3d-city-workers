@@ -1,0 +1,36 @@
+{
+  "id": "B3208",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Millet #3208",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3208_av_vallarta.glb",
+  "builderScript": "build_B3208.mjs",
+  "lat": 20.678783,
+  "lon": -103.427295,
+  "catedralOffsetM": [
+    -8295.9,
+    0,
+    -228.4
+  ],
+  "yawDeg": 12.5,
+  "streetFrontAzimuthDeg": 12.5,
+  "dimensionsM": {
+    "widthX": 23,
+    "heightY": 7.6,
+    "depthZ": 15.1
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9794,
+  "vertices": 14792,
+  "kb": 598.08
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3183",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle a las Cumbres #3183",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3183_real_vallart.glb",
+  "builderScript": "build_B3183.mjs",
+  "lat": 20.676087,
+  "lon": -103.420165,
+  "catedralOffsetM": [
+    -7554.6,
+    0,
+    70.1
+  ],
+  "yawDeg": 141.2,
+  "streetFrontAzimuthDeg": 141.2,
+  "dimensionsM": {
+    "widthX": 65.2,
+    "heightY": 7.6,
+    "depthZ": 42.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12850,
+  "vertices": 25036,
+  "kb": 977.87
+}

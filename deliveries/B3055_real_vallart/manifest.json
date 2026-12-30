@@ -1,0 +1,36 @@
+{
+  "id": "B3055",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #3055",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3055_real_vallart.glb",
+  "builderScript": "build_B3055.mjs",
+  "lat": 20.66829,
+  "lon": -103.424705,
+  "catedralOffsetM": [
+    -8026.6,
+    0,
+    933.3
+  ],
+  "yawDeg": 175.1,
+  "streetFrontAzimuthDeg": 175.1,
+  "dimensionsM": {
+    "widthX": 11.1,
+    "heightY": 7.6,
+    "depthZ": 5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8460,
+  "vertices": 11893,
+  "kb": 492.83
+}

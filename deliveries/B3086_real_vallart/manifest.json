@@ -1,0 +1,36 @@
+{
+  "id": "B3086",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Antonio Vivaldi #3086",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3086_real_vallart.glb",
+  "builderScript": "build_B3086.mjs",
+  "lat": 20.674034,
+  "lon": -103.419637,
+  "catedralOffsetM": [
+    -7499.7,
+    0,
+    297.4
+  ],
+  "yawDeg": 90.4,
+  "streetFrontAzimuthDeg": 90.4,
+  "dimensionsM": {
+    "widthX": 18.7,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10132,
+  "vertices": 17129,
+  "kb": 685.49
+}

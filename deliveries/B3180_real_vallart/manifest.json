@@ -1,0 +1,36 @@
+{
+  "id": "B3180",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Ingenieros #3180",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3180_real_vallart.glb",
+  "builderScript": "build_B3180.mjs",
+  "lat": 20.668671,
+  "lon": -103.427816,
+  "catedralOffsetM": [
+    -8350.1,
+    0,
+    891.1
+  ],
+  "yawDeg": 171.9,
+  "streetFrontAzimuthDeg": 171.9,
+  "dimensionsM": {
+    "widthX": 17.3,
+    "heightY": 7.6,
+    "depthZ": 16.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10732,
+  "vertices": 16516,
+  "kb": 660.74
+}

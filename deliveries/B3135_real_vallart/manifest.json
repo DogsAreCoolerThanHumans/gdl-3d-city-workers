@@ -1,0 +1,36 @@
+{
+  "id": "B3135",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Millet #3135",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3135_real_vallart.glb",
+  "builderScript": "build_B3135.mjs",
+  "lat": 20.669703,
+  "lon": -103.42934,
+  "catedralOffsetM": [
+    -8508.5,
+    0,
+    776.9
+  ],
+  "yawDeg": 12.4,
+  "streetFrontAzimuthDeg": 12.4,
+  "dimensionsM": {
+    "widthX": 41.4,
+    "heightY": 7.6,
+    "depthZ": 35.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12898,
+  "vertices": 25132,
+  "kb": 981.51
+}

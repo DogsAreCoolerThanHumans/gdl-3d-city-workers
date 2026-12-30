@@ -1,0 +1,36 @@
+{
+  "id": "B3291",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #3291",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3291_plaza_galeri.glb",
+  "builderScript": "build_B3291.mjs",
+  "lat": 20.67793,
+  "lon": -103.429063,
+  "catedralOffsetM": [
+    -8479.7,
+    0,
+    -134
+  ],
+  "yawDeg": 13.3,
+  "streetFrontAzimuthDeg": 13.3,
+  "dimensionsM": {
+    "widthX": 16.6,
+    "heightY": 7.6,
+    "depthZ": 12.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9154,
+  "vertices": 17644,
+  "kb": 696.08
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B3089",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #3089",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3089_real_vallart.glb",
+  "builderScript": "build_B3089.mjs",
+  "lat": 20.669418,
+  "lon": -103.421756,
+  "catedralOffsetM": [
+    -7720,
+    0,
+    808.4
+  ],
+  "yawDeg": 91.1,
+  "streetFrontAzimuthDeg": 91.1,
+  "dimensionsM": {
+    "widthX": 9.3,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8566,
+  "vertices": 14589,
+  "kb": 586.18
+}

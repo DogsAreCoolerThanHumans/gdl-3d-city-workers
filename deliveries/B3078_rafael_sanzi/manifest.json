@@ -1,0 +1,36 @@
+{
+  "id": "B3078",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Calle Georges Bizet #3078",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3078_rafael_sanzi.glb",
+  "builderScript": "build_B3078.mjs",
+  "lat": 20.67319,
+  "lon": -103.43106,
+  "catedralOffsetM": [
+    -8687.3,
+    0,
+    390.8
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 6.6,
+    "heightY": 7.6,
+    "depthZ": 4.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8296,
+  "vertices": 16438,
+  "kb": 646.18
+}

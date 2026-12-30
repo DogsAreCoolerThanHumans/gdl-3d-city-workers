@@ -1,0 +1,36 @@
+{
+  "id": "B3132",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Avenida Rafael Sanzio #3132",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3132_rafael_sanzi.glb",
+  "builderScript": "build_B3132.mjs",
+  "lat": 20.672491,
+  "lon": -103.430988,
+  "catedralOffsetM": [
+    -8679.8,
+    0,
+    468.2
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9128,
+  "vertices": 12176,
+  "kb": 498.79
+}

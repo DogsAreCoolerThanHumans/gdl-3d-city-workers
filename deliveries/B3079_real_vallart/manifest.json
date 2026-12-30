@@ -1,0 +1,36 @@
+{
+  "id": "B3079",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Robert Schumann #3079",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3079_real_vallart.glb",
+  "builderScript": "build_B3079.mjs",
+  "lat": 20.668259,
+  "lon": -103.425867,
+  "catedralOffsetM": [
+    -8147.4,
+    0,
+    936.8
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 16.1,
+    "heightY": 7.6,
+    "depthZ": 7.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8956,
+  "vertices": 13226,
+  "kb": 545.07
+}

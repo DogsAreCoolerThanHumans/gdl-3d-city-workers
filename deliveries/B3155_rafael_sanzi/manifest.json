@@ -1,0 +1,36 @@
+{
+  "id": "B3155",
+  "wave": 18,
+  "title": "Bloque Rafael Sanzio Av. Rafael Sanzio #3155",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3155_rafael_sanzi.glb",
+  "builderScript": "build_B3155.mjs",
+  "lat": 20.675212,
+  "lon": -103.430882,
+  "catedralOffsetM": [
+    -8668.8,
+    0,
+    167
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 4.5,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 7688,
+  "vertices": 9991,
+  "kb": 418.63
+}

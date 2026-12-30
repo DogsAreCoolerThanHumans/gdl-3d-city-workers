@@ -1,0 +1,36 @@
+{
+  "id": "B3203",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Arcángelo Corelli #3203",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3203_real_vallart.glb",
+  "builderScript": "build_B3203.mjs",
+  "lat": 20.673483,
+  "lon": -103.41952,
+  "catedralOffsetM": [
+    -7487.6,
+    0,
+    358.4
+  ],
+  "yawDeg": 90.2,
+  "streetFrontAzimuthDeg": 90.2,
+  "dimensionsM": {
+    "widthX": 21.3,
+    "heightY": 7.6,
+    "depthZ": 15.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8650,
+  "vertices": 13525,
+  "kb": 546.9
+}

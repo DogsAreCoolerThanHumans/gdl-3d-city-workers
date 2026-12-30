@@ -1,0 +1,36 @@
+{
+  "id": "B3219",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #3219",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3219_real_vallart.glb",
+  "builderScript": "build_B3219.mjs",
+  "lat": 20.668295,
+  "lon": -103.423901,
+  "catedralOffsetM": [
+    -7943,
+    0,
+    932.8
+  ],
+  "yawDeg": 2.5,
+  "streetFrontAzimuthDeg": 2.5,
+  "dimensionsM": {
+    "widthX": 8.9,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8194,
+  "vertices": 16052,
+  "kb": 631.21
+}

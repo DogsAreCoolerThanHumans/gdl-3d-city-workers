@@ -1,0 +1,36 @@
+{
+  "id": "B3138",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #3138",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B3138_real_vallart.glb",
+  "builderScript": "build_B3138.mjs",
+  "lat": 20.668238,
+  "lon": -103.424641,
+  "catedralOffsetM": [
+    -8020,
+    0,
+    939.1
+  ],
+  "yawDeg": 175.1,
+  "streetFrontAzimuthDeg": 175.1,
+  "dimensionsM": {
+    "widthX": 13.4,
+    "heightY": 11.2,
+    "depthZ": 11.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9960,
+  "vertices": 19550,
+  "kb": 766.13
+}

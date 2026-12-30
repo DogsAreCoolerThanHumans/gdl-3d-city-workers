@@ -1,0 +1,54 @@
+{
+  "id": "V54",
+  "title": "Camion Reparto Garrafones Agua Purificada",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V54_camion_reparto_garrafones_agua_purificada.glb",
+  "builderScript": "build_V54.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.35,
+    "heightY": 2.75,
+    "depthZ": 6.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "V54_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 2090300,
+    "kb": 2041.31,
+    "vertices": 50250,
+    "triangles": 42328,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 11,
+    "bboxMin": [
+      -1.1725,
+      -0.0054,
+      -3.461
+    ],
+    "bboxMax": [
+      1.1725,
+      2.75,
+      3.456
+    ]
+  }
+}

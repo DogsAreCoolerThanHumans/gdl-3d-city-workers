@@ -1,0 +1,67 @@
+{
+  "id": "L67",
+  "title": "Parque Metropolitano Torre Roja Mirador",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L67_parque_metropolitano_torre_roja_mirador.glb",
+  "builderScript": "build_L67.mjs",
+  "lat": 20.6712,
+  "lon": -103.4392,
+  "catedralOffsetM": [
+    -9533.6,
+    0,
+    611.1
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 32,
+    "heightY": 22,
+    "depthZ": 32
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L67_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Beethoven",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6,
+      "widthM": 3.4,
+      "heightM": 3.8,
+      "hollowDepthM": 5.4
+    }
+  ],
+  "stats": {
+    "bytes": 3337736,
+    "kb": 3259.51,
+    "vertices": 81661,
+    "triangles": 61558,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 9,
+    "bboxMin": [
+      -17.9418,
+      0,
+      -18.6
+    ],
+    "bboxMax": [
+      16.7577,
+      21.86,
+      16
+    ]
+  }
+}

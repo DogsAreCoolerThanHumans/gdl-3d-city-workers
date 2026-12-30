@@ -1,0 +1,53 @@
+{
+  "id": "A07",
+  "title": "Mi Macro Periferico Biarticulado BRT",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "A07_mi_macro_periferico_biarticulado_brt.glb",
+  "builderScript": "build_A07.mjs",
+  "lat": 20.6767,
+  "lon": -103.3475,
+  "catedralOffsetM": [
+    0,
+    0,
+    2.2
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 2.58,
+    "heightY": 3.32,
+    "depthZ": 25
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "A07_Root",
+    "Lead_Module_Chassis",
+    "Articulated_Bellows_Or_Fuselage",
+    "Trailing_Module_Or_Tail",
+    "Bogies_Wheels_Or_Skids",
+    "Cabin_Glazing_And_Doors",
+    "Roof_Pantograph_Rotors_Or_HVAC",
+    "LED_Destination_And_Lamps"
+  ],
+  "stats": {
+    "bytes": 2073060,
+    "kb": 2024.47,
+    "vertices": 49850,
+    "triangles": 41946,
+    "nodes": 8,
+    "meshes": 7,
+    "materials": 9,
+    "bboxMin": [
+      -1.294,
+      0,
+      -12.5
+    ],
+    "bboxMax": [
+      1.294,
+      3.36,
+      12.51
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "C84",
+  "title": "Parque Metropolitano Paseo Perimetral Oriente",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C84_parque_metropolitano_paseo_perimetral_oriente.glb",
+  "builderScript": "build_C84.mjs",
+  "lat": 20.6718,
+  "lon": -103.4348,
+  "catedralOffsetM": [
+    -9076.1,
+    0,
+    544.7
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "C84_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Sebastian Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 27.5,
+      "widthM": 4,
+      "heightM": 4,
+      "hollowDepthM": 6.2
+    }
+  ],
+  "stats": {
+    "bytes": 4090356,
+    "kb": 3994.49,
+    "vertices": 102292,
+    "triangles": 62730,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.48,
+      46
+    ]
+  }
+}

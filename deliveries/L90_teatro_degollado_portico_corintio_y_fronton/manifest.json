@@ -1,0 +1,67 @@
+{
+  "id": "L90",
+  "title": "Teatro Degollado Portico Corintio y Fronton",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L90_teatro_degollado_portico_corintio_y_fronton.glb",
+  "builderScript": "build_L90.mjs",
+  "lat": 20.6771,
+  "lon": -103.3446,
+  "catedralOffsetM": [
+    301.5,
+    0,
+    -42.1
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 46.02,
+    "heightY": 23.92,
+    "depthZ": 62
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L90_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "entrance_main",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Plaza de la Liberacion",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 15.2,
+      "widthM": 5.2,
+      "heightM": 4.2,
+      "hollowDepthM": 6.2
+    }
+  ],
+  "stats": {
+    "bytes": 3503920,
+    "kb": 3421.8,
+    "vertices": 85795,
+    "triangles": 65578,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -23.0233,
+      0,
+      -31
+    ],
+    "bboxMax": [
+      23,
+      23.92,
+      31
+    ]
+  }
+}

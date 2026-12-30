@@ -1,0 +1,67 @@
+{
+  "id": "L94",
+  "title": "Palacio Municipal de Guadalajara Arcada",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L94_palacio_municipal_de_guadalajara_arcada.glb",
+  "builderScript": "build_L94.mjs",
+  "lat": 20.6778,
+  "lon": -103.3474,
+  "catedralOffsetM": [
+    10.4,
+    0,
+    -119.6
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 54.06,
+    "heightY": 18,
+    "depthZ": 46
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "L94_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "entrance_main",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Hidalgo",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 14,
+      "widthM": 4.4,
+      "heightM": 4.5,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 4207680,
+    "kb": 4109.06,
+    "vertices": 104687,
+    "triangles": 68900,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 10,
+    "bboxMin": [
+      -27,
+      0,
+      -23
+    ],
+    "bboxMax": [
+      27.0601,
+      18,
+      23
+    ]
+  }
+}

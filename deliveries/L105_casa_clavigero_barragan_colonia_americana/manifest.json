@@ -1,0 +1,67 @@
+{
+  "id": "L105",
+  "title": "Casa Clavigero Barragan Colonia Americana",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L105_casa_clavigero_barragan_colonia_americana.glb",
+  "builderScript": "build_L105.mjs",
+  "lat": 20.6731,
+  "lon": -103.3672,
+  "catedralOffsetM": [
+    -2048.1,
+    0,
+    400.8
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 28,
+    "heightY": 12,
+    "depthZ": 32
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "L105_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Jose Guadalupe Zuno",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10,
+      "widthM": 3.5,
+      "heightM": 3.7,
+      "hollowDepthM": 5.8
+    }
+  ],
+  "stats": {
+    "bytes": 2555264,
+    "kb": 2495.38,
+    "vertices": 62297,
+    "triangles": 47488,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -14.5746,
+      0,
+      -16.195
+    ],
+    "bboxMax": [
+      15.8247,
+      11.96,
+      16.2808
+    ]
+  }
+}

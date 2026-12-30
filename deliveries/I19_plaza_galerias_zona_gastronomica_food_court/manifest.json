@@ -1,0 +1,67 @@
+{
+  "id": "I19",
+  "title": "Plaza Galerias Zona Gastronomica Food Court",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I19_plaza_galerias_zona_gastronomica_food_court.glb",
+  "builderScript": "build_I19.mjs",
+  "lat": 20.6772,
+  "lon": -103.4326,
+  "catedralOffsetM": [
+    -8847.4,
+    0,
+    -53.1
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 13.85,
+    "depthZ": 38.83
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "I19_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Rafael Sanzio",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 15,
+      "widthM": 5.6,
+      "heightM": 4.6,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 3184472,
+    "kb": 3109.84,
+    "vertices": 77060,
+    "triangles": 63764,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.85,
+      19.8317
+    ]
+  }
+}

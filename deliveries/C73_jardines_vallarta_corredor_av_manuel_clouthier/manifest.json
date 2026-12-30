@@ -1,0 +1,68 @@
+{
+  "id": "C73",
+  "title": "Jardines Vallarta Corredor Av Manuel Clouthier Norte",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C73_jardines_vallarta_corredor_av_manuel_clouthier.glb",
+  "builderScript": "build_C73.mjs",
+  "lat": 20.6725,
+  "lon": -103.4222,
+  "catedralOffsetM": [
+    -7766.2,
+    0,
+    467.2
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C73_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Manuel J. Clouthier",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 33,
+      "widthM": 3.6,
+      "heightM": 4,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 4986008,
+    "kb": 4869.15,
+    "vertices": 124895,
+    "triangles": 77088,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.28,
+      46
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "I22",
+  "title": "Paseo Andares Nivel Gourmet y Terrazas",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I22_paseo_andares_nivel_gourmet_y_terrazas.glb",
+  "builderScript": "build_I22.mjs",
+  "lat": 20.7108,
+  "lon": -103.4122,
+  "catedralOffsetM": [
+    -6726.5,
+    0,
+    -3773.2
+  ],
+  "yawDeg": 20,
+  "streetFrontAzimuthDeg": 20,
+  "dimensionsM": {
+    "widthX": 44.24,
+    "heightY": 13.98,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "I22_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Blvd. Puerta de Hierro",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 14.5,
+      "widthM": 6.4,
+      "heightM": 5.4,
+      "hollowDepthM": 6.5
+    }
+  ],
+  "stats": {
+    "bytes": 2645480,
+    "kb": 2583.48,
+    "vertices": 65022,
+    "triangles": 45894,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -22.12,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22.12,
+      13.98,
+      19
+    ]
+  }
+}

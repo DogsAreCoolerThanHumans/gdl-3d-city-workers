@@ -1,0 +1,67 @@
+{
+  "id": "I57",
+  "title": "Estacion Mi Macro Periferico Vallarta Anden",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I57_estacion_mi_macro_periferico_vallarta_anden.glb",
+  "builderScript": "build_I57.mjs",
+  "lat": 20.6798,
+  "lon": -103.4378,
+  "catedralOffsetM": [
+    -9388,
+    0,
+    -341
+  ],
+  "yawDeg": 12,
+  "streetFrontAzimuthDeg": 12,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14,
+    "depthZ": 38
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "I57_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "entrance_main",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Periferico Poniente",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 15.6,
+      "widthM": 6.4,
+      "heightM": 4.6,
+      "hollowDepthM": 8
+    }
+  ],
+  "stats": {
+    "bytes": 3068388,
+    "kb": 2996.47,
+    "vertices": 76317,
+    "triangles": 47452,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 8,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      13.94,
+      19.532
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "I45",
+  "title": "Aeropuerto GDL Terminal 1 Sala Ultima Espera",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I45_aeropuerto_gdl_terminal_1_sala_ultima_espera.glb",
+  "builderScript": "build_I45.mjs",
+  "lat": 20.526,
+  "lon": -103.3106,
+  "catedralOffsetM": [
+    3836.3,
+    0,
+    16687
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 44,
+    "heightY": 14.2,
+    "depthZ": 38.44
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "I45_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Carretera a Chapala",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 16.6,
+      "widthM": 6.4,
+      "heightM": 4.8,
+      "hollowDepthM": 5.6
+    }
+  ],
+  "stats": {
+    "bytes": 2888152,
+    "kb": 2820.46,
+    "vertices": 70796,
+    "triangles": 51368,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 9,
+    "bboxMin": [
+      -22,
+      0,
+      -19
+    ],
+    "bboxMax": [
+      22,
+      14.2,
+      19.4367
+    ]
+  }
+}

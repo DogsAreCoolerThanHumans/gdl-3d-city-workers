@@ -1,0 +1,67 @@
+{
+  "id": "I17",
+  "title": "Plaza Galerias Ala Norte Nivel 1 y 2",
+  "category": "interior",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "I17_plaza_galerias_ala_norte_nivel_1_y_2.glb",
+  "builderScript": "build_I17.mjs",
+  "lat": 20.6782,
+  "lon": -103.4318,
+  "catedralOffsetM": [
+    -8764.2,
+    0,
+    -163.9
+  ],
+  "yawDeg": 0,
+  "streetFrontAzimuthDeg": 0,
+  "dimensionsM": {
+    "widthX": 45.16,
+    "heightY": 13.91,
+    "depthZ": 38.97
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "I17_Root",
+    "Walkable_Floor_Slab_Y0",
+    "Perimeter_Walls_With_Open_Portals",
+    "Structural_Columns_And_Arches",
+    "Mezzanine_And_Stair_Core",
+    "Skylight_Or_Ceiling_Ribs",
+    "Interior_Displays_Benches_Fixtures",
+    "Warm_Amber_Lighting_Coves",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Vallarta",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 16.5,
+      "widthM": 6.3,
+      "heightM": 4.8,
+      "hollowDepthM": 7.5
+    }
+  ],
+  "stats": {
+    "bytes": 2575088,
+    "kb": 2514.73,
+    "vertices": 62792,
+    "triangles": 47532,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 7,
+    "bboxMin": [
+      -22.58,
+      0,
+      -19.58
+    ],
+    "bboxMax": [
+      22.58,
+      13.91,
+      19.3924
+    ]
+  }
+}

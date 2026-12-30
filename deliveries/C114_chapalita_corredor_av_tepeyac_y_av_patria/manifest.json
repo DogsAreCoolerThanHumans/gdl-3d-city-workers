@@ -1,0 +1,68 @@
+{
+  "id": "C114",
+  "title": "Chapalita Corredor Av Tepeyac y Av Patria",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C114_chapalita_corredor_av_tepeyac_y_av_patria.glb",
+  "builderScript": "build_C114.mjs",
+  "lat": 20.6634,
+  "lon": -103.4126,
+  "catedralOffsetM": [
+    -6768.1,
+    0,
+    1474.7
+  ],
+  "yawDeg": 86,
+  "streetFrontAzimuthDeg": 86,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "C114_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Av. Tepeyac",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 28,
+      "widthM": 3.6,
+      "heightM": 3.8,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 4499496,
+    "kb": 4394.04,
+    "vertices": 107414,
+    "triangles": 99734,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      18.53,
+      46
+    ]
+  }
+}

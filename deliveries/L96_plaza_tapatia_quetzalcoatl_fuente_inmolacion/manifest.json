@@ -1,0 +1,67 @@
+{
+  "id": "L96",
+  "title": "Plaza Tapatia Quetzalcoatl Fuente Inmolacion",
+  "category": "landmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "L96_plaza_tapatia_quetzalcoatl_fuente_inmolacion.glb",
+  "builderScript": "build_L96.mjs",
+  "lat": 20.6768,
+  "lon": -103.3408,
+  "catedralOffsetM": [
+    696.6,
+    0,
+    -8.9
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 48,
+    "heightY": 17.66,
+    "depthZ": 36
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "L96_Root",
+    "Plaza_Plinth_And_Steps",
+    "Primary_Architectural_Volume",
+    "Sculpted_Facade_Or_Colonade",
+    "Recessed_Glazing_And_Frames",
+    "Cornice_And_Parapet_Trim",
+    "Roof_Cupola_Or_Azotea_Detail",
+    "Plaza_Bollards_Trees_Lamps",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Plaza Tapatia",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": -3.6,
+      "widthM": 4.4,
+      "heightM": 4.4,
+      "hollowDepthM": 5.8
+    }
+  ],
+  "stats": {
+    "bytes": 2488156,
+    "kb": 2429.84,
+    "vertices": 59902,
+    "triangles": 49490,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 10,
+    "bboxMin": [
+      -24,
+      0,
+      -18
+    ],
+    "bboxMax": [
+      24,
+      17.664,
+      18
+    ]
+  }
+}

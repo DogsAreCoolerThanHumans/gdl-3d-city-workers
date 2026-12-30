@@ -1,0 +1,68 @@
+{
+  "id": "C151",
+  "title": "Centro Historico Calle Pedro Moreno Peatonal",
+  "category": "corridor",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "C151_centro_historico_calle_pedro_moreno_peatonal.glb",
+  "builderScript": "build_C151.mjs",
+  "lat": 20.6758,
+  "lon": -103.3516,
+  "catedralOffsetM": [
+    -426.3,
+    0,
+    101.9
+  ],
+  "yawDeg": 90,
+  "streetFrontAzimuthDeg": 90,
+  "dimensionsM": {
+    "widthX": 68,
+    "heightY": 18,
+    "depthZ": 92
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "C151_Root",
+    "Sidewalk_Banqueta_016m_BeveledCurb",
+    "Wheelchair_Tactile_Corner_Ramps",
+    "Recessed_Driveway_Aprons",
+    "OffAsphalt_TreePits_Jacaranda_Primavera",
+    "North_Facade_Block_Stepped",
+    "South_Facade_Block_Stepped",
+    "Terracotta_White_Azoteas_Parapets",
+    "Streetlamps_Bollards_Signage",
+    "entrance_main"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Pedro Moreno",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": -16,
+      "widthM": 3.6,
+      "heightM": 3.9,
+      "hollowDepthM": 6
+    }
+  ],
+  "stats": {
+    "bytes": 4372904,
+    "kb": 4270.41,
+    "vertices": 104978,
+    "triangles": 93540,
+    "nodes": 10,
+    "meshes": 9,
+    "materials": 8,
+    "bboxMin": [
+      -34,
+      0,
+      -46
+    ],
+    "bboxMax": [
+      34,
+      17.95,
+      46
+    ]
+  }
+}

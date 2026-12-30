@@ -1,0 +1,54 @@
+{
+  "id": "V59",
+  "title": "Motocicleta Chopper Custom Club GDL",
+  "category": "vehicle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "V59_motocicleta_chopper_custom_club_gdl.glb",
+  "builderScript": "build_V59.mjs",
+  "lat": 20.6745,
+  "lon": -103.4248,
+  "catedralOffsetM": [
+    -8036.5,
+    0,
+    245.8
+  ],
+  "yawDeg": 0,
+  "dimensionsM": {
+    "widthX": 0.92,
+    "heightY": 1.24,
+    "depthZ": 2.38
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "V59_Root",
+    "Chassis_Body_Shell",
+    "Cabin_Glazing_Trim",
+    "Interior_Seats_Dash",
+    "WheelFL",
+    "WheelFR",
+    "WheelRL",
+    "WheelRR",
+    "Headlights_Taillights_Bumper"
+  ],
+  "stats": {
+    "bytes": 1359216,
+    "kb": 1327.36,
+    "vertices": 31203,
+    "triangles": 34344,
+    "nodes": 9,
+    "meshes": 8,
+    "materials": 11,
+    "bboxMin": [
+      -0.466,
+      -0.005,
+      -1.1906
+    ],
+    "bboxMax": [
+      0.466,
+      1.24,
+      1.195
+    ]
+  }
+}

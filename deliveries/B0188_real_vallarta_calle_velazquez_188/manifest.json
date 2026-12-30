@@ -1,0 +1,64 @@
+{
+  "id": "B0188",
+  "title": "Bloque Real Vallarta Calle Velázquez #188",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0188_real_vallarta_calle_velazquez_188.glb",
+  "builderScript": "build_B0188.mjs",
+  "lat": 20.672993,
+  "lon": -103.427332,
+  "catedralOffsetM": [
+    -8299.7,
+    0,
+    412.6
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 23,
+    "heightY": 7.6,
+    "depthZ": 24.3
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0188_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.181,
+      "widthM": 3,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 1031980,
+    "kb": 1007.79,
+    "vertices": 25794,
+    "triangles": 14404,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -12.052,
+      0,
+      -12.3667
+    ],
+    "bboxMax": [
+      12.052,
+      9.26,
+      15.0505
+    ]
+  }
+}

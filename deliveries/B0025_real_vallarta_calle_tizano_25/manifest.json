@@ -1,0 +1,64 @@
+{
+  "id": "B0025",
+  "title": "Bloque Real Vallarta Calle Tizano #25",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0025_real_vallarta_calle_tizano_25.glb",
+  "builderScript": "build_B0025.mjs",
+  "lat": 20.674147,
+  "lon": -103.424634,
+  "catedralOffsetM": [
+    -8019.2,
+    0,
+    284.9
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 8.6,
+    "heightY": 7.6,
+    "depthZ": 25.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0025_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Tizano",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.881,
+      "widthM": 2.719,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 680936,
+    "kb": 664.98,
+    "vertices": 16798,
+    "triangles": 9872,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -4.8184,
+      0,
+      -13.0667
+    ],
+    "bboxMax": [
+      5.1073,
+      9.26,
+      15.6995
+    ]
+  }
+}

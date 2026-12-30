@@ -1,0 +1,64 @@
+{
+  "id": "B0175",
+  "title": "Bloque Real Vallarta Calle Durero #175",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0175_real_vallarta_calle_durero_175.glb",
+  "builderScript": "build_B0175.mjs",
+  "lat": 20.674243,
+  "lon": -103.427264,
+  "catedralOffsetM": [
+    -8292.7,
+    0,
+    274.2
+  ],
+  "yawDeg": 105.1,
+  "streetFrontAzimuthDeg": 105.1,
+  "dimensionsM": {
+    "widthX": 14.8,
+    "heightY": 7.8,
+    "depthZ": 11
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0175_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.865,
+      "widthM": 3,
+      "heightM": 3.249,
+      "hollowDepthM": 4.569
+    }
+  ],
+  "stats": {
+    "bytes": 662152,
+    "kb": 646.63,
+    "vertices": 16318,
+    "triangles": 9632,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -7.8812,
+      0,
+      -5.5877
+    ],
+    "bboxMax": [
+      7.8812,
+      9.46,
+      7.8547
+    ]
+  }
+}

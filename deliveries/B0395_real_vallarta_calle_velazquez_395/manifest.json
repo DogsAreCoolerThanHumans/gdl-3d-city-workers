@@ -1,0 +1,64 @@
+{
+  "id": "B0395",
+  "title": "Bloque Real Vallarta Calle Velázquez #395",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0395_real_vallarta_calle_velazquez_395.glb",
+  "builderScript": "build_B0395.mjs",
+  "lat": 20.676385,
+  "lon": -103.426274,
+  "catedralOffsetM": [
+    -8189.7,
+    0,
+    37.1
+  ],
+  "yawDeg": 11.1,
+  "streetFrontAzimuthDeg": 11.1,
+  "dimensionsM": {
+    "widthX": 24.1,
+    "heightY": 7.6,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0395_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.971,
+      "widthM": 3,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 921516,
+    "kb": 899.92,
+    "vertices": 22962,
+    "triangles": 12988,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -12.6284,
+      0,
+      -6.827
+    ],
+    "bboxMax": [
+      12.6284,
+      9.26,
+      9.3546
+    ]
+  }
+}

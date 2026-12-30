@@ -1,0 +1,64 @@
+{
+  "id": "B0143",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #143",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0143_real_vallarta_calle_miguel_angel_143.glb",
+  "builderScript": "build_B0143.mjs",
+  "lat": 20.671868,
+  "lon": -103.425754,
+  "catedralOffsetM": [
+    -8135.7,
+    0,
+    537.2
+  ],
+  "yawDeg": 10.4,
+  "streetFrontAzimuthDeg": 10.4,
+  "dimensionsM": {
+    "widthX": 17,
+    "heightY": 22.7,
+    "depthZ": 17.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0143_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 7.975,
+      "widthM": 3.45,
+      "heightM": 3.304,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 1693620,
+    "kb": 1653.93,
+    "vertices": 42631,
+    "triangles": 23338,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -17.24,
+      0,
+      -9.6447
+    ],
+    "bboxMax": [
+      8.84,
+      24.52,
+      11.0278
+    ]
+  }
+}

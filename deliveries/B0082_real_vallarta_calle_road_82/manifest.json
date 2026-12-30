@@ -1,0 +1,64 @@
+{
+  "id": "B0082",
+  "title": "Bloque Real Vallarta Calle Road #82",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0082_real_vallarta_calle_road_82.glb",
+  "builderScript": "build_B0082.mjs",
+  "lat": 20.674774,
+  "lon": -103.424627,
+  "catedralOffsetM": [
+    -8018.5,
+    0,
+    215.5
+  ],
+  "yawDeg": 14.5,
+  "streetFrontAzimuthDeg": 14.5,
+  "dimensionsM": {
+    "widthX": 8.9,
+    "heightY": 7.6,
+    "depthZ": 8.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0082_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Road",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.865,
+      "widthM": 2.65,
+      "heightM": 3.22,
+      "hollowDepthM": 3.612
+    }
+  ],
+  "stats": {
+    "bytes": 564144,
+    "kb": 550.92,
+    "vertices": 13708,
+    "triangles": 8666,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -9.14,
+      0,
+      -5.055
+    ],
+    "bboxMax": [
+      4.79,
+      9.65,
+      5.9964
+    ]
+  }
+}

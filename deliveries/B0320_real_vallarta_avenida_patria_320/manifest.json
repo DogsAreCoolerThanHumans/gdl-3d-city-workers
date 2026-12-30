@@ -1,0 +1,64 @@
+{
+  "id": "B0320",
+  "title": "Bloque Real Vallarta Avenida Patria #320",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0320_real_vallarta_avenida_patria_320.glb",
+  "builderScript": "build_B0320.mjs",
+  "lat": 20.674727,
+  "lon": -103.422823,
+  "catedralOffsetM": [
+    -7831,
+    0,
+    220.7
+  ],
+  "yawDeg": 8.2,
+  "streetFrontAzimuthDeg": 8.2,
+  "dimensionsM": {
+    "widthX": 37.3,
+    "heightY": 7.6,
+    "depthZ": 29.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0320_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 13.931,
+      "widthM": 3.8,
+      "heightM": 3.241,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 1176476,
+    "kb": 1148.9,
+    "vertices": 29332,
+    "triangles": 17244,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 8,
+    "bboxMin": [
+      -19.25,
+      0,
+      -15.1167
+    ],
+    "bboxMax": [
+      19.25,
+      9.06,
+      18.4943
+    ]
+  }
+}

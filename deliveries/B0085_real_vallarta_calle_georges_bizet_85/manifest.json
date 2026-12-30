@@ -1,0 +1,64 @@
+{
+  "id": "B0085",
+  "title": "Bloque Real Vallarta Calle Georges Bizet #85",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0085_real_vallarta_calle_georges_bizet_85.glb",
+  "builderScript": "build_B0085.mjs",
+  "lat": 20.672314,
+  "lon": -103.424926,
+  "catedralOffsetM": [
+    -8049.6,
+    0,
+    487.8
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 24.3,
+    "heightY": 7.6,
+    "depthZ": 18.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0085_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Georges Bizet",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.625,
+      "widthM": 3.45,
+      "heightM": 3.22,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 741048,
+    "kb": 723.68,
+    "vertices": 18223,
+    "triangles": 11050,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -24.54,
+      0,
+      -10.295
+    ],
+    "bboxMax": [
+      12.49,
+      9.65,
+      11.4107
+    ]
+  }
+}

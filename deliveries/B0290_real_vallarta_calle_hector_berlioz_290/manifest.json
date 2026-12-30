@@ -1,0 +1,64 @@
+{
+  "id": "B0290",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #290",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0290_real_vallarta_calle_hector_berlioz_290.glb",
+  "builderScript": "build_B0290.mjs",
+  "lat": 20.671599,
+  "lon": -103.426834,
+  "catedralOffsetM": [
+    -8248,
+    0,
+    567
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 8.6,
+    "heightY": 7.6,
+    "depthZ": 17.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0290_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.55,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 620992,
+    "kb": 606.44,
+    "vertices": 15166,
+    "triangles": 8856,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -4.62,
+      -0.01,
+      -8.81
+    ],
+    "bboxMax": [
+      4.62,
+      9.35,
+      11.161
+    ]
+  }
+}

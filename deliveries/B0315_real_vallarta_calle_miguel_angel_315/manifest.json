@@ -1,0 +1,64 @@
+{
+  "id": "B0315",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #315",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0315_real_vallarta_calle_miguel_angel_315.glb",
+  "builderScript": "build_B0315.mjs",
+  "lat": 20.675944,
+  "lon": -103.424118,
+  "catedralOffsetM": [
+    -7965.6,
+    0,
+    85.9
+  ],
+  "yawDeg": 3.6,
+  "streetFrontAzimuthDeg": 3.6,
+  "dimensionsM": {
+    "widthX": 8.1,
+    "heightY": 7.6,
+    "depthZ": 8.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0315_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.15,
+      "widthM": 2.6,
+      "heightM": 3.53,
+      "hollowDepthM": 3.735
+    }
+  ],
+  "stats": {
+    "bytes": 556996,
+    "kb": 543.94,
+    "vertices": 13637,
+    "triangles": 7488,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -4.58,
+      0,
+      -4.58
+    ],
+    "bboxMax": [
+      4.58,
+      9.87,
+      6.5799
+    ]
+  }
+}

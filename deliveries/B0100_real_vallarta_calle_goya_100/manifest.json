@@ -1,0 +1,64 @@
+{
+  "id": "B0100",
+  "title": "Bloque Real Vallarta Calle Goya #100",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0100_real_vallarta_calle_goya_100.glb",
+  "builderScript": "build_B0100.mjs",
+  "lat": 20.673587,
+  "lon": -103.423784,
+  "catedralOffsetM": [
+    -7930.9,
+    0,
+    346.9
+  ],
+  "yawDeg": 9.6,
+  "streetFrontAzimuthDeg": 9.6,
+  "dimensionsM": {
+    "widthX": 33.9,
+    "heightY": 7.6,
+    "depthZ": 26.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0100_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Goya",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.4,
+      "widthM": 3.6,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 1181944,
+    "kb": 1154.24,
+    "vertices": 29485,
+    "triangles": 16652,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -16.95,
+      0,
+      -13.64
+    ],
+    "bboxMax": [
+      16.95,
+      9.0499,
+      14.1619
+    ]
+  }
+}

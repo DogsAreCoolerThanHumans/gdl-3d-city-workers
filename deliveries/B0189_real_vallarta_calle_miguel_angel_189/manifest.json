@@ -1,0 +1,64 @@
+{
+  "id": "B0189",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #189",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0189_real_vallarta_calle_miguel_angel_189.glb",
+  "builderScript": "build_B0189.mjs",
+  "lat": 20.675562,
+  "lon": -103.425626,
+  "catedralOffsetM": [
+    -8122.4,
+    0,
+    128.2
+  ],
+  "yawDeg": 175.9,
+  "streetFrontAzimuthDeg": 175.9,
+  "dimensionsM": {
+    "widthX": 12.7,
+    "heightY": 7.6,
+    "depthZ": 23.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0189_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.7,
+      "widthM": 3.048,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 833024,
+    "kb": 813.5,
+    "vertices": 20497,
+    "triangles": 12196,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -6.681,
+      -0.01,
+      -11.96
+    ],
+    "bboxMax": [
+      6.67,
+      9.35,
+      14.4903
+    ]
+  }
+}

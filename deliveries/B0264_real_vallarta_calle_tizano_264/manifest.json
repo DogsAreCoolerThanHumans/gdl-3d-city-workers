@@ -1,0 +1,64 @@
+{
+  "id": "B0264",
+  "title": "Bloque Real Vallarta Calle Tizano #264",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0264_real_vallarta_calle_tizano_264.glb",
+  "builderScript": "build_B0264.mjs",
+  "lat": 20.675108,
+  "lon": -103.427236,
+  "catedralOffsetM": [
+    -8289.8,
+    0,
+    178.5
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 8.3,
+    "heightY": 7.6,
+    "depthZ": 30
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0264_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Tizano",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 15,
+      "widthM": 2.8,
+      "heightM": 3.348,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 481476,
+    "kb": 470.19,
+    "vertices": 11570,
+    "triangles": 7320,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.05,
+      0,
+      -15.2836
+    ],
+    "bboxMax": [
+      5.05,
+      10.24,
+      17.12
+    ]
+  }
+}

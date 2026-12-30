@@ -1,0 +1,64 @@
+{
+  "id": "B0274",
+  "title": "Bloque Av. Rafael Sanzio Calle Durero #274",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0274_av_rafael_sanzio_calle_durero_274.glb",
+  "builderScript": "build_B0274.mjs",
+  "lat": 20.674611,
+  "lon": -103.427657,
+  "catedralOffsetM": [
+    -8333.5,
+    0,
+    233.5
+  ],
+  "yawDeg": 105.1,
+  "streetFrontAzimuthDeg": 105.1,
+  "dimensionsM": {
+    "widthX": 9.9,
+    "heightY": 7.6,
+    "depthZ": 11.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0274_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.876,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 490904,
+    "kb": 479.4,
+    "vertices": 11783,
+    "triangles": 7716,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -4.95,
+      0,
+      -5.89
+    ],
+    "bboxMax": [
+      4.95,
+      9.0214,
+      6.7707
+    ]
+  }
+}

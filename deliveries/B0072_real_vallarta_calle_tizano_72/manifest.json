@@ -1,0 +1,64 @@
+{
+  "id": "B0072",
+  "title": "Bloque Real Vallarta Calle Tizano #72",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0072_real_vallarta_calle_tizano_72.glb",
+  "builderScript": "build_B0072.mjs",
+  "lat": 20.674505,
+  "lon": -103.424381,
+  "catedralOffsetM": [
+    -7992.9,
+    0,
+    245.2
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 10.7,
+    "heightY": 7.6,
+    "depthZ": 21
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0072_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Tizano",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 10.5,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 722552,
+    "kb": 705.62,
+    "vertices": 17665,
+    "triangles": 10780,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.8865,
+      -0.01,
+      -10.76
+    ],
+    "bboxMax": [
+      5.67,
+      9.35,
+      13.2227
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0089",
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #89",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0089_real_vallarta_calle_johann_sebastian_bac.glb",
+  "builderScript": "build_B0089.mjs",
+  "lat": 20.672563,
+  "lon": -103.424364,
+  "catedralOffsetM": [
+    -7991.2,
+    0,
+    460.2
+  ],
+  "yawDeg": 106,
+  "streetFrontAzimuthDeg": 106,
+  "dimensionsM": {
+    "widthX": 11.3,
+    "heightY": 7.6,
+    "depthZ": 10
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0089_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Johann Sebastián Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5,
+      "widthM": 2.712,
+      "heightM": 3.2,
+      "hollowDepthM": 4.5
+    }
+  ],
+  "stats": {
+    "bytes": 616740,
+    "kb": 602.29,
+    "vertices": 14953,
+    "triangles": 9424,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.97,
+      -0.01,
+      -5.26
+    ],
+    "bboxMax": [
+      5.97,
+      9.35,
+      7.516
+    ]
+  }
+}

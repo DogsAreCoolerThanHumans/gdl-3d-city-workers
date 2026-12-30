@@ -1,0 +1,64 @@
+{
+  "id": "B0055",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #55",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0055_real_vallarta_calle_miguel_angel_55.glb",
+  "builderScript": "build_B0055.mjs",
+  "lat": 20.672554,
+  "lon": -103.425726,
+  "catedralOffsetM": [
+    -8132.8,
+    0,
+    461.2
+  ],
+  "yawDeg": 10.3,
+  "streetFrontAzimuthDeg": 10.3,
+  "dimensionsM": {
+    "widthX": 38.8,
+    "heightY": 7.6,
+    "depthZ": 24.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0055_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 12.45,
+      "widthM": 3.3,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 1779084,
+    "kb": 1737.39,
+    "vertices": 44743,
+    "triangles": 24364,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -19.72,
+      -0.01,
+      -12.71
+    ],
+    "bboxMax": [
+      19.72,
+      9.35,
+      15.2687
+    ]
+  }
+}

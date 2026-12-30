@@ -1,0 +1,64 @@
+{
+  "id": "B0202",
+  "title": "Bloque Real Vallarta Calle Velázquez #202",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0202_real_vallarta_calle_velazquez_202.glb",
+  "builderScript": "build_B0202.mjs",
+  "lat": 20.672814,
+  "lon": -103.427374,
+  "catedralOffsetM": [
+    -8304.1,
+    0,
+    432.5
+  ],
+  "yawDeg": 12.6,
+  "streetFrontAzimuthDeg": 12.6,
+  "dimensionsM": {
+    "widthX": 13.8,
+    "heightY": 7.6,
+    "depthZ": 22.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0202_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 11.45,
+      "widthM": 2.8,
+      "heightM": 3.348,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 579472,
+    "kb": 565.89,
+    "vertices": 14012,
+    "triangles": 8858,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -7.8,
+      0,
+      -11.7336
+    ],
+    "bboxMax": [
+      7.8,
+      10.24,
+      14.2256
+    ]
+  }
+}

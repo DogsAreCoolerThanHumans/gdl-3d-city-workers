@@ -1,0 +1,64 @@
+{
+  "id": "B0049",
+  "title": "Bloque Real Vallarta Calle Tizano #49",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0049_real_vallarta_calle_tizano_49.glb",
+  "builderScript": "build_B0049.mjs",
+  "lat": 20.674672,
+  "lon": -103.42566,
+  "catedralOffsetM": [
+    -8125.9,
+    0,
+    226.7
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 9.8,
+    "heightY": 7.6,
+    "depthZ": 10.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0049_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Tizano",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.2,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 4.68
+    }
+  ],
+  "stats": {
+    "bytes": 628920,
+    "kb": 614.18,
+    "vertices": 15265,
+    "triangles": 9580,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.544,
+      -0.01,
+      -5.46
+    ],
+    "bboxMax": [
+      5.22,
+      9.35,
+      7.7916
+    ]
+  }
+}

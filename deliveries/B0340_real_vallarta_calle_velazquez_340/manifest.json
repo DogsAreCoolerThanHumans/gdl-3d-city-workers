@@ -1,0 +1,64 @@
+{
+  "id": "B0340",
+  "title": "Bloque Real Vallarta Calle Velázquez #340",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0340_real_vallarta_calle_velazquez_340.glb",
+  "builderScript": "build_B0340.mjs",
+  "lat": 20.671888,
+  "lon": -103.427559,
+  "catedralOffsetM": [
+    -8323.3,
+    0,
+    535
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 10.7,
+    "heightY": 7.6,
+    "depthZ": 11.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0340_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Velázquez",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 5.85,
+      "widthM": 2.8,
+      "heightM": 3.348,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 468224,
+    "kb": 457.25,
+    "vertices": 11190,
+    "triangles": 7394,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -6.25,
+      0,
+      -6.1336
+    ],
+    "bboxMax": [
+      6.25,
+      10.24,
+      8.7842
+    ]
+  }
+}

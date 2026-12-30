@@ -1,0 +1,64 @@
+{
+  "id": "B0111",
+  "title": "Bloque Real Vallarta Calle Rembrandt #111",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0111_real_vallarta_calle_rembrandt_111.glb",
+  "builderScript": "build_B0111.mjs",
+  "lat": 20.675148,
+  "lon": -103.425557,
+  "catedralOffsetM": [
+    -8115.2,
+    0,
+    174
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 10.2,
+    "heightY": 7.6,
+    "depthZ": 6.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0111_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rembrandt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.4,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 3.06
+    }
+  ],
+  "stats": {
+    "bytes": 628916,
+    "kb": 614.18,
+    "vertices": 15265,
+    "triangles": 9580,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.5126,
+      -0.01,
+      -3.66
+    ],
+    "bboxMax": [
+      5.42,
+      9.35,
+      5.7103
+    ]
+  }
+}

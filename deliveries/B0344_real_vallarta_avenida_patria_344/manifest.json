@@ -1,0 +1,64 @@
+{
+  "id": "B0344",
+  "title": "Bloque Real Vallarta Avenida Patria #344",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0344_real_vallarta_avenida_patria_344.glb",
+  "builderScript": "build_B0344.mjs",
+  "lat": 20.675018,
+  "lon": -103.422883,
+  "catedralOffsetM": [
+    -7837.2,
+    0,
+    188.4
+  ],
+  "yawDeg": 8.2,
+  "streetFrontAzimuthDeg": 8.2,
+  "dimensionsM": {
+    "widthX": 24.6,
+    "heightY": 7.6,
+    "depthZ": 8.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0344_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Avenida Patria",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.45,
+      "widthM": 3.2,
+      "heightM": 3.53,
+      "hollowDepthM": 4.005
+    }
+  ],
+  "stats": {
+    "bytes": 1146056,
+    "kb": 1119.2,
+    "vertices": 28634,
+    "triangles": 15660,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -12.83,
+      0,
+      -4.88
+    ],
+    "bboxMax": [
+      12.83,
+      9.87,
+      7.1882
+    ]
+  }
+}

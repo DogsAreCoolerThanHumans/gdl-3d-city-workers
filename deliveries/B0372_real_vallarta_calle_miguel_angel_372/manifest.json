@@ -1,0 +1,64 @@
+{
+  "id": "B0372",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #372",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0372_real_vallarta_calle_miguel_angel_372.glb",
+  "builderScript": "build_B0372.mjs",
+  "lat": 20.67642,
+  "lon": -103.425259,
+  "catedralOffsetM": [
+    -8084.2,
+    0,
+    33.2
+  ],
+  "yawDeg": 44,
+  "streetFrontAzimuthDeg": 44,
+  "dimensionsM": {
+    "widthX": 24.8,
+    "heightY": 7.6,
+    "depthZ": 19.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0372_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 9.7,
+      "widthM": 3.6,
+      "heightM": 3.348,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 876532,
+    "kb": 855.99,
+    "vertices": 21510,
+    "triangles": 13372,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -13.3,
+      0,
+      -9.9836
+    ],
+    "bboxMax": [
+      13.3,
+      10.24,
+      12.651
+    ]
+  }
+}

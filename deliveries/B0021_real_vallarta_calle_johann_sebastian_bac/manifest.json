@@ -1,0 +1,64 @@
+{
+  "id": "B0021",
+  "title": "Bloque Real Vallarta Calle Johann Sebastián Bach #21",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0021_real_vallarta_calle_johann_sebastian_bac.glb",
+  "builderScript": "build_B0021.mjs",
+  "lat": 20.673141,
+  "lon": -103.42464,
+  "catedralOffsetM": [
+    -8019.9,
+    0,
+    396.2
+  ],
+  "yawDeg": 106,
+  "streetFrontAzimuthDeg": 106,
+  "dimensionsM": {
+    "widthX": 23.8,
+    "heightY": 7.6,
+    "depthZ": 25.1
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0021_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Johann Sebastián Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 12.55,
+      "widthM": 3.3,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 1242684,
+    "kb": 1213.56,
+    "vertices": 30991,
+    "triangles": 17488,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -12.22,
+      -0.01,
+      -12.81
+    ],
+    "bboxMax": [
+      12.22,
+      9.35,
+      15.4034
+    ]
+  }
+}

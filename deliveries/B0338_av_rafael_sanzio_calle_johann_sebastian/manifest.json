@@ -1,0 +1,64 @@
+{
+  "id": "B0338",
+  "title": "Bloque Av. Rafael Sanzio Calle Johann Sebastián Bach #338",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0338_av_rafael_sanzio_calle_johann_sebastian.glb",
+  "builderScript": "build_B0338.mjs",
+  "lat": 20.673314,
+  "lon": -103.428204,
+  "catedralOffsetM": [
+    -8390.4,
+    0,
+    377.1
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 22.8,
+    "heightY": 7.6,
+    "depthZ": 16.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0338_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Johann Sebastián Bach",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.52,
+      "widthM": 3.4,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 809860,
+    "kb": 790.88,
+    "vertices": 19564,
+    "triangles": 14772,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -22.14,
+      0,
+      -8.15
+    ],
+    "bboxMax": [
+      12.6043,
+      9.1,
+      10.2117
+    ]
+  }
+}

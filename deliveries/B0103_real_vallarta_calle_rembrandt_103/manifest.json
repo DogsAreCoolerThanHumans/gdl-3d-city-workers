@@ -1,0 +1,64 @@
+{
+  "id": "B0103",
+  "title": "Bloque Real Vallarta Calle Rembrandt #103",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0103_real_vallarta_calle_rembrandt_103.glb",
+  "builderScript": "build_B0103.mjs",
+  "lat": 20.674872,
+  "lon": -103.424489,
+  "catedralOffsetM": [
+    -8004.2,
+    0,
+    204.6
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 11.2,
+    "heightY": 7.6,
+    "depthZ": 9.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0103_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rembrandt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.85,
+      "widthM": 2.688,
+      "heightM": 3.274,
+      "hollowDepthM": 4.365
+    }
+  ],
+  "stats": {
+    "bytes": 538348,
+    "kb": 525.73,
+    "vertices": 12973,
+    "triangles": 8488,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -6.29,
+      0,
+      -5.3
+    ],
+    "bboxMax": [
+      6.29,
+      12.61,
+      7.842
+    ]
+  }
+}

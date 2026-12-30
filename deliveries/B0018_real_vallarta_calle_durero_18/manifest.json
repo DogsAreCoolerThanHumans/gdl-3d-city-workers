@@ -1,0 +1,64 @@
+{
+  "id": "B0018",
+  "title": "Bloque Real Vallarta Calle Durero #18",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0018_real_vallarta_calle_durero_18.glb",
+  "builderScript": "build_B0018.mjs",
+  "lat": 20.673814,
+  "lon": -103.424539,
+  "catedralOffsetM": [
+    -8009.4,
+    0,
+    321.7
+  ],
+  "yawDeg": 106.9,
+  "streetFrontAzimuthDeg": 106.9,
+  "dimensionsM": {
+    "widthX": 10.5,
+    "heightY": 7.6,
+    "depthZ": 30.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0018_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Durero",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 13.75,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 681568,
+    "kb": 665.59,
+    "vertices": 16370,
+    "triangles": 12688,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.84,
+      0,
+      -15.4
+    ],
+    "bboxMax": [
+      6.2045,
+      9.23,
+      17.8092
+    ]
+  }
+}

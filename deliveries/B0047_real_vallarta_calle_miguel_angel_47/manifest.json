@@ -1,0 +1,64 @@
+{
+  "id": "B0047",
+  "title": "Bloque Real Vallarta Calle Miguel Ángel #47",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0047_real_vallarta_calle_miguel_angel_47.glb",
+  "builderScript": "build_B0047.mjs",
+  "lat": 20.672554,
+  "lon": -103.425119,
+  "catedralOffsetM": [
+    -8069.7,
+    0,
+    461.2
+  ],
+  "yawDeg": 10.2,
+  "streetFrontAzimuthDeg": 10.2,
+  "dimensionsM": {
+    "widthX": 9.7,
+    "heightY": 7.6,
+    "depthZ": 16.5
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0047_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Miguel Ángel",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.6,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 600108,
+    "kb": 586.04,
+    "vertices": 14282,
+    "triangles": 11644,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -9.04,
+      0,
+      -8.25
+    ],
+    "bboxMax": [
+      5.5583,
+      9.23,
+      10.3127
+    ]
+  }
+}

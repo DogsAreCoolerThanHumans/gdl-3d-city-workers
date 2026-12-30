@@ -1,0 +1,64 @@
+{
+  "id": "B0182",
+  "title": "Bloque Real Vallarta Calle Rembrandt #182",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0182_real_vallarta_calle_rembrandt_182.glb",
+  "builderScript": "build_B0182.mjs",
+  "lat": 20.675089,
+  "lon": -103.424025,
+  "catedralOffsetM": [
+    -7955.9,
+    0,
+    180.6
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 11.7,
+    "heightY": 7.6,
+    "depthZ": 17.7
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "B0182_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rembrandt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 8.85,
+      "widthM": 2.808,
+      "heightM": 3.274,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 680568,
+    "kb": 664.62,
+    "vertices": 16488,
+    "triangles": 10956,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 10,
+    "bboxMin": [
+      -6.54,
+      0,
+      -9.3
+    ],
+    "bboxMax": [
+      6.54,
+      12.61,
+      12.0079
+    ]
+  }
+}

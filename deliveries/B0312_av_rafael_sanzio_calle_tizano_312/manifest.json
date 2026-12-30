@@ -1,0 +1,64 @@
+{
+  "id": "B0312",
+  "title": "Bloque Av. Rafael Sanzio Calle Tizano #312",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0312_av_rafael_sanzio_calle_tizano_312.glb",
+  "builderScript": "build_B0312.mjs",
+  "lat": 20.674877,
+  "lon": -103.427745,
+  "catedralOffsetM": [
+    -8342.7,
+    0,
+    204
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 6,
+    "heightY": 7.6,
+    "depthZ": 9.9
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0312_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Tizano",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 3.96,
+      "widthM": 2.6,
+      "heightM": 3.2,
+      "hollowDepthM": 3.852
+    }
+  ],
+  "stats": {
+    "bytes": 433752,
+    "kb": 423.59,
+    "vertices": 10241,
+    "triangles": 8166,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -5.74,
+      0,
+      -4.95
+    ],
+    "bboxMax": [
+      3.9035,
+      9.23,
+      5.9905
+    ]
+  }
+}

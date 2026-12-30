@@ -1,0 +1,64 @@
+{
+  "id": "B0260",
+  "title": "Bloque Real Vallarta Calle Boticelli #260",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0260_real_vallarta_calle_boticelli_260.glb",
+  "builderScript": "build_B0260.mjs",
+  "lat": 20.675812,
+  "lon": -103.426043,
+  "catedralOffsetM": [
+    -8165.7,
+    0,
+    100.5
+  ],
+  "yawDeg": 102,
+  "streetFrontAzimuthDeg": 102,
+  "dimensionsM": {
+    "widthX": 7.8,
+    "heightY": 7.6,
+    "depthZ": 13.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0260_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Boticelli",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 6.55,
+      "widthM": 2.85,
+      "heightM": 3.32,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 507364,
+    "kb": 495.47,
+    "vertices": 12125,
+    "triangles": 8152,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -8.16,
+      0,
+      -6.84
+    ],
+    "bboxMax": [
+      4.7361,
+      9.77,
+      9.3268
+    ]
+  }
+}

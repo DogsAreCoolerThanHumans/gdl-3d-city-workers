@@ -1,0 +1,64 @@
+{
+  "id": "B0060",
+  "title": "Bloque Real Vallarta Calle Tizano #60",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0060_real_vallarta_calle_tizano_60.glb",
+  "builderScript": "build_B0060.mjs",
+  "lat": 20.674719,
+  "lon": -103.425794,
+  "catedralOffsetM": [
+    -8139.8,
+    0,
+    221.5
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 7.4,
+    "heightY": 7.6,
+    "depthZ": 8.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "B0060_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Tizano",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.35,
+      "widthM": 2.94,
+      "heightM": 3.26,
+      "hollowDepthM": 3.91
+    }
+  ],
+  "stats": {
+    "bytes": 469348,
+    "kb": 458.35,
+    "vertices": 11153,
+    "triangles": 7648,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -7.76,
+      0,
+      -4.64
+    ],
+    "bboxMax": [
+      5.1658,
+      9.77,
+      7.6193
+    ]
+  }
+}

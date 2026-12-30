@@ -1,0 +1,64 @@
+{
+  "id": "B0163",
+  "title": "Bloque Real Vallarta Calle Rembrandt #163",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0163_real_vallarta_calle_rembrandt_163.glb",
+  "builderScript": "build_B0163.mjs",
+  "lat": 20.675229,
+  "lon": -103.426335,
+  "catedralOffsetM": [
+    -8196.1,
+    0,
+    165.1
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 7.5,
+    "heightY": 7.6,
+    "depthZ": 9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "B0163_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Rembrandt",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 4.5,
+      "widthM": 2.87,
+      "heightM": 3.36,
+      "hollowDepthM": 4.05
+    }
+  ],
+  "stats": {
+    "bytes": 469340,
+    "kb": 458.34,
+    "vertices": 11153,
+    "triangles": 7648,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -7.86,
+      0,
+      -4.79
+    ],
+    "bboxMax": [
+      4.8097,
+      9.77,
+      7.4352
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "B0329",
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #329",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "agyr",
+  "glbFile": "B0329_real_vallarta_calle_hector_berlioz_329.glb",
+  "builderScript": "build_B0329.mjs",
+  "lat": 20.671638,
+  "lon": -103.427248,
+  "catedralOffsetM": [
+    -8291,
+    0,
+    562.7
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 29.4,
+    "heightY": 7.6,
+    "depthZ": 29
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "B0329_Root",
+    "banqueta_016m_curb",
+    "primary_building_mass",
+    "street_facade_windows",
+    "entrance_main",
+    "azotea_roof_parapet"
+  ],
+  "entrances": [
+    {
+      "id": "entrance_main",
+      "streetName": "Calle Héctor Berlioz",
+      "side": "+Z",
+      "localX": 0,
+      "localZ": 14.5,
+      "widthM": 2.92,
+      "heightM": 3.31,
+      "hollowDepthM": 4.8
+    }
+  ],
+  "stats": {
+    "bytes": 1035956,
+    "kb": 1011.68,
+    "vertices": 25387,
+    "triangles": 16520,
+    "nodes": 6,
+    "meshes": 5,
+    "materials": 9,
+    "bboxMin": [
+      -29.76,
+      0,
+      -14.79
+    ],
+    "bboxMax": [
+      15.25,
+      10.03,
+      18.134
+    ]
+  }
+}

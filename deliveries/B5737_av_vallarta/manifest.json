@@ -1,0 +1,36 @@
+{
+  "id": "B5737",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Juan Palomar y Arias #5737",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5737_av_vallarta.glb",
+  "builderScript": "build_B5737.mjs",
+  "lat": 20.6816,
+  "lon": -103.428635,
+  "catedralOffsetM": [
+    -8435.2,
+    0,
+    -540.3
+  ],
+  "yawDeg": 13,
+  "streetFrontAzimuthDeg": 13,
+  "dimensionsM": {
+    "widthX": 18.6,
+    "heightY": 25.3,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 15194,
+  "vertices": 26428,
+  "kb": 1045.6
+}

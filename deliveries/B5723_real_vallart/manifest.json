@@ -1,0 +1,36 @@
+{
+  "id": "B5723",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Empresarios #5723",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5723_real_vallart.glb",
+  "builderScript": "build_B5723.mjs",
+  "lat": 20.666154,
+  "lon": -103.420985,
+  "catedralOffsetM": [
+    -7639.9,
+    0,
+    1169.8
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 17.2,
+    "heightY": 8.8,
+    "depthZ": 15.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8514,
+  "vertices": 13131,
+  "kb": 532.21
+}

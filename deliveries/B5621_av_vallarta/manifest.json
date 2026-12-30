@@ -1,0 +1,36 @@
+{
+  "id": "B5621",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Oscar Wilde #5621",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5621_av_vallarta.glb",
+  "builderScript": "build_B5621.mjs",
+  "lat": 20.68158,
+  "lon": -103.427828,
+  "catedralOffsetM": [
+    -8351.3,
+    0,
+    -538.1
+  ],
+  "yawDeg": 102.4,
+  "streetFrontAzimuthDeg": 102.4,
+  "dimensionsM": {
+    "widthX": 20,
+    "heightY": 7.7,
+    "depthZ": 19.2
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9454,
+  "vertices": 16552,
+  "kb": 663.61
+}

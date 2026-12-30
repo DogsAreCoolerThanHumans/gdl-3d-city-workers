@@ -1,0 +1,36 @@
+{
+  "id": "B5644",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Manuel J. Clouthier #5644",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5644_real_vallart.glb",
+  "builderScript": "build_B5644.mjs",
+  "lat": 20.674749,
+  "lon": -103.416557,
+  "catedralOffsetM": [
+    -7179.5,
+    0,
+    218.2
+  ],
+  "yawDeg": 21.3,
+  "streetFrontAzimuthDeg": 21.3,
+  "dimensionsM": {
+    "widthX": 16.2,
+    "heightY": 11.2,
+    "depthZ": 13.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10722,
+  "vertices": 17304,
+  "kb": 691.86
+}

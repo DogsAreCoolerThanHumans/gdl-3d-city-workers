@@ -1,0 +1,36 @@
+{
+  "id": "B5651",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Gaetano Donizetti #5651",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5651_real_vallart.glb",
+  "builderScript": "build_B5651.mjs",
+  "lat": 20.668617,
+  "lon": -103.432484,
+  "catedralOffsetM": [
+    -8835.4,
+    0,
+    897.1
+  ],
+  "yawDeg": 14.2,
+  "streetFrontAzimuthDeg": 14.2,
+  "dimensionsM": {
+    "widthX": 17.2,
+    "heightY": 7.6,
+    "depthZ": 16.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8538,
+  "vertices": 13519,
+  "kb": 546.01
+}

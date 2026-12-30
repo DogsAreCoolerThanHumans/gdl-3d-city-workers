@@ -1,0 +1,36 @@
+{
+  "id": "B5586",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Gabriele D'Annunzio #5586",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5586_av_vallarta.glb",
+  "builderScript": "build_B5586.mjs",
+  "lat": 20.67908,
+  "lon": -103.41881,
+  "catedralOffsetM": [
+    -7413.7,
+    0,
+    -261.3
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 21.2,
+    "heightY": 11.2,
+    "depthZ": 13.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10332,
+  "vertices": 20294,
+  "kb": 795.35
+}

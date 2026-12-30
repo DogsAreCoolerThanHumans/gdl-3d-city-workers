@@ -1,0 +1,36 @@
+{
+  "id": "B5648",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #5648",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5648_real_vallart.glb",
+  "builderScript": "build_B5648.mjs",
+  "lat": 20.671299,
+  "lon": -103.433897,
+  "catedralOffsetM": [
+    -8982.3,
+    0,
+    600.2
+  ],
+  "yawDeg": 103.3,
+  "streetFrontAzimuthDeg": 103.3,
+  "dimensionsM": {
+    "widthX": 16.5,
+    "heightY": 8.5,
+    "depthZ": 13.7
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10088,
+  "vertices": 16158,
+  "kb": 647.76
+}

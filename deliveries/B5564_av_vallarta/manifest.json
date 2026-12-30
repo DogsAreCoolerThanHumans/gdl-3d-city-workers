@@ -1,0 +1,36 @@
+{
+  "id": "B5564",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Honorato de Balzac #5564",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5564_av_vallarta.glb",
+  "builderScript": "build_B5564.mjs",
+  "lat": 20.679703,
+  "lon": -103.419548,
+  "catedralOffsetM": [
+    -7490.5,
+    0,
+    -330.3
+  ],
+  "yawDeg": 13.2,
+  "streetFrontAzimuthDeg": 13.2,
+  "dimensionsM": {
+    "widthX": 49.5,
+    "heightY": 7.6,
+    "depthZ": 23.4
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11408,
+  "vertices": 19974,
+  "kb": 789.75
+}

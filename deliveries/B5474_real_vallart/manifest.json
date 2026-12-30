@@ -1,0 +1,36 @@
+{
+  "id": "B5474",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Santo Tomás de Aquino #5474",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5474_real_vallart.glb",
+  "builderScript": "build_B5474.mjs",
+  "lat": 20.666827,
+  "lon": -103.420811,
+  "catedralOffsetM": [
+    -7621.8,
+    0,
+    1095.3
+  ],
+  "yawDeg": 89.4,
+  "streetFrontAzimuthDeg": 89.4,
+  "dimensionsM": {
+    "widthX": 19.3,
+    "heightY": 17.8,
+    "depthZ": 15.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 14372,
+  "vertices": 26451,
+  "kb": 1037.2
+}

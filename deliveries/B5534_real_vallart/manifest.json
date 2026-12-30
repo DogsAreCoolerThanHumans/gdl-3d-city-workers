@@ -1,0 +1,36 @@
+{
+  "id": "B5534",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #5534",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5534_real_vallart.glb",
+  "builderScript": "build_B5534.mjs",
+  "lat": 20.667228,
+  "lon": -103.430716,
+  "catedralOffsetM": [
+    -8651.6,
+    0,
+    1050.9
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 18.4,
+    "heightY": 11.2,
+    "depthZ": 14.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11328,
+  "vertices": 20113,
+  "kb": 797.34
+}

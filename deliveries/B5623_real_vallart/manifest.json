@@ -1,0 +1,36 @@
+{
+  "id": "B5623",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Rafael Sanzio #5623",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5623_real_vallart.glb",
+  "builderScript": "build_B5623.mjs",
+  "lat": 20.667709,
+  "lon": -103.431568,
+  "catedralOffsetM": [
+    -8740.1,
+    0,
+    997.7
+  ],
+  "yawDeg": 12.7,
+  "streetFrontAzimuthDeg": 12.7,
+  "dimensionsM": {
+    "widthX": 15.9,
+    "heightY": 7.6,
+    "depthZ": 12.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8848,
+  "vertices": 13868,
+  "kb": 564.5
+}

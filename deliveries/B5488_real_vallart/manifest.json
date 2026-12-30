@@ -1,0 +1,36 @@
+{
+  "id": "B5488",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle al Campo #5488",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5488_real_vallart.glb",
+  "builderScript": "build_B5488.mjs",
+  "lat": 20.674597,
+  "lon": -103.416865,
+  "catedralOffsetM": [
+    -7211.5,
+    0,
+    235
+  ],
+  "yawDeg": 21.3,
+  "streetFrontAzimuthDeg": 21.3,
+  "dimensionsM": {
+    "widthX": 17,
+    "heightY": 11.2,
+    "depthZ": 14.3
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10770,
+  "vertices": 17148,
+  "kb": 686.64
+}

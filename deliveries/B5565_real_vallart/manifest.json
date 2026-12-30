@@ -1,0 +1,36 @@
+{
+  "id": "B5565",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Johannes Brahms #5565",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5565_real_vallart.glb",
+  "builderScript": "build_B5565.mjs",
+  "lat": 20.670506,
+  "lon": -103.433399,
+  "catedralOffsetM": [
+    -8930.5,
+    0,
+    688
+  ],
+  "yawDeg": 12.8,
+  "streetFrontAzimuthDeg": 12.8,
+  "dimensionsM": {
+    "widthX": 19.1,
+    "heightY": 11.2,
+    "depthZ": 13.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11064,
+  "vertices": 20136,
+  "kb": 795.04
+}

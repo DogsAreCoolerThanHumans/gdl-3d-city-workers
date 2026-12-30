@@ -1,0 +1,36 @@
+{
+  "id": "B5464",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Georges Bizet #5464",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5464_plaza_galeri.glb",
+  "builderScript": "build_B5464.mjs",
+  "lat": 20.673974,
+  "lon": -103.433855,
+  "catedralOffsetM": [
+    -8977.9,
+    0,
+    304
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 19.2,
+    "heightY": 8.1,
+    "depthZ": 13.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9670,
+  "vertices": 14912,
+  "kb": 601.61
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5605",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Contadores #5605",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5605_real_vallart.glb",
+  "builderScript": "build_B5605.mjs",
+  "lat": 20.666495,
+  "lon": -103.420866,
+  "catedralOffsetM": [
+    -7627.5,
+    0,
+    1132.1
+  ],
+  "yawDeg": 21.1,
+  "streetFrontAzimuthDeg": 21.1,
+  "dimensionsM": {
+    "widthX": 18.4,
+    "heightY": 8.7,
+    "depthZ": 13.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9470,
+  "vertices": 15954,
+  "kb": 642.05
+}

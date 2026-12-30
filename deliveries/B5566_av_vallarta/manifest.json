@@ -1,0 +1,36 @@
+{
+  "id": "B5566",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Oscar Wilde #5566",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5566_av_vallarta.glb",
+  "builderScript": "build_B5566.mjs",
+  "lat": 20.681691,
+  "lon": -103.426693,
+  "catedralOffsetM": [
+    -8233.3,
+    0,
+    -550.4
+  ],
+  "yawDeg": 102.4,
+  "streetFrontAzimuthDeg": 102.4,
+  "dimensionsM": {
+    "widthX": 21.4,
+    "heightY": 21.3,
+    "depthZ": 15.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 13808,
+  "vertices": 25730,
+  "kb": 1004.41
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5557",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #5557",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5557_plaza_galeri.glb",
+  "builderScript": "build_B5557.mjs",
+  "lat": 20.675951,
+  "lon": -103.433681,
+  "catedralOffsetM": [
+    -8959.8,
+    0,
+    85.1
+  ],
+  "yawDeg": 13.1,
+  "streetFrontAzimuthDeg": 13.1,
+  "dimensionsM": {
+    "widthX": 13.7,
+    "heightY": 7.9,
+    "depthZ": 12.7
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8764,
+  "vertices": 14140,
+  "kb": 574.17
+}

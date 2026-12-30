@@ -1,0 +1,36 @@
+{
+  "id": "B5627",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Santo Tomás de Aquino #5627",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5627_real_vallart.glb",
+  "builderScript": "build_B5627.mjs",
+  "lat": 20.666951,
+  "lon": -103.420067,
+  "catedralOffsetM": [
+    -7544.4,
+    0,
+    1081.6
+  ],
+  "yawDeg": 89.7,
+  "streetFrontAzimuthDeg": 89.7,
+  "dimensionsM": {
+    "widthX": 20.3,
+    "heightY": 19.1,
+    "depthZ": 15.8
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12242,
+  "vertices": 22133,
+  "kb": 870.59
+}

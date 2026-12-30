@@ -1,0 +1,36 @@
+{
+  "id": "B5721",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Gabriele D'Annunzio #5721",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5721_real_vallart.glb",
+  "builderScript": "build_B5721.mjs",
+  "lat": 20.681372,
+  "lon": -103.429086,
+  "catedralOffsetM": [
+    -8482.1,
+    0,
+    -515
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 17.6,
+    "heightY": 18.6,
+    "depthZ": 16.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 13084,
+  "vertices": 24176,
+  "kb": 948.1
+}

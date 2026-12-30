@@ -1,0 +1,36 @@
+{
+  "id": "B5626",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Félix Mendelssohn #5626",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5626_real_vallart.glb",
+  "builderScript": "build_B5626.mjs",
+  "lat": 20.668988,
+  "lon": -103.432699,
+  "catedralOffsetM": [
+    -8857.7,
+    0,
+    856
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 18.9,
+    "heightY": 8.9,
+    "depthZ": 17.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9592,
+  "vertices": 18024,
+  "kb": 709.58
+}

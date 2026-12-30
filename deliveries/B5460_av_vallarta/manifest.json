@@ -1,0 +1,36 @@
+{
+  "id": "B5460",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #5460",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5460_av_vallarta.glb",
+  "builderScript": "build_B5460.mjs",
+  "lat": 20.680909,
+  "lon": -103.428821,
+  "catedralOffsetM": [
+    -8454.5,
+    0,
+    -463.8
+  ],
+  "yawDeg": 102.6,
+  "streetFrontAzimuthDeg": 102.6,
+  "dimensionsM": {
+    "widthX": 17.2,
+    "heightY": 11.2,
+    "depthZ": 16.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11272,
+  "vertices": 20112,
+  "kb": 789.48
+}

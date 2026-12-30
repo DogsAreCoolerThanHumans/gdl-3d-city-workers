@@ -1,0 +1,36 @@
+{
+  "id": "B5719",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Av. Miguel Angel #5719",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5719_real_vallart.glb",
+  "builderScript": "build_B5719.mjs",
+  "lat": 20.667846,
+  "lon": -103.418693,
+  "catedralOffsetM": [
+    -7401.6,
+    0,
+    982.5
+  ],
+  "yawDeg": 109,
+  "streetFrontAzimuthDeg": 109,
+  "dimensionsM": {
+    "widthX": 30.8,
+    "heightY": 7.6,
+    "depthZ": 16.6
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9806,
+  "vertices": 14430,
+  "kb": 591.48
+}

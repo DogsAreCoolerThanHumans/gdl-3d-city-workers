@@ -1,0 +1,36 @@
+{
+  "id": "B5629",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Patria #5629",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5629_real_vallart.glb",
+  "builderScript": "build_B5629.mjs",
+  "lat": 20.665454,
+  "lon": -103.423676,
+  "catedralOffsetM": [
+    -7919.6,
+    0,
+    1247.3
+  ],
+  "yawDeg": 173.9,
+  "streetFrontAzimuthDeg": 173.9,
+  "dimensionsM": {
+    "widthX": 18.5,
+    "heightY": 11.2,
+    "depthZ": 13.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10582,
+  "vertices": 17346,
+  "kb": 698.42
+}

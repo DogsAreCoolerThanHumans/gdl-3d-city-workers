@@ -1,0 +1,36 @@
+{
+  "id": "B5681",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #5681",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5681_real_vallart.glb",
+  "builderScript": "build_B5681.mjs",
+  "lat": 20.665406,
+  "lon": -103.423346,
+  "catedralOffsetM": [
+    -7885.3,
+    0,
+    1252.6
+  ],
+  "yawDeg": 174,
+  "streetFrontAzimuthDeg": 174,
+  "dimensionsM": {
+    "widthX": 17.9,
+    "heightY": 7.9,
+    "depthZ": 13.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9178,
+  "vertices": 16788,
+  "kb": 670.29
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5470",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Héctor Berlioz #5470",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5470_real_vallart.glb",
+  "builderScript": "build_B5470.mjs",
+  "lat": 20.673105,
+  "lon": -103.433859,
+  "catedralOffsetM": [
+    -8978.3,
+    0,
+    400.2
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 15.5,
+    "heightY": 8.2,
+    "depthZ": 15.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9064,
+  "vertices": 17024,
+  "kb": 671.32
+}

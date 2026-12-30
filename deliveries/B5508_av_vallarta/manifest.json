@@ -1,0 +1,36 @@
+{
+  "id": "B5508",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #5508",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5508_av_vallarta.glb",
+  "builderScript": "build_B5508.mjs",
+  "lat": 20.678506,
+  "lon": -103.41852,
+  "catedralOffsetM": [
+    -7383.6,
+    0,
+    -197.7
+  ],
+  "yawDeg": 103.4,
+  "streetFrontAzimuthDeg": 103.4,
+  "dimensionsM": {
+    "widthX": 12.4,
+    "heightY": 7.6,
+    "depthZ": 11.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10196,
+  "vertices": 14898,
+  "kb": 601.54
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5643",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Johann Sebastián Bach #5643",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5643_plaza_galeri.glb",
+  "builderScript": "build_B5643.mjs",
+  "lat": 20.675076,
+  "lon": -103.43409,
+  "catedralOffsetM": [
+    -9002.3,
+    0,
+    182
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 16.8,
+    "heightY": 11.2,
+    "depthZ": 15.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10610,
+  "vertices": 20556,
+  "kb": 806.16
+}

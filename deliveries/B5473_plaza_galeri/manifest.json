@@ -1,0 +1,36 @@
+{
+  "id": "B5473",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #5473",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5473_plaza_galeri.glb",
+  "builderScript": "build_B5473.mjs",
+  "lat": 20.677905,
+  "lon": -103.43256,
+  "catedralOffsetM": [
+    -8843.3,
+    0,
+    -131.2
+  ],
+  "yawDeg": 82.6,
+  "streetFrontAzimuthDeg": 82.6,
+  "dimensionsM": {
+    "widthX": 21.4,
+    "heightY": 8.9,
+    "depthZ": 15.4
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10530,
+  "vertices": 18750,
+  "kb": 747.43
+}

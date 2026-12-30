@@ -1,0 +1,36 @@
+{
+  "id": "B5458",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Oscar Wilde #5458",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5458_av_vallarta.glb",
+  "builderScript": "build_B5458.mjs",
+  "lat": 20.681525,
+  "lon": -103.426534,
+  "catedralOffsetM": [
+    -8216.8,
+    0,
+    -532
+  ],
+  "yawDeg": 102.4,
+  "streetFrontAzimuthDeg": 102.4,
+  "dimensionsM": {
+    "widthX": 17,
+    "heightY": 7.6,
+    "depthZ": 13.4
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9488,
+  "vertices": 17812,
+  "kb": 701.51
+}

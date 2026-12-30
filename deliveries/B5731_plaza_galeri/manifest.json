@@ -1,0 +1,36 @@
+{
+  "id": "B5731",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Johann Sebastián Bach #5731",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5731_plaza_galeri.glb",
+  "builderScript": "build_B5731.mjs",
+  "lat": 20.675122,
+  "lon": -103.4343,
+  "catedralOffsetM": [
+    -9024.2,
+    0,
+    176.9
+  ],
+  "yawDeg": 102.8,
+  "streetFrontAzimuthDeg": 102.8,
+  "dimensionsM": {
+    "widthX": 17.1,
+    "heightY": 11.2,
+    "depthZ": 15.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10194,
+  "vertices": 15433,
+  "kb": 626.59
+}

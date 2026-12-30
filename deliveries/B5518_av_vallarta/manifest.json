@@ -1,0 +1,36 @@
+{
+  "id": "B5518",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Colinas #5518",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5518_av_vallarta.glb",
+  "builderScript": "build_B5518.mjs",
+  "lat": 20.67668,
+  "lon": -103.41737,
+  "catedralOffsetM": [
+    -7264,
+    0,
+    4.4
+  ],
+  "yawDeg": 31.2,
+  "streetFrontAzimuthDeg": 31.2,
+  "dimensionsM": {
+    "widthX": 16.3,
+    "heightY": 8.4,
+    "depthZ": 15.5
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9594,
+  "vertices": 18094,
+  "kb": 712.05
+}

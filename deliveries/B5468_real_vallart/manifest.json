@@ -1,0 +1,36 @@
+{
+  "id": "B5468",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle San Juan Bosco #5468",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5468_real_vallart.glb",
+  "builderScript": "build_B5468.mjs",
+  "lat": 20.668965,
+  "lon": -103.418422,
+  "catedralOffsetM": [
+    -7373.4,
+    0,
+    858.6
+  ],
+  "yawDeg": 106.5,
+  "streetFrontAzimuthDeg": 106.5,
+  "dimensionsM": {
+    "widthX": 15.2,
+    "heightY": 8.1,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9764,
+  "vertices": 15566,
+  "kb": 625.02
+}

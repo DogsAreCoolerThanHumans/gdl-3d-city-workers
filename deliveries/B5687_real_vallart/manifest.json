@@ -1,0 +1,36 @@
+{
+  "id": "B5687",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #5687",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5687_real_vallart.glb",
+  "builderScript": "build_B5687.mjs",
+  "lat": 20.672026,
+  "lon": -103.43417,
+  "catedralOffsetM": [
+    -9010.6,
+    0,
+    519.7
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 14.3,
+    "heightY": 18.1,
+    "depthZ": 12.3
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12216,
+  "vertices": 21507,
+  "kb": 847.6
+}

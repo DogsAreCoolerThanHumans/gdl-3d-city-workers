@@ -1,0 +1,36 @@
+{
+  "id": "B5659",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Schubert #5659",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5659_real_vallart.glb",
+  "builderScript": "build_B5659.mjs",
+  "lat": 20.667578,
+  "lon": -103.431529,
+  "catedralOffsetM": [
+    -8736.1,
+    0,
+    1012.2
+  ],
+  "yawDeg": 89.6,
+  "streetFrontAzimuthDeg": 89.6,
+  "dimensionsM": {
+    "widthX": 25.2,
+    "heightY": 7.6,
+    "depthZ": 13.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9330,
+  "vertices": 13545,
+  "kb": 557.59
+}

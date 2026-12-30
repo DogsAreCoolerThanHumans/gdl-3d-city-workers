@@ -1,0 +1,36 @@
+{
+  "id": "B5706",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Industriales #5706",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5706_real_vallart.glb",
+  "builderScript": "build_B5706.mjs",
+  "lat": 20.665554,
+  "lon": -103.422562,
+  "catedralOffsetM": [
+    -7803.8,
+    0,
+    1236.2
+  ],
+  "yawDeg": 89.2,
+  "streetFrontAzimuthDeg": 89.2,
+  "dimensionsM": {
+    "widthX": 14.3,
+    "heightY": 11.2,
+    "depthZ": 12.3
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10032,
+  "vertices": 19694,
+  "kb": 771.61
+}

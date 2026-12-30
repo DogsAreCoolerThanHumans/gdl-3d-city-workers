@@ -1,0 +1,36 @@
+{
+  "id": "B5710",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Contadores #5710",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5710_real_vallart.glb",
+  "builderScript": "build_B5710.mjs",
+  "lat": 20.666416,
+  "lon": -103.420573,
+  "catedralOffsetM": [
+    -7597,
+    0,
+    1140.8
+  ],
+  "yawDeg": 21.1,
+  "streetFrontAzimuthDeg": 21.1,
+  "dimensionsM": {
+    "widthX": 20.7,
+    "heightY": 11.2,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10228,
+  "vertices": 18368,
+  "kb": 724.6
+}

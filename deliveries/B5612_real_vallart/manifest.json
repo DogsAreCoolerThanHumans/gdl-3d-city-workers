@@ -1,0 +1,36 @@
+{
+  "id": "B5612",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Industriales #5612",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5612_real_vallart.glb",
+  "builderScript": "build_B5612.mjs",
+  "lat": 20.665657,
+  "lon": -103.422917,
+  "catedralOffsetM": [
+    -7840.7,
+    0,
+    1224.8
+  ],
+  "yawDeg": 89.2,
+  "streetFrontAzimuthDeg": 89.2,
+  "dimensionsM": {
+    "widthX": 18.2,
+    "heightY": 22.7,
+    "depthZ": 12.9
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 15080,
+  "vertices": 26202,
+  "kb": 1030.18
+}

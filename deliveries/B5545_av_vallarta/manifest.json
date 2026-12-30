@@ -1,0 +1,36 @@
+{
+  "id": "B5545",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Oscar Wilde #5545",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5545_av_vallarta.glb",
+  "builderScript": "build_B5545.mjs",
+  "lat": 20.68163,
+  "lon": -103.426917,
+  "catedralOffsetM": [
+    -8256.6,
+    0,
+    -543.6
+  ],
+  "yawDeg": 102.4,
+  "streetFrontAzimuthDeg": 102.4,
+  "dimensionsM": {
+    "widthX": 16.9,
+    "heightY": 8.1,
+    "depthZ": 13.8
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9022,
+  "vertices": 16082,
+  "kb": 644.78
+}

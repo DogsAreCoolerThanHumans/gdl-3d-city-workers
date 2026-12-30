@@ -1,0 +1,36 @@
+{
+  "id": "B5611",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle al Arroyo #5611",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5611_real_vallart.glb",
+  "builderScript": "build_B5611.mjs",
+  "lat": 20.675237,
+  "lon": -103.416705,
+  "catedralOffsetM": [
+    -7194.9,
+    0,
+    164.2
+  ],
+  "yawDeg": 121.8,
+  "streetFrontAzimuthDeg": 121.8,
+  "dimensionsM": {
+    "widthX": 16.5,
+    "heightY": 7.6,
+    "depthZ": 15.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8972,
+  "vertices": 13570,
+  "kb": 553.91
+}

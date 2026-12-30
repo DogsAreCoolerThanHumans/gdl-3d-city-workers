@@ -1,0 +1,36 @@
+{
+  "id": "B5717",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #5717",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5717_plaza_galeri.glb",
+  "builderScript": "build_B5717.mjs",
+  "lat": 20.676706,
+  "lon": -103.433787,
+  "catedralOffsetM": [
+    -8970.8,
+    0,
+    1.6
+  ],
+  "yawDeg": 102.9,
+  "streetFrontAzimuthDeg": 102.9,
+  "dimensionsM": {
+    "widthX": 19.9,
+    "heightY": 11.2,
+    "depthZ": 15.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10506,
+  "vertices": 19202,
+  "kb": 762.97
+}

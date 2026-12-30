@@ -1,0 +1,36 @@
+{
+  "id": "B5704",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Oscar Wilde #5704",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5704_av_vallarta.glb",
+  "builderScript": "build_B5704.mjs",
+  "lat": 20.681784,
+  "lon": -103.427753,
+  "catedralOffsetM": [
+    -8343.5,
+    0,
+    -560.7
+  ],
+  "yawDeg": 102.4,
+  "streetFrontAzimuthDeg": 102.4,
+  "dimensionsM": {
+    "widthX": 21.8,
+    "heightY": 7.6,
+    "depthZ": 19
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9878,
+  "vertices": 14600,
+  "kb": 591.75
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5614",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Empresarios #5614",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5614_real_vallart.glb",
+  "builderScript": "build_B5614.mjs",
+  "lat": 20.666055,
+  "lon": -103.421745,
+  "catedralOffsetM": [
+    -7718.9,
+    0,
+    1180.8
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 21.2,
+    "heightY": 7.6,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9062,
+  "vertices": 16122,
+  "kb": 638.8
+}

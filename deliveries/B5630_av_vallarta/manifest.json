@@ -1,0 +1,36 @@
+{
+  "id": "B5630",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Llanuras #5630",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5630_av_vallarta.glb",
+  "builderScript": "build_B5630.mjs",
+  "lat": 20.675885,
+  "lon": -103.416836,
+  "catedralOffsetM": [
+    -7208.5,
+    0,
+    92.4
+  ],
+  "yawDeg": 121.6,
+  "streetFrontAzimuthDeg": 121.6,
+  "dimensionsM": {
+    "widthX": 13.1,
+    "heightY": 8.6,
+    "depthZ": 12.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10112,
+  "vertices": 17335,
+  "kb": 691.74
+}

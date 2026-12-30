@@ -1,0 +1,36 @@
+{
+  "id": "B5490",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #5490",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5490_real_vallart.glb",
+  "builderScript": "build_B5490.mjs",
+  "lat": 20.669855,
+  "lon": -103.432908,
+  "catedralOffsetM": [
+    -8879.4,
+    0,
+    760.1
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 17.4,
+    "heightY": 11.2,
+    "depthZ": 14
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10200,
+  "vertices": 20030,
+  "kb": 785.22
+}

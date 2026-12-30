@@ -1,0 +1,36 @@
+{
+  "id": "B5466",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #5466",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5466_real_vallart.glb",
+  "builderScript": "build_B5466.mjs",
+  "lat": 20.665797,
+  "lon": -103.423566,
+  "catedralOffsetM": [
+    -7908.2,
+    0,
+    1209.3
+  ],
+  "yawDeg": 173.1,
+  "streetFrontAzimuthDeg": 173.1,
+  "dimensionsM": {
+    "widthX": 22,
+    "heightY": 8.1,
+    "depthZ": 18.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9336,
+  "vertices": 18302,
+  "kb": 719.48
+}

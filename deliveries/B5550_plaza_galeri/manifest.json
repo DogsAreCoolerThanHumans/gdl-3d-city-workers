@@ -1,0 +1,36 @@
+{
+  "id": "B5550",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Claude Debussy #5550",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5550_plaza_galeri.glb",
+  "builderScript": "build_B5550.mjs",
+  "lat": 20.675631,
+  "lon": -103.433767,
+  "catedralOffsetM": [
+    -8968.7,
+    0,
+    120.6
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 18.8,
+    "heightY": 21.6,
+    "depthZ": 18.7
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 14016,
+  "vertices": 27662,
+  "kb": 1076
+}

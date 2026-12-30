@@ -1,0 +1,36 @@
+{
+  "id": "B5720",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Oscar Wilde #5720",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5720_av_vallarta.glb",
+  "builderScript": "build_B5720.mjs",
+  "lat": 20.681718,
+  "lon": -103.428116,
+  "catedralOffsetM": [
+    -8381.2,
+    0,
+    -553.4
+  ],
+  "yawDeg": 102.4,
+  "streetFrontAzimuthDeg": 102.4,
+  "dimensionsM": {
+    "widthX": 18.4,
+    "heightY": 7.6,
+    "depthZ": 14.8
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10024,
+  "vertices": 15742,
+  "kb": 632.71
+}

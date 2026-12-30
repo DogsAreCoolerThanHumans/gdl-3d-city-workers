@@ -1,0 +1,36 @@
+{
+  "id": "B5707",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Praderas #5707",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5707_av_vallarta.glb",
+  "builderScript": "build_B5707.mjs",
+  "lat": 20.676231,
+  "lon": -103.416763,
+  "catedralOffsetM": [
+    -7200.9,
+    0,
+    54.1
+  ],
+  "yawDeg": 122,
+  "streetFrontAzimuthDeg": 122,
+  "dimensionsM": {
+    "widthX": 16.6,
+    "heightY": 22.9,
+    "depthZ": 13.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 13698,
+  "vertices": 21244,
+  "kb": 851.44
+}

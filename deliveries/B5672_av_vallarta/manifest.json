@@ -1,0 +1,36 @@
+{
+  "id": "B5672",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Edmundo de Amicis #5672",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5672_av_vallarta.glb",
+  "builderScript": "build_B5672.mjs",
+  "lat": 20.679432,
+  "lon": -103.418904,
+  "catedralOffsetM": [
+    -7423.5,
+    0,
+    -300.3
+  ],
+  "yawDeg": 13.7,
+  "streetFrontAzimuthDeg": 13.7,
+  "dimensionsM": {
+    "widthX": 31.1,
+    "heightY": 7.6,
+    "depthZ": 20
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10800,
+  "vertices": 18534,
+  "kb": 735.47
+}

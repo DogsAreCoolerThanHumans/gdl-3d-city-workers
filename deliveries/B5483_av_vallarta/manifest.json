@@ -1,0 +1,36 @@
+{
+  "id": "B5483",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Avenida Ignacio L. Vallarta #5483",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5483_av_vallarta.glb",
+  "builderScript": "build_B5483.mjs",
+  "lat": 20.677825,
+  "lon": -103.418076,
+  "catedralOffsetM": [
+    -7337.4,
+    0,
+    -122.3
+  ],
+  "yawDeg": 117.1,
+  "streetFrontAzimuthDeg": 117.1,
+  "dimensionsM": {
+    "widthX": 14,
+    "heightY": 11.2,
+    "depthZ": 12.9
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9516,
+  "vertices": 15277,
+  "kb": 613.54
+}

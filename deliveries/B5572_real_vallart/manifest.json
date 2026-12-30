@@ -1,0 +1,36 @@
+{
+  "id": "B5572",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Avenida Ludwig Van Beethoven #5572",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5572_real_vallart.glb",
+  "builderScript": "build_B5572.mjs",
+  "lat": 20.669916,
+  "lon": -103.433131,
+  "catedralOffsetM": [
+    -8902.6,
+    0,
+    753.3
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 17,
+    "heightY": 8.3,
+    "depthZ": 14.6
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9578,
+  "vertices": 14428,
+  "kb": 584.04
+}

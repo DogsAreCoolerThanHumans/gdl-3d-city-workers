@@ -1,0 +1,36 @@
+{
+  "id": "B5463",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Empresarios #5463",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5463_real_vallart.glb",
+  "builderScript": "build_B5463.mjs",
+  "lat": 20.665979,
+  "lon": -103.42284,
+  "catedralOffsetM": [
+    -7832.7,
+    0,
+    1189.2
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 13.8,
+    "heightY": 11.2,
+    "depthZ": 12.4
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 11134,
+  "vertices": 21604,
+  "kb": 846.89
+}

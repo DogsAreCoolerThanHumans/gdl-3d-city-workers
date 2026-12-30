@@ -1,0 +1,36 @@
+{
+  "id": "B5661",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle Gabriele D'Annunzio #5661",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5661_av_vallarta.glb",
+  "builderScript": "build_B5661.mjs",
+  "lat": 20.681385,
+  "lon": -103.428698,
+  "catedralOffsetM": [
+    -8441.8,
+    0,
+    -516.5
+  ],
+  "yawDeg": 103,
+  "streetFrontAzimuthDeg": 103,
+  "dimensionsM": {
+    "widthX": 15.4,
+    "heightY": 11.2,
+    "depthZ": 12.6
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10040,
+  "vertices": 18194,
+  "kb": 721.57
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5515",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Av. Ignacio L. Vallarta #5515",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5515_av_vallarta.glb",
+  "builderScript": "build_B5515.mjs",
+  "lat": 20.679439,
+  "lon": -103.419367,
+  "catedralOffsetM": [
+    -7471.7,
+    0,
+    -301
+  ],
+  "yawDeg": 12.1,
+  "streetFrontAzimuthDeg": 12.1,
+  "dimensionsM": {
+    "widthX": 11.2,
+    "heightY": 7.6,
+    "depthZ": 4.5
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8420,
+  "vertices": 12515,
+  "kb": 514.45
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5591",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Llanuras #5591",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5591_av_vallarta.glb",
+  "builderScript": "build_B5591.mjs",
+  "lat": 20.676337,
+  "lon": -103.417081,
+  "catedralOffsetM": [
+    -7234,
+    0,
+    42.4
+  ],
+  "yawDeg": 121.6,
+  "streetFrontAzimuthDeg": 121.6,
+  "dimensionsM": {
+    "widthX": 17.9,
+    "heightY": 8.2,
+    "depthZ": 15.2
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8544,
+  "vertices": 13279,
+  "kb": 537.6
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5486",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Frederick Chopin #5486",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5486_real_vallart.glb",
+  "builderScript": "build_B5486.mjs",
+  "lat": 20.6712,
+  "lon": -103.433503,
+  "catedralOffsetM": [
+    -8941.3,
+    0,
+    611.1
+  ],
+  "yawDeg": 102.7,
+  "streetFrontAzimuthDeg": 102.7,
+  "dimensionsM": {
+    "widthX": 20,
+    "heightY": 11.2,
+    "depthZ": 16.2
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 12252,
+  "vertices": 21781,
+  "kb": 861.42
+}

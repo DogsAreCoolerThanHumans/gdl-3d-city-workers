@@ -1,0 +1,36 @@
+{
+  "id": "B5617",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Franz Liszt #5617",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5617_real_vallart.glb",
+  "builderScript": "build_B5617.mjs",
+  "lat": 20.672018,
+  "lon": -103.434016,
+  "catedralOffsetM": [
+    -8994.6,
+    0,
+    520.6
+  ],
+  "yawDeg": 103.2,
+  "streetFrontAzimuthDeg": 103.2,
+  "dimensionsM": {
+    "widthX": 19.1,
+    "heightY": 11.2,
+    "depthZ": 14.1
+  },
+  "uiAccentHex": "#FF6B00",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10716,
+  "vertices": 17508,
+  "kb": 705.7
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B5595",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Av. Vallarta #5595",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5595_plaza_galeri.glb",
+  "builderScript": "build_B5595.mjs",
+  "lat": 20.679384,
+  "lon": -103.431626,
+  "catedralOffsetM": [
+    -8746.2,
+    0,
+    -294.9
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 8.7,
+    "heightY": 7.6,
+    "depthZ": 6.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 8242,
+  "vertices": 15820,
+  "kb": 627.49
+}

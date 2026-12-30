@@ -1,0 +1,36 @@
+{
+  "id": "B5562",
+  "wave": 18,
+  "title": "Bloque Plaza Galerias Calle Wolfgang Amadeus Mozart #5562",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5562_plaza_galeri.glb",
+  "builderScript": "build_B5562.mjs",
+  "lat": 20.673708,
+  "lon": -103.43405,
+  "catedralOffsetM": [
+    -8998.2,
+    0,
+    333.5
+  ],
+  "yawDeg": 103.1,
+  "streetFrontAzimuthDeg": 103.1,
+  "dimensionsM": {
+    "widthX": 20.4,
+    "heightY": 7.6,
+    "depthZ": 21.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 9388,
+  "vertices": 18406,
+  "kb": 723.48
+}

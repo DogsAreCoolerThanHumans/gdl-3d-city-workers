@@ -1,0 +1,36 @@
+{
+  "id": "B5500",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Empresarios #5500",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5500_real_vallart.glb",
+  "builderScript": "build_B5500.mjs",
+  "lat": 20.666364,
+  "lon": -103.42163,
+  "catedralOffsetM": [
+    -7706.9,
+    0,
+    1146.6
+  ],
+  "yawDeg": 89.5,
+  "streetFrontAzimuthDeg": 89.5,
+  "dimensionsM": {
+    "widthX": 16.7,
+    "heightY": 11.2,
+    "depthZ": 13.2
+  },
+  "uiAccentHex": "#2D6A4F",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10698,
+  "vertices": 16644,
+  "kb": 668.52
+}

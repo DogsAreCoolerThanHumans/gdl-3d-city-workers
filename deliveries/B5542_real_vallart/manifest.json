@@ -1,0 +1,36 @@
+{
+  "id": "B5542",
+  "wave": 18,
+  "title": "Bloque Real Vallarta Calle Doctores #5542",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5542_real_vallart.glb",
+  "builderScript": "build_B5542.mjs",
+  "lat": 20.665709,
+  "lon": -103.423275,
+  "catedralOffsetM": [
+    -7877.9,
+    0,
+    1219.1
+  ],
+  "yawDeg": 173.1,
+  "streetFrontAzimuthDeg": 173.1,
+  "dimensionsM": {
+    "widthX": 17.4,
+    "heightY": 11.2,
+    "depthZ": 14.9
+  },
+  "uiAccentHex": "#D8914E",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10300,
+  "vertices": 18670,
+  "kb": 736.44
+}

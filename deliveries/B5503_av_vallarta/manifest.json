@@ -1,0 +1,36 @@
+{
+  "id": "B5503",
+  "wave": 18,
+  "title": "Bloque Av. Vallarta Calle a las Praderas #5503",
+  "category": "block",
+  "version": "1.0.0",
+  "license": "MIT",
+  "authorAlias": "agyr",
+  "glbFile": "B5503_av_vallarta.glb",
+  "builderScript": "build_B5503.mjs",
+  "lat": 20.677105,
+  "lon": -103.417619,
+  "catedralOffsetM": [
+    -7289.9,
+    0,
+    -42.6
+  ],
+  "yawDeg": 121.5,
+  "streetFrontAzimuthDeg": 121.5,
+  "dimensionsM": {
+    "widthX": 16.8,
+    "heightY": 11.2,
+    "depthZ": 15.1
+  },
+  "uiAccentHex": "#FFB74D",
+  "parts": [
+    "banqueta_curb",
+    "building_mass",
+    "facade_windows",
+    "entrance_main",
+    "azotea_roof"
+  ],
+  "triangles": 10170,
+  "vertices": 15295,
+  "kb": 621.59
+}

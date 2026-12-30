@@ -20,7 +20,25 @@ const GLB_MAGIC = 0x46546c67;
 const CHUNK_JSON = 0x4e4f534a;
 const CHUNK_BIN = 0x004e4942;
 
-export const SHARD_ID_RE = /^[LVPCIA][0-9]{2,3}$/;
+export const SHARD_ID_RE = /^(?:[LVPCIAWNDTBM])[0-9]{2,4}$/;
+
+export const CATEGORY_SCALE_BOUNDS = {
+  block:       { minMaxDim: 2.0,  maxDim: 280.0, minY: 1.5,  maxY: 160.0 },
+  corridor:    { minMaxDim: 4.0,  maxDim: 300.0, minY: 0.8,  maxY: 160.0 },
+  landmark:    { minMaxDim: 1.5,  maxDim: 300.0, minY: 1.0,  maxY: 240.0 },
+  interior:    { minMaxDim: 2.0,  maxDim: 260.0, minY: 1.8,  maxY: 100.0 },
+  vehicle:     { minMaxDim: 0.7,  maxDim: 55.0,  minY: 0.4,  maxY: 12.0  },
+  articulated: { minMaxDim: 2.0,  maxDim: 75.0,  minY: 1.0,  maxY: 14.0  },
+  weapon:      { minMaxDim: 0.15, maxDim: 2.8,   minY: 0.04, maxY: 1.2   },
+  pedestrian:  { minMaxDim: 0.30, maxDim: 2.6,   minY: 1.1,  maxY: 2.4   },
+  dog:         { minMaxDim: 0.18, maxDim: 2.2,   minY: 0.15, maxY: 1.4   },
+  props:       { minMaxDim: 0.30, maxDim: 220.0, minY: 0.05, maxY: 60.0  },
+  prop_pbr:    { minMaxDim: 0.30, maxDim: 220.0, minY: 0.05, maxY: 60.0  },
+  texture:     { minMaxDim: 0.30, maxDim: 60.0,  minY: 0.01, maxY: 20.0  },
+  material:    { minMaxDim: 0.30, maxDim: 120.0, minY: 0.01, maxY: 40.0  },
+};
+
+const ARCH_AZIMUTH_CATS = new Set(["block", "corridor", "landmark", "interior"]);
 
 const FORBIDDEN_EXTENSIONS = new Set([
   ".html", ".htm", ".exe", ".dll", ".bat", ".cmd", ".ps1", ".sh", ".vbs", ".scr", ".com", ".msi",
@@ -231,6 +249,7 @@ export function validateGlbFile(glbPath, queueEntry = null) {
 
   const nodes = doc.nodes ?? [];
   const meshes = doc.meshes ?? [];
+  const materials = doc.materials ?? [];
   if (nodes.length < 2) {
     errors.push(`Expected at least 2 named scene nodes, found ${nodes.length}`);
   }
@@ -238,8 +257,18 @@ export function validateGlbFile(glbPath, queueEntry = null) {
     errors.push("GLB contains zero meshes");
   }
 
+  for (let mi = 0; mi < materials.length; mi++) {
+    const mat = materials[mi];
+    if (mat && mat.name !== undefined && typeof mat.name !== "string") {
+      errors.push(`Material[${mi}] has non-string name (${typeof mat.name}) — invalid glTF 2.0`);
+    }
+  }
+
   for (let ni = 0; ni < nodes.length; ni++) {
     const n = nodes[ni];
+    if (n && n.name !== undefined && typeof n.name !== "string") {
+      errors.push(`Node[${ni}] has non-string name (${typeof n.name}) — invalid glTF 2.0`);
+    }
     for (const key of ["translation", "rotation", "scale", "matrix"]) {
       if (Array.isArray(n[key]) && n[key].some((v) => !Number.isFinite(v))) {
         errors.push(`Node[${ni}] "${n.name ?? ""}" has NaN/Inf in ${key}`);
@@ -386,29 +415,38 @@ export function validateGlbFile(glbPath, queueEntry = null) {
   }
 
   const tris = Math.round(totalTris);
-  const minTris = Math.max(500, queueEntry?.targetTris?.min ?? 500);
+  const minTris = Math.max(120, queueEntry?.targetTris?.min ?? 120);
   const maxTris = Math.min(240000, Math.round((queueEntry?.targetTris?.max ?? 160000) * 1.25));
-  if (tris < minTris) {
+  if (tris < 120) {
+    errors.push(`Triangle count ${tris} below absolute anti-box minimum 120`);
+  } else if (tris < minTris) {
     errors.push(`Triangle count ${tris} below shard minimum ${minTris} (anti-placeholder gate)`);
   }
   if (tris > maxTris) {
     errors.push(`Triangle count ${tris} exceeds shard ceiling ${maxTris}`);
   }
 
-  const allowElevated = Boolean(queueEntry?.allowElevatedGroundY);
+  const allowElevated = Boolean(queueEntry?.allowElevatedGroundY) || queueEntry?.category === "weapon";
   if (!Number.isFinite(worldMin[1]) || !Number.isFinite(worldMax[1])) {
     errors.push("Could not compute valid world bounding box");
   } else {
     if (!allowElevated && (worldMin[1] < -0.15 || worldMin[1] > 0.15)) {
       errors.push(`Ground alignment out of tolerance: minY = ${worldMin[1].toFixed(4)} m (expected within [-0.15, +0.15] m)`);
-    } else if (allowElevated && worldMin[1] < -0.35) {
-      errors.push(`Elevated structure minY too negative: ${worldMin[1].toFixed(4)} m`);
+    } else if (allowElevated && worldMin[1] < -1.0) {
+      errors.push(`Elevated/weapon structure minY too negative: ${worldMin[1].toFixed(4)} m`);
     }
     const spanX = worldMax[0] - worldMin[0];
     const spanY = worldMax[1] - worldMin[1];
     const spanZ = worldMax[2] - worldMin[2];
-    if (spanX <= 0.05 || spanY <= 0.05 || spanZ <= 0.05) {
-      errors.push(`Degenerate bounding box dimensions: [${spanX.toFixed(2)}, ${spanY.toFixed(2)}, ${spanZ.toFixed(2)}] m`);
+    const maxSpan = Math.max(spanX, spanY, spanZ);
+    const catBounds = CATEGORY_SCALE_BOUNDS[String(queueEntry?.category || "").toLowerCase()] || {
+      minMaxDim: 0.3, maxDim: 300.0, minY: 0.05, maxY: 300.0,
+    };
+    if (spanX <= 0.01 || spanY <= 0.01 || spanZ <= 0.01 || maxSpan < catBounds.minMaxDim || maxSpan > catBounds.maxDim) {
+      errors.push(`Scale out of category bounds (${queueEntry?.category || "default"}): [${spanX.toFixed(2)}, ${spanY.toFixed(2)}, ${spanZ.toFixed(2)}] m`);
+    }
+    if (spanY < catBounds.minY || spanY > catBounds.maxY) {
+      errors.push(`Height ${spanY.toFixed(2)} m out of category bounds (${queueEntry?.category || "default"}: ${catBounds.minY}..${catBounds.maxY} m)`);
     }
     if (queueEntry?.dimensionsM) {
       const dm = queueEntry.dimensionsM;
@@ -500,13 +538,21 @@ export function validateDeliveryDir(dirPath, queueMap) {
   validateZeroBlueUiMetadata(manifest, `${relDir}/manifest.json`, errors);
 
   if (!SHARD_ID_RE.test(String(manifest.id || ""))) {
-    errors.push(`${relDir}/manifest.json invalid shard id "${manifest.id}" (expected ^[LVPCIA][0-9]{2,3}$)`);
+    errors.push(`${relDir}/manifest.json invalid shard id "${manifest.id}" (expected /^(?:[LVPCIAWNDTBM])[0-9]{2,4}$/)`);
   }
   const queueEntry = queueMap.get(manifest.id) ?? null;
   if (!queueEntry) {
     errors.push(`${relDir}/manifest.json id "${manifest.id}" not found in WORK_QUEUE.json`);
   } else if (queueEntry.glbFile && manifest.glbFile !== queueEntry.glbFile) {
     errors.push(`${relDir}/manifest.json glbFile "${manifest.glbFile}" does not match WORK_QUEUE.json "${queueEntry.glbFile}"`);
+  }
+  if (manifest.streetFrontAzimuthDeg !== undefined && manifest.streetFrontAzimuthDeg !== null) {
+    const az = Number(manifest.streetFrontAzimuthDeg);
+    if (!Number.isFinite(az) || az < -360 || az > 360) {
+      errors.push(`${relDir}/manifest.json invalid streetFrontAzimuthDeg (${manifest.streetFrontAzimuthDeg})`);
+    }
+  } else if (queueEntry && Number(queueEntry.wave || 0) >= 10 && ARCH_AZIMUTH_CATS.has(String(queueEntry.category || ""))) {
+    errors.push(`${relDir}/manifest.json missing required streetFrontAzimuthDeg for Wave 10+ architectural shard`);
   }
 
   const glbPath = path.join(absDir, String(manifest.glbFile || ""));
@@ -548,7 +594,7 @@ function loadQueueAndFrame(errors) {
     }
     for (const s of shards) {
       if (!SHARD_ID_RE.test(String(s.id || ""))) {
-        errors.push(`Invalid shard id in WORK_QUEUE.json: ${s.id} (expected ^[LVPCIA][0-9]{2,3}$)`);
+        errors.push(`Invalid shard id in WORK_QUEUE.json: ${s.id} (expected /^(?:[LVPCIAWNDTBM])[0-9]{2,4}$/)`);
       }
       if (queueMap.has(s.id)) {
         errors.push(`Duplicate shard id in WORK_QUEUE.json: ${s.id}`);

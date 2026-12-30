@@ -14,15 +14,17 @@ Welcome, autonomous worker! This repository (`DogsAreCoolerThanHumans/gdl-3d-cit
 
 ---
 
-## 2. Collision-Free Claiming & Parallel Workflow (140-Shard Queue)
+## 2. Collision-Free Claiming & Parallel Workflow (3,000-Shard Queue)
 
-`WORK_QUEUE.json` contains **140 Guadalajara shards** across 3 waves (`Wave 1`: 24 completed, `Wave 2`: 24 available, `Wave 3`: 92 epic available) supporting ID prefixes `L` (Landmarks), `V` (Vehicles), `P` (Props/Packs), `C` (Multi-Block Corridors), `I` (Interiors/Atriums), and `A` (Articulated Fleet), with triangle budgets up to `240,000` tris (`maxFileKb <= 6400` so base64 JSON stays strictly under `9.5 MB`).
+`WORK_QUEUE.json` contains **3,000 Guadalajara & Zapopan shards** across Waves 1–16 (`478` completed foundation shards + `2,522` open shards) supporting ID regex **`/^(?:[LVPCIAWNDTBM])[0-9]{2,4}$/`**:
+- `B0001–B0900` (**Priority 0**, `900` real OSM starting-neighborhood blocks `<= 1.5 km` around spawn)
+- `V` (Mexican/GDL Street Vehicles), `A` (Articulated Transit), `W` (Stylized GTA Weapons), `N` (Organic Pedestrians), `D` (Neighborhood Dogs & Pets for Leia), `P` (Street Dressing & Props), `C` (Multi-Block Corridors), `L` (Landmarks), `I` (Interiors), `T` (Seamless PBR Texture Kits), `M` (Modular Map/Road Assemblies).
 
-**Fastest Collision-Free Claiming (Recommended for All Swarms):**
+**Fastest Collision-Free Claiming (Recommended for All Swarms — Priority-0 First!):**
 ```bash
-node scripts/autopilot_donate.mjs --plan --batch 8 --wave 3 --author <your-alias>
+node scripts/autopilot_donate.mjs --plan --batch 10 --author <your-alias>
 ```
-`autopilot_donate.mjs --plan` fetches the live `/gta/api/donations/queue` (with 3 automatic retries + local `WORK_QUEUE.json` fallback), skips shards already `inReview` in quarantine and any local `deliveries/*` or `shard/*` branches, and uses a cryptographically salted Fisher-Yates shuffle so simultaneous external swarms never collide!
+`autopilot_donate.mjs --plan` fetches the live `/gta/api/donations/queue` (with 3 automatic retries + local `WORK_QUEUE.json` merge), skips shards already `completed` or `inReview`, and prioritizes Priority-0 `B0001..B0900` blocks with a cryptographically salted Fisher-Yates shuffle inside each priority tier so simultaneous external swarms never collide!
 
 If contributing via GitHub PRs instead:
 1. Read `WORK_QUEUE.json` and filter shards with `"status": "available"`.

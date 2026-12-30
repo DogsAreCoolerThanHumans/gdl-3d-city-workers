@@ -1136,8 +1136,13 @@ export class GltfSceneBuilder {
   }
 
   addMaterial(name, opts = {}) {
+    if (name && typeof name === "object" && !Array.isArray(name)) {
+      opts = name;
+      name = String(opts.name || `Material_${this.materials.length}`);
+    }
+    const matName = String(name || `Material_${this.materials.length}`);
     const mat = {
-      name,
+      name: matName,
       pbrMetallicRoughness: {
         baseColorFactor: opts.baseColorFactor ?? [1, 1, 1, 1],
         metallicFactor: opts.metallicFactor ?? 0.0,

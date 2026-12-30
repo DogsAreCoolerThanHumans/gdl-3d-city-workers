@@ -146,20 +146,20 @@ function parseArgs(argv) {
 }
 
 function printHelp() {
-  console.log(`Guadalajara 3D Autopilot Donation Runner (Zero-Install, Zero-Credentials)
+  console.log(`Guadalajara 3D Autopilot Donation Runner (3,000-Shard MIT Factory — Zero-Install, Zero-Credentials)
 
 Commands:
-  1) Claim a collision-free randomized batch of available shards:
-     node scripts/autopilot_donate.mjs --plan --batch 8 --wave 3 --author <alias>
+  1) Claim a collision-free Priority-0 batch (B0001..B0900 starting-neighborhood blocks first!):
+     node scripts/autopilot_donate.mjs --plan --batch 10 --author <alias>
 
   2) Validate, privacy-audit, mine PoW, and submit all local deliveries/ & shard/* branches:
      node scripts/autopilot_donate.mjs --verify-and-submit --author <alias>
 
 Options:
-  --batch <N>            Shards to select in --plan (default 8)
-  --wave <1|2|3|all>     Filter wave in --plan (default all available)
-  --category <CAT|all>   Filter category (corridor, landmark, interior, vehicle, props)
-  --shard <ID>           Submit/verify one specific shard ID
+  --batch <N>            Shards to select in --plan (default 8, max 50)
+  --wave <1..16|all>     Filter wave in --plan (default all available; Priority-0 B0001.. claimed first!)
+  --category <CAT|all>   Filter category (block, vehicle, weapon, pedestrian, dog, props, corridor, landmark, interior, texture, material)
+  --shard <ID>           Submit/verify one specific shard ID (e.g. B0001, V073, W001, N001, D001)
   --author <ALIAS>       Public MIT contributor alias (default anon-swarm-worker)
   --endpoint <URL>       Drop-box base URL (default ${DEFAULT_ENDPOINT})
   --dry-run              Run all local checks & PoW without uploading
@@ -266,6 +266,7 @@ async function fetchLiveQueueWithFallback(endpoint, retries = 3) {
           url,
           total: res.json.total ?? res.json.available.length,
           completed: res.json.completed ?? 0,
+          completedIds: Array.isArray(res.json.completedIds) ? res.json.completedIds : [],
           availableCount: res.json.availableCount ?? res.json.available.length,
           inReviewCount: res.json.inReviewCount ?? 0,
           inReviewIds: Array.isArray(res.json.inReviewIds) ? res.json.inReviewIds : [],
@@ -313,7 +314,7 @@ function detectLocalDeliveredIds(queueMap) {
     });
     if (r.status === 0 && r.stdout.trim()) {
       for (const br of r.stdout.trim().split(/\r?\n/)) {
-        const m = br.match(/^shard\/([LVPCIA][0-9]{2,3})(?:[-_/]|$)/i);
+        const m = br.match(/^shard\/([LVPCIAWNDTBM][0-9]{2,4})(?:[-_/]|$)/i);
         if (m) found.add(m[1].toUpperCase());
       }
     }
@@ -340,13 +341,45 @@ function sessionSaltedShuffle(items, salt) {
   return out;
 }
 
+function priorityTieredShuffle(items, salt) {
+  const buckets = new Map();
+  for (const item of items) {
+    const p = Number.isFinite(Number(item.priority)) ? Number(item.priority) : 2;
+    if (!buckets.has(p)) buckets.set(p, []);
+    buckets.get(p).push(item);
+  }
+  const out = [];
+  for (const p of [...buckets.keys()].sort((a, b) => a - b)) {
+    out.push(...sessionSaltedShuffle(buckets.get(p), `${salt}:p${p}`));
+  }
+  return out;
+}
+
 async function runPlan(opts) {
-  const queueMap = loadLocalQueueMap();
+  const localQ = loadLocalQueue();
+  const queueMap = new Map();
+  for (const s of localQ.allShards) {
+    if (s?.id) queueMap.set(String(s.id).toUpperCase(), s);
+  }
   const live = await fetchLiveQueueWithFallback(opts.endpoint, 3);
   const localDelivered = detectLocalDeliveredIds(queueMap);
   const inReviewSet = new Set((live.inReviewIds || []).map((id) => String(id).toUpperCase()));
+  const liveCompletedSet = new Set((live.completedIds || []).map((id) => String(id).toUpperCase()));
 
-  let pool = (live.available || []).filter((s) => {
+  const mergedById = new Map();
+  for (const s of localQ.available || []) {
+    const sid = String(s.id || "").toUpperCase();
+    if (!sid || liveCompletedSet.has(sid)) continue;
+    mergedById.set(sid, { ...s, inReview: inReviewSet.has(sid) });
+  }
+  for (const s of live.available || []) {
+    const sid = String(s.id || "").toUpperCase();
+    if (!sid || liveCompletedSet.has(sid)) continue;
+    const localMeta = queueMap.get(sid) || {};
+    mergedById.set(sid, { ...localMeta, ...s, inReview: Boolean(s.inReview) || inReviewSet.has(sid) });
+  }
+
+  let pool = [...mergedById.values()].filter((s) => {
     if (!s?.id) return false;
     if (opts.wave !== "all" && String(s.wave || 2) !== opts.wave) return false;
     if (opts.category !== "all" && String(s.category || "").toLowerCase() !== opts.category) return false;
@@ -356,21 +389,21 @@ async function runPlan(opts) {
   const cleanPool = pool.filter((s) => {
     const sid = String(s.id).toUpperCase();
     const isInReview = Boolean(s.inReview) || inReviewSet.has(sid);
-    return !isInReview && !localDelivered.has(sid);
+    return !isInReview && !localDelivered.has(sid) && !liveCompletedSet.has(sid);
   });
 
   const fallbackInReviewPool = pool.filter((s) => {
     const sid = String(s.id).toUpperCase();
     const isInReview = Boolean(s.inReview) || inReviewSet.has(sid);
-    return isInReview && !localDelivered.has(sid);
+    return isInReview && !localDelivered.has(sid) && !liveCompletedSet.has(sid);
   });
 
   const sessionSalt =
     opts.seed ||
     `${opts.author}:${Date.now()}:${process.pid}:${crypto.randomBytes(8).toString("hex")}`;
 
-  const shuffledClean = sessionSaltedShuffle(cleanPool, sessionSalt);
-  const shuffledFallback = sessionSaltedShuffle(fallbackInReviewPool, `${sessionSalt}:fallback`);
+  const shuffledClean = priorityTieredShuffle(cleanPool, sessionSalt);
+  const shuffledFallback = priorityTieredShuffle(fallbackInReviewPool, `${sessionSalt}:fallback`);
 
   const selected = shuffledClean.slice(0, opts.batch);
   if (selected.length < opts.batch && shuffledFallback.length > 0) {
@@ -410,6 +443,8 @@ async function runPlan(opts) {
       lon: s.lon,
       catedralOffsetM: s.catedralOffsetM,
       yawDeg: s.yawDeg ?? 0.0,
+      streetFrontAzimuthDeg: s.streetFrontAzimuthDeg ?? null,
+      priority: s.priority ?? 2,
       targetTris: s.targetTris,
       maxFileKb: s.maxFileKb,
       dimensionsM: s.dimensionsM,
